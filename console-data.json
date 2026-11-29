@@ -1852,7 +1852,7 @@
     ]
   },
   "ui": {
-    "tab": "Heroes",
+    "tab": "Town",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -1895,7 +1895,7 @@
       "Shop": "Paid",
       "Governor": "Gov Gear",
       "Progress": "Overview",
-      "Town": "Research"
+      "Town": "Buildings"
     },
     "t11Open": {
       "nodes": false,
@@ -1924,7 +1924,7 @@
     ],
     "bvNow": true,
     "freshAll": true,
-    "upF": "Heroes",
+    "upF": "Town",
     "bvAll": true,
     "roleSel": "arena",
     "bcMore": true,
