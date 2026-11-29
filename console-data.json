@@ -1852,7 +1852,7 @@
     ]
   },
   "ui": {
-    "tab": "Data",
+    "tab": "Heroes",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -1891,7 +1891,7 @@
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
-      "Heroes": "Hero Gear",
+      "Heroes": "Widgets",
       "Shop": "Paid",
       "Governor": "Gov Gear",
       "Progress": "Overview",
@@ -1903,7 +1903,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Charms": true
+      "Gov": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -2077,7 +2077,7 @@
       {
         "type": "Archer",
         "slot": "Gloves (Health)",
-        "lvC": 109,
+        "lvC": 113,
         "lvT": 139,
         "mC": 10,
         "mT": 12,
@@ -2365,8 +2365,8 @@
       },
       {
         "hero": "Ava",
-        "lvl": 8,
-        "have": 45,
+        "lvl": 9,
+        "have": 0,
         "rally": true
       },
       {
@@ -4106,7 +4106,7 @@
       }
     ]
   },
-  "shardGeneral": 430,
+  "shardGeneral": 450,
   "shardRallySet": true,
   "eventTicks": {
     "key": "Wavebound Voyage|2026-10-20",
@@ -4245,9 +4245,9 @@
       "since": "2026-10-26",
       "got": {
         "2026-10": 358,
-        "2026-11": 2779
+        "2026-11": 3225
       },
-      "seen": 430,
+      "seen": 450,
       "log": {
         "2026-11-17": 256,
         "2026-11-16": 231,
@@ -4260,7 +4260,7 @@
         "2026-11-24": 400,
         "2026-11-25": 404,
         "2026-11-26": 404,
-        "2026-11-29": 430,
+        "2026-11-29": 450,
         "2026-11-28": 430
       }
     }
