@@ -2336,6 +2336,52 @@
     ],
     "plan": [
       {
+        "kind": "x",
+        "g": 10,
+        "d": 10
+      },
+      {
+        "kind": "x",
+        "g": 820,
+        "d": 410
+      },
+      {
+        "type": "Infantry",
+        "i": 2,
+        "toL": 7,
+        "toS": 1,
+        "g": 40,
+        "d": 80,
+        "gain": 1
+      },
+      {
+        "type": "Infantry",
+        "i": 3,
+        "toL": 7,
+        "toS": 1,
+        "g": 40,
+        "d": 80,
+        "gain": 1
+      },
+      {
+        "type": "Infantry",
+        "i": 4,
+        "toL": 7,
+        "toS": 1,
+        "g": 40,
+        "d": 80,
+        "gain": 1
+      },
+      {
+        "type": "Infantry",
+        "i": 5,
+        "toL": 7,
+        "toS": 1,
+        "g": 40,
+        "d": 80,
+        "gain": 1
+      },
+      {
         "type": "Infantry",
         "i": 6,
         "toL": 7,
@@ -2348,31 +2394,30 @@
         "type": "Cavalry",
         "i": 4,
         "toL": 5,
-        "toS": 3,
-        "g": 72,
-        "d": 180,
-        "gain": 3
+        "toS": 4,
+        "g": 96,
+        "d": 240,
+        "gain": 4
       },
       {
         "type": "Cavalry",
         "i": 5,
         "toL": 5,
-        "toS": 3,
-        "g": 72,
-        "d": 180,
-        "gain": 3
-      },
-      {
-        "type": "Cavalry",
-        "i": 6,
-        "toL": 5,
         "toS": 4,
         "g": 96,
         "d": 240,
         "gain": 4
+      },
+      {
+        "type": "Cavalry",
+        "i": 6,
+        "toL": 6,
+        "g": 120,
+        "d": 300,
+        "gain": 5
       }
     ],
-    "planDate": "2026-11-25"
+    "planDate": "2026-11-29"
   },
   "widgets": {
     "have": 0,
