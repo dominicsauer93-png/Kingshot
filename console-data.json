@@ -1753,7 +1753,7 @@
     "targetIdx": 18,
     "have": {
       "satin": 62713,
-      "threads": 250,
+      "threads": 258,
       "vision": 704
     },
     "pieces": [
@@ -1852,7 +1852,7 @@
     ]
   },
   "ui": {
-    "tab": "Home",
+    "tab": "Upgrade",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -1895,7 +1895,7 @@
       "Shop": "Paid",
       "Governor": "Charms",
       "Progress": "Overview",
-      "Town": "Troops"
+      "Town": "Buildings"
     },
     "t11Open": {
       "nodes": false,
@@ -1924,7 +1924,7 @@
     ],
     "bvNow": true,
     "freshAll": true,
-    "upF": "All",
+    "upF": "Heroes",
     "bvAll": true,
     "roleSel": "arena",
     "bcMore": true,
@@ -4234,9 +4234,9 @@
       "since": "2026-10-26",
       "got": {
         "2026-10": 580,
-        "2026-11": 8523
+        "2026-11": 8531
       },
-      "seen": 250,
+      "seen": 258,
       "log": {
         "2026-11-17": 549,
         "2026-11-16": 509,
@@ -4249,7 +4249,7 @@
         "2026-11-24": 56,
         "2026-11-25": 80,
         "2026-11-26": 80,
-        "2026-11-29": 250,
+        "2026-11-29": 258,
         "2026-11-28": 208
       }
     },
@@ -4448,26 +4448,26 @@
     }
   ],
   "bagCheck": {
-    "d": "2026-11-28",
+    "d": "2026-11-30",
     "v": {
-      "gen": 430,
+      "gen": 450,
       "mg": 13,
       "mith": 40,
-      "fh": 1096,
+      "fh": 1101,
       "m:Gear XP": 6390,
       "m:Lucky chests": 0,
       "m:Custom Mythic chests": 0,
-      "threads": 208,
-      "m:Satin": 61077,
-      "m:Vision": 698,
-      "designs": 732,
-      "m:Guides": 1354,
+      "threads": 258,
+      "m:Satin": 62713,
+      "m:Vision": 704,
+      "designs": 760,
+      "m:Guides": 1343,
       "m:Master Emblems": 13,
       "m:Skill books": 1976,
-      "m:Truegold": 966,
-      "m:Tempered TG": 26,
-      "m:TG Dust": 1013,
-      "m:Gold": 993930
+      "m:Truegold": 1024,
+      "m:Tempered TG": 31,
+      "m:TG Dust": 1083,
+      "m:Gold": 1230000
     }
   },
   "noShop": [
