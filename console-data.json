@@ -1784,12 +1784,12 @@
     ],
     "plan": [
       {
-        "name": "Cav 2",
-        "to": 15,
+        "name": "Inf 1",
+        "to": 21,
         "gain": 2.55
       }
     ],
-    "planDate": "2026-11-09"
+    "planDate": "2026-11-29"
   },
   "forecast": {
     "log": []
