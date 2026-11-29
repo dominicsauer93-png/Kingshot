@@ -187,7 +187,7 @@ function renderCharms(){
     `<br><span class="u-font-size-14px faint">Tiles show what these 3 need. The end goal gets done one level at a time.</span>`:"<b>All charms at target ✓</b>";
   if(cpl.length){ const bag={g:gh,d:dh};
     nb.innerHTML=`<b>Optimiser plan</b> <span class="faint">${c.planDate?"· "+esc(fd(c.planDate)):""}</span>`+cpl.map((x,i)=>{ let what,cost;
-      if(x.kind==="x"){ what=`<b>Exchange</b> <span class="faint">Guides → Designs (50%)</span>`; const ok=bag.g>=x.g; bag.g-=x.g; bag.d+=x.d; cost=`<span class="${ok?"ok":"warn"}">−${fmt(x.g)} Guides ${ok?"✓":"✗"}</span> · <span class="ok">+${fmt(x.d)} Designs</span>`; }
+      if(x.kind==="x"){ what=`<b>Exchange</b> <span class="faint">Guides → Designs (${Math.round(100*x.d/x.g)}%)</span>`; const ok=bag.g>=x.g; bag.g-=x.g; bag.d+=x.d; cost=`<span class="${ok?"ok":"warn"}">−${fmt(x.g)} Guides ${ok?"✓":"✗"}</span> · <span class="ok">+${fmt(x.d)} Designs</span>`; }
       else { const r=charmPlanRow(x); what=`${esc(x.type)} <b>Charm ${x.i}</b> <span class="faint">${charmLvH(r)} → ${x.toS?`Lv ${x.toL} · ${x.toS}/5`:`Lv ${x.toL}`}</span>${x.gain?` <span class="gold">+${x.gain}%</span>`:""}`;
         cost=[["g","Guides"],["d","Designs"]].map(([k,l])=>{ const ok=bag[k]>=x[k]; bag[k]-=x[k]; return `<span class="${ok?"ok":"warn"}">${fmt(x[k])} ${l} ${ok?"✓":"✗"}</span>`; }).join(" · "); }
       return `<div class="hgplan"><span class="hgnum">${i+1}</span><span class="hgp-t">${what}<br><span class="hgp-c">${cost}</span></span><button class="didit chp-done" data-i="${i}">✓ Done</button></div>`; }).join("")+
