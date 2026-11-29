@@ -208,15 +208,15 @@ function openCharmMatsSheet(){
   }});
 }
 function openCharmSheet(type){
-  const c=state.charms, rows=c.rows.filter(r=>r.type===type), opts=Array.from({length:23},(_,i)=>[String(i),"Lv "+i]);
-  openSheet({title:`${type} charms`,sub:"Current level → target for each charm.",build(f){
+  const c=state.charms, rows=c.rows.filter(r=>r.type===type), opts=Array.from({length:23},(_,i)=>[String(i),"Lv "+i]), stepOpts=Array.from({length:5},(_,i)=>[String(i),i+"/5"]); // steps done inside the current level
+  openSheet({title:`${type} charms`,sub:"Current level, steps done in it, and target for each charm.",build(f){
     const all=document.createElement("div"); all.className="frow";
     let setTo=String(rows[0]?rows[0].tgt:10);
     all.appendChild(fld("Set all 6 targets to",{type:"select",value:setTo,options:opts,set:v=>{ setTo=v; rows.forEach(r=>r.tgt=parseInt(v,10)); }}));
     f.appendChild(all);
     const list=document.createElement("div"); list.className="stack"; f.appendChild(list);
     const inf=infoBox(); f.appendChild(inf);
-    const draw=()=>{ list.innerHTML=""; rows.forEach((r,i)=>{ list.appendChild(frow(fld(`Charm ${i+1} now`,{type:"select",value:String(r.lvl),options:opts,set:v=>{ const nv=parseInt(v,10); if(nv!==num(r.lvl)) r.st=0; r.lvl=nv; }}),fld(`Charm ${i+1} target`,{type:"select",value:String(r.tgt),options:opts,set:v=>r.tgt=parseInt(v,10)}))); }); };
+    const draw=()=>{ list.innerHTML=""; rows.forEach((r,i)=>{ list.appendChild(frow(fld(`Charm ${i+1} now`,{type:"select",value:String(r.lvl),options:opts,set:v=>{ const nv=parseInt(v,10); if(nv!==num(r.lvl)){ const had=num(r.st); r.st=0; r.lvl=nv; if(had) draw(); return; } r.lvl=nv; }}),fld(`Charm ${i+1} steps`,{type:"select",value:String(Math.min(4,num(r.st))),options:stepOpts,set:v=>r.st=parseInt(v,10)}),fld(`Charm ${i+1} target`,{type:"select",value:String(r.tgt),options:opts,set:v=>r.tgt=parseInt(v,10)}))); }); };
     let lastT=rows.map(r=>r.tgt).join();
     const rf=()=>{ let g=0,d=0; rows.forEach(r=>{ const m=charmRem(r.lvl,r.tgt,num(r.st)); g+=m.g; d+=m.d; }); inf.innerHTML=`To reach your targets: <b>${fmt(g)}</b> Guides · <b>${fmt(d)}</b> Designs`;
       const t=rows.map(r=>r.tgt).join(); if(t!==lastT){ lastT=t; draw(); } };
