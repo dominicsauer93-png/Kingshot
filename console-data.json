@@ -2261,18 +2261,21 @@
       },
       {
         "type": "Infantry",
-        "lvl": 7,
-        "tgt": 9
+        "lvl": 6,
+        "tgt": 9,
+        "st": 0
       },
       {
         "type": "Infantry",
-        "lvl": 7,
-        "tgt": 9
+        "lvl": 6,
+        "tgt": 9,
+        "st": 0
       },
       {
         "type": "Infantry",
-        "lvl": 7,
-        "tgt": 9
+        "lvl": 6,
+        "tgt": 9,
+        "st": 0
       },
       {
         "type": "Archer",
