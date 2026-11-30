@@ -1744,9 +1744,9 @@
     }
   ],
   "tg": {
-    "have": 1100,
+    "have": 720,
     "need": 1974,
-    "ttgHave": 33,
+    "ttgHave": 63,
     "ttgNeed": 232
   },
   "govGear": {
@@ -1852,7 +1852,7 @@
     ]
   },
   "ui": {
-    "tab": "Governor",
+    "tab": "Home",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
