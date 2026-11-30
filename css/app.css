@@ -1391,6 +1391,7 @@
   .sh3-top b{font-weight:700}
   .sh3-st{font-size:12px;letter-spacing:1px}
   .sh3-lb{font-size:13px;color:var(--muted)}
+  .sh3-goal{font-size:12px;padding:2px 7px}
   .sh3-prog{display:flex;align-items:center;gap:8px;min-width:0}
   .sh3-prog .bar{flex:1;margin:0;min-width:60px}
   .sh3-of{flex:none;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}

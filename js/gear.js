@@ -278,6 +278,8 @@ const SHARD_LEAF=[1,1,1,1,1,5, 5,5,5,5,5,15, 15,15,15,15,15,40, 40,40,40,40,40,1
 const SHARD_MAX=SHARD_LEAF.length; // 30 = 5★ max
 const starLabel=p=>p>=SHARD_MAX?"5★ Max":`${Math.floor(p/6)}★ T${p%6}`;
 const starGlyphs=p=>{ const s=Math.min(5,Math.floor(p/6)); return "★".repeat(s)+"☆".repeat(5-s); };
+// goal label on each hero row: 5★ heroes (main lineups) vs heroes that stop lower
+const shardGoalTag=(p,t)=>t>=SHARD_MAX?`<span class="tag gold sh3-goal">${p<24?"4★ first, then 5★":"Goal 5★"}</span> `:`<span class="tag plain sh3-goal">${p>=t?"Stop here":`Stop at ${Math.floor(t/6)}★${t%6?" T"+t%6:""}`}</span> `;
 const STAR_OPTS=Array.from({length:SHARD_MAX+1},(_,i)=>[String(i),starLabel(i)]);
 const hasStars=r=>r.pos!=null&&r.pos!=="";
 function shardNeed(r){ if(!hasStars(r)) return num(r.need); const a=Math.max(0,Math.min(SHARD_MAX,num(r.pos))), b=Math.max(a,Math.min(SHARD_MAX,r.tgt==null||r.tgt===""?SHARD_MAX:num(r.tgt))); let t=0; for(let i=a;i<b;i++) t+=SHARD_LEAF[i]; return t; }
@@ -306,7 +308,7 @@ function renderShards(){
     // one tight row: rank · portrait · name + stars over the bar and its count · Have box (Upgrade button when ready)
     return `<div class="shrow3 ${maxed?"done":""}" data-i="${i}">
       <button class="sh2-id" data-i="${i}" aria-label="Edit ${esc(r.n||"hero")}"><span class="shr-rank">${rank}</span>${heroAv(r.n)}
-        <span class="sh3-main"><span class="sh3-top"><b>${esc(r.n||"Hero")}</b>${r.rally?" "+icoI("sword"):""} ${st?`<span class="gold sh3-st">${starGlyphs(p)}</span> <span class="sh3-lb">${esc(starLabel(p))}</span>`:'<span class="faint">tap to set stars</span>'}</span>
+        <span class="sh3-main"><span class="sh3-top"><b>${esc(r.n||"Hero")}</b>${r.rally?" "+icoI("sword"):""} ${maxed||!st?"":shardGoalTag(p,num(r.tgt==null?SHARD_MAX:r.tgt))}${st?`<span class="gold sh3-st">${starGlyphs(p)}</span> <span class="sh3-lb">${esc(starLabel(p))}</span>`:'<span class="faint">tap to set stars</span>'}</span>
         ${maxed?'<span class="sh3-prog"><span class="ok">5★ max ✓</span></span>':st?`<span class="sh3-prog">${barH(pc(h,nx),ready?"ok":"")}<span class="sh3-of"><b>${fmt(h)}</b>/${fmt(nx)}</span></span>`:""}</span></button>
       <span class="sh3-act">${ready&&!maxed?`<button class="didit sh2-up" data-i="${i}">→ ${esc(starLabel(p+1))}</button>`:""}<label class="sh2-have"><span class="sr-only">Have</span><input inputmode="numeric" data-i="${i}" value="${h}" aria-label="${esc(r.n)} shards in hand"></label></span></div>`; };
   const grp=(t,sub)=>`<div class="shgrp"><span>${t}</span><small>${sub}</small></div>`;
