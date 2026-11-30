@@ -9,9 +9,9 @@
     "dayAnchor": "2025-06-14"
   },
   "dust": {
-    "current": 1083,
+    "current": 1211,
     "target": 5432,
-    "gold": 1230000
+    "gold": 1250000
   },
   "nodes": [
     {
@@ -1852,7 +1852,7 @@
     ]
   },
   "ui": {
-    "tab": "Town",
+    "tab": "Data",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -1902,9 +1902,7 @@
       "cavNodes": false
     },
     "doAll": true,
-    "qOpen": {
-      "Bag": true
-    },
+    "qOpen": {},
     "tierAll": false,
     "progKey": "power",
     "roleOpen": true,
@@ -1936,7 +1934,8 @@
         "Weekly Benefits — Mythic Governor Charm (week 1)",
         "Weekly Benefits — Mythic Governor Charm (week 2)"
       ]
-    }
+    },
+    "t11More": true
   },
   "troopCounts": {
     "inf": {
