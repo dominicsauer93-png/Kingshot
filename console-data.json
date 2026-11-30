@@ -4122,6 +4122,46 @@
       "every": 7,
       "time": "",
       "note": ""
+    },
+    {
+      "n": "KvK Prep Day 1 — Gov Charm day",
+      "date": "2026-11-30",
+      "every": 0,
+      "time": "",
+      "note": "Quaad's KvK Prep guide. BEST: Gov Charm (do the charm plan now: exchanges first, then the steps), Intel, Building, chest/TTG row. WAIT: Gathering. DON'T: Gov Gear, hammers, Mithril, widgets, pets, troops. Charms are Ok again on Days 3 and 4.",
+      "len": 1
+    },
+    {
+      "n": "KvK Prep Day 2 — hold your gear materials",
+      "date": "2026-12-01",
+      "every": 0,
+      "time": "",
+      "note": "Quaad's KvK Prep guide. BEST: Gathering, TG Dust, Research, Master Skill, Emblem, Manuscript, Roulette, puzzle row. WAIT: Intel. DON'T: Gov Charm, Gov Gear, hammers, Mithril, widgets, pets, troops. Save Satin, Threads, Forgehammers, Mythic Gear for Day 5.",
+      "len": 1
+    },
+    {
+      "n": "KvK Prep Day 3 — pets",
+      "date": "2026-12-02",
+      "every": 0,
+      "time": "",
+      "note": "Quaad's KvK Prep guide. BEST: Intel, Roulette, puzzle row, Pets. OK: Gov Charm (if you missed Day 1), Emblem, Manuscript. DON'T: Gov Gear, hammers, Mithril, widgets. Save gear materials for Day 5.",
+      "len": 1
+    },
+    {
+      "n": "KvK Prep Day 4 — troops",
+      "date": "2026-12-03",
+      "every": 0,
+      "time": "",
+      "note": "Quaad's KvK Prep guide. BEST: Gathering, Troops. OK: hero gear hammers, Mithril, widgets, Gov Charm. WAIT: Intel. DON'T: Gov Gear. Best day for gear is tomorrow (Day 5).",
+      "len": 1
+    },
+    {
+      "n": "KvK Prep Day 5 — Gov Gear + Hero Gear day",
+      "date": "2026-12-04",
+      "every": 0,
+      "time": "",
+      "note": "Quaad's KvK Prep guide. BEST: Gov Gear (Inf 1 Gold T1 2★→3★: do the Satin→Threads exchange first), hammers (hero gear plan: 6 mastery upgrades), Mithril, widgets, Intel, Gathering. OK: Pets, Troops. DON'T: Gov Charm. Runs until 10 am Sat 5 Dec Brisbane.",
+      "len": 1
     }
   ],
   "masterNotesV": 2,
