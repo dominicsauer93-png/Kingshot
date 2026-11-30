@@ -748,7 +748,8 @@
       "pos": 17,
       "tgt": 24,
       "rally": false,
-      "note": "own shards only (events, Bear)"
+      "note": "Paid shards only (packs). 3★ (40 shards) unlocks Expedition skill Lv 4: 20 books, have 12 (30 Nov). Skills all Lv 3. Skill 1 (+25% Lethality joiner skill) first.",
+      "focus": true
     },
     {
       "n": "Charles",
