@@ -1902,7 +1902,9 @@
       "cavNodes": false
     },
     "doAll": true,
-    "qOpen": {},
+    "qOpen": {
+      "Masters": true
+    },
     "tierAll": false,
     "progKey": "power",
     "roleOpen": true,
