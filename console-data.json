@@ -1744,9 +1744,9 @@
     }
   ],
   "tg": {
-    "have": 1024,
+    "have": 1100,
     "need": 1974,
-    "ttgHave": 31,
+    "ttgHave": 33,
     "ttgNeed": 232
   },
   "govGear": {
@@ -1852,7 +1852,7 @@
     ]
   },
   "ui": {
-    "tab": "Governor",
+    "tab": "Town",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -1895,7 +1895,7 @@
       "Shop": "Paid",
       "Governor": "Charms",
       "Progress": "Overview",
-      "Town": "Troops"
+      "Town": "Buildings"
     },
     "t11Open": {
       "nodes": false,
@@ -1960,7 +1960,7 @@
     "have": {
       "xp": 6390,
       "fh": 1101,
-      "mg": 13,
+      "mg": 14,
       "mith": 40
     },
     "rows": [
@@ -4243,9 +4243,9 @@
       "since": "2026-10-26",
       "got": {
         "2026-10": 6,
-        "2026-11": 14
+        "2026-11": 27
       },
-      "seen": 13,
+      "seen": 14,
       "log": {
         "2026-11-17": 5,
         "2026-11-16": 5,
@@ -4260,7 +4260,7 @@
         "2026-11-26": 13,
         "2026-11-29": 13,
         "2026-11-28": 13,
-        "2026-11-30": 13
+        "2026-11-30": 14
       }
     },
     "mith": {
