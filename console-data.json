@@ -1745,9 +1745,9 @@
   ],
   "tg": {
     "have": 720,
-    "need": 1974,
+    "need": 1728,
     "ttgHave": 63,
-    "ttgNeed": 232
+    "ttgNeed": 198
   },
   "govGear": {
     "targetIdx": 18,
@@ -1852,7 +1852,7 @@
     ]
   },
   "ui": {
-    "tab": "Home",
+    "tab": "Town",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -3718,12 +3718,12 @@
     },
     {
       "n": "Embassy",
-      "stepIdx": 9,
+      "stepIdx": 10,
       "note": "Rally/garrison capacity — events"
     },
     {
       "n": "Command Center",
-      "stepIdx": 5,
+      "stepIdx": 10,
       "note": "March capacity — rally contribution"
     },
     {
