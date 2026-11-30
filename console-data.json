@@ -1852,7 +1852,7 @@
     ]
   },
   "ui": {
-    "tab": "Town",
+    "tab": "Upgrade",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2231,8 +2231,8 @@
   "charms": {
     "targetLvl": 10,
     "have": {
-      "guides": 1343,
-      "designs": 760
+      "guides": 0,
+      "designs": 49
     },
     "rows": [
       {
@@ -2286,19 +2286,19 @@
       },
       {
         "type": "Infantry",
-        "lvl": 6,
-        "tgt": 9,
-        "st": 1
-      },
-      {
-        "type": "Infantry",
-        "lvl": 6,
+        "lvl": 7,
         "tgt": 9,
         "st": 0
       },
       {
         "type": "Infantry",
-        "lvl": 6,
+        "lvl": 7,
+        "tgt": 9,
+        "st": 1
+      },
+      {
+        "type": "Infantry",
+        "lvl": 7,
         "tgt": 9,
         "st": 0
       },
@@ -2338,12 +2338,14 @@
       {
         "kind": "x",
         "g": 10,
-        "d": 10
+        "d": 10,
+        "done": true
       },
       {
         "kind": "x",
         "g": 860,
-        "d": 430
+        "d": 430,
+        "done": true
       },
       {
         "type": "Infantry",
@@ -4315,9 +4317,9 @@
       "since": "2026-10-26",
       "got": {
         "2026-10": 608,
-        "2026-11": 46031
+        "2026-11": 46516
       },
-      "seen": 760,
+      "seen": 49,
       "log": {
         "2026-11-17": 261,
         "2026-11-16": 181,
@@ -4332,7 +4334,7 @@
         "2026-11-26": 714,
         "2026-11-29": 760,
         "2026-11-28": 732,
-        "2026-11-30": 760
+        "2026-11-30": 49
       }
     },
     "fh": {
@@ -4506,6 +4508,14 @@
     {
       "d": "2026-11-26",
       "t": "Logged 37 chests → 0 Mythic"
+    },
+    {
+      "d": "2026-11-30",
+      "t": "Charm plan step done"
+    },
+    {
+      "d": "2026-11-30",
+      "t": "Charm plan step done"
     }
   ],
   "bagCheck": {
