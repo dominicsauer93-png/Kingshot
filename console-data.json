@@ -2153,6 +2153,15 @@
         "mg": 3,
         "mith": 10,
         "gain": 1.3
+      },
+      {
+        "type": "Archer",
+        "slot": "Gloves",
+        "mTo": 11,
+        "fh": 110,
+        "mg": 1,
+        "mith": 0,
+        "gain": 3.4
       }
     ],
     "planDate": "2026-11-30",
@@ -4135,7 +4144,7 @@
       "date": "2026-12-04",
       "every": 0,
       "time": "",
-      "note": "Quaad's KvK Prep guide, Day 5.\nBEST (green tick, spend here): Intel, Gathering, Gov Gear, Widget, Hammer (Forgehammers?), Mithril\nOK: Chest / TTG (icon row), Building (speedups), TG Dust, Research (speedups), Master Skill, Pets, Troops (speedups)\nWAIT: -\nDON'T: Emblem, Manuscript, Roulette, Hero shards, Gov Charm\n\nYOUR STOCK FOR THE BEST ROWS:\n• Gov Gear: Inf 1 Gold T1 2★→3★ = 35,000 Satin · 340 Threads · 55 Vision (exchange 16,400 Satin → 82 Threads first).\n• Hammers + Mithril (Mithril first, your choice): Infantry Helm and Infantry Boots Lv 119→120 + Mastery 11→12, Cavalry Boots Lv 119→120. Total 240 Forgehammers, 13 Mythic Gear, 30 Mithril (bag: 1,101 FH, 13 Mythic, 40 Mithril). Leaves 10 Mithril and 861 Forgehammers (no Mythic Gear left to use them).\n• Widgets: Widgets tab.\n• Intel, Gathering.\n• Then spend whatever is left over on any Ok row.",
+      "note": "Quaad's KvK Prep guide, Day 5.\nBEST (green tick, spend here): Intel, Gathering, Gov Gear, Widget, Hammer (Forgehammers?), Mithril\nOK: Chest / TTG (icon row), Building (speedups), TG Dust, Research (speedups), Master Skill, Pets, Troops (speedups)\nWAIT: -\nDON'T: Emblem, Manuscript, Roulette, Hero shards, Gov Charm\n\nYOUR STOCK FOR THE BEST ROWS:\n• Gov Gear: Inf 1 Gold T1 2★→3★ = 35,000 Satin · 340 Threads · 55 Vision (exchange 16,400 Satin → 82 Threads first).\n• Hammers + Mithril (Mithril first, your choice): Infantry Helm and Infantry Boots Lv 119→120 + Mastery 11→12, Cavalry Boots Lv 119→120, Archer Gloves Mastery 10→11. Total 350 Forgehammers, 14 Mythic Gear, 30 Mithril (bag: 1,102 FH, 14 Mythic, 40 Mithril). Leaves 10 Mithril and 752 Forgehammers (no Mythic Gear left). Re-run on the optimiser site 30 Nov.\n• Widgets: Widgets tab.\n• Intel, Gathering.\n• Then spend whatever is left over on any Ok row.",
       "len": 1
     }
   ],
