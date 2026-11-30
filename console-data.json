@@ -1744,9 +1744,9 @@
     }
   ],
   "tg": {
-    "have": 720,
+    "have": 178,
     "need": 1728,
-    "ttgHave": 63,
+    "ttgHave": 2,
     "ttgNeed": 198
   },
   "govGear": {
@@ -1895,7 +1895,7 @@
       "Shop": "Paid",
       "Governor": "Charms",
       "Progress": "Overview",
-      "Town": "Buildings"
+      "Town": "Research"
     },
     "t11Open": {
       "nodes": false,
