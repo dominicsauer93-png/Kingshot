@@ -7,7 +7,7 @@
 const SHOP_RULES=[
   "Only buy packs at 3,000% or more — then rank by what they give for your blockers, not the %.",
   "Blockers right now: Mythic Gear (hero gear), Gilded Threads (governor gear), Charm Designs.",
-  "Shards: every hero to 4★ is the goal. 5★ costs 600 per hero — only Ava / Wee & Woo / Yang later.",
+  "Shards: every hero to 4★ is the goal. 5★ costs 600 per hero — only Charles, Ava, Yang and Wee & Woo (main lineups, 30 Nov). Everyone else stops at 4★.",
   "Hall of Heroes sells every season except the newest — S7 (Ava, Wee & Woo, Charles) unlocks when Gen 8 arrives (~7 Dec 2026).",
   "From ~1 Mar 2027 (predicted, Gen 9): Gen 7 heroes join the gold key loot pool — free S7 shards, so don't spend on Charles.",
   "Monthly budget A$100 — resets on the 1st."

@@ -74,7 +74,7 @@ const TIER_PTS={S:4,A:3,B:2,C:1,D:0};
 const heroUse=n=>{ const t=TIER_OF[heroKey(n)]; return t?HERO_ROLES.reduce((s,[r,,,w])=>s+(TIER_PTS[t[r]]||0)*w,0):0; };
 const trH=g=>`<span class="tr tr-${g||"x"}">${g||"–"}</span>`;
 function heroRoster(){ // your heroes = the Gold Hero Shards list
-  const m={}; (state.goldShards||[]).forEach(r=>{ const k=heroKey(r.n); if(TIER_OF[k]) m[k]={n:TIER_OF[k].name,pos:hasStars(r)?num(r.pos):0,rally:!!r.rally,r}; });
+  const m={}; (state.goldShards||[]).forEach(r=>{ const k=heroKey(r.n); if(TIER_OF[k]&&!shardSoon(r)) m[k]={n:TIER_OF[k].name,pos:hasStars(r)?num(r.pos):0,rally:!!r.rally,r}; });
   return m;
 }
 /* ---------- My formations: your own saved lineups + troop mix ---------- */

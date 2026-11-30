@@ -755,8 +755,8 @@
       "need": 463,
       "have": 4,
       "pos": 23,
-      "tgt": 24,
-      "rally": false,
+      "tgt": 30,
+      "rally": true,
       "note": "Hero Rally shop — spend Hero Rally points here",
       "focus": true
     },
@@ -842,7 +842,7 @@
       "need": 800,
       "have": 49,
       "pos": 26,
-      "tgt": 30,
+      "tgt": 26,
       "rally": false
     },
     {
@@ -851,7 +851,7 @@
       "have": 0,
       "pos": 24,
       "tgt": 24,
-      "rally": true
+      "rally": false
     },
     {
       "n": "Sophia",
@@ -883,7 +883,7 @@
       "need": 300,
       "have": 1,
       "pos": 27,
-      "tgt": 27,
+      "tgt": 30,
       "rally": true
     },
     {
@@ -899,8 +899,38 @@
       "need": 0,
       "have": 36,
       "pos": 25,
-      "tgt": 30,
+      "tgt": 25,
       "rally": false
+    },
+    {
+      "n": "Luna",
+      "need": 0,
+      "have": 0,
+      "pos": null,
+      "tgt": 30,
+      "rally": false,
+      "soon": "2026-12-07",
+      "note": "Gen 8 — S for rally/KvK and Bear lead. General shards go here first. Goal 5★"
+    },
+    {
+      "n": "Diego",
+      "need": 0,
+      "have": 0,
+      "pos": null,
+      "tgt": 30,
+      "rally": false,
+      "soon": "2026-12-07",
+      "note": "Gen 8 — S for KvK lead. Own shards. Goal 5★ after Luna"
+    },
+    {
+      "n": "Liz",
+      "need": 0,
+      "have": 0,
+      "pos": null,
+      "tgt": 24,
+      "rally": false,
+      "soon": "2026-12-07",
+      "note": "Gen 8 — mainly garrison. Own shards only. Stop at 4★"
     }
   ],
   "masters": [
