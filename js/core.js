@@ -97,7 +97,11 @@ const SEED = {
     {n:"Sophia",   need:100, have:0},
     {n:"Ava",      need:940, have:0},
     {n:"Long Fei", need:400, have:0},
-    {n:"Yang",     need:300, have:0}
+    {n:"Yang",     need:300, have:0},
+    // Gen 8 (~7 Dec 2026): shown under "Coming soon" until you set their stars
+    {n:"Luna",  need:0, have:0, pos:null, tgt:30, soon:"2026-12-07", note:"Gen 8 — S for rally/KvK and Bear lead. General shards go here first. Goal 5★"},
+    {n:"Diego", need:0, have:0, pos:null, tgt:30, soon:"2026-12-07", note:"Gen 8 — S for KvK lead. Own shards. Goal 5★ after Luna"},
+    {n:"Liz",   need:0, have:0, pos:null, tgt:24, soon:"2026-12-07", note:"Gen 8 — mainly garrison. Own shards only. Stop at 4★"}
   ],
   masters:[
     {n:"Pan",       l:"0", note:"Lethality research — +15% Def at Kindred Soul · Best for Archers · push to 100 (Ways-and-Means / Falconer)"},
