@@ -909,9 +909,9 @@
       "have": 0,
       "pos": null,
       "tgt": 30,
-      "rally": false,
       "soon": "2026-12-07",
-      "note": "Gen 8 — S for rally/KvK and Bear lead. General shards go here first. Goal 5★"
+      "note": "Gen 8 — S for rally/KvK and Bear lead. General shards go here first. Goal 5★",
+      "rally": false
     },
     {
       "n": "Diego",
@@ -919,9 +919,9 @@
       "have": 0,
       "pos": null,
       "tgt": 30,
-      "rally": false,
       "soon": "2026-12-07",
-      "note": "Gen 8 — S for KvK lead. Own shards. Goal 5★ after Luna"
+      "note": "Gen 8 — S for KvK lead. Own shards. Goal 5★ after Luna",
+      "rally": false
     },
     {
       "n": "Liz",
@@ -929,9 +929,9 @@
       "have": 0,
       "pos": null,
       "tgt": 24,
-      "rally": false,
       "soon": "2026-12-07",
-      "note": "Gen 8 — mainly garrison. Own shards only. Stop at 4★"
+      "note": "Gen 8 — mainly garrison. Own shards only. Stop at 4★",
+      "rally": false
     }
   ],
   "masters": [
