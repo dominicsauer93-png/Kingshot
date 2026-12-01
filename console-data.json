@@ -4629,7 +4629,7 @@
       "max": 6,
       "tiers": {
         "V": {
-          "Survival Techniques": 5,
+          "Survival Techniques": 6,
           "Assault Techniques": 6,
           "Regimental Expansion": 6,
           "Close Combat": 6,
@@ -4669,8 +4669,8 @@
       }
     },
     "current": {
-      "n": "Survival Techniques V",
-      "ends": "2026-12-06T15:53:05.480Z"
+      "n": "Assault Techniques VI",
+      "ends": "2026-12-09T16:43:46.412Z"
     },
     "war": {
       "seen": "2026-10-30",
