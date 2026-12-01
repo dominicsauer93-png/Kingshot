@@ -891,8 +891,8 @@
     {
       "n": "Wee & Woo",
       "need": 0,
-      "have": 79,
-      "pos": 28,
+      "have": 15,
+      "pos": 29,
       "tgt": 30,
       "rally": true
     },
@@ -1884,7 +1884,7 @@
     ]
   },
   "ui": {
-    "tab": "Home",
+    "tab": "Governor",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -1923,7 +1923,7 @@
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
-      "Heroes": "Hero Gear",
+      "Heroes": "Widgets",
       "Shop": "Paid",
       "Governor": "Charms",
       "Progress": "Overview",
@@ -1956,7 +1956,7 @@
     ],
     "bvNow": true,
     "freshAll": true,
-    "upF": "Governor",
+    "upF": "Town",
     "bvAll": true,
     "roleSel": "kvkLead",
     "bcMore": true,
@@ -3697,7 +3697,7 @@
         "p:Tech": 28960770,
         "p:Pet": 23577960,
         "p:Master": 16027000,
-        "stars": 484
+        "stars": 485
       }
     }
   ],
@@ -4608,6 +4608,10 @@
     {
       "d": "2026-12-01",
       "t": "Kingdom Special Pack: +1,999 ⭐"
+    },
+    {
+      "d": "2026-12-01",
+      "t": "Wee & Woo: 4★ T5 (−100 shards)"
     }
   ],
   "bagCheck": {
