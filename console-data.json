@@ -4424,10 +4424,10 @@
   },
   "battle": {
     "key": "Eternity's Reach|2026-12-01",
-    "cnt": 0,
-    "start": null,
-    "last": null,
-    "auto": true
+    "cnt": 17,
+    "start": 1796123030221,
+    "last": 1796123825574,
+    "auto": false
   },
   "doneLog": [
     {
