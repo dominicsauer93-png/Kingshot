@@ -2,7 +2,7 @@
   "account": {
     "tc": "Truegold Lv. 8",
     "day": "485",
-    "power": "352615714",
+    "power": "398649742",
     "vip": "9",
     "spender": "Low–mid",
     "goal": "Main",
@@ -601,75 +601,75 @@
   "pillars": [
     {
       "name": "Building",
-      "v": 9728483,
+      "v": 9966435,
       "b": 8537269,
       "g": "S",
       "pct": 97
     },
     {
       "name": "Troop",
-      "v": 199332818,
+      "v": 209604012,
       "b": 226297575,
       "g": "A",
       "pct": 95
     },
     {
       "name": "Hero",
-      "v": 34434630,
+      "v": 35646447,
       "b": 23484260,
       "g": "SS",
       "pct": 98
     },
     {
       "name": "Hero Gear",
-      "v": 15386394,
+      "v": 16657321,
       "b": 14161916,
       "g": "S",
       "pct": 96
     },
     {
       "name": "Governor Gear",
-      "v": 9522720,
+      "v": 9767520,
       "b": 11480409,
       "g": "A",
       "pct": 96
     },
     {
       "name": "Governor Charm",
-      "v": 13021600,
+      "v": 13666400,
       "b": 9383040,
       "g": "SS",
       "pct": 99
     },
     {
       "name": "Tech",
-      "v": 28960770,
+      "v": 29680945,
       "b": 14483939,
       "g": "SSS",
       "pct": 98
     },
     {
       "name": "Pet",
-      "v": 23577960,
+      "v": 23794560,
       "b": 22741171,
       "g": "S",
       "pct": 98
     },
     {
       "name": "Master",
-      "v": 16027000,
+      "v": 19867000,
       "b": 45930800,
       "g": "C",
       "pct": 94
     }
   ],
   "combat": {
-    "attW": 205,
-    "attL": 355,
-    "defW": 753,
-    "defL": 67,
-    "leth": 74.3,
-    "hp": 69.1,
+    "attW": 213,
+    "attL": 363,
+    "defW": 828,
+    "defL": 70,
+    "leth": 87,
+    "hp": 78.8,
     "troopStatus": "T9 → T10 transition. T11 not unlocked. Attack losses are mostly deliberate KvK point hits on stronger targets — not a true read of attack strength.",
     "wins": 958,
     "losses": 422,
@@ -1884,7 +1884,7 @@
     ]
   },
   "ui": {
-    "tab": "Data",
+    "tab": "Town",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -1935,7 +1935,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Masters": true
+      "Mystic": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -3645,20 +3645,20 @@
     {
       "d": "2026-12-02",
       "v": {
-        "power": 352615714,
-        "leth": 74.3,
-        "hp": 69.1,
-        "attWR": 36.61,
-        "defWR": 91.83,
-        "p:Building": 9728483,
-        "p:Troop": 199332818,
-        "p:Hero": 34434630,
-        "p:Hero Gear": 15386394,
-        "p:Governor Gear": 9522720,
-        "p:Governor Charm": 13021600,
-        "p:Tech": 28960770,
-        "p:Pet": 23577960,
-        "p:Master": 16027000,
+        "power": 398649742,
+        "leth": 87,
+        "hp": 78.8,
+        "attWR": 36.98,
+        "defWR": 92.2,
+        "p:Building": 9966435,
+        "p:Troop": 209604012,
+        "p:Hero": 35646447,
+        "p:Hero Gear": 16657321,
+        "p:Governor Gear": 9767520,
+        "p:Governor Charm": 13666400,
+        "p:Tech": 29680945,
+        "p:Pet": 23794560,
+        "p:Master": 19867000,
         "stars": 485
       }
     }
