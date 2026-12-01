@@ -4,13 +4,14 @@
 When the user mentions Eternity's Reach (or says it's on / coming up), open your reply in CAPITALS with:
 
 **RECALL ONE MARCH EVERY 60 SECONDS — THE WHOLE EVENT!**
-- Last run (17 Nov 2026): rank 22, 372,777 copper. Rank 10 had 451,078.
-- Where rank 10 beat you: **Cesares guards 117K vs your 30K (−87K)** and **Scattered Copper Ore 90K vs 41.5K (−48.5K)**. You beat them on veins (+42K) and common-vein recalls (16 paid = 80K vs 65K).
-- So: keep the 60-second recalls, but hit Cesares much harder and chase every Scattered Copper Ore. (Earlier advice to stop Cesares sooner was wrong.)
+- Last run (1 Dec 2026): rank 14, 404,283 copper — best copper ever. Rank 10 had 427,694 (23.4K short).
+- Where rank 10 beat you: **Scattered Copper Ore 87.5K vs your 39.8K (−47.7K)** — the same gap as 17 Nov (90K vs 41.5K). Cesares closed to −13.5K (52.5K vs 66K, up from 30K). You beat them on veins (+12.8K) and common-vein recalls (17 paid = 85K vs 60K).
+- So: keep the 60-second recalls and keep hitting Cesares, but **send a march to every Scattered Copper Ore the moment it appears**. That alone = top 10.
+- Use the app's battle card in **Auto mode** (beeps every 60 s) when playing on the PC.
 - Top 10 = 55 Charm Designs + 40 Guides + 5,000 gems (vs 47 / 38 / 4,500).
 - Skill order: Right, Right, Left, Left, Right. Skip the Peak. Save Skill 5 for Vein Outbursts.
 
-- Runs every 14 days at 9 pm Brisbane (11:00 UTC). Best ever: rank 13 with 383,822 (25 Aug 2026). Top 10 needed 437.6K on 3 Nov and 451.1K on 17 Nov.
+- Runs every 14 days at 9 pm Brisbane (11:00 UTC). Best rank: 13 (383,822, 25 Aug 2026). Best copper: 404,283 (rank 14, 1 Dec 2026). Top 10 needed 437.6K on 3 Nov, 451.1K on 17 Nov, 427.7K on 1 Dec. Next run: 15 Dec.
 
 Full guide, ranking table and full history: the Eternity's Reach event note in `console-data.json`.
 
