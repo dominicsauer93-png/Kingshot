@@ -150,7 +150,8 @@ const BATTLE=[[/eternity'?s reach/i,{mins:30,every:60,target:20,chips:["R","R","
   tips:["Skill order (rows 1–5)","Skip the Peak at 23 min","Save Skill 5 for Vein Outbursts","Recall the nearest common-vein march when the ring hits 0"]}]];
 const battleFor=e=>{ const b=BATTLE.find(([re])=>re.test((e&&e.n)||"")); return b?b[1]:null; };
 let battleTimer=null;
-function beep(){ try{ const a=new (window.AudioContext||window.webkitAudioContext)(), o=a.createOscillator(), g=a.createGain(); o.frequency.value=880; o.connect(g); g.connect(a.destination); g.gain.value=.2; o.start(); o.stop(a.currentTime+.25); }catch(e){} try{ navigator.vibrate&&navigator.vibrate(300); }catch(e){} }
+let beepCtx=null;
+function beep(){ try{ const a=beepCtx||(beepCtx=new (window.AudioContext||window.webkitAudioContext)()); if(a.state==="suspended") a.resume(); const o=a.createOscillator(), g=a.createGain(); o.frequency.value=880; o.connect(g); g.connect(a.destination); g.gain.value=.2; o.start(); o.stop(a.currentTime+.25); }catch(e){} try{ navigator.vibrate&&navigator.vibrate(300); }catch(e){} }
 function openBattle(e){
   const cfg=battleFor(e); if(!cfg) return;
   const key=(e.n||"")+"|"+gameToday(); if(!state.battle||state.battle.key!==key) state.battle={key,cnt:0,start:null,last:null};
@@ -163,6 +164,8 @@ function openBattle(e){
     <div class="bt-chips">${cfg.chips.map(c=>`<span>${c}</span>`).join("")}</div>
     <ul class="bt-tips">${cfg.tips.map(t=>`<li>${esc(t)}</li>`).join("")}</ul>
     <div class="rowb mt"><button class="btn primary" id="btGo">${B.start?"Running":"Start"}</button><button class="btn" id="btHit">I recalled ✓</button></div>
+    <div class="rowb mt"><span><b>Auto mode</b><br><span class="faint fs13">beeps every ${cfg.every} s and counts the recall for you</span></span><button class="btn sm" id="btAuto">${B.auto?"On":"Off"}</button></div>
+    <p class="faint bt-keys">Keyboard: <kbd>Space</kbd> or <kbd>R</kbd> = I recalled (starts the clock the first time)</p>
     <div class="rowb mt"><button class="btn ghost sm" id="btReset">Reset clock</button><button class="btn ghost sm" id="btDone">Finish — save to the event note</button></div>
     ${lastRun?`<p class="faint" style="margin:8px 0 0">${esc(lastRun)}</p>`:""}</div>`;
   const $o=s=>ov.querySelector(s), mmss=s=>`${Math.floor(s/60)}:${String(Math.max(0,s%60)).padStart(2,"0")}`;
@@ -171,14 +174,23 @@ function openBattle(e){
     if(!B.start) return; const now=Date.now(), left=Math.max(0,Math.round((B.start+cfg.mins*60e3-now)/1000)), since=Math.round((now-(B.last||B.start))/1000), rec=cfg.every-since;
     $o("#btLeft").textContent=mmss(left); $o("#btRec").textContent=rec>0?mmss(rec):"NOW";
     $o("#btArc").setAttribute("stroke-dashoffset",465*Math.min(1,Math.max(0,since/cfg.every)));
+    if(B.auto&&rec<=0&&left>0){ beep(); B.cnt++; B.last=now; scheduleSave(); $o("#btCnt").textContent=B.cnt; $o("#btBar").innerHTML=barH(pc(B.cnt,cfg.target),B.cnt>=cfg.target?"ok":""); return; }
     ov.classList.toggle("due",rec<=0); if(rec<=0&&!buzzed){ buzzed=true; beep(); } if(rec>0) buzzed=false; };
   const run=()=>{ clearInterval(battleTimer); battleTimer=setInterval(paint,500); paint(); };
-  on("btGo",()=>{ if(!B.start){ B.start=Date.now(); B.last=null; scheduleSave(); } $o("#btGo").textContent="Running"; run(); });
-  on("btHit",()=>{ B.cnt++; B.last=Date.now(); scheduleSave(); paint(); });
+  const go=()=>{ if(!B.start){ B.start=Date.now(); B.last=null; scheduleSave(); } $o("#btGo").textContent="Running"; run(); }, hit=()=>{ B.cnt++; B.last=Date.now(); scheduleSave(); paint(); };
+  on("btGo",go); on("btHit",hit);
+  on("btAuto",()=>{ B.auto=!B.auto; scheduleSave(); $o("#btAuto").textContent=B.auto?"On":"Off"; beep(); /* the tap unlocks sound */ if(B.auto&&!B.start) go(); else paint(); });
+  // keyboard: Space or R = I recalled (the first press starts the clock); ignored while typing or with a sheet open
+  const onKey=ev=>{ if(!ov.isConnected){ document.removeEventListener("keydown",onKey); return; }
+    const t=ev.target; if(ev.ctrlKey||ev.metaKey||ev.altKey||(t&&(t.isContentEditable||/INPUT|TEXTAREA|SELECT/.test(t.tagName)))) return;
+    if(ev.key!==" "&&ev.key.toLowerCase()!=="r") return;
+    ev.preventDefault(); if(ev.repeat) return; if(document.activeElement&&ov.contains(document.activeElement)) document.activeElement.blur();
+    if(!B.start) go(); else hit(); };
+  document.addEventListener("keydown",onKey);
   on("btReset",()=>{ if(!confirm("Reset the clock and recall count to zero?")) return; clearInterval(battleTimer); B.start=null; B.last=null; B.cnt=0; scheduleSave();
     $o("#btLeft").textContent=mmss(cfg.mins*60); $o("#btRec").textContent=mmss(cfg.every); $o("#btArc").setAttribute("stroke-dashoffset",0); ov.classList.remove("due"); $o("#btGo").textContent="Start"; paint(); });
-  on("btClose",()=>{ clearInterval(battleTimer); ov.remove(); });
-  on("btDone",()=>{ const line=`${gameToday()}: ${B.cnt} recalls (battle card)`; e.note=String(e.note||"").replace(/\s*$/,"")+"\n"+line; clearInterval(battleTimer); ov.remove(); afterEdit(); toast("Saved to the event note — add your rank and copper there"); });
+  on("btClose",()=>{ clearInterval(battleTimer); document.removeEventListener("keydown",onKey); ov.remove(); });
+  on("btDone",()=>{ const line=`${gameToday()}: ${B.cnt} recalls (battle card)`; e.note=String(e.note||"").replace(/\s*$/,"")+"\n"+line; clearInterval(battleTimer); document.removeEventListener("keydown",onKey); ov.remove(); afterEdit(); toast("Saved to the event note — add your rank and copper there"); });
   paint(); if(B.start) run();
 }
 

@@ -1419,3 +1419,5 @@
     #buildBody{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:24px}
     #troopBody{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px}
   }
+.bt-keys{margin:8px 0 0;font-size:13px;text-align:center}
+.bt-keys kbd{font:600 12px/1 var(--f-mono,monospace);padding:2px 6px;border:1px solid var(--line,#888);border-radius:5px;background:var(--sunk,transparent)}
