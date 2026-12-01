@@ -754,8 +754,8 @@
     {
       "n": "Charles",
       "need": 463,
-      "have": 4,
-      "pos": 23,
+      "have": 0,
+      "pos": 24,
       "tgt": 30,
       "rally": true,
       "note": "Hero Rally shop — spend Hero Rally points here",
@@ -890,7 +890,7 @@
     {
       "n": "Wee & Woo",
       "need": 0,
-      "have": 2,
+      "have": 79,
       "pos": 28,
       "tgt": 30,
       "rally": true
@@ -1883,7 +1883,7 @@
     ]
   },
   "ui": {
-    "tab": "Home",
+    "tab": "Heroes",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -1922,7 +1922,7 @@
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
-      "Heroes": "Shards",
+      "Heroes": "Hero Gear",
       "Shop": "Paid",
       "Governor": "Charms",
       "Progress": "Overview",
@@ -3696,7 +3696,7 @@
         "p:Tech": 28960770,
         "p:Pet": 23577960,
         "p:Master": 16027000,
-        "stars": 483
+        "stars": 484
       }
     }
   ],
@@ -4297,7 +4297,7 @@
       }
     ]
   },
-  "shardGeneral": 450,
+  "shardGeneral": 376,
   "shardRallySet": true,
   "eventTicks": {
     "key": "Wavebound Voyage|2026-10-20",
@@ -4446,9 +4446,10 @@
       "since": "2026-10-26",
       "got": {
         "2026-10": 358,
-        "2026-11": 3225
+        "2026-11": 3225,
+        "2026-12": 373
       },
-      "seen": 450,
+      "seen": 376,
       "log": {
         "2026-11-17": 256,
         "2026-11-16": 231,
@@ -4464,7 +4465,7 @@
         "2026-11-29": 450,
         "2026-11-28": 430,
         "2026-11-30": 450,
-        "2026-12-01": 450
+        "2026-12-01": 376
       }
     }
   },
@@ -4598,6 +4599,10 @@
     {
       "d": "2026-11-30",
       "t": "Charm plan step done"
+    },
+    {
+      "d": "2026-12-01",
+      "t": "Charles: 4★ T0 (−100 shards)"
     }
   ],
   "bagCheck": {
