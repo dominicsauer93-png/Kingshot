@@ -320,6 +320,10 @@ const UP_SRC={mg:["Mythic Gear","Arena Shop chest · Lucky chests",()=>setTab("S
   threads:["Threads","Swordland · Alliance Champ.",()=>setTab("Shop","Free shops")],designs:["Designs","Charm card · Trial Shop",()=>setTab("Shop","Paid")],
   gen:["General shards","Kingdom pack · Trial Shop",()=>setTab("Shop","Paid")],fh:["Hammers","VIP · Trial Shop",()=>setTab("Shop","Free shops")]};
 const upPct=g=>g.mats&&g.mats.length?Math.round(g.mats.reduce((t,m)=>t+Math.min(1,m.n?m.h/m.n:1),0)/g.mats.length*100):null;
+const upUnmet=g=>(g.mats||[]).filter(m=>m.h<m.n);
+const upGap=g=>upUnmet(g).reduce((t,m)=>t+(m.n-m.h),0);
+// closest first: higher %, then fewer materials missing, then smaller shortfall
+const upClose=(a,b)=>(upPct(b)??-1)-(upPct(a)??-1)||upUnmet(a).length-upUnmet(b).length||upGap(a)-upGap(b);
 // nextSteps gives one step per area; add the other heroes that are ready too (widgets, own shards)
 function upgradeList(){ const S=nextSteps().slice(), seen=new Set(S.map(g=>g.title));
   ((state.widgets&&state.widgets.rows)||[]).filter(r=>r.rally&&num(r.lvl)<10).forEach(r=>{ const nd=widNext(num(r.lvl)); const t=`${esc(r.hero||"Hero")} widget Lv ${num(r.lvl)} → ${num(r.lvl)+1}`;
@@ -329,10 +333,10 @@ function upgradeList(){ const S=nextSteps().slice(), seen=new Set(S.map(g=>g.tit
   return S; }
 function renderUpgrade(){ const box=$("#upBody"); if(!box) return; const f=state.ui.upF||"All", byPow=state.ui.upSort==="power"; pgLearn();
   const pw=g=>(pgOf(g.k)||{}).v||0;
-  const L=upgradeList().filter(g=>f==="All"||UP_GROUP[g.k]===f), ready=L.filter(g=>g.ready).sort((a,b)=>byPow?pw(b)-pw(a):0), next=L.filter(g=>!g.ready).sort((a,b)=>byPow?pw(b)-pw(a)||(upPct(b)??-1)-(upPct(a)??-1):(upPct(b)??-1)-(upPct(a)??-1));
+  const L=upgradeList().filter(g=>f==="All"||UP_GROUP[g.k]===f), ready=L.filter(g=>g.ready).sort((a,b)=>byPow?pw(b)-pw(a):0), next=L.filter(g=>!g.ready).sort((a,b)=>byPow?pw(b)-pw(a)||upClose(a,b):upClose(a,b));
   const N=blockerNeeds(), blk=Object.keys(UP_SRC).filter(k=>N[k]&&N[k].short&&(f==="All"||UP_BLK_GROUP[k]===f)).slice(0,3);
   const mat=m=>m.h>=m.n?`<span class="umat">${esc(m.l)} ✓</span>`:`<span class="umat no">${esc(m.l)} ${fmtK(m.h)}/${fmtK(m.n)} ✗</span>`;
-  const row=(g,i,isReady)=>{ const p=upPct(g); return `<div class="urow"><button class="ugo" data-i="${i}" data-r="${isReady?1:0}">${heroIn(g.title)?heroAv(heroIn(g.title).replace(/-/g," ")):ico(STEP_ICO[g.k],isReady?"g":"")}<span class="dt"><b>${g.title}</b>${(f==="All"?esc(UP_GROUP[g.k]||""):"")||g.gain?`<span>${f==="All"?esc(UP_GROUP[g.k]||""):""}${g.gain?`${f==="All"?" · ":""}<span class="ok">${esc(g.gain)}</span>`:""}</span>`:""}</span>${p!=null&&!isReady?`<span class="upct"><b>${p}%</b><small>ready</small></span>`:""}</button>
+  const row=(g,i,isReady)=>{ const p=upPct(g); return `<div class="urow"><button class="ugo" data-i="${i}" data-r="${isReady?1:0}">${heroIn(g.title)?heroAv(heroIn(g.title).replace(/-/g," ")):ico(STEP_ICO[g.k],isReady?"g":"")}<span class="dt"><b>${g.title}</b>${(f==="All"?esc(UP_GROUP[g.k]||""):"")||g.gain?`<span>${f==="All"?esc(UP_GROUP[g.k]||""):""}${g.gain?`${f==="All"?" · ":""}<span class="ok">${esc(g.gain)}</span>`:""}</span>`:""}</span>${p!=null&&!isReady?(()=>{ const u=upUnmet(g); return u.length===1?`<span class="upct"><b>${fmtK(u[0].n-u[0].h)}</b><small>${esc(u[0].l.toLowerCase())} short</small></span>`:`<span class="upct"><b>${u.length} short</b><small>${p}% ready</small></span>`; })():""}</button>
     ${(g.mats&&g.mats.length)||(isReady&&g.apply)||PG_AREA[g.k]&&(isReady||pgOf(g.k))?`<div class="umats">${(g.mats||[]).map(mat).join("")}${PG_AREA[g.k]&&(isReady||pgOf(g.k))?(()=>{ const P=pgOf(g.k); return `<button class="upow${P?"":" none"}" data-k="${g.k}"${P?` title="${esc(P.src)}"`:""}>${P?`+${fmtK(P.v)} power`:"+ add power gain"}</button>`; })():""}${isReady&&g.apply?`<button class="pdone udo" data-i="${i}">Done</button>`:""}</div>`:""}</div>`; };
   box.innerHTML=`<div class="upf">${["All","Heroes","Governor","Town"].map(x=>`<button class="chip" data-f="${x}" aria-pressed="${x===f}">${x}</button>`).join("")}<button class="chip upsort" id="upSort" aria-label="${byPow?"Sorted by most power — tap for closest first":"Sorted by closest — tap for most power"}">⇅ ${byPow?"Power":"Closest"}</button></div><p class="upsum">${f==="All"?"Everything":esc(f)} · ${L.length} item${L.length===1?"":"s"}${ready.length?` · <b class="ok">${ready.length} ready</b>`:""}</p>
     <div class="upcols"><div><div class="card dcard"><div class="dch"><h3>Ready now</h3><span class="faint fs13">you have the materials</span></div>${ready.map((g,i)=>row(g,i,true)).join("")||'<p class="dnote">Nothing ready yet — see what\'s holding you back below.</p>'}</div>
