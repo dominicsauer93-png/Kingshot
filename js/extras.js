@@ -254,7 +254,7 @@ async function uploadShots(files,label,onStep){
     const r=await fetch(`https://api.github.com/repos/${encodeURIComponent(syncCfg.owner)}/${encodeURIComponent(syncCfg.repo)}/contents/${path.split("/").map(encodeURIComponent).join("/")}`,
       {method:"PUT",headers:{Authorization:`Bearer ${tok}`,Accept:"application/vnd.github+json","Content-Type":"application/json"},
        body:JSON.stringify({message:`shop screenshot: ${label}`,content:await shrinkShot(f),branch:syncCfg.branch||"main"})});
-    if(!r.ok) throw new Error(`Upload failed (${r.status})`); }
+    if(!r.ok) throw ghErr("upload",r.status); }
   return n; }
 // Settings → Sync: upload any screenshots under a label of your choice (shops/inbox, same as shop captures)
 function buildUpload(){ const inp=$("#upFiles"), lab=$("#upLabel"), st=$("#upStatus"); if(!inp) return;
