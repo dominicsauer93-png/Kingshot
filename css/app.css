@@ -1208,10 +1208,10 @@
   /* B7: even badge column */
   .gr-w{width:52px;min-width:52px}
   .gr-w .icoi, .gr-w svg{width:14px;height:14px;vertical-align:-2px}
-  /* B10: Upgrade filters + sort in one scrolling row */
-  .upf{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none}
-  .upf::-webkit-scrollbar{display:none}
+  /* B10: Upgrade filters wrap so the sort button is always visible */
+  .upf{flex-wrap:wrap}
   .upf .chip{flex:none}
+  .upf .upsort{margin-left:auto}
   /* B11: one clear control in search */
   #srchIn::-webkit-search-cancel-button{display:none}
   /* B12: Done this week */
