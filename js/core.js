@@ -224,10 +224,17 @@ function ghUrl(cfg,withRef){
   const p=cfg.path.split("/").map(encodeURIComponent).join("/");
   return `https://api.github.com/repos/${encodeURIComponent(cfg.owner)}/${encodeURIComponent(cfg.repo)}/contents/${p}`+(withRef?`?ref=${encodeURIComponent(cfg.branch)}`:"");
 }
+// plain-English reason for a GitHub error code
+function ghErr(what,status){
+  const why=status===401?"GitHub rejected the token — it has probably expired or been replaced. Make a new one in GitHub, paste it in Data → Sync, then tap Save"
+    :status===403?"GitHub says this token isn't allowed — check it has Contents: Read and write on this repo, or wait a minute if you've hit a rate limit"
+    :status===404?"GitHub can't find the repo or file — check the owner, repo, branch and file path in Sync"
+    :status>=500?"GitHub is having trouble — try again in a minute":"";
+  return new Error(why?`${why} (${what} ${status})`:`GitHub ${what} failed (${status})`); }
 async function ghGet(cfg,tok){
   const r=await fetch(ghUrl(cfg,true),{headers:{Authorization:`Bearer ${tok}`,Accept:"application/vnd.github+json"}});
   if(r.status===404) return {sha:null,data:null};
-  if(!r.ok) throw new Error("GitHub read failed ("+r.status+")");
+  if(!r.ok) throw ghErr("read",r.status);
   const j=await r.json();
   const json=decodeURIComponent(escape(atob((j.content||"").replace(/\n/g,""))));
   return {sha:j.sha,data:json?JSON.parse(json):null};
@@ -239,7 +246,7 @@ async function ghPut(cfg,tok,sha,urgent){
   const payload=JSON.stringify(body), keepalive=!!urgent&&payload.length<60000; // keepalive lets the save finish while the page closes
   let r=await fetch(ghUrl(cfg,false),{method:"PUT",keepalive,headers:{Authorization:`Bearer ${tok}`,Accept:"application/vnd.github+json","Content-Type":"application/json"},body:payload});
   if(r.status===409||r.status===422){ const e=new Error("conflict"); e.conflict=true; throw e; } // another device saved first — caller merges and retries
-  if(!r.ok) throw new Error("GitHub write failed ("+r.status+")");
+  if(!r.ok) throw ghErr("write",r.status);
   const j=await r.json(); return j.content.sha;
 }
 /* ---------- two-device safe sync ----------

@@ -2194,10 +2194,19 @@
         "fh": 110,
         "mg": 1,
         "mith": 0,
-        "gain": 3.4
+        "gain": 3.6
+      },
+      {
+        "type": "Archer",
+        "slot": "Chest",
+        "mTo": 11,
+        "fh": 110,
+        "mg": 1,
+        "mith": 0,
+        "gain": 3.0
       }
     ],
-    "planDate": "2026-11-30",
+    "planDate": "2026-12-02",
     "chests": {
       "lucky": 0,
       "custom": 0,
