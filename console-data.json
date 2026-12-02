@@ -1884,7 +1884,7 @@
     ]
   },
   "ui": {
-    "tab": "Progress",
+    "tab": "Upgrade",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -1956,7 +1956,7 @@
     ],
     "bvNow": true,
     "freshAll": true,
-    "upF": "Heroes",
+    "upF": "Governor",
     "bvAll": true,
     "roleSel": "arena",
     "bcMore": true,
