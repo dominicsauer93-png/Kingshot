@@ -1884,7 +1884,7 @@
     ]
   },
   "ui": {
-    "tab": "Town",
+    "tab": "Progress",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -1925,9 +1925,9 @@
       "Plan": "Shop guide",
       "Heroes": "Widgets",
       "Shop": "Paid",
-      "Governor": "Gov Gear",
+      "Governor": "Masters",
       "Progress": "Overview",
-      "Town": "Buildings"
+      "Town": "Research"
     },
     "t11Open": {
       "nodes": false,
