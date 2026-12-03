@@ -576,7 +576,7 @@
       "kind": "month",
       "note": "Daily gems + Stamina + 30 days VIP — best value",
       "d": true,
-      "bought": "2026-10-28"
+      "bought": "2026-12-03"
     },
     {
       "t": "Treasure Cove — all 5 days",
@@ -1884,7 +1884,7 @@
     ]
   },
   "ui": {
-    "tab": "Upgrade",
+    "tab": "Data",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -1935,7 +1935,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Shards": true
+      "Bag": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -4667,6 +4667,10 @@
     {
       "d": "2026-12-01",
       "t": "Wee & Woo: 4★ T5 (−100 shards)"
+    },
+    {
+      "d": "2026-12-03",
+      "t": "Ultra Value Monthly Card renewed"
     }
   ],
   "bagCheck": {
