@@ -9,7 +9,7 @@
     "dayAnchor": "2025-06-14"
   },
   "dust": {
-    "current": 457,
+    "current": 522,
     "target": 4084,
     "gold": 1010000
   },
@@ -1884,7 +1884,7 @@
     ]
   },
   "ui": {
-    "tab": "Heroes",
+    "tab": "Town",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -1919,7 +1919,7 @@
     },
     "sub": {
       "Rally": "Heroes",
-      "Data": "Account",
+      "Data": "Update all",
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
@@ -1935,7 +1935,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Mystic": true
+      "Bag": true
     },
     "tierAll": false,
     "progKey": "power",
