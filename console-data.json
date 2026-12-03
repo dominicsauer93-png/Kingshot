@@ -765,7 +765,7 @@
     {
       "n": "Hilde",
       "need": 740,
-      "have": 11,
+      "have": 14,
       "pos": 23,
       "tgt": 23,
       "rally": false,
@@ -774,7 +774,7 @@
     {
       "n": "Marlin",
       "need": 700,
-      "have": 76,
+      "have": 80,
       "pos": 24,
       "tgt": 23,
       "rally": false,
@@ -791,7 +791,7 @@
     {
       "n": "Jaeger",
       "need": 700,
-      "have": 43,
+      "have": 45,
       "pos": 23,
       "tgt": 23,
       "rally": false,
@@ -800,7 +800,7 @@
     {
       "n": "Eric",
       "need": 700,
-      "have": 31,
+      "have": 33,
       "pos": 23,
       "tgt": 23,
       "rally": false,
@@ -817,7 +817,7 @@
     {
       "n": "Petra",
       "need": 500,
-      "have": 52,
+      "have": 55,
       "pos": 25,
       "tgt": 25,
       "rally": false
@@ -825,7 +825,7 @@
     {
       "n": "Margot",
       "need": 700,
-      "have": 61,
+      "have": 62,
       "pos": 23,
       "tgt": 23,
       "rally": false,
@@ -834,7 +834,7 @@
     {
       "n": "Alcar",
       "need": 600,
-      "have": 54,
+      "have": 55,
       "pos": 24,
       "tgt": 24,
       "rally": false
@@ -842,7 +842,7 @@
     {
       "n": "Thrud",
       "need": 800,
-      "have": 49,
+      "have": 90,
       "pos": 26,
       "tgt": 26,
       "rally": false
@@ -875,7 +875,7 @@
     {
       "n": "Long Fei",
       "need": 400,
-      "have": 4,
+      "have": 29,
       "pos": 28,
       "tgt": 27,
       "rally": false
@@ -891,15 +891,15 @@
     {
       "n": "Wee & Woo",
       "need": 0,
-      "have": 15,
-      "pos": 29,
+      "have": 0,
+      "pos": 30,
       "tgt": 30,
       "rally": true
     },
     {
       "n": "Vivian",
       "need": 0,
-      "have": 36,
+      "have": 73,
       "pos": 25,
       "tgt": 25,
       "rally": false
@@ -1174,11 +1174,11 @@
           "t": "g"
         },
         {
-          "l": 1,
+          "l": 2,
           "t": "g"
         },
         {
-          "l": 1,
+          "l": 2,
           "t": "g"
         },
         {
@@ -1199,7 +1199,7 @@
       "lvlCost": 40,
       "skills": [
         {
-          "l": 1,
+          "l": 3,
           "t": "g"
         },
         {
@@ -1935,7 +1935,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Masters": true
+      "Shards": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -3688,7 +3688,7 @@
         "p:Tech": 29680945,
         "p:Pet": 23794560,
         "p:Master": 19867000,
-        "stars": 485
+        "stars": 486
       }
     }
   ],
@@ -4296,7 +4296,7 @@
       }
     ]
   },
-  "shardGeneral": 413,
+  "shardGeneral": 418,
   "shardRallySet": true,
   "eventTicks": {
     "key": "Wavebound Voyage|2026-10-20",
@@ -4461,9 +4461,9 @@
       "got": {
         "2026-10": 358,
         "2026-11": 3225,
-        "2026-12": 410
+        "2026-12": 824
       },
-      "seen": 413,
+      "seen": 418,
       "log": {
         "2026-11-17": 256,
         "2026-11-16": 231,
@@ -4481,7 +4481,7 @@
         "2026-12-01": 376,
         "2026-11-30": 430,
         "2026-12-02": 413,
-        "2026-12-03": 413
+        "2026-12-03": 418
       }
     }
   },
