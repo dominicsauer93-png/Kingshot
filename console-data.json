@@ -1935,7 +1935,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Shards": true
+      "Mystic": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -1974,15 +1974,15 @@
   },
   "troopCounts": {
     "inf": {
-      "cur": 491494,
+      "cur": 503753,
       "tgt": 1000000
     },
     "arc": {
-      "cur": 866522,
+      "cur": 890943,
       "tgt": 1000000
     },
     "cav": {
-      "cur": 451600,
+      "cur": 458920,
       "tgt": 500000
     }
   },
