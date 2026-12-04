@@ -1799,11 +1799,11 @@
       },
       {
         "name": "Inf 1",
-        "cur": 20
+        "cur": 22
       },
       {
         "name": "Inf 2",
-        "cur": 20
+        "cur": 21
       },
       {
         "name": "Archer 1",
@@ -1884,7 +1884,7 @@
     ]
   },
   "ui": {
-    "tab": "Town",
+    "tab": "Governor",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
