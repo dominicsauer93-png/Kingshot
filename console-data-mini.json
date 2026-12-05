@@ -1,0 +1,1579 @@
+{
+  "account": {
+    "tc": "",
+    "day": "",
+    "power": "",
+    "vip": "",
+    "spender": "",
+    "goal": "",
+    "dayAnchor": "2025-09-19"
+  },
+  "dust": {
+    "current": 1602,
+    "target": 12619,
+    "gold": 5900000
+  },
+  "nodes": [
+    {
+      "name": "Truegold Bracers (Health)",
+      "cur": 4,
+      "max": 8,
+      "costs": [
+        40,
+        56,
+        74,
+        102,
+        136,
+        184,
+        248,
+        334
+      ]
+    },
+    {
+      "name": "Truegold Bows (Lethality)",
+      "cur": 4,
+      "max": 8,
+      "costs": [
+        40,
+        56,
+        74,
+        102,
+        136,
+        184,
+        248,
+        334
+      ]
+    },
+    {
+      "name": "Truegold Vests (Defense)",
+      "cur": 0,
+      "max": 12,
+      "costs": [
+        54,
+        66,
+        81,
+        97,
+        118,
+        145,
+        178,
+        216,
+        270,
+        324,
+        388,
+        480
+      ]
+    },
+    {
+      "name": "Truegold Legionaries (Rally Capacity)",
+      "cur": 0,
+      "max": 12,
+      "costs": [
+        83,
+        102,
+        125,
+        150,
+        184,
+        225,
+        276,
+        334,
+        418,
+        502,
+        602,
+        744
+      ]
+    },
+    {
+      "name": "Truegold Arrows (Attack)",
+      "cur": 0,
+      "max": 12,
+      "costs": [
+        54,
+        66,
+        81,
+        97,
+        118,
+        145,
+        178,
+        216,
+        270,
+        324,
+        388,
+        480
+      ]
+    },
+    {
+      "name": "Truegold Archers (unlock)",
+      "cur": 0,
+      "max": 1,
+      "costs": [
+        2236
+      ]
+    },
+    {
+      "name": "Truegold Archer Healing",
+      "cur": 0,
+      "max": 10,
+      "costs": [
+        102,
+        137,
+        188,
+        255,
+        341,
+        459,
+        612,
+        836,
+        1100,
+        1500
+      ]
+    },
+    {
+      "name": "Truegold Archer Aid",
+      "cur": 0,
+      "max": 10,
+      "costs": [
+        51,
+        68,
+        94,
+        127,
+        170,
+        229,
+        306,
+        418,
+        561,
+        765
+      ]
+    },
+    {
+      "name": "Truegold Archer Training",
+      "cur": 0,
+      "max": 10,
+      "costs": [
+        102,
+        137,
+        188,
+        255,
+        341,
+        459,
+        612,
+        836,
+        1100,
+        1500
+      ]
+    }
+  ],
+  "infNodes": [
+    {
+      "name": "Truegold Shields (Health)",
+      "cur": 4,
+      "max": 8,
+      "costs": [
+        40,
+        56,
+        74,
+        102,
+        136,
+        184,
+        248,
+        334
+      ]
+    },
+    {
+      "name": "Truegold Blades (Lethality)",
+      "cur": 4,
+      "max": 8,
+      "costs": [
+        40,
+        56,
+        74,
+        102,
+        136,
+        184,
+        248,
+        334
+      ]
+    },
+    {
+      "name": "Truegold Mauls (Attack)",
+      "cur": 0,
+      "max": 12,
+      "costs": [
+        54,
+        66,
+        81,
+        97,
+        118,
+        145,
+        178,
+        216,
+        270,
+        324,
+        388,
+        480
+      ]
+    },
+    {
+      "name": "Truegold Legionaries (Rally Capacity)",
+      "cur": 0,
+      "max": 12,
+      "costs": [
+        83,
+        102,
+        125,
+        150,
+        184,
+        225,
+        276,
+        334,
+        418,
+        502,
+        602,
+        744
+      ]
+    },
+    {
+      "name": "Truegold Plating (Defense)",
+      "cur": 0,
+      "max": 12,
+      "costs": [
+        54,
+        66,
+        81,
+        97,
+        118,
+        145,
+        178,
+        216,
+        270,
+        324,
+        388,
+        480
+      ]
+    },
+    {
+      "name": "Truegold Infantry (unlock)",
+      "cur": 0,
+      "max": 1,
+      "costs": [
+        2236
+      ]
+    },
+    {
+      "name": "Truegold Infantry Healing",
+      "cur": 0,
+      "max": 10,
+      "costs": [
+        102,
+        137,
+        188,
+        255,
+        341,
+        459,
+        612,
+        836,
+        1100,
+        1500
+      ]
+    },
+    {
+      "name": "Truegold Infantry Aid",
+      "cur": 0,
+      "max": 10,
+      "costs": [
+        51,
+        68,
+        94,
+        127,
+        170,
+        229,
+        306,
+        418,
+        561,
+        765
+      ]
+    },
+    {
+      "name": "Truegold Infantry Training",
+      "cur": 0,
+      "max": 10,
+      "costs": [
+        102,
+        137,
+        188,
+        255,
+        341,
+        459,
+        612,
+        836,
+        1100,
+        1500
+      ]
+    }
+  ],
+  "cavNodes": [
+    {
+      "name": "Truegold Charge (Lethality)",
+      "cur": 4,
+      "max": 8,
+      "costs": [
+        40,
+        56,
+        74,
+        102,
+        136,
+        184,
+        248,
+        334
+      ]
+    },
+    {
+      "name": "Truegold Farriery (Health)",
+      "cur": 4,
+      "max": 8,
+      "costs": [
+        40,
+        56,
+        74,
+        102,
+        136,
+        184,
+        248,
+        334
+      ]
+    },
+    {
+      "name": "Truegold Lances (Attack)",
+      "cur": 0,
+      "max": 12,
+      "costs": [
+        54,
+        66,
+        81,
+        97,
+        118,
+        145,
+        178,
+        216,
+        270,
+        324,
+        388,
+        480
+      ]
+    },
+    {
+      "name": "Truegold Legionaries (Rally Capacity)",
+      "cur": 0,
+      "max": 12,
+      "costs": [
+        83,
+        102,
+        125,
+        150,
+        184,
+        225,
+        276,
+        334,
+        418,
+        502,
+        602,
+        744
+      ]
+    },
+    {
+      "name": "Truegold Platecraft (Defense)",
+      "cur": 0,
+      "max": 12,
+      "costs": [
+        54,
+        66,
+        81,
+        97,
+        118,
+        145,
+        178,
+        216,
+        270,
+        324,
+        388,
+        480
+      ]
+    },
+    {
+      "name": "Truegold Cavalry (unlock)",
+      "cur": 0,
+      "max": 1,
+      "costs": [
+        2236
+      ]
+    },
+    {
+      "name": "Truegold Cavalry Healing",
+      "cur": 0,
+      "max": 10,
+      "costs": [
+        102,
+        137,
+        188,
+        255,
+        341,
+        459,
+        612,
+        836,
+        1100,
+        1500
+      ]
+    },
+    {
+      "name": "Truegold Cavalry Aid",
+      "cur": 0,
+      "max": 10,
+      "costs": [
+        51,
+        68,
+        94,
+        127,
+        170,
+        229,
+        306,
+        418,
+        561,
+        765
+      ]
+    },
+    {
+      "name": "Truegold Cavalry Training",
+      "cur": 0,
+      "max": 10,
+      "costs": [
+        102,
+        137,
+        188,
+        255,
+        341,
+        459,
+        612,
+        836,
+        1100,
+        1500
+      ]
+    }
+  ],
+  "trackNow": [],
+  "weekly": {
+    "week": "2026-11-30",
+    "items": [
+      {
+        "t": "Bear Hunt — join every rally",
+        "d": false
+      },
+      {
+        "t": "Arena Shop — Custom Mythic Hero Gear Chest",
+        "d": false
+      },
+      {
+        "t": "Alliance Shop — everything at 70% off (never shields)",
+        "d": false
+      },
+      {
+        "t": "VIP Shop — Forgehammers + 100 Enhancement XP",
+        "d": false
+      },
+      {
+        "t": "Trial Shop — Truegold Dust first, then Mithril",
+        "d": false
+      },
+      {
+        "t": "Alliance Championship Shop — Master Emblems",
+        "d": false
+      }
+    ]
+  },
+  "packs": [
+    {
+      "t": "2nd construction queue",
+      "aud": 4.99,
+      "kind": "once",
+      "note": "Permanent — doubles building speed",
+      "d": false
+    },
+    {
+      "t": "Ultra Value Monthly Card",
+      "aud": 14.99,
+      "first": 7.99,
+      "kind": "month",
+      "note": "Daily gems + Stamina + 30 days VIP — best value",
+      "d": false
+    },
+    {
+      "t": "Weekly Benefits Card",
+      "aud": 7.99,
+      "kind": "week",
+      "note": "Governor gear materials + speedups",
+      "d": false
+    },
+    {
+      "t": "Extra march queue",
+      "aud": 5.99,
+      "kind": "once",
+      "note": "Permanent — more gathering and rallies",
+      "d": false
+    },
+    {
+      "t": "Intel Monthly Card",
+      "aud": 7.99,
+      "kind": "month",
+      "note": "Steady extras if you log in daily",
+      "d": false
+    }
+  ],
+  "trackFarm": [],
+  "gather": {
+    "cap": 14000000,
+    "base": 427680,
+    "bonus": "",
+    "bonusStone": "",
+    "bonusIron": "",
+    "boostOn": false,
+    "marches": 5,
+    "runs": 3
+  },
+  "pillars": [
+    {
+      "name": "Building",
+      "v": 6226441,
+      "b": 0,
+      "g": ""
+    },
+    {
+      "name": "Troop",
+      "v": 28132354,
+      "b": 0,
+      "g": ""
+    },
+    {
+      "name": "Hero",
+      "v": 22066284,
+      "b": 0,
+      "g": ""
+    },
+    {
+      "name": "Hero Gear",
+      "v": 4458999,
+      "b": 0,
+      "g": ""
+    },
+    {
+      "name": "Governor Gear",
+      "v": 5867040,
+      "b": 0,
+      "g": ""
+    },
+    {
+      "name": "Governor Charm",
+      "v": 6744000,
+      "b": 0,
+      "g": ""
+    },
+    {
+      "name": "Tech",
+      "v": 6966795,
+      "b": 0,
+      "g": ""
+    },
+    {
+      "name": "Pet",
+      "v": 13996680,
+      "b": 0,
+      "g": ""
+    },
+    {
+      "name": "Master",
+      "v": 11896700,
+      "b": 0,
+      "g": ""
+    }
+  ],
+  "combat": {
+    "attW": 0,
+    "attL": 0,
+    "defW": 0,
+    "defL": 0,
+    "leth": 0,
+    "hp": 0,
+    "mil": {},
+    "troops": {
+      "inf": {},
+      "cav": {},
+      "arc": {}
+    },
+    "city": {}
+  },
+  "resources": [
+    {
+      "n": "General speedup (min)",
+      "h": "280"
+    },
+    {
+      "n": "Soldier Training speedup (min)",
+      "h": "1761"
+    },
+    {
+      "n": "Construction speedup (min)",
+      "h": "2688"
+    },
+    {
+      "n": "Research speedup (min)",
+      "h": "39"
+    },
+    {
+      "n": "Learning speedup (min)",
+      "h": "25"
+    },
+    {
+      "n": "Soldier Healing speedup (min)",
+      "h": "30625"
+    },
+    {
+      "n": "Bread",
+      "h": "35770000"
+    },
+    {
+      "n": "Wood",
+      "h": "51370000"
+    },
+    {
+      "n": "Stone",
+      "h": "20060000"
+    },
+    {
+      "n": "Iron",
+      "h": "58600000"
+    },
+    {
+      "n": "Gold",
+      "h": ""
+    }
+  ],
+  "goldShards": [
+    {
+      "n": "Saul",
+      "need": 900,
+      "have": 0,
+      "rally": false
+    },
+    {
+      "n": "Amadeus",
+      "need": 940,
+      "have": 0,
+      "rally": false
+    },
+    {
+      "n": "Charles",
+      "need": 463,
+      "have": 0,
+      "rally": false
+    },
+    {
+      "n": "Hilde",
+      "need": 740,
+      "have": 0,
+      "rally": false
+    },
+    {
+      "n": "Marlin",
+      "need": 700,
+      "have": 0,
+      "rally": false
+    },
+    {
+      "n": "Zoe",
+      "need": 600,
+      "have": 0,
+      "rally": false
+    },
+    {
+      "n": "Jaeger",
+      "need": 700,
+      "have": 0,
+      "rally": false
+    },
+    {
+      "n": "Eric",
+      "need": 700,
+      "have": 0,
+      "rally": false
+    },
+    {
+      "n": "Rosa",
+      "need": 500,
+      "have": 0,
+      "rally": false
+    },
+    {
+      "n": "Petra",
+      "need": 500,
+      "have": 0,
+      "rally": false
+    },
+    {
+      "n": "Margot",
+      "need": 700,
+      "have": 0,
+      "rally": false
+    },
+    {
+      "n": "Alcar",
+      "need": 600,
+      "have": 0,
+      "rally": false
+    },
+    {
+      "n": "Thrud",
+      "need": 800,
+      "have": 0,
+      "rally": false
+    },
+    {
+      "n": "Triton",
+      "need": 700,
+      "have": 0,
+      "rally": false
+    },
+    {
+      "n": "Sophia",
+      "need": 100,
+      "have": 0,
+      "rally": false
+    },
+    {
+      "n": "Ava",
+      "need": 940,
+      "have": 0,
+      "rally": true
+    },
+    {
+      "n": "Long Fei",
+      "need": 400,
+      "have": 0,
+      "rally": false
+    },
+    {
+      "n": "Yang",
+      "need": 300,
+      "have": 0,
+      "rally": true
+    },
+    {
+      "n": "Luna",
+      "need": 0,
+      "have": 0,
+      "pos": null,
+      "tgt": 30,
+      "soon": "2026-12-07",
+      "note": "Gen 8 — S for rally/KvK and Bear lead. General shards go here first. Goal 5★",
+      "rally": false
+    },
+    {
+      "n": "Diego",
+      "need": 0,
+      "have": 0,
+      "pos": null,
+      "tgt": 30,
+      "soon": "2026-12-07",
+      "note": "Gen 8 — S for KvK lead. Roulette hero (fan guides; check in game): spins give his shards, so General shards go to Luna. Goal 5★ after Luna",
+      "rally": false
+    },
+    {
+      "n": "Liz",
+      "need": 0,
+      "have": 0,
+      "pos": null,
+      "tgt": 24,
+      "soon": "2026-12-07",
+      "note": "Gen 8 — mainly garrison. Own shards only. Stop at 4★",
+      "rally": false
+    }
+  ],
+  "masters": [
+    {
+      "n": "Pan",
+      "l": "10",
+      "note": "Lethality research — +15% Def at Kindred Soul · Best for Archers · push to 100 (Ways-and-Means / Falconer)",
+      "skills": [
+        {
+          "l": 5
+        },
+        {
+          "l": 5
+        },
+        {
+          "l": 5
+        },
+        {
+          "l": 10
+        }
+      ]
+    },
+    {
+      "n": "Valora",
+      "l": "56",
+      "note": "Health research — +15% Atk at Kindred Soul · Best for Infantry · rally / Bear Hunt value",
+      "skills": [
+        {
+          "l": 9
+        },
+        {
+          "l": 4
+        },
+        {
+          "l": 4
+        },
+        {
+          "l": 9
+        }
+      ]
+    },
+    {
+      "n": "Roman",
+      "l": "48",
+      "note": "Attack research — +15% Atk/Def at Kindred Soul · Best for Cavalry",
+      "skills": [
+        {
+          "l": 7
+        },
+        {
+          "l": 7
+        },
+        {
+          "l": 4
+        },
+        {
+          "l": 4
+        }
+      ]
+    },
+    {
+      "n": "Wilson",
+      "l": "36",
+      "note": "Health research — +10% Atk/Def at Kindred Soul · Best for Infantry",
+      "skills": [
+        {
+          "l": 7
+        },
+        {
+          "l": 4
+        },
+        {
+          "l": 4
+        },
+        {
+          "l": 0
+        }
+      ]
+    },
+    {
+      "n": "Cassia",
+      "l": "20",
+      "note": "Defense research — +20% Lethality/Health at Kindred Soul · Best for all squads",
+      "skills": [
+        {
+          "l": 4
+        },
+        {
+          "l": 0
+        },
+        {
+          "l": 0
+        },
+        {
+          "l": 0
+        }
+      ]
+    },
+    {
+      "n": "Guinevere",
+      "l": "20",
+      "note": "Defense research — +15% Lethality/Health at Kindred Soul · Best for all squads",
+      "skills": [
+        {
+          "l": 4
+        },
+        {
+          "l": 0
+        },
+        {
+          "l": 0
+        },
+        {
+          "l": 0
+        }
+      ]
+    },
+    {
+      "n": "Aena",
+      "l": "22",
+      "note": "Lethality research — +15% Atk/Def at Kindred Soul · Best for Cavalry",
+      "skills": [
+        {
+          "l": 1
+        },
+        {
+          "l": 1
+        },
+        {
+          "l": 0
+        },
+        {
+          "l": 0
+        }
+      ]
+    },
+    {
+      "n": "Isnor",
+      "l": "21",
+      "note": "Attack research — +15% Lethality/Health at Kindred Soul · Best for Archers",
+      "skills": [
+        {
+          "l": 4
+        },
+        {
+          "l": 1
+        },
+        {
+          "l": 0
+        },
+        {
+          "l": 0
+        }
+      ]
+    }
+  ],
+  "dustSrc": [
+    {
+      "t": "Redeem Truegold + Gold → Dust in the War Academy",
+      "d": false
+    },
+    {
+      "t": "Truegold Crucible event",
+      "d": false
+    },
+    {
+      "t": "Kingdom of Power (KvK) shop",
+      "d": false
+    },
+    {
+      "t": "Watchtower Intel missions (TC30+)",
+      "d": false
+    },
+    {
+      "t": "Gift codes (check optimizer’s codes page)",
+      "d": false
+    },
+    {
+      "t": "Dust pack — best single-spend value",
+      "d": false
+    }
+  ],
+  "openData": [],
+  "notes": "",
+  "mysticTrials": [
+    {
+      "k": "Mystic Trial (overall)",
+      "v": "",
+      "log": []
+    },
+    {
+      "k": "Coliseum (Heroes + Hero Gear)",
+      "v": "",
+      "log": []
+    },
+    {
+      "k": "Forest of Life (Pets)",
+      "v": "",
+      "log": []
+    },
+    {
+      "k": "Crystal Cave (Charms)",
+      "v": "",
+      "log": []
+    },
+    {
+      "k": "Knowledge Nexus (Techs)",
+      "v": "",
+      "log": []
+    },
+    {
+      "k": "Molten Fort (Gov Gear)",
+      "v": "",
+      "log": []
+    },
+    {
+      "k": "Radiant Spire (ALL stats — full power)",
+      "v": "",
+      "log": []
+    }
+  ],
+  "tg": {
+    "have": 2814,
+    "need": 6777,
+    "ttgHave": 8,
+    "ttgNeed": 642
+  },
+  "govGear": {
+    "targetIdx": 0,
+    "have": {
+      "satin": 151127,
+      "threads": 1544,
+      "vision": 5
+    },
+    "pieces": [
+      {
+        "name": "Cav 1",
+        "cur": 6
+      },
+      {
+        "name": "Cav 2",
+        "cur": 6
+      },
+      {
+        "name": "Inf 1",
+        "cur": 10
+      },
+      {
+        "name": "Inf 2",
+        "cur": 9
+      },
+      {
+        "name": "Archer 1",
+        "cur": 11
+      },
+      {
+        "name": "Archer 2",
+        "cur": 8
+      }
+    ]
+  },
+  "forecast": {
+    "log": []
+  },
+  "today": {
+    "routineDate": "2026-12-05",
+    "kvkDate": "",
+    "bearDate": "",
+    "kvkPeriod": 14,
+    "bearPeriod": 2,
+    "routine": [
+      {
+        "t": "Intel Missions → collect Hunting Arrows",
+        "d": false
+      },
+      {
+        "t": "Gathering marches all out",
+        "d": false
+      },
+      {
+        "t": "Overfeed the Truegold Crucible",
+        "d": false
+      },
+      {
+        "t": "Super Refine — daily discounted Tier 2 (TTG)",
+        "d": false
+      },
+      {
+        "t": "Claim house / suppression gold",
+        "d": false
+      }
+    ]
+  },
+  "ui": {
+    "tab": "Home",
+    "collapsed": {},
+    "density": "comfortable",
+    "sub": {
+      "Data": "Update all",
+      "Heroes": "Formations"
+    },
+    "bvPick": [
+      "tg",
+      "gen",
+      "designs"
+    ],
+    "qOpen": {
+      "Res": true
+    },
+    "progKey": "power",
+    "t11Open": {},
+    "laterOpen": {}
+  },
+  "troopCounts": {
+    "inf": {
+      "cur": 139405,
+      "tgt": 0
+    },
+    "arc": {
+      "cur": 139683,
+      "tgt": 0
+    },
+    "cav": {
+      "cur": 79892,
+      "tgt": 0
+    }
+  },
+  "bear": {
+    "arrows": 0,
+    "members": 0
+  },
+  "heroGear": {
+    "have": {
+      "xp": 0,
+      "fh": 6,
+      "mg": 17,
+      "mith": 20
+    },
+    "rows": [
+      {
+        "type": "Infantry",
+        "slot": "Helm (Lethality)",
+        "lvC": 32,
+        "lvT": 0,
+        "mC": 3,
+        "mT": 0,
+        "xp": 0,
+        "fh": 0,
+        "mg": 0,
+        "mith": 0
+      },
+      {
+        "type": "Infantry",
+        "slot": "Gloves (Health)",
+        "lvC": 100,
+        "lvT": 0,
+        "mC": 9,
+        "mT": 0,
+        "xp": 0,
+        "fh": 0,
+        "mg": 0,
+        "mith": 0
+      },
+      {
+        "type": "Infantry",
+        "slot": "Chest (Health)",
+        "lvC": 100,
+        "lvT": 0,
+        "mC": 7,
+        "mT": 0,
+        "xp": 0,
+        "fh": 0,
+        "mg": 0,
+        "mith": 0
+      },
+      {
+        "type": "Infantry",
+        "slot": "Boots (Lethality)",
+        "lvC": 30,
+        "lvT": 0,
+        "mC": 3,
+        "mT": 0,
+        "xp": 0,
+        "fh": 0,
+        "mg": 0,
+        "mith": 0
+      },
+      {
+        "type": "Cavalry",
+        "slot": "Helm (Lethality)",
+        "lvC": 100,
+        "lvT": 0,
+        "mC": 5,
+        "mT": 0,
+        "xp": 0,
+        "fh": 0,
+        "mg": 0,
+        "mith": 0
+      },
+      {
+        "type": "Cavalry",
+        "slot": "Gloves (Health)",
+        "lvC": 19,
+        "lvT": 0,
+        "mC": 2,
+        "mT": 0,
+        "xp": 0,
+        "fh": 0,
+        "mg": 0,
+        "mith": 0
+      },
+      {
+        "type": "Cavalry",
+        "slot": "Chest (Health)",
+        "lvC": 0,
+        "lvT": 0,
+        "mC": 1,
+        "mT": 0,
+        "xp": 0,
+        "fh": 0,
+        "mg": 0,
+        "mith": 0
+      },
+      {
+        "type": "Cavalry",
+        "slot": "Boots (Lethality)",
+        "lvC": 93,
+        "lvT": 0,
+        "mC": 6,
+        "mT": 0,
+        "xp": 0,
+        "fh": 0,
+        "mg": 0,
+        "mith": 0
+      },
+      {
+        "type": "Archer",
+        "slot": "Helm (Lethality)",
+        "lvC": 100,
+        "lvT": 0,
+        "mC": 10,
+        "mT": 0,
+        "xp": 0,
+        "fh": 0,
+        "mg": 0,
+        "mith": 0
+      },
+      {
+        "type": "Archer",
+        "slot": "Gloves (Health)",
+        "lvC": 0,
+        "lvT": 0,
+        "mC": 2,
+        "mT": 0,
+        "xp": 0,
+        "fh": 0,
+        "mg": 0,
+        "mith": 0
+      },
+      {
+        "type": "Archer",
+        "slot": "Chest (Health)",
+        "lvC": 30,
+        "lvT": 0,
+        "mC": 3,
+        "mT": 0,
+        "xp": 0,
+        "fh": 0,
+        "mg": 0,
+        "mith": 0
+      },
+      {
+        "type": "Archer",
+        "slot": "Boots (Lethality)",
+        "lvC": 100,
+        "lvT": 0,
+        "mC": 10,
+        "mT": 0,
+        "xp": 0,
+        "fh": 0,
+        "mg": 0,
+        "mith": 0
+      }
+    ],
+    "fhSeen": 6,
+    "chests": {
+      "lucky": 0,
+      "custom": 0,
+      "log": []
+    },
+    "fhGot": {
+      "2026-12": 6
+    }
+  },
+  "charms": {
+    "targetLvl": 0,
+    "have": {
+      "guides": 1220,
+      "designs": 25
+    },
+    "rows": [
+      {
+        "type": "Cavalry",
+        "lvl": 2,
+        "tgt": 0,
+        "st": 0
+      },
+      {
+        "type": "Cavalry",
+        "lvl": 2,
+        "tgt": 0,
+        "st": 0
+      },
+      {
+        "type": "Cavalry",
+        "lvl": 2,
+        "tgt": 0,
+        "st": 0
+      },
+      {
+        "type": "Cavalry",
+        "lvl": 2,
+        "tgt": 0,
+        "st": 0
+      },
+      {
+        "type": "Cavalry",
+        "lvl": 2,
+        "tgt": 0,
+        "st": 0
+      },
+      {
+        "type": "Cavalry",
+        "lvl": 2,
+        "tgt": 0,
+        "st": 0
+      },
+      {
+        "type": "Infantry",
+        "lvl": 4,
+        "tgt": 0,
+        "st": 0
+      },
+      {
+        "type": "Infantry",
+        "lvl": 4,
+        "tgt": 0,
+        "st": 0
+      },
+      {
+        "type": "Infantry",
+        "lvl": 4,
+        "tgt": 0,
+        "st": 0
+      },
+      {
+        "type": "Infantry",
+        "lvl": 3,
+        "tgt": 0,
+        "st": 0
+      },
+      {
+        "type": "Infantry",
+        "lvl": 3,
+        "tgt": 0,
+        "st": 0
+      },
+      {
+        "type": "Infantry",
+        "lvl": 3,
+        "tgt": 0,
+        "st": 0
+      },
+      {
+        "type": "Archer",
+        "lvl": 6,
+        "tgt": 0,
+        "st": 0
+      },
+      {
+        "type": "Archer",
+        "lvl": 4,
+        "tgt": 0,
+        "st": 0
+      },
+      {
+        "type": "Archer",
+        "lvl": 3,
+        "tgt": 0,
+        "st": 0
+      },
+      {
+        "type": "Archer",
+        "lvl": 3,
+        "tgt": 0,
+        "st": 0
+      },
+      {
+        "type": "Archer",
+        "lvl": 3,
+        "tgt": 0,
+        "st": 0
+      },
+      {
+        "type": "Archer",
+        "lvl": 2,
+        "tgt": 0,
+        "st": 0
+      }
+    ]
+  },
+  "widgets": {
+    "have": 0,
+    "rows": [],
+    "rallySet": true
+  },
+  "heroInfo": {
+    "Wee & Woo": {
+      "type": "Archer"
+    },
+    "Sophia": {
+      "type": "Cavalry"
+    },
+    "Ava": {},
+    "Yang": {},
+    "Triton": {},
+    "Charles": {},
+    "Thrud": {}
+  },
+  "history": [
+    {
+      "d": "2026-12-05",
+      "v": {
+        "p:Building": 6226441,
+        "p:Troop": 28132354,
+        "p:Hero": 22066284,
+        "p:Hero Gear": 4458999,
+        "p:Governor Gear": 5867040,
+        "p:Governor Charm": 6744000,
+        "p:Tech": 6966795,
+        "p:Pet": 13996680,
+        "p:Master": 11896700
+      }
+    }
+  ],
+  "farm": [],
+  "farmChecks": [],
+  "buildings": [
+    {
+      "n": "Town Center",
+      "stepIdx": 0,
+      "note": "METRONOME — raise one tier to uncap the rest"
+    },
+    {
+      "n": "Range",
+      "stepIdx": 0,
+      "note": "Archer line — your main combat"
+    },
+    {
+      "n": "War Academy",
+      "stepIdx": 0,
+      "note": "Research speed + T11 gate"
+    },
+    {
+      "n": "Embassy",
+      "stepIdx": 0,
+      "note": "Rally/garrison capacity — events"
+    },
+    {
+      "n": "Command Center",
+      "stepIdx": 0,
+      "note": "March capacity — rally contribution"
+    },
+    {
+      "n": "Barracks",
+      "stepIdx": 0,
+      "note": "Infantry tanks"
+    },
+    {
+      "n": "Stable",
+      "stepIdx": 0,
+      "note": "Cavalry (off-focus) — defer"
+    },
+    {
+      "n": "Infirmary",
+      "stepIdx": 0,
+      "note": "Healing sustain — defer, big"
+    }
+  ],
+  "pets": {
+    "have": {
+      "food": 0,
+      "manuals": 157,
+      "potions": 16,
+      "medals": 41,
+      "tmCommon": 200,
+      "tmAdv": 6
+    },
+    "rows": []
+  },
+  "events": [
+    {
+      "n": "KvK",
+      "date": "",
+      "every": 14,
+      "time": "",
+      "note": ""
+    },
+    {
+      "n": "Bear Hunt",
+      "date": "",
+      "every": 2,
+      "time": "",
+      "note": ""
+    }
+  ],
+  "masterNotesV": 2,
+  "income": {
+    "mg": {
+      "since": "2026-12-05",
+      "got": {
+        "2026-12": 17
+      },
+      "seen": 17,
+      "log": {
+        "2026-12-05": 17
+      }
+    },
+    "mith": {
+      "since": "2026-12-05",
+      "got": {
+        "2026-12": 20
+      },
+      "seen": 20,
+      "log": {
+        "2026-12-05": 20
+      }
+    },
+    "threads": {
+      "since": "2026-12-05",
+      "got": {
+        "2026-12": 1544
+      },
+      "seen": 1544,
+      "log": {
+        "2026-12-05": 1544
+      }
+    },
+    "designs": {
+      "since": "2026-12-05",
+      "got": {
+        "2026-12": 25
+      },
+      "seen": 25,
+      "log": {
+        "2026-12-05": 25
+      }
+    },
+    "fh": {
+      "since": "2026-12-05",
+      "got": {
+        "2026-12": 6
+      },
+      "seen": 6,
+      "log": {
+        "2026-12-05": 6
+      }
+    },
+    "gen": {
+      "since": "2026-12-05",
+      "got": {},
+      "seen": 0,
+      "log": {
+        "2026-12-05": 0
+      }
+    }
+  },
+  "pgain": {},
+  "formations": [],
+  "shardRallySet": true,
+  "masterRes": {
+    "emblems": 0,
+    "books": 0,
+    "rate": ""
+  }
+}
