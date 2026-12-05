@@ -117,7 +117,7 @@ function renderHome(){
 function renderKpis(){ const box=$("#kpis"); if(!box) return;
   const A=typeof vPlanAll==="function"?vPlanAll():null, w=typeof weekDelta==="function"?weekDelta("power"):null;
   const K=[
-    A?(A.spare<1?{v:"✓",l:`${A.M.label.slice(0,3)} budget used`,c:"g",go:()=>setTab("Shop","Paid")}:{v:money(A.spare),l:`${A.M.label.slice(0,3)} spare`,c:"y",go:()=>setTab("Shop","Paid")}):null,
+    A?(A.spare>=0&&A.spare<1?{v:"✓",l:`${A.M.label.slice(0,3)} budget used`,c:"g",go:()=>setTab("Shop","Paid")}:{v:money(A.spare),l:`${A.M.label.slice(0,3)} spare`,c:"y",go:()=>setTab("Shop","Paid")}):null,
     {v:fmtK(num(state.stars)),l:"Stars ⭐",c:"",go:()=>setTab("Shop","Paid")},
     w?{v:`${w.d>=0?"+":"−"}${fmtBig(Math.abs(w.d))}`,l:"power/wk",c:w.d>=0?"g":"r",go:()=>setTab("Progress","Overview")}:{v:"—",l:"power/wk",c:""},
     (()=>{ const N=typeof blockerNeeds==="function"?blockerNeeds():{}, LB={mg:"Mythic Gear",threads:"Threads",designs:"Designs",mith:"Mithril",gen:"General shards"};
@@ -396,7 +396,7 @@ function fitSideUp(){ const su=$("#sideUp"); if(!su) return; const B=[...su.quer
 addEventListener("resize",()=>fitSideUp());
 // Eternity's Reach: exact countdown to the next run (9 pm Brisbane = 11:00 UTC), shown at the top of Get ready
 function erCountdownH(){ const e=(state.events||[]).find(x=>/eternity/i.test(x.n||"")); if(!e) return ""; const live=activeOcc(e), o=nextOcc(e); if(live||!o||o.past) return "";
-  const [h,m]=String(e.time||"21:00").split(":").map(Number), g=new Date(gameToday()+"T00:00:00Z"), at=new Date(g.getTime()+o.days*864e5+((h-10+24)%24)*36e5+(m||0)*6e4);
+  const [h,m]=String(e.time||"21:00").split(":").map(Number), [Y,Mo,D]=gameToday().split("-").map(Number), at=new Date(Date.UTC(Y,Mo-1,D+o.days,h-10,m||0)); // saved time is Brisbane (UTC+10)
   const ms=at-Date.now(); if(ms<0) return ""; const d=Math.floor(ms/864e5), hh=Math.floor(ms%864e5/36e5);
   return `<button class="drow ercd" id="erCd"><span class="dt"><b>Eternity's Reach in ${d?d+"d ":""}${hh}h</b><span>${at.toLocaleDateString(undefined,{weekday:"short",day:"numeric",month:"short"})}, ${at.toLocaleTimeString(undefined,{hour:"numeric",minute:"2-digit"})} · recall a march every 60 s</span></span><span class="chev" aria-hidden="true">›</span></button>`; }
 function renderGetReady(){ setTimeout(()=>{ on("grAll",openAllEventsSheet); on("grAdd",()=>openEventSheet(null)); on("grMore",()=>{ state.ui.grAll=!state.ui.grAll; scheduleSave(); renderGetReady(); }); on("erCd",()=>{ const e=(state.events||[]).find(x=>/eternity/i.test(x.n||"")); if(e) openEventSheet(e); }); },0); const box=$("#getReady"); if(!box) return; const t=new Date(gameToday()+"T00:00:00");

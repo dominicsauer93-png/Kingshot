@@ -63,11 +63,11 @@ function renderStats(){ const box=$("#statsBody"); if(!box) return; const c=stat
     <div class="card dcard mt"><div class="dch"><h3>City defenses</h3></div>${STAT_CITY.map(([k,t])=>row(t,pctTxt(c.city[k]))).join("")}</div>`;
   box.querySelectorAll(".dcard,.card").forEach(el=>{ el.style.cursor="pointer"; el.onclick=openStatsSheet; }); }
 const STAT_KEEP=["wins","losses","attW","attL","defW","defL","scouts","kills","troopLosses","leth","hp"];
-function openStatsSheet(){ const c=statsInit(), today=fcToday(), keep=()=>{ if(c.statsDate===today) return; c.prev={d:c.statsDate||"",v:Object.fromEntries(STAT_KEEP.map(k=>[k,c[k]]))}; c.statsDate=today; };
+function openStatsSheet(){ const c=statsInit(), today=fcToday(), keep=()=>{ if(c.statsDate===today||c._kept) return; Object.defineProperty(c,"_kept",{value:true,configurable:true}); c.prev={d:c.statsDate||"",v:Object.fromEntries(STAT_KEEP.map(k=>[k,c[k]]))}; c.statsDate=today; };
   const n=(o,k,t,dec)=>fld(t,{type:"num",decimal:!!dec,allowEmpty:true,value:o[k],get:()=>o[k],set:v=>{ keep(); o[k]=v; }});
   const h=t=>{ const d=document.createElement("div"); d.className="dsub"; d.textContent=t; return d; };
   openSheet({title:"Battle stats",sub:"From the game: Governor → Stats.",build(f){
-    f.appendChild(fld("Date of these stats",{type:"date",value:c.statsDate||"",set:v=>c.statsDate=v}));
+    f.appendChild(fld("Date of these stats",{type:"date",value:c.statsDate||"",set:v=>{ if(v!==c.statsDate&&!c._kept){ keep(); } c.statsDate=v; }}));
     f.appendChild(h("Battle results"));
     f.appendChild(frow(n(c,"wins","Battle victories"),n(c,"losses","Battle losses")));
     f.appendChild(frow(n(c,"attW","Attacker victory"),n(c,"attL","Attacker defeat")));

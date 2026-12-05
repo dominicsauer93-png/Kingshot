@@ -330,7 +330,7 @@ async function syncPush(silent,urgent){
 // kept cancelling the site build, so page updates never went live while you were editing.
 const SYNC_IDLE_MS=60000;
 let syncTimer=null, syncPending=false;
-function scheduleSyncPush(){ if(!syncCfg.on) return; syncPending=true; setPending(true); clearTimeout(syncTimer); syncTimer=setTimeout(()=>flushSync(),SYNC_IDLE_MS);
+function scheduleSyncPush(){ if(!syncCfg.on||(typeof firstRun!=="undefined"&&firstRun)) return; syncPending=true; setPending(true); clearTimeout(syncTimer); syncTimer=setTimeout(()=>flushSync(),SYNC_IDLE_MS);
   syncStatus("Changes saved on this device — syncing to GitHub after 1 min idle"); }
 function flushSync(urgent){ if(!syncPending) return Promise.resolve(); return syncPush(true,urgent); }
 document.addEventListener("visibilitychange",()=>{ if(document.visibilityState==="hidden") flushSync(true); });

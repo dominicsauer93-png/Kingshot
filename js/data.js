@@ -167,7 +167,8 @@ function openAccountSheet(){ const a=state.account; openSheet({title:"Account",s
 function syncStatus(msg,cls){
   const el=$("#syncStatus"); if(el){ el.textContent=msg; el.style.color=cls==="ok"?"var(--green)":cls==="err"?"var(--red)":cls==="warn"?"var(--amber)":""; }
   const m=$("#syncMini"); if(m) m.textContent=msg;
-  const ft=$("#footTxt"); if(ft) ft.textContent="Kingshot Command Console · "+(syncCfg.owner&&loadTok()?`synced with GitHub at ${new Date().toLocaleTimeString(undefined,{hour:"numeric",minute:"2-digit"})}`:"data saved on this device");
+  const ft=$("#footTxt"); if(ft&&(cls==="ok"||!(syncCfg.owner&&loadTok()))) ft.textContent="Kingshot Command Console · "+(syncCfg.owner&&loadTok()?`synced with GitHub at ${new Date().toLocaleTimeString(undefined,{hour:"numeric",minute:"2-digit"})}`:"data saved on this device");
+  else if(ft&&cls==="err") ft.textContent="Kingshot Command Console · not synced — "+msg;
   if(cls==="err") toast(msg);
 }
 function buildSync(){
