@@ -1477,3 +1477,12 @@
   .kpi span, .tile .tl, .milgrid span{color:var(--muted)}
   /* to-go amounts stay amber */
   .dv.togo{color:var(--amber-text)}
+  .gcalc td.weak{color:var(--amber-text);font-weight:700}
+  .stx .dv small{display:inline;margin-left:8px;font:600 12px var(--f-mono)}
+  .stx .dv small.ok{color:var(--green)} .stx .dv small.bad{color:var(--red)}
+  .htf{display:flex;gap:6px;flex-wrap:wrap;padding:0 14px 10px;grid-column:1/-1}
+  .htf .chip{min-height:34px;font-size:13px}
+  .fmkey{display:flex;gap:14px;padding-bottom:0}
+  .fmkey span{display:inline-flex;align-items:center;gap:6px}
+  .fmkey i{width:10px;height:10px;border-radius:3px;display:inline-block}
+  .fmkey .mi{background:#3fb6a8} .fmkey .mc{background:#e9b949} .fmkey .ma{background:#9a7cf0}
