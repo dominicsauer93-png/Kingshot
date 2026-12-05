@@ -604,7 +604,9 @@
     "bonus": 301,
     "boostOn": false,
     "marches": 6,
-    "runs": 3
+    "runs": 3,
+    "bonusStone": 292.5,
+    "bonusIron": 284.5
   },
   "pillars": [
     {
@@ -720,6 +722,22 @@
       "defDef": 0,
       "terAtt": 10,
       "terDef": 10
+    },
+    "prev": {
+      "d": "2026-11-09",
+      "v": {
+        "wins": 958,
+        "losses": 422,
+        "attW": 213,
+        "attL": 363,
+        "defW": 828,
+        "defL": 70,
+        "scouts": 30,
+        "kills": 11233098,
+        "troopLosses": 3048960,
+        "leth": 87,
+        "hp": 78.8
+      }
     }
   },
   "resources": [

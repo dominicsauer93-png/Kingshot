@@ -53,17 +53,21 @@ function statsInit(){ const c=state.combat; if(!c.mil) c.mil={}; if(!c.troops) c
 const pctTxt=v=>v===""||v==null?"—":num(v).toFixed(1)+"%";
 function renderStats(){ const box=$("#statsBody"); if(!box) return; const c=statsInit();
   const W=num(c.wins), L=num(c.losses), kd=num(c.troopLosses)>0?num(c.kills)/num(c.troopLosses):0;
-  const row=(t,v)=>`<div class="drow stx"><span class="dt"><b>${t}</b></span><span class="dv">${v}</span></div>`;
-  box.innerHTML=`<div class="card dcard"><div class="dch"><h3>Battle results</h3><span class="faint fs13">${c.statsDate?esc(c.statsDate)+" · ":""}tap to update ›</span></div>
-    ${row("Victories · losses",`${fmt(W)} · ${fmt(L)}`)}${row("Win ratio",W+L?(W/(W+L)*100).toFixed(1)+"%":"—")}${row("Kills · troops lost",`${fmtBig(num(c.kills))} · ${fmtBig(num(c.troopLosses))}`)}${row("Kills per troop lost",kd?kd.toFixed(2):"—")}${row("Successful scouts",fmt(num(c.scouts)))}
-    <div class="dsub">Military</div>${STAT_MIL.map(([k,t,u])=>row(t,u?pctTxt(c.mil[k]):(c.mil[k]===""||c.mil[k]==null?"—":fmt(num(c.mil[k]))))).join("")}${row("Squads' Lethality",pctTxt(c.leth))}${row("Squads' Health",pctTxt(c.hp))}</div>
-    <div class="u-padding-0-overflow-hidden card mt"><table class="gcalc"><tr><th></th>${STAT_TROOPS.map(([,t])=>`<th>${t}</th>`).join("")}</tr>${STAT_KINDS.map(([k,t])=>`<tr><td>${t}</td>${STAT_TROOPS.map(([tk])=>`<td class="mono">${pctTxt(c.troops[tk][k])}</td>`).join("")}</tr>`).join("")}</table></div>
+  const P=(c.prev&&c.prev.v)||{}, dl=(k,f,inv)=>{ if(P[k]==null) return ""; const d=num(c[k])-num(P[k]); return d?`<small class="${(d>0)!==!!inv?"ok":"bad"}">${d>0?"+":"−"}${((f||fmt))(Math.abs(d))}</small>`:""; };
+  const row=(t,v,d)=>`<div class="drow stx"><span class="dt"><b>${t}</b></span><span class="dv plain">${v}${d||""}</span></div>`;
+  box.innerHTML=`<div class="card dcard"><div class="dch"><h3>Battle results</h3><span class="faint fs13">${c.statsDate?esc(fd(c.statsDate))+" · ":""}tap to update ›</span></div>
+    ${c.prev&&c.prev.d?`<p class="faint fs12 bcnote">Changes since ${esc(fd(c.prev.d))}</p>`:""}${row("Won",fmt(W),dl("wins"))}${row("Lost",fmt(L),dl("losses",0,1))}${row("Win ratio",W+L?(W/(W+L)*100).toFixed(1)+"%":"—")}${row("Kills",fmtBig(num(c.kills)),dl("kills",fmtBig))}${row("Troops lost",fmtBig(num(c.troopLosses)),dl("troopLosses",fmtBig,1))}${row("Kills per troop lost",kd?kd.toFixed(2):"—")}${row("Successful scouts",fmt(num(c.scouts)),dl("scouts"))}
+    <div class="dsub">Military</div><div class="milgrid">${STAT_MIL.map(([k,t,u])=>`<div><span>${t}</span><b>${u?pctTxt(c.mil[k]):(c.mil[k]===""||c.mil[k]==null?"—":fmt(num(c.mil[k])))}</b></div>`).join("")}</div></div>
+    <div class="u-padding-0-overflow-hidden card mt"><table class="gcalc"><tr><th></th>${STAT_TROOPS.map(([,t])=>`<th>${t}</th>`).join("")}</tr>${STAT_KINDS.map(([k,t])=>{ const vs=STAT_TROOPS.map(([tk])=>num(c.troops[tk][k])), lo=Math.min(...vs), has=vs.some(v=>v>0);
+      return `<tr><td>${t}</td>${STAT_TROOPS.map(([tk],i)=>`<td class="mono${has&&vs[i]===lo?" weak":""}">${pctTxt(c.troops[tk][k])}</td>`).join("")}</tr>`; }).join("")}<tr><td colspan="4" class="faint fs12">Amber = weakest troop type for that stat</td></tr></table></div>
     <div class="card dcard mt"><div class="dch"><h3>City defenses</h3></div>${STAT_CITY.map(([k,t])=>row(t,pctTxt(c.city[k]))).join("")}</div>`;
   box.querySelectorAll(".dcard,.card").forEach(el=>{ el.style.cursor="pointer"; el.onclick=openStatsSheet; }); }
-function openStatsSheet(){ const c=statsInit(), n=(o,k,t,dec)=>fld(t,{type:"num",decimal:!!dec,allowEmpty:true,value:o[k],get:()=>o[k],set:v=>o[k]=v});
+const STAT_KEEP=["wins","losses","attW","attL","defW","defL","scouts","kills","troopLosses","leth","hp"];
+function openStatsSheet(){ const c=statsInit(), today=fcToday(), keep=()=>{ if(c.statsDate===today||c._kept) return; Object.defineProperty(c,"_kept",{value:true,configurable:true}); c.prev={d:c.statsDate||"",v:Object.fromEntries(STAT_KEEP.map(k=>[k,c[k]]))}; c.statsDate=today; };
+  const n=(o,k,t,dec)=>fld(t,{type:"num",decimal:!!dec,allowEmpty:true,value:o[k],get:()=>o[k],set:v=>{ keep(); o[k]=v; }});
   const h=t=>{ const d=document.createElement("div"); d.className="dsub"; d.textContent=t; return d; };
   openSheet({title:"Battle stats",sub:"From the game: Governor → Stats.",build(f){
-    f.appendChild(fld("Date of these stats",{type:"date",value:c.statsDate||"",set:v=>c.statsDate=v}));
+    f.appendChild(fld("Date of these stats",{type:"date",value:c.statsDate||"",set:v=>{ if(v!==c.statsDate&&!c._kept){ keep(); } c.statsDate=v; }}));
     f.appendChild(h("Battle results"));
     f.appendChild(frow(n(c,"wins","Battle victories"),n(c,"losses","Battle losses")));
     f.appendChild(frow(n(c,"attW","Attacker victory"),n(c,"attL","Attacker defeat")));
@@ -114,7 +118,7 @@ const FORM_SEED=[];
 function renderMyForms(){ const box=$("#myForms"); if(!box) return; if(!state.formations) state.formations=JSON.parse(JSON.stringify(FORM_SEED));
   const F=state.formations, dup={}; F.forEach(f=>new Set(f.heroes.filter(Boolean)).forEach(h=>dup[h]=(dup[h]||0)+1)); const bar=f=>{ const t=Math.max(1,num(f.inf)+num(f.cav)+num(f.arc)); return `<span class="fmix"><i class="mi" style="width:${num(f.inf)/t*100}%"></i><i class="mc" style="width:${num(f.cav)/t*100}%"></i><i class="ma" style="width:${num(f.arc)/t*100}%"></i></span>`; };
   box.innerHTML=`<div class="card dcard">${F.map((f,i)=>`<button class="drow fmrow2" data-i="${i}"><span class="favs" aria-hidden="true">${f.heroes.filter(Boolean).slice(0,3).map(heroAvSm).join("")}</span><span class="dt"><b>${esc(f.n||"Formation")}</b><span>${f.heroes.filter(Boolean).map(h=>dup[h]>1?`<b class="bad">${esc(h)} ⚠</b>`:esc(h)).join(" · ")||'<span class="faint">no heroes yet</span>'}</span>${f.note?`<small class="faint">${esc(f.note)}</small>`:""}</span><span class="fmr">${bar(f)}<small>${num(f.inf)}/${num(f.cav)}/${num(f.arc)}</small></span></button>`).join("")||'<p class="dnote">No formations yet.</p>'}
-    <button class="drow fmrow2" id="fmAdd"><span class="dt"><span class="link">+ Add formation</span></span></button><p class="dnote">Troop mix = Infantry / Cavalry / Archers %. When joining, only the first hero's skill counts. Heroes used in two formations are flagged.</p></div>`;
+    <button class="drow fmrow2" id="fmAdd"><span class="dt"><span class="link">+ Add formation</span></span></button><p class="dnote fmkey"><span><i class="mi"></i>Infantry</span><span><i class="mc"></i>Cavalry</span><span><i class="ma"></i>Archer</span></p><p class="dnote">Troop mix = Infantry / Cavalry / Archers %. When joining, only the first hero's skill counts. Heroes used in two formations are flagged.</p></div>`;
   box.querySelectorAll(".fmrow2[data-i]").forEach(b=>b.onclick=()=>openFormSheet(F[+b.dataset.i]));
   on("fmAdd",()=>{ const f={n:"New formation",heroes:["","",""],inf:10,cav:10,arc:80,note:""}; F.push(f); afterEdit(); openFormSheet(f); }); }
 function openFormSheet(f){ const mine=[...new Set([...(state.goldShards||[]).map(r=>r.n),...Object.values(TIER_OF).map(t=>t.name),...f.heroes])].filter(Boolean).sort(), opts=[["","— none —"]].concat(mine.map(n=>[n,n+(heroType(n)?` (${heroType(n)})`:"")]));
@@ -234,13 +238,14 @@ function heroFacts(n){
 function heroCardH(n,rank){ const f=heroFacts(n); // one row: badge, name + stars, the one next thing, use score
   return `<button class="drow hrow hcard" data-h="${esc(n)}">${heroAv(n)}<span class="dt"><b>${esc(n)}${f.sr&&f.sr.rally?` <span class="faint">${icoI("sword")}</span>`:""} <span class="gold hstars">${f.st!=null?starGlyphs(f.st):""}</span></b><span>${f.st!=null?esc(starLabel(f.st)):"stars not set"}${f.type?` · ${esc(f.type)}`:""}${f.db?` · Gen ${f.db.gen}`:""}${f.wr?` · widget ${f.wl}`:""}</span><span class="hnext2">${f.next}</span></span><span class="dv${f.use>=25?" ok":""}">${f.use}<small>use</small></span></button>`; }
 function renderHeroCards(){
-  const mine=Object.values(heroRoster()).sort((a,b)=>heroUse(b.n)-heroUse(a.n)||b.pos-a.pos), all=!!state.ui.heroAll, L=all?mine:mine.slice(0,6);
-  const hc=$("#heroCards"); hc.className="card dcard"; hc.removeAttribute("style");
-  hc.innerHTML=`<div class="dch"><h3>Your heroes</h3><span class="faint fs13">most used first</span></div>`+(L.map((h,i)=>heroCardH(h.n,i+1)).join("")||`<p class="dnote">Add heroes on the Shards page.</p>`);
+  const tf=state.ui.heroType||"All", mine=Object.values(heroRoster()).filter(h=>tf==="All"||heroType(h.n)===tf).sort((a,b)=>heroUse(b.n)-heroUse(a.n)||b.pos-a.pos), all=!!state.ui.heroAll||tf!=="All", L=all?mine:mine.slice(0,6);
+  const hc=$("#heroCards"); hc.className="card dcard mt2"; hc.removeAttribute("style");
+  hc.innerHTML=`<div class="dch"><h3>Your heroes</h3><span class="faint fs13">most used first</span></div><div class="htf">${["All","Infantry","Cavalry","Archer"].map(x=>`<button class="chip" data-t="${x}" aria-pressed="${x===tf}">${x}</button>`).join("")}</div>`+(L.map((h,i)=>heroCardH(h.n,i+1)).join("")||`<p class="dnote">Add heroes on the Shards page.</p>`);
   const g8=HERO_GEN8.filter(n=>!heroRoster()[heroKey(n)]).map(n=>[n,heroDb(n)]).filter(([,d])=>d);
   if(g8.length) hc.innerHTML+=`<div class="dch mt"><h3>Coming in Gen 8</h3><span class="faint fs13">~7 Dec 2026</span></div>`+g8.map(([n,d])=>`<div class="drow">${heroAv(n)}<span class="dt"><b>${esc(n)}</b><span>${esc(d.rarity)} ${esc(d.type)} · ${esc(d.role)}</span><span class="faint">Joiner skill: ${esc(d.join)}</span></span></div>`).join("");
   bindAll($("#heroCards"),".hcard",b=>openHeroSheet(b.dataset.h));
-  const m=$("#heroMore"); m.hidden=mine.length<=6; m.textContent=all?"Show top 6":`Show all ${mine.length} heroes`; m.onclick=()=>{ state.ui.heroAll=!all; scheduleSave(); renderHeroCards(); };
+  hc.querySelectorAll(".htf .chip").forEach(b=>b.onclick=()=>{ state.ui.heroType=b.dataset.t; scheduleSave(); renderHeroCards(); });
+  const m=$("#heroMore"); m.hidden=mine.length<=6||tf!=="All"; m.textContent=all?"Show top 6":`Show all ${mine.length} heroes`; m.onclick=()=>{ state.ui.heroAll=!all; scheduleSave(); renderHeroCards(); };
 }
 function openHeroSheet(n){
   openSheet({title:n,sub:"Stars, shards, widget and troop type — all in one place.",build(f){
@@ -270,12 +275,13 @@ function openHeroSheet(n){
 /* ---------- progress history (one snapshot per day) ---------- */
 const PROG_METRICS=[
   ["power","Power",v=>fmtBig(v)],["leth","Lethality",v=>v.toFixed(1)+"%"],["hp","Health",v=>v.toFixed(1)+"%"],
-  ["attWR","Attack win %",v=>v.toFixed(1)+"%"],["defWR","Defence win %",v=>v.toFixed(1)+"%"],
+  ["attWR","Attack win %",v=>v.toFixed(1)+"%"],["defWR","Defence win %",v=>v.toFixed(1)+"%"],["kills","Kills",v=>fmtBig(v)],["kd","Kills per loss",v=>v.toFixed(2)],
   ["p:Hero","Hero power",v=>fmtBig(v)],["p:Hero Gear","Hero gear power",v=>fmtBig(v)],["p:Troop","Troop power",v=>fmtBig(v)],
   ["p:Governor Gear","Gov gear power",v=>fmtBig(v)],["p:Governor Charm","Charm power",v=>fmtBig(v)],["stars","Hero star steps",v=>fmt(v)]];
 function snapValues(){ const c=state.combat||{}, w=(a,b)=>(num(a)+num(b))>0?num(a)/(num(a)+num(b))*100:null, v={};
   if(num(state.account&&state.account.power)>0) v.power=num(state.account.power);
   if(num(c.leth)) v.leth=num(c.leth); if(num(c.hp)) v.hp=num(c.hp);
+  if(num(c.kills)) v.kills=num(c.kills); if(num(c.kills)&&num(c.troopLosses)) v.kd=+(num(c.kills)/num(c.troopLosses)).toFixed(3);
   const a=w(c.attW,c.attL), d=w(c.defW,c.defL); if(a!=null) v.attWR=+a.toFixed(2); if(d!=null) v.defWR=+d.toFixed(2);
   (state.pillars||[]).forEach(p=>{ if(num(p.v)>0) v["p:"+p.name]=num(p.v); });
   const st=(state.goldShards||[]).filter(hasStars).reduce((t,r)=>t+num(r.pos),0); if(st) v.stars=st;
@@ -350,14 +356,14 @@ function mastPlanH(){ const R=mRes(), U=num(R.emblems), rate=num(R.rate), M=stat
   if(C){ const cost=mNextCost(C), have=num(C.em)+U, lv=num(C.l);
     cas=`<div class="mp-c"><div><b>Cassia · Lv ${lv} → ${Math.min(100,lv+10)}</b><span>${cost?`${fmt(cost)} Emblems · +${fmt(mTab(C).pw)} power · you have ${fmt(num(C.em))} own + ${fmt(U)} universal`:"Kindred Soul reached"}</span></div>
       <em class="${cost&&have>=cost?"ok":cost?"warn":"faint"}">${!cost?"cost?":have>=cost?"ready ✓":`${fmt(cost-have)} short${rate>0?` · ${dTxt(cost-have)}`:""}`}</em></div>`; }
-  const side=M.filter(m=>m.n!=="Cassia"&&num(m.l)<100).sort((a,b)=>mastRank(a)-mastRank(b)).map(m=>{ const cost=mNextCost(m), own=num(m.em), useU=Math.max(0,cost-own), lv=num(m.l);
+  const gapOf=m=>Math.max(0,mNextCost(m)-num(m.em)), side=M.filter(m=>m.n!=="Cassia"&&num(m.l)<100).sort((a,b)=>gapOf(a)-gapOf(b)||mastRank(a)-mastRank(b)).map(m=>{ const cost=mNextCost(m), own=num(m.em), useU=Math.max(0,cost-own), lv=num(m.l);
     const st=!cost?['faint',"cost?"]:useU===0?['ok',"free — own Emblems cover it"]:useU>U?['warn',`${fmt(useU-U)} short`]:['warn',`uses ${fmt(useU)} universal${rate>0?` · delays Cassia ${dTxt(useU)}`:""}`];
     return `<button class="drow mp-r" data-n="${esc(m.n)}"><span class="dt"><b>${esc(m.n)} · Lv ${lv} → ${Math.min(100,lv+10)}</b><span>${fmt(cost)} Emblems · +${fmt(mTab(m).pw)} power · ${fmt(own)} own</span></span><span class="u-fa370f dv ${st[0]}">${st[1]}</span></button>`; }).join("");
   let left=num(R.books); const bk=M.filter(m=>m.bookNext&&num(m.bookNext.books)).sort((a,b)=>mastRank(a)-mastRank(b)).map(m=>{ const n=num(m.bookNext.books), ok=left>=n; if(ok) left-=n;
     return `<button class="drow mp-r" data-n="${esc(m.n)}"><span class="dt"><b>${esc(m.n)} · ${esc(m.bookNext.what||"next skill")}</b><span>${fmt(n)} books</span></span><span class="u-font-size-13px dv ${ok?"ok":"warn"}">${ok?"ready ✓":`${fmt(n-left)} short`}</span></button>`; }).join("");
   return `<div class="card dcard"><div class="dch"><h3>Master plan</h3><button class="link" id="mpRes">Emblems & books <svg class="ico-inline" aria-hidden="true"><use href="#i-pen"/></svg></button></div>
     <div class="mp-pool"><span><b>${fmt(U)}</b> universal Emblems</span><span><b>${rate?fmt(rate):"?"}</b> a week</span><span><b>${fmt(num(R.books))}</b> skill books</span></div>
-    ${cas}<p class="fmrow">Other masters' levels <span class="faint">· own Emblems never slow Cassia</span></p><div class="mpgrid">${side}</div>
+    ${cas}<p class="fmrow">Other masters' levels <span class="faint">· smallest gap first · own Emblems never slow Cassia</span></p><div class="mpgrid">${side}</div>
     ${bk?`<p class="fmrow">Skill books <span class="faint">· best master first</span></p><div class="mpgrid">${bk}</div>`:""}
     <p class="dnote">Tap a master to set its own Emblems, next level cost and next book step.</p></div>`; }
 function openMastResSheet(){ const R=mRes(); openSheet({title:"Emblems & books",sub:"Shared master materials.",build(f){

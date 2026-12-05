@@ -18,7 +18,7 @@
   (function(){ try{ var t=localStorage.getItem("kingshot-theme"); if(t!=="light"&&t!=="auto") t="dark"; if(t==="auto") t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"; document.documentElement.setAttribute("data-theme",t); }catch(e){ document.documentElement.setAttribute("data-theme","dark"); } })();
 </script>
 <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/app.css?v=117">
+<link rel="stylesheet" href="css/app.css?v=118">
 </head>
 <body>
 <a class="skip" id="skipLink" href="#main">Skip to content</a>
@@ -42,6 +42,7 @@
     <div class="brand"><svg class="crest" aria-hidden="true"><use href="#i-crest"/></svg><div><span class="k">Kingshot</span><span class="t">Command Console</span></div></div>
     <button class="searchbtn" id="searchSide" aria-label="Search (Ctrl K)"><svg width="17" height="17" aria-hidden="true"><use href="#i-search"/></svg><span>Search</span><kbd>Ctrl K</kbd></button>
     <nav id="tabnav" aria-label="Main sections"></nav>
+    <div class="sideup" id="sideUp"></div>
     <div class="sidefoot">
       <button class="btn install" id="installBtn"><svg width="18" height="18" aria-hidden="true"><use href="#i-down"/></svg>Install app</button>
       <div class="row" id="sideSync" hidden>
@@ -221,7 +222,7 @@
         <h2 class="h2 mt2">Build order</h2>
         <div class="list" id="buildBody"></div>
         <button class="add" id="addBuild">+ Add building</button>
-        <div class="card mt"><h3>Supplies left (all buildings → TG8)</h3><div class="kv" id="bldTotals"></div></div>
+        <div class="card mt"><h3>Supplies for all buildings → TG 8</h3><div class="kv" id="bldTotals"></div></div>
       </section>
       <section class="sec" data-sub="Resources" data-key="Resources &amp; Speedups">
         <h2>Resources &amp; speedups</h2>
@@ -243,12 +244,9 @@
         <div id="weekReport"></div>
       </section>
       <section class="sec" data-sub="Overview" data-key="Combat Quality">
-        <h2>Combat quality</h2>
+        <h2>Combat</h2>
         <div class="tiles" id="combatTiles"></div>
-      </section>
-      <section class="sec" data-sub="Overview" data-key="Battle stats">
-        <h2>Battle stats</h2>
-        <div id="statsBody"></div>
+        <div class="mt" id="statsBody"></div>
       </section>
       <section class="sec" data-sub="Overview" data-key="Progress">
         <h2>Progress</h2>
@@ -305,10 +303,13 @@
       </section>
       <section class="sec" data-sub="Account" data-key="Account">
         <h2>Account</h2>
-        <div class="kvgrid" id="idstrip"></div>
+        <div class="card"><div class="seg" id="profSeg" role="group" aria-label="Which account"><button data-v="main">Main account</button><button data-v="mini">Mini account</button></div>
+          <p class="u-margin-10px-0-0 lead">Each account keeps its own numbers on this device and its own file on GitHub (the mini's ends in <b>-mini.json</b>). Switching saves first, then reloads.</p></div>
+        <div class="kvgrid mt" id="idstrip"></div>
         <h2 class="h2 mt2">Appearance</h2>
         <div class="card"><div class="seg" id="themeSeg" role="group" aria-label="Theme"><button data-v="auto">Auto</button><button data-v="light">Light</button><button data-v="dark">Dark</button></div>
-          <p class="u-margin-10px-0-0 lead">Auto follows your phone or computer setting.</p>
+          <div class="thprev"><button class="thp light" data-v="light" aria-label="Use light theme"><span class="thp-h"></span><span class="thp-c"><i></i><i></i><b></b></span><em>Light</em></button><button class="thp dark" data-v="dark" aria-label="Use dark theme"><span class="thp-h"></span><span class="thp-c"><i></i><i></i><b></b></span><em>Dark</em></button></div>
+          <p class="u-margin-10px-0-0 lead">Auto follows your phone or computer setting. Tap a preview to use it.</p>
           <button class="btn mt install" id="installBtn2"><svg width="18" height="18" aria-hidden="true"><use href="#i-down"/></svg>Install as app</button>
           <p class="u-margin-10px-0-0 lead" id="installHint"></p></div>
       </section>
@@ -361,6 +362,7 @@
       </section>
     </div>
 
+    <button class="totop" id="toTop" aria-label="Back to top">↑</button>
     <p class="foot" id="footTxt">Kingshot Command Console · data saved on this device</p>
    </div>
   </main>
@@ -382,16 +384,16 @@
 
 <div id="toast" role="status" aria-live="polite"><span id="toastMsg"></span><button class="btn" id="toastUndo"></button></div>
 
-<script src="js/core.js?v=117"></script>
-<script src="js/ui.js?v=117"></script>
-<script src="js/home.js?v=117"></script>
-<script src="js/rally.js?v=117"></script>
-<script src="js/gear.js?v=117"></script>
-<script src="js/base.js?v=117"></script>
-<script src="js/data.js?v=117"></script>
-<script src="js/shops.js?v=117"></script>
-<script src="js/extras.js?v=117"></script>
-<script src="js/value.js?v=117"></script>
-<script src="js/boot.js?v=117"></script>
+<script src="js/core.js?v=118"></script>
+<script src="js/ui.js?v=118"></script>
+<script src="js/home.js?v=118"></script>
+<script src="js/rally.js?v=118"></script>
+<script src="js/gear.js?v=118"></script>
+<script src="js/base.js?v=118"></script>
+<script src="js/data.js?v=118"></script>
+<script src="js/shops.js?v=118"></script>
+<script src="js/extras.js?v=118"></script>
+<script src="js/value.js?v=118"></script>
+<script src="js/boot.js?v=118"></script>
 </body>
 </html>

@@ -189,7 +189,11 @@ const SEED = {
 };
 
 /* ---------- storage: tiered (window.storage → localStorage → memory) ---------- */
-const KEY="kingshot-console-v1";
+// Main / Mini account: each keeps its own data on this device and its own file on GitHub (…-mini.json)
+const PROFILE_KEY="kingshot-profile";
+const PROFILE=(()=>{ try{ return localStorage.getItem(PROFILE_KEY)==="mini"?"mini":"main"; }catch(e){ return "main"; } })();
+const PSUF=PROFILE==="mini"?"-mini":"";
+const KEY="kingshot-console-v1"+PSUF;
 const CFG_KEY="kingshot-sync-cfg";
 const TOK_KEY="kingshot-sync-token";
 let mem=null;
@@ -213,6 +217,7 @@ async function persistLocal(){
 }
 
 /* ---------- sync config + token (device-local only; token never synced) ---------- */
+const profilePath=p=>PSUF?String(p||"").replace(/(\.json)?$/i,PSUF+".json"):p; // console-data.json → console-data-mini.json
 function loadCfg(){ const s=lsGet(CFG_KEY); if(s){ try{ return JSON.parse(s); }catch(e){} } return {owner:"",repo:"",branch:"main",path:"kingshot/console-data.json",on:false}; }
 function saveCfg(c){ lsSet(CFG_KEY,JSON.stringify(c)); }
 function loadTok(){ return lsGet(TOK_KEY)||""; }
@@ -222,7 +227,7 @@ let remoteSha=null;
 
 /* ---------- GitHub API ---------- */
 function ghUrl(cfg,withRef){
-  const p=cfg.path.split("/").map(encodeURIComponent).join("/");
+  const p=profilePath(cfg.path).split("/").map(encodeURIComponent).join("/");
   return `https://api.github.com/repos/${encodeURIComponent(cfg.owner)}/${encodeURIComponent(cfg.repo)}/contents/${p}`+(withRef?`?ref=${encodeURIComponent(cfg.branch)}`:"");
 }
 // plain-English reason for a GitHub error code
@@ -254,7 +259,7 @@ async function ghPut(cfg,tok,sha,urgent){
    We keep a copy of the data as it was at the last sync (the "base"). When GitHub has changed since then
    (another device saved), we merge: whatever each side changed is kept; only if both changed the same
    value does this device win. Lists of named things (heroes, packs, events…) merge item by item. */
-const BASE_KEY="kingshot-sync-base", PEND_KEY="kingshot-sync-pending";
+const BASE_KEY="kingshot-sync-base"+PSUF, PEND_KEY="kingshot-sync-pending"+PSUF;
 const syncBase=()=>{ try{ return JSON.parse(lsGet(BASE_KEY)||"null"); }catch(e){ return null; } };
 const setSyncBase=d=>lsSet(BASE_KEY,JSON.stringify(d));
 const setPending=v=>{ if(v) lsSet(PEND_KEY,"1"); else lsDel(PEND_KEY); };
@@ -325,7 +330,7 @@ async function syncPush(silent,urgent){
 // kept cancelling the site build, so page updates never went live while you were editing.
 const SYNC_IDLE_MS=60000;
 let syncTimer=null, syncPending=false;
-function scheduleSyncPush(){ if(!syncCfg.on) return; syncPending=true; setPending(true); clearTimeout(syncTimer); syncTimer=setTimeout(()=>flushSync(),SYNC_IDLE_MS);
+function scheduleSyncPush(){ if(!syncCfg.on||(typeof firstRun!=="undefined"&&firstRun)) return; syncPending=true; setPending(true); clearTimeout(syncTimer); syncTimer=setTimeout(()=>flushSync(),SYNC_IDLE_MS);
   syncStatus("Changes saved on this device — syncing to GitHub after 1 min idle"); }
 function flushSync(urgent){ if(!syncPending) return Promise.resolve(); return syncPush(true,urgent); }
 document.addEventListener("visibilitychange",()=>{ if(document.visibilityState==="hidden") flushSync(true); });

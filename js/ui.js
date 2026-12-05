@@ -128,6 +128,7 @@ function applyTheme(t){
   else { let d=true; try{ d=matchMedia("(prefers-color-scheme: dark)").matches; }catch(e){} document.documentElement.setAttribute("data-theme",d?"dark":"light"); lsSet(THEME_KEY,"auto"); }
   const icon=t==="light"?"#i-sun":t==="dark"?"#i-moon":"#i-auto";
   $$(".themebtn use").forEach(u=>u.setAttribute("href",icon));
+  $$(".thp").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.v===t)));
   $$(".themebtn").forEach(b=>b.setAttribute("aria-label",`Theme: ${t} — tap to change`));
   $$("#themeSeg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===t?"true":"false"));
   requestAnimationFrame(()=>{ const bg=getComputedStyle(document.documentElement).getPropertyValue("--bg").trim(); const m=document.querySelector('meta[name="theme-color"]'); if(m&&bg) m.content=bg; paintMysticChart(); });
@@ -231,6 +232,7 @@ function buildNav(){
   Object.keys(SUBS).forEach(tab=>{
     const page=$(`.page[data-tab="${tab}"]`), sn=page&&page.querySelector(".subnav"); if(!sn) return;
     sn.innerHTML=SUBS[tab].map(s=>`<button class="chip" data-sub="${esc(s)}">${esc(lbl(s))}</button>`).join("");
+    const fade=()=>sn.classList.toggle("more",sn.scrollWidth-sn.clientWidth-sn.scrollLeft>4); sn.addEventListener("scroll",fade,{passive:true}); addEventListener("resize",fade); setTimeout(fade,0);
     sn.querySelectorAll(".chip").forEach(c=>c.onclick=()=>{ setTab(tab,c.dataset.sub,false);
       const top=sn.getBoundingClientRect().top+scrollY-($(".mtop")?$(".mtop").getBoundingClientRect().height:0)-8; // land at the top of the new section
       if(scrollY>top) window.scrollTo({top,behavior:"instant"});
@@ -251,3 +253,19 @@ function goToSection(tab,key,thenOpen){
   if(thenOpen) setTimeout(thenOpen,60);
 }
 
+
+/* back-to-top: shows once you're two screens down */
+(()=>{ const b=document.getElementById("toTop"); if(!b) return; b.onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
+  addEventListener("scroll",()=>b.classList.toggle("on",scrollY>innerHeight*2),{passive:true}); })();
+
+/* Mac keyboards: show ⌘K, not Ctrl K */
+(()=>{ if(/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent)) document.querySelectorAll(".searchbtn kbd").forEach(k=>k.textContent="⌘K"); const s=$("#searchSide"); if(s&&s.getAttribute("aria-label")) s.setAttribute("aria-label",s.getAttribute("aria-label").replace("Ctrl K","⌘K")); })();
+
+/* Main / Mini account: switch, badge */
+async function switchProfile(p){ if(p===PROFILE) return; try{ await flushSync(); }catch(e){} try{ await persistLocal(); }catch(e){}
+  lsSet(PROFILE_KEY,p); location.reload(); }
+(()=>{ const seg=document.getElementById("profSeg");
+  if(seg) seg.querySelectorAll("button").forEach(b=>{ b.setAttribute("aria-pressed",b.dataset.v===PROFILE); b.onclick=()=>{ if(b.dataset.v!==PROFILE) confirmSheet({title:`Switch to the ${b.dataset.v} account?`,msg:"Your changes are saved first. The app then reloads with the other account's numbers.",ok:"Switch",onOk:()=>switchProfile(b.dataset.v)}); }; });
+  document.documentElement.dataset.profile=PROFILE;
+  if(PROFILE==="mini"){ const br=document.querySelector(".brand .t"); if(br) br.insertAdjacentHTML("afterend",'<span class="minibadge">Mini account</span>'); }
+  document.querySelectorAll(".thp").forEach(b=>b.onclick=()=>applyTheme(b.dataset.v)); })();
