@@ -231,6 +231,7 @@ function buildNav(){
   Object.keys(SUBS).forEach(tab=>{
     const page=$(`.page[data-tab="${tab}"]`), sn=page&&page.querySelector(".subnav"); if(!sn) return;
     sn.innerHTML=SUBS[tab].map(s=>`<button class="chip" data-sub="${esc(s)}">${esc(lbl(s))}</button>`).join("");
+    const fade=()=>sn.classList.toggle("more",sn.scrollWidth-sn.clientWidth-sn.scrollLeft>4); sn.addEventListener("scroll",fade,{passive:true}); addEventListener("resize",fade); setTimeout(fade,0);
     sn.querySelectorAll(".chip").forEach(c=>c.onclick=()=>{ setTab(tab,c.dataset.sub,false);
       const top=sn.getBoundingClientRect().top+scrollY-($(".mtop")?$(".mtop").getBoundingClientRect().height:0)-8; // land at the top of the new section
       if(scrollY>top) window.scrollTo({top,behavior:"instant"});
@@ -251,3 +252,7 @@ function goToSection(tab,key,thenOpen){
   if(thenOpen) setTimeout(thenOpen,60);
 }
 
+
+/* back-to-top: shows once you're two screens down */
+(()=>{ const b=document.getElementById("toTop"); if(!b) return; b.onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
+  addEventListener("scroll",()=>b.classList.toggle("on",scrollY>innerHeight*2),{passive:true}); })();

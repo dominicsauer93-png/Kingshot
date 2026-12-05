@@ -192,11 +192,10 @@ function renderBestValue(){
   const skip=(state.ui.bvSkip||{})[M.key]||[], nxi=order.findIndex(({p})=>!skip.includes(vName(p))), nx=nxi>=0?order[nxi]:null;
   const nextH=nx?(()=>{ const {p,by}=nx, w=(p.why||[])[0], ys=Object.entries(p.d.y).slice(0,3);
     return `<div class="nbuy mt"><p class="nb-ey">Next best buy${by?` · <span class="bad">by ${fdD(by)}</span>`:""}</p><h3>${esc(vShort(p))}</h3><p class="nb-s">${p.d.pc?`${p.d.pc} · `:""}${vHasX(p.d)?"+ extras · ":""}${isBlk(p)?"fixes a blocker":"best value left"}</p>
-      <div class="nb-g">${ys.map(([k,v])=>`<div><b>${fmtK(v)}</b><span>${k==="gems"?"gems":vLab(k)}</span></div>`).join("")}</div>
-      ${w?`<div class="nb-gap"><span>${vLab(w[0])} gap</span><span>fills <b class="ok">${fv(w[1])}</b> of ${fmt(Math.round(need[w[0]]))}</span></div><div class="mbar"><i style="width:${Math.min(100,w[1]/Math.max(1,need[w[0]])*100)}%;background:var(--green)"></i></div>`:""}
-      ${(()=>{ const W=vWorth(p.d,need); return `<button class="nb-math" id="bvMath"><span><b class="${W.ratio>=1.195?"ok":W.ratio>=0.995?"":"warn"}">${vVerdict(W.ratio)[0].toUpperCase()+vVerdict(W.ratio).slice(1)}</b><small>worth about A$${W.toYou.toFixed(2)} to you · costs A$${p.d.a.toFixed(2)}</small></span><b>See the maths ›</b></button>`; })()}
+      <p class="nb-line">${ys.map(([k,v])=>`<b>${fmtK(v)}</b> ${k==="gems"?"gems":vLab(k)}`).join(" · ")}${w?` · fills <b class="ok">${fv(w[1])}</b> of your ${fmt(Math.round(need[w[0]]))} ${vLab(w[0])} gap`:""}</p>
+      ${(()=>{ const W=vWorth(p.d,need); return `<button class="link nb-mlink" id="bvMath"><b class="${W.ratio>=1.195?"ok":W.ratio>=0.995?"":"warn"}">${vVerdict(W.ratio)[0].toUpperCase()+vVerdict(W.ratio).slice(1)}</b> · worth about A$${W.toYou.toFixed(2)} to you · see the maths ›</button>`; })()}
       <div class="nb-b"><button class="nb-buy" id="bvNextBuy">✓ I bought it · ${vPayTxt(p)}</button><button class="btn sm" id="bvNextSkip">Skip</button></div></div>`; })():"";
-  const LIM=6, showAll=!!state.ui.bvAll;
+  const LIM=3, showAll=!!state.ui.bvAll;
   const fundRow=(f,fi)=>`<label class="drow${f.got?" done":""}"><input type="checkbox" class="cbx" data-f="${fi}"${f.got?" checked":""}><span class="dt"><b>${esc(f.t.replace(/^Web store: /,"Web "))}</b><span>+${fmt(f.stars)} ⭐${f.gen?` · ${f.gen} General shards`:""} · ${f.web?(f.once?"web, once ever":"web, monthly"):"monthly"}</span></span><span class="dv">A$${f.a.toFixed(2)}</span></label>`;
   const boughtRow=p=>`<label class="drow done"><input type="checkbox" class="cbx" data-b="${state.packs.indexOf(p)}" checked><span class="dt"><b>${esc(p.t)}</b><span>bought ✓</span></span><span class="dv">${p.viaStars?`${fmt(starsFor(p.aud))} ⭐`:`A$${num(p.aud).toFixed(2)}`}</span></label>`;
   const doneRows=[...M.fund.map((f,fi)=>[f,fi]).filter(([f])=>f.got).map(([f,fi])=>fundRow(f,fi)),...M.bought.map(boughtRow)];
@@ -204,6 +203,7 @@ function renderBestValue(){
   host.innerHTML=
     `<div class="wallet"><div class="wrow"><div class="wring"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="${RR}" fill="none" stroke="var(--track)" stroke-width="13"/>${ring}</svg><div class="wrt"><b>A$${Math.round(spentTot)}</b><small>of A$${M.bud}</small></div></div>
       <div class="wleg">${seg.map(([l,v,c])=>`<div><span><i style="background:${c}"></i>${l}</span><b>A$${v.toFixed(0)}</b></div>`).join("")}</div></div>
+      <div class="bvtools">${[["bvCmp","Compare packs"],["bvCheap","Cheapest source"],["bvWeb","Cheaper Stars"],["bvNever","Never buy"]].map(([id,t])=>`<button class="chip" id="${id}">${t}</button>`).join("")}</div>
       <div class="wpills"><button class="wp" id="bvStars"><b class="gold">${fmt(M.stars)} ⭐</b><span>Stars <svg class="ico-inline" aria-hidden="true"><use href="#i-pen"/></svg></span></button><button class="wp" id="bvBud"><b class="ok">A$${A.spare.toFixed(2)}</b><span>left <svg class="ico-inline" aria-hidden="true"><use href="#i-pen"/></svg></span></button><div class="wp"><b>${nBought} / ${nAll}</b><span>bought</span></div></div></div>`+
     nextH+
     `<div class="card dcard mt"><div class="dch"><h3>${esc(M.label)} list</h3><button class="pill" id="bvItems">${keys.length} item${keys.length===1?"":"s"} <svg class="ico-inline" aria-hidden="true"><use href="#i-pen"/></svg></button><button class="link" id="bvWhy">Why? ›</button></div>
@@ -218,7 +218,7 @@ function renderBestValue(){
         .filter(x=>x.W.ratio>=1.2&&x.W.ratio>bestNow*0.9).sort((a,b)=>b.W.ratio-a.W.ratio).slice(0,4);
       if(!L.length) return "";
       return `<div class="card dcard mt"><div class="dch"><h3>Worth waiting for</h3><span class="faint fs13">beats packs on now</span></div>${L.map(({d,W,o})=>`<button class="drow vwait" data-n="${esc(d.n)}"><span class="dt"><b>${esc(d.n)}</b><span>${o&&!o.past?`back ${o.days===0?"today":`in ${o.days} day${o.days>1?"s":""}`} · keep A$${d.a.toFixed(2)} for it`:"date not known yet — tell me when it's announced"}</span></span><span class="dv ok">${vX(W.ratio)}</span></button>`).join("")}</div>`; })()+
-    `<div class="card dcard mt"><div class="dch"><h3>Tools</h3></div>${[["bvCmp","Compare every pack","value to you per A$1, with the maths"],["bvCheap","Cheapest source of each item","where each material costs least"],["bvWeb","Cheaper Stars","web store vs in-game"],["bvNever","Never buy","packs that are never worth it"]].map(([id,t,s])=>`<button class="drow" id="${id}"><span class="dt"><b>${t}</b><span>${s}</span></span><span class="chev" aria-hidden="true">›</span></button>`).join("")}</div>`;
+``;
   on("bvCmp",openCompareSheet); host.querySelectorAll(".vwait").forEach(b=>b.onclick=()=>{ const d=VALUE_DB.find(x=>x.n===b.dataset.n); if(d) openWorthSheet(d); }); on("bvMath",()=>nx&&openWorthSheet(nx.p.d));
   on("bvAll",()=>{ state.ui.bvAll=!showAll; scheduleSave(); renderBestValue(); });
   on("bvNextSkip",()=>{ const S=state.ui.bvSkip||(state.ui.bvSkip={}); (S[M.key]||(S[M.key]=[])).push(vName(nx.p)); scheduleSave(); renderBestValue(); });
