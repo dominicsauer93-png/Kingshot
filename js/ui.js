@@ -128,6 +128,7 @@ function applyTheme(t){
   else { let d=true; try{ d=matchMedia("(prefers-color-scheme: dark)").matches; }catch(e){} document.documentElement.setAttribute("data-theme",d?"dark":"light"); lsSet(THEME_KEY,"auto"); }
   const icon=t==="light"?"#i-sun":t==="dark"?"#i-moon":"#i-auto";
   $$(".themebtn use").forEach(u=>u.setAttribute("href",icon));
+  $$(".thp").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.v===t)));
   $$(".themebtn").forEach(b=>b.setAttribute("aria-label",`Theme: ${t} — tap to change`));
   $$("#themeSeg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===t?"true":"false"));
   requestAnimationFrame(()=>{ const bg=getComputedStyle(document.documentElement).getPropertyValue("--bg").trim(); const m=document.querySelector('meta[name="theme-color"]'); if(m&&bg) m.content=bg; paintMysticChart(); });
@@ -258,7 +259,7 @@ function goToSection(tab,key,thenOpen){
   addEventListener("scroll",()=>b.classList.toggle("on",scrollY>innerHeight*2),{passive:true}); })();
 
 /* Mac keyboards: show ⌘K, not Ctrl K */
-(()=>{ if(/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent)) document.querySelectorAll(".searchbtn kbd").forEach(k=>k.textContent="⌘K"); })();
+(()=>{ if(/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent)) document.querySelectorAll(".searchbtn kbd").forEach(k=>k.textContent="⌘K"); const s=$("#searchSide"); if(s&&s.getAttribute("aria-label")) s.setAttribute("aria-label",s.getAttribute("aria-label").replace("Ctrl K","⌘K")); })();
 
 /* Main / Mini account: switch, badge */
 async function switchProfile(p){ if(p===PROFILE) return; try{ await flushSync(); }catch(e){} try{ await persistLocal(); }catch(e){}

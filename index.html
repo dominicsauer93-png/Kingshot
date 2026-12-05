@@ -18,7 +18,7 @@
   (function(){ try{ var t=localStorage.getItem("kingshot-theme"); if(t!=="light"&&t!=="auto") t="dark"; if(t==="auto") t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"; document.documentElement.setAttribute("data-theme",t); }catch(e){ document.documentElement.setAttribute("data-theme","dark"); } })();
 </script>
 <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/app.css?v=117">
+<link rel="stylesheet" href="css/app.css?v=118">
 </head>
 <body>
 <a class="skip" id="skipLink" href="#main">Skip to content</a>
@@ -308,7 +308,7 @@
         <div class="kvgrid mt" id="idstrip"></div>
         <h2 class="h2 mt2">Appearance</h2>
         <div class="card"><div class="seg" id="themeSeg" role="group" aria-label="Theme"><button data-v="auto">Auto</button><button data-v="light">Light</button><button data-v="dark">Dark</button></div>
-          <div class="thprev" aria-hidden="true"><button class="thp light" data-v="light"><span class="thp-h"></span><span class="thp-c"><i></i><i></i><b></b></span><em>Light</em></button><button class="thp dark" data-v="dark"><span class="thp-h"></span><span class="thp-c"><i></i><i></i><b></b></span><em>Dark</em></button></div>
+          <div class="thprev"><button class="thp light" data-v="light" aria-label="Use light theme"><span class="thp-h"></span><span class="thp-c"><i></i><i></i><b></b></span><em>Light</em></button><button class="thp dark" data-v="dark" aria-label="Use dark theme"><span class="thp-h"></span><span class="thp-c"><i></i><i></i><b></b></span><em>Dark</em></button></div>
           <p class="u-margin-10px-0-0 lead">Auto follows your phone or computer setting. Tap a preview to use it.</p>
           <button class="btn mt install" id="installBtn2"><svg width="18" height="18" aria-hidden="true"><use href="#i-down"/></svg>Install as app</button>
           <p class="u-margin-10px-0-0 lead" id="installHint"></p></div>
@@ -384,16 +384,16 @@
 
 <div id="toast" role="status" aria-live="polite"><span id="toastMsg"></span><button class="btn" id="toastUndo"></button></div>
 
-<script src="js/core.js?v=117"></script>
-<script src="js/ui.js?v=117"></script>
-<script src="js/home.js?v=117"></script>
-<script src="js/rally.js?v=117"></script>
-<script src="js/gear.js?v=117"></script>
-<script src="js/base.js?v=117"></script>
-<script src="js/data.js?v=117"></script>
-<script src="js/shops.js?v=117"></script>
-<script src="js/extras.js?v=117"></script>
-<script src="js/value.js?v=117"></script>
-<script src="js/boot.js?v=117"></script>
+<script src="js/core.js?v=118"></script>
+<script src="js/ui.js?v=118"></script>
+<script src="js/home.js?v=118"></script>
+<script src="js/rally.js?v=118"></script>
+<script src="js/gear.js?v=118"></script>
+<script src="js/base.js?v=118"></script>
+<script src="js/data.js?v=118"></script>
+<script src="js/shops.js?v=118"></script>
+<script src="js/extras.js?v=118"></script>
+<script src="js/value.js?v=118"></script>
+<script src="js/boot.js?v=118"></script>
 </body>
 </html>
