@@ -629,7 +629,7 @@
   .dt{flex:1;min-width:0;display:block}
   .dt > b{display:block;font-weight:600;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .dt > span{display:block;font-size:13px;color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .dv{font:700 14px var(--f-mono);color:var(--gold-text);white-space:nowrap;text-align:right;flex:none}
+  .dv{font:700 14px var(--f-mono);color:var(--text);white-space:nowrap;text-align:right;flex:none}
   .dv small{display:block;font:500 12px var(--f-body);color:var(--faint)}
   .drow.done .dt > b{text-decoration:line-through;color:var(--muted)}
   .drow.done .dt > span{color:var(--green)}
@@ -877,7 +877,7 @@
   .umats .pdone{margin-left:auto}
   .ublk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
   .ubk{text-align:left;border-radius:16px;padding:10px;cursor:pointer;font:inherit;color:var(--text);background:var(--panel);border:1px solid var(--line)}
-  .ubk b{display:block;font:800 18px var(--f-mono);color:var(--red)}
+  .ubk b{display:block;font:800 18px var(--f-mono);color:var(--amber-text)}
   .ubk span{display:block;font-size:12px;color:var(--muted)}
   .ubk em{display:block;font-style:normal;font-size:13px;color:var(--acc-text);font-weight:700;margin-top:3px}
   .upcols{display:grid;gap:12px}
@@ -1470,3 +1470,10 @@
   .nb-mlink{display:block;margin:0 0 10px;font-size:13px;text-align:left;padding:0}
   .bvtools{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
   .bvtools .chip{min-height:36px;font-size:13px}
+  /* one heading style off Home: small grey capitals, wherever the heading sits */
+  .page:not([data-tab="Home"]) .h2{font:700 13px var(--f-body)!important;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)!important}
+  .page:not([data-tab="Home"]) .h2::after{display:none}
+  /* small labels a step brighter */
+  .kpi span, .tile .tl, .milgrid span{color:var(--muted)}
+  /* to-go amounts stay amber */
+  .dv.togo{color:var(--amber-text)}

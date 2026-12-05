@@ -256,3 +256,6 @@ function goToSection(tab,key,thenOpen){
 /* back-to-top: shows once you're two screens down */
 (()=>{ const b=document.getElementById("toTop"); if(!b) return; b.onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
   addEventListener("scroll",()=>b.classList.toggle("on",scrollY>innerHeight*2),{passive:true}); })();
+
+/* Mac keyboards: show ⌘K, not Ctrl K */
+(()=>{ if(/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent)) document.querySelectorAll(".searchbtn kbd").forEach(k=>k.textContent="⌘K"); })();
