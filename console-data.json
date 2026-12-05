@@ -598,6 +598,14 @@
       "d": false
     }
   ],
+  "gather": {
+    "cap": 14000000,
+    "base": 427680,
+    "bonus": 301,
+    "boostOn": false,
+    "marches": 5,
+    "runs": 3
+  },
   "pillars": [
     {
       "name": "Building",
@@ -1884,7 +1892,7 @@
     ]
   },
   "ui": {
-    "tab": "Data",
+    "tab": "Town",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -1927,7 +1935,7 @@
       "Shop": "Paid",
       "Governor": "Masters",
       "Progress": "Overview",
-      "Town": "Research"
+      "Town": "Gathering"
     },
     "t11Open": {
       "nodes": false,
