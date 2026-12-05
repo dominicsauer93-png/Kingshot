@@ -340,8 +340,11 @@ window.addEventListener("pagehide",()=>flushSync(true));
 let saveTimer=null;
 function setSaveUI(cls,txt){ ["saveDot","saveDotM"].forEach(id=>{ const d=document.getElementById(id); if(d) d.className="dot"+(cls?" "+cls:""); }); const t=document.getElementById("saveTxt"); if(t) t.textContent=txt; }
 let saveLoud=false;
+let userActed=false; ["pointerdown","keydown","input"].forEach(ev=>addEventListener(ev,()=>{ userActed=true; },{capture:true,once:true}));
 function scheduleSave(quiet){ // quiet = only UI state changed (tab, scroll): save locally, no status flash, no GitHub push
   if(!quiet){ saveLoud=true;
+    // a real edit on a new Mini means the data is now yours: let it sync
+    if(PROFILE==="mini"&&userActed&&typeof firstRun!=="undefined"&&firstRun){ firstRun=false; try{ renderFirstRun(); }catch(e){} }
     try{ takeSnapshot(); }catch(e){}
     try{ trackHammers(); }catch(e){}
     try{ trackIncome(); }catch(e){}
