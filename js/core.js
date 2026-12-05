@@ -54,7 +54,7 @@ const SEED = {
     {t:"Intel Monthly Card", aud:7.99, kind:"month", note:"Steady extras if you log in daily", d:false}
   ],
   trackFarm:[],
-  gather:{cap:14000000,base:427680,bonus:"",boostOn:false,marches:5,runs:3}, // Lv 8 resource tile: 14M, 427,680/h base (seen 5 Dec 2026)
+  gather:{cap:14000000,base:427680,bonus:"",bonusStone:"",bonusIron:"",boostOn:false,marches:5,runs:3}, // Lv 8 resource tile: 14M, 427,680/h base (seen 5 Dec 2026)
   pillars:[
     {name:"Building",      v:0, b:0, g:""},
     {name:"Troop",         v:0, b:0, g:""},
