@@ -329,6 +329,11 @@
   .note-line b{color:var(--text)}
   /* ================= events ================= */
   /* ================= checklists ================= */
+  .gcalc{width:100%;border-collapse:collapse;font-size:14px}
+  .gcalc th, .gcalc td{padding:8px 10px;text-align:right;border-bottom:1px solid var(--line-soft);white-space:nowrap}
+  .gcalc th:first-child, .gcalc td:first-child{text-align:left;white-space:normal}
+  .gcalc th{font:700 11px var(--f-body);text-transform:uppercase;letter-spacing:.03em;color:var(--muted)}
+  .gcalc tr:last-child td{border-bottom:0}
   .gtable{width:100%;border-collapse:collapse;font-size:15px}
   .gtable th, .gtable td{padding:8px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line-soft)}
   .gtable th{font:700 12px var(--f-body);text-transform:uppercase;letter-spacing:.03em;color:var(--muted)}
