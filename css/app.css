@@ -1486,3 +1486,20 @@
   .fmkey span{display:inline-flex;align-items:center;gap:6px}
   .fmkey i{width:10px;height:10px;border-radius:3px;display:inline-block}
   .fmkey .mi{background:#3fb6a8} .fmkey .mc{background:#e9b949} .fmkey .ma{background:#9a7cf0}
+  /* Mini account: a clear marker so you never edit the wrong one */
+  .minibadge{display:inline-block;margin-top:4px;padding:2px 8px;border-radius:6px;background:var(--acc-soft);color:var(--acc-text);font:700 11px var(--f-body);text-transform:uppercase;letter-spacing:.06em}
+  :root[data-profile="mini"] #kTag{color:var(--acc-text)}
+  /* theme previews */
+  .thprev{display:flex;gap:10px;margin-top:12px}
+  .thp{flex:1;max-width:160px;border:1px solid var(--line);border-radius:12px;padding:8px;cursor:pointer;text-align:left;display:flex;flex-direction:column;gap:6px}
+  .thp em{font:600 13px var(--f-body);font-style:normal}
+  .thp-h{height:8px;border-radius:4px;width:60%}
+  .thp-c{display:flex;flex-direction:column;gap:4px;padding:8px;border-radius:8px}
+  .thp-c i{display:block;height:6px;border-radius:3px;width:80%} .thp-c i + i{width:55%}
+  .thp-c b{display:block;height:6px;border-radius:3px;width:35%}
+  .thp.light{background:#F6F1E7;color:#2B241B} .thp.light .thp-h{background:#C6922C} .thp.light .thp-c{background:#FFFFFF} .thp.light .thp-c i{background:#D8CDB9} .thp.light .thp-c b{background:#1E8C80}
+  .thp.dark{background:#141311;color:#F7F1E6} .thp.dark .thp-h{background:#F0B940} .thp.dark .thp-c{background:#201E1A} .thp.dark .thp-c i{background:#463F35} .thp.dark .thp-c b{background:#2BB3A3}
+  /* sidebar "Coming up" shrinks to the room left above the Update button (fixed at the sidebar foot) */
+  @media (min-width:900px){ .sideup{flex:0 1 auto;min-height:0;overflow:hidden} .sidefoot{padding-top:100px} }
+  @media (min-width:900px) and (max-height:740px){ .sidefoot{padding-top:0} }
+  .sideup button span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}

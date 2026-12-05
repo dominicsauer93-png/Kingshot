@@ -303,10 +303,13 @@
       </section>
       <section class="sec" data-sub="Account" data-key="Account">
         <h2>Account</h2>
-        <div class="kvgrid" id="idstrip"></div>
+        <div class="card"><div class="seg" id="profSeg" role="group" aria-label="Which account"><button data-v="main">Main account</button><button data-v="mini">Mini account</button></div>
+          <p class="u-margin-10px-0-0 lead">Each account keeps its own numbers on this device and its own file on GitHub (the mini's ends in <b>-mini.json</b>). Switching saves first, then reloads.</p></div>
+        <div class="kvgrid mt" id="idstrip"></div>
         <h2 class="h2 mt2">Appearance</h2>
         <div class="card"><div class="seg" id="themeSeg" role="group" aria-label="Theme"><button data-v="auto">Auto</button><button data-v="light">Light</button><button data-v="dark">Dark</button></div>
-          <p class="u-margin-10px-0-0 lead">Auto follows your phone or computer setting.</p>
+          <div class="thprev" aria-hidden="true"><button class="thp light" data-v="light"><span class="thp-h"></span><span class="thp-c"><i></i><i></i><b></b></span><em>Light</em></button><button class="thp dark" data-v="dark"><span class="thp-h"></span><span class="thp-c"><i></i><i></i><b></b></span><em>Dark</em></button></div>
+          <p class="u-margin-10px-0-0 lead">Auto follows your phone or computer setting. Tap a preview to use it.</p>
           <button class="btn mt install" id="installBtn2"><svg width="18" height="18" aria-hidden="true"><use href="#i-down"/></svg>Install as app</button>
           <p class="u-margin-10px-0-0 lead" id="installHint"></p></div>
       </section>

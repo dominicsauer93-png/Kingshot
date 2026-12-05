@@ -259,3 +259,12 @@ function goToSection(tab,key,thenOpen){
 
 /* Mac keyboards: show ⌘K, not Ctrl K */
 (()=>{ if(/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent)) document.querySelectorAll(".searchbtn kbd").forEach(k=>k.textContent="⌘K"); })();
+
+/* Main / Mini account: switch, badge */
+async function switchProfile(p){ if(p===PROFILE) return; try{ await flushSync(); }catch(e){} try{ await persistLocal(); }catch(e){}
+  lsSet(PROFILE_KEY,p); location.reload(); }
+(()=>{ const seg=document.getElementById("profSeg");
+  if(seg) seg.querySelectorAll("button").forEach(b=>{ b.setAttribute("aria-pressed",b.dataset.v===PROFILE); b.onclick=()=>{ if(b.dataset.v!==PROFILE) confirmSheet({title:`Switch to the ${b.dataset.v} account?`,msg:"Your changes are saved first. The app then reloads with the other account's numbers.",ok:"Switch",onOk:()=>switchProfile(b.dataset.v)}); }; });
+  document.documentElement.dataset.profile=PROFILE;
+  if(PROFILE==="mini"){ const br=document.querySelector(".brand .t"); if(br) br.insertAdjacentHTML("afterend",'<span class="minibadge">Mini account</span>'); }
+  document.querySelectorAll(".thp").forEach(b=>b.onclick=()=>applyTheme(b.dataset.v)); })();

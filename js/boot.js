@@ -239,7 +239,7 @@ function initStatic(){
 (async function(){
   initStatic(); buildNav(); initSheet(); initTheme(); initInstall(); initSearch(); on("quickBtn",openQuickSheet); on("homeUpd",openQuickSheet); initFabScroll(); initStatusUI();
   const saved=await load();
-  if(saved) state=mergeSeed(saved); else firstRun=!(syncCfg&&syncCfg.owner);
+  if(saved) state=mergeSeed(saved); else firstRun=PROFILE==="mini"||!(syncCfg&&syncCfg.owner);
   if(Array.isArray(state.nodes)){
     state.nodes.forEach(n=>{ if(n.max==null) n.max=/unlock/i.test(n.name)?1:12;
       if(!Array.isArray(n.costs)||!n.costs.length){ const k=Object.keys(NODE_COSTS).find(x=>n.name.toLowerCase().includes(x)); if(k) n.costs=NODE_COSTS[k].slice(); }

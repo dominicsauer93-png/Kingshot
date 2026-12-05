@@ -101,7 +101,7 @@ function renderHome(){
   $("#homeSub").textContent=d.toLocaleDateString(undefined,{weekday:"short",day:"numeric",month:"short"})+
     (ymd(d)!==gameToday()?` · game day ${gd.toLocaleDateString(undefined,{weekday:"short",day:"numeric",month:"short"})} until ${rs.toLocaleTimeString(undefined,{hour:"numeric",minute:"2-digit"})}`:"")+" · Kingdom day "+kingdomDay();
   renderFirstRun(); paintGoals(); renderPlanToday();
-  const kt=$("#kTag"); if(kt) kt.textContent="Kingdom "+((state.account&&state.account.kingdom)||455);
+  const kt=$("#kTag"); if(kt) kt.textContent=(PROFILE==="mini"?"MINI · ":"")+"Kingdom "+((state.account&&state.account.kingdom)||455);
   renderKpis();
   renderEventMode();
   renderFresh(); renderBagCheck(); renderTimelines();
@@ -390,6 +390,10 @@ const GR_PREP=[
   [/viking/i,()=>["Send every march to reinforce online members (Bear joiners lead)","Move one Infantry/Cavalry march to the HQ for waves 10 and 20"]],
   [/armament/i,()=>["Small speedups only — keep big ones for KvK"]],
   [/fantasy theater/i,()=>["Do the daily Theater Notes missions (10 am Brisbane reset) → Amulets","Climb before claiming — Floor 7 = 6,800 tokens + Fanstars","Shop: Mythic Gear chest? 1,000 · Mithril? 500 · Truegold 200 (cheapest tier)"]]];
+// sidebar list: show only whole rows that fit above the Update button
+function fitSideUp(){ const su=$("#sideUp"); if(!su) return; const B=[...su.querySelectorAll("button")]; B.forEach(b=>b.hidden=false);
+  requestAnimationFrame(()=>{ const bottom=su.getBoundingClientRect().bottom; B.forEach(b=>{ if(b.getBoundingClientRect().bottom>bottom+1) b.hidden=true; }); su.hidden=!B.some(b=>!b.hidden); }); }
+addEventListener("resize",()=>fitSideUp());
 // Eternity's Reach: exact countdown to the next run (9 pm Brisbane = 11:00 UTC), shown at the top of Get ready
 function erCountdownH(){ const e=(state.events||[]).find(x=>/eternity/i.test(x.n||"")); if(!e) return ""; const live=activeOcc(e), o=nextOcc(e); if(live||!o||o.past) return "";
   const [h,m]=String(e.time||"21:00").split(":").map(Number), g=new Date(gameToday()+"T00:00:00Z"), at=new Date(g.getTime()+o.days*864e5+((h-10+24)%24)*36e5+(m||0)*6e4);
@@ -401,7 +405,7 @@ function renderGetReady(){ setTimeout(()=>{ on("grAll",openAllEventsSheet); on("
   const banner=(liveEvents()[0]||{}).e, seen=new Set();
   const erTop=erCountdownH();
   { const su=$("#sideUp"); if(su){ const N=L.slice(0,4); su.innerHTML=N.length?`<h4>Coming up</h4>`+N.map(({e,live,o},i)=>`<button data-i="${i}"><span>${esc(e.n)}</span><b>${live?"now":o.days===0?"today":o.days===1?"tmrw":o.days+"d"}</b></button>`).join(""):"";
-    su.querySelectorAll("button").forEach(b=>b.onclick=()=>openEventSheet(N[+b.dataset.i].e)); } }
+    su.querySelectorAll("button").forEach(b=>b.onclick=()=>openEventSheet(N[+b.dataset.i].e)); fitSideUp(); } }
   const rows=L.filter(({e})=>e!==banner&&!(erTop&&/eternity/i.test(e.n||""))).map(({e,live,o})=>{ const P=GR_PREP.find(([re])=>re.test(e.n||"")), lines=(P?P[1](e):[esc(spendFor(e))].filter(Boolean)).filter(l=>{ const k=l.replace(/<[^>]+>/g,""); if(seen.has(k)) return false; seen.add(k); return true; }); if(!lines.length) return "";
     const wd=live?"":new Date(t.getTime()+o.days*864e5).toLocaleDateString(undefined,{weekday:"short"});
     return `<div class="gr-r"><span class="gr-w ${live?"ok":o.days<=3?"warn":""}">${live?"now":o.days===0?"today":o.days===1?"tmrw":`${o.days}d`}${wd?`<small>${wd}</small>`:""}</span><div class="gr-b"><b>${esc(e.n)}</b><ul>${lines.map(l=>`<li>${heroAvSm(heroIn(l).replace(/-/g," "))}${l}</li>`).join("")}</ul></div></div>`; }).filter(Boolean);
