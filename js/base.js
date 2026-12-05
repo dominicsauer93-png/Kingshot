@@ -116,34 +116,38 @@ function renderRes(){
   on("addRes",()=>{ const r={n:"New material",h:""}; state.resources.push(r); afterEdit(); openResSheet(r); });
 }
 /* ---------- Gathering calculator: speed = base × (1 + bonus %), one run = tile ÷ speed ---------- */
-function gatherCalc(){ const g=state.gather||(state.gather=structuredClone(SEED.gather)), cap=num(g.cap), base=num(g.base), b=num(g.bonus);
-  const has=String(g.bonus).trim()!==""&&cap>0&&base>0, off=g.boostOn?b-100:b, on=off+100; // the boost adds +100%
+// key: "bonus" (bread & wood), "bonusStone" or "bonusIron"; a blank stone/iron % uses the bread & wood one
+const gSet=v=>v!=null&&String(v).trim()!=="";
+function gatherCalc(key){ const g=state.gather||(state.gather=structuredClone(SEED.gather)), cap=num(g.cap), base=num(g.base), k=key&&gSet(g[key])?key:"bonus", b=num(g[k]);
+  const has=gSet(g.bonus)&&cap>0&&base>0, off=g.boostOn?b-100:b, on=off+100; // the boost adds +100%
   const one=pct=>{ const rate=base*(1+pct/100), hrs=cap/rate, runs=Math.min(num(g.runs)||0,24/hrs), day=runs*cap*Math.max(0,num(g.marches));
     return {pct,rate,hrs,day}; };
-  return {g,has,off:one(off),on:one(on)}; }
+  return {g,has,own:k===key,off:one(off),on:one(on)}; }
 const hrsTxt=h=>{ const m=Math.round(h*60); return `${Math.floor(m/60)}h ${String(m%60).padStart(2,"0")}m`; };
 function renderGather(){ const box=$("#gatherBody"); if(!box) return; const C=gatherCalc(), g=C.g;
-  const rows=[["cap","Tile amount",fmtBig(num(g.cap))],["base","Tile base speed",fmt(num(g.base))+"/h"],["bonus","Your gathering speed",String(g.bonus).trim()===""?"— tap to add":"+"+num(g.bonus)+"%"+(g.boostOn?" (boost on)":"")],["marches","Gathering marches",fmt(num(g.marches))],["runs","Resends a day",fmt(num(g.runs))]];
+  const rows=[["cap","Tile amount",fmtBig(num(g.cap))],["base","Tile base speed",fmt(num(g.base))+"/h"],["bonus","Bread & wood speed",gSet(g.bonus)?"+"+num(g.bonus)+"%"+(g.boostOn?" (boost on)":""):"— tap to add"],["bonusStone","Stone speed",gSet(g.bonusStone)?"+"+num(g.bonusStone)+"%":"same as bread"],["bonusIron","Iron speed",gSet(g.bonusIron)?"+"+num(g.bonusIron)+"%":"same as bread"],["marches","Gathering marches",fmt(num(g.marches))],["runs","Resends a day",fmt(num(g.runs))]];
   let out=`<div class="card dcard"><div class="dch"><h3>Your numbers</h3><span class="faint fs13">tap to change</span></div>${rows.map(([k,t,v])=>`<button class="drow gsrow" data-k="${k}"><span class="dt"><b>${t}</b></span><span class="dv">${esc(v)}</span></button>`).join("")}</div>`;
-  if(!C.has) out+=`<div class="info mt">Add <b>Your gathering speed</b>: tap a resource tile on the map — it shows "Gathering Speed: +…%" above the Gather button.</div>`;
+  if(!C.has) out+=`<div class="info mt">Add <b>Bread &amp; wood speed</b>: tap a resource tile on the map — it shows "Gathering Speed: +…%" above the Gather button.</div>`;
   else { const col=x=>`<td class="mono">+${fmt(Math.round(x.pct))}%</td>`, R=[C.off,C.on];
     out+=`<div class="u-padding-0-overflow-hidden card mt"><table class="gcalc"><tr><th></th><th>No boost</th><th>Boost on</th></tr>
-      <tr><td>Speed</td>${R.map(col).join("")}</tr>
-      <tr><td>Per hour (1 march)</td>${R.map(x=>`<td class="mono">${fmtBig(x.rate)}</td>`).join("")}</tr>
+      <tr><td colspan="3" class="faint fs13">Bread &amp; wood</td></tr>
+      <tr><td>Speed</td>${R.map(col).join("")}</tr><tr><td>Per hour (1 march)</td>${R.map(x=>`<td class="mono">${fmtBig(x.rate)}</td>`).join("")}</tr>
       <tr><td>One full tile</td>${R.map(x=>`<td class="mono">${hrsTxt(x.hrs)}</td>`).join("")}</tr>
       <tr><td>Per day (all marches)</td>${R.map(x=>`<td class="mono"><b>${fmtBig(x.day)}</b></td>`).join("")}</tr></table></div>`;
     // goal: what the buildings still need (to TG 8), less what's in the bag
     let w=0,s=0,i=0; state.buildings.forEach(bl=>{ const r=bldRem(bl); w+=r.w; s+=r.s; i+=r.i; });
     const bag=n=>{ const r=(state.resources||[]).find(x=>(x.n||"").toLowerCase()===n.toLowerCase()); return r?num(resGet(r)):0; };
-    const G=[["Bread",w],["Wood",w],["Stone",s],["Iron",i]].map(([n,need])=>({n,need,have:bag(n),short:Math.max(0,need-bag(n))}));
+    const G=[["Bread",w,"bonus"],["Wood",w,"bonus"],["Stone",s,"bonusStone"],["Iron",i,"bonusIron"]].map(([n,need,k])=>{ const c=gatherCalc(k); return {n,need,have:bag(n),short:Math.max(0,need-bag(n)),R:[c.off,c.on],guess:k!=="bonus"&&!c.own}; });
     const dd=(v,x)=>x.day>0?(v/x.day).toFixed(1).replace(/\.0$/,"")+" d":"—";
-    out+=`<h2 class="h2 mt2">Days to gather what buildings still need</h2><div class="u-padding-0-overflow-hidden card"><table class="gcalc"><tr><th></th><th>Short</th><th>No boost</th><th>Boost on</th></tr>${G.map(x=>`<tr><td>${x.n}</td><td class="mono">${x.short?fmtBig(x.short):"✓ covered"}</td>${R.map(r=>`<td class="mono">${x.short?dd(x.short,r):"—"}</td>`).join("")}</tr>`).join("")}</table></div>
-      <div class="info mt">Days = all marches on that resource. Bread and wood Lv 8 tiles gather at the same speed (checked 5 Dec 2026); stone and iron not checked yet. One boost (8 h) adds about <b>${fmtBig(num(g.base)*8*Math.max(0,num(g.marches)))}</b> across your marches. Skip boosts on the overnight run — a no-boost run (${hrsTxt(C.off.hrs)}) already covers your sleep.</div>`; }
+    out+=`<h2 class="h2 mt2">Days to gather what buildings still need</h2><div class="u-padding-0-overflow-hidden card"><table class="gcalc"><tr><th></th><th>Short</th><th>No boost</th><th>Boost on</th></tr>${G.map(x=>`<tr><td>${x.n}${x.guess?"*":""}</td><td class="mono">${x.short?fmtBig(x.short):"✓ covered"}</td>${x.R.map(r=>`<td class="mono">${x.short?dd(x.short,r):"—"}</td>`).join("")}</tr>`).join("")}</table></div>
+      <div class="info mt">Days = all marches on that resource. Each resource uses its own speed %.${G.some(x=>x.guess)?" * = no own % yet, using bread &amp; wood's.":""} One boost (8 h) adds about <b>${fmtBig(num(g.base)*8*Math.max(0,num(g.marches)))}</b> across your marches. Skip boosts on the overnight run — a no-boost run (${hrsTxt(C.off.hrs)}) already covers your sleep.</div>`; }
   box.innerHTML=out; bindAll(box,".gsrow",()=>openGatherSheet()); }
 function openGatherSheet(){ const g=state.gather; openSheet({title:"Gathering",sub:"Copy these from a tile on the map.",build(f){
   f.appendChild(frow(fld("Tile amount",{type:"num",value:g.cap,get:()=>g.cap,set:v=>g.cap=v,hint:"Capacity on the tile. Lv 8 = 14M."}),fld("Tile base speed (/h)",{type:"num",value:g.base,get:()=>g.base,set:v=>g.base=v,hint:"First number of Gathering Speed on a march. Lv 8 = 427,680."})));
-  f.appendChild(fld("Your gathering speed %",{type:"num",decimal:true,allowEmpty:true,value:g.bonus,get:()=>g.bonus,set:v=>g.bonus=v,ph:"e.g. 285",hint:'From the tile: "Gathering Speed: +…%".'}));
-  f.appendChild(fld("A gathering boost was on when I read it",{type:"check",value:g.boostOn,set:v=>g.boostOn=v}));
+  const pf=(k,t,ph)=>fld(t,{type:"num",decimal:true,allowEmpty:true,value:g[k],get:()=>g[k],set:v=>g[k]=v,ph});
+  f.appendChild(frow(pf("bonus","Bread & wood %","e.g. 301"),pf("bonusStone","Stone %","same"),pf("bonusIron","Iron %","same")));
+  const ht=document.createElement("em"); ht.className="faint fs13"; ht.innerHTML='From Governor stats → Resources, or "Gathering Speed: +…%" on a tile.'; f.appendChild(ht);
+  f.appendChild(fld("A gathering boost was on when I read these",{type:"check",value:g.boostOn,set:v=>g.boostOn=v}));
   f.appendChild(frow(fld("Gathering marches",{type:"num",value:g.marches,get:()=>g.marches,set:v=>g.marches=v}),fld("Resends a day",{type:"num",value:g.runs,get:()=>g.runs,set:v=>g.runs=v,hint:"How often you can send marches again."})));
   const inf=infoBox(); f.appendChild(inf);
   const rf=()=>{ const C=gatherCalc(); inf.innerHTML=C.has?`1 march: <b>${fmtBig(C.off.rate)}/h</b> (${fmtBig(C.on.rate)}/h boosted) · all marches: <b>${fmtBig(C.off.day)}</b> a day (${fmtBig(C.on.day)} boosted)`:"Add your gathering speed % to see the results."; }; rf(); return rf; }}); }
