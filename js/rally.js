@@ -53,10 +53,10 @@ function statsInit(){ const c=state.combat; if(!c.mil) c.mil={}; if(!c.troops) c
 const pctTxt=v=>v===""||v==null?"—":num(v).toFixed(1)+"%";
 function renderStats(){ const box=$("#statsBody"); if(!box) return; const c=statsInit();
   const W=num(c.wins), L=num(c.losses), kd=num(c.troopLosses)>0?num(c.kills)/num(c.troopLosses):0;
-  const row=(t,v)=>`<div class="drow stx"><span class="dt"><b>${t}</b></span><span class="dv">${v}</span></div>`;
-  box.innerHTML=`<div class="card dcard"><div class="dch"><h3>Battle results</h3><span class="faint fs13">${c.statsDate?esc(c.statsDate)+" · ":""}tap to update ›</span></div>
-    ${row("Victories · losses",`${fmt(W)} · ${fmt(L)}`)}${row("Win ratio",W+L?(W/(W+L)*100).toFixed(1)+"%":"—")}${row("Kills · troops lost",`${fmtBig(num(c.kills))} · ${fmtBig(num(c.troopLosses))}`)}${row("Kills per troop lost",kd?kd.toFixed(2):"—")}${row("Successful scouts",fmt(num(c.scouts)))}
-    <div class="dsub">Military</div>${STAT_MIL.map(([k,t,u])=>row(t,u?pctTxt(c.mil[k]):(c.mil[k]===""||c.mil[k]==null?"—":fmt(num(c.mil[k]))))).join("")}${row("Squads' Lethality",pctTxt(c.leth))}${row("Squads' Health",pctTxt(c.hp))}</div>
+  const row=(t,v)=>`<div class="drow stx"><span class="dt"><b>${t}</b></span><span class="dv plain">${v}</span></div>`;
+  box.innerHTML=`<div class="card dcard"><div class="dch"><h3>Battle results</h3><span class="faint fs13">${c.statsDate?esc(fd(c.statsDate))+" · ":""}tap to update ›</span></div>
+    ${row("All battles",`${fmt(W)} won · ${fmt(L)} lost`)}${row("Win ratio",W+L?(W/(W+L)*100).toFixed(1)+"%":"—")}${row("Kills · troops lost",`${fmtBig(num(c.kills))} · ${fmtBig(num(c.troopLosses))}`)}${row("Kills per troop lost",kd?kd.toFixed(2):"—")}${row("Successful scouts",fmt(num(c.scouts)))}
+    <div class="dsub">Military</div>${STAT_MIL.map(([k,t,u])=>row(t,u?pctTxt(c.mil[k]):(c.mil[k]===""||c.mil[k]==null?"—":fmt(num(c.mil[k]))))).join("")}</div>
     <div class="u-padding-0-overflow-hidden card mt"><table class="gcalc"><tr><th></th>${STAT_TROOPS.map(([,t])=>`<th>${t}</th>`).join("")}</tr>${STAT_KINDS.map(([k,t])=>`<tr><td>${t}</td>${STAT_TROOPS.map(([tk])=>`<td class="mono">${pctTxt(c.troops[tk][k])}</td>`).join("")}</tr>`).join("")}</table></div>
     <div class="card dcard mt"><div class="dch"><h3>City defenses</h3></div>${STAT_CITY.map(([k,t])=>row(t,pctTxt(c.city[k]))).join("")}</div>`;
   box.querySelectorAll(".dcard,.card").forEach(el=>{ el.style.cursor="pointer"; el.onclick=openStatsSheet; }); }

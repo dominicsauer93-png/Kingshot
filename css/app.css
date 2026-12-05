@@ -757,6 +757,12 @@
   .sgtiles .sgtile{border:0;border-radius:0;box-shadow:none;background:var(--panel);background-image:none}
   .rsg, .rsw, .rsn, #resCurRow{width:100%;text-align:left;background:none;border-left:0;border-right:0;border-bottom:0;color:var(--text);font:inherit}
   .dv.ok{color:var(--green)}
+  .dv.plain{color:var(--text)}
+  .supgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px 16px;margin-top:8px}
+  .sup{display:flex;flex-direction:column;gap:2px;font-size:13px}
+  .sup b{font:700 17px var(--f-mono);color:var(--text)}
+  .sup .ok{color:var(--green)} .sup .warn{color:var(--amber-text)}
+  .sup-note{grid-column:1/-1;margin:4px 0 0}
   #researchBody + *{margin-top:0}
   .t11n, #t11Gold{width:100%;text-align:left;background:none;border-left:0;border-right:0;border-bottom:0;color:var(--text);font:inherit}
   #t11More > summary, #fcFold > summary{cursor:pointer;list-style:none}
@@ -880,11 +886,11 @@
   /* Packs v3: wallet ring, next best buy, list progress */
   .wallet{border-radius:16px;padding:16px;border:1px solid color-mix(in srgb,var(--gold) 40%,transparent);background:linear-gradient(135deg,var(--sh-hero1),var(--sh-hero2) 60%,var(--sh-hero3))}
   .wrow{display:flex;gap:16px;align-items:center}
-  .wring{position:relative;width:104px;height:104px;flex:none}
+  .wring{position:relative;width:116px;height:116px;flex:none}
   .wring svg{width:100%;height:100%}
   .wring circle{transition:stroke-dasharray .8s ease}
   .wrt{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
-  .wrt b{font:800 20px var(--f-mono)}
+  .wrt b{font:800 18px var(--f-mono)}
   .wrt small{font:600 12px var(--f-body);color:var(--faint);margin-top:4px}
   .wleg{flex:1;min-width:0}
   .wleg div{display:flex;justify-content:space-between;gap:8px;padding:3px 0;font-size:13px;color:var(--muted)}
@@ -1246,7 +1252,7 @@
   .page .fmcol > h2{font:700 13px var(--f-body);text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:22px 2px 8px}
   @media (min-width:1100px){
     .fmgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
-    #heroCards{display:grid;grid-template-columns:1fr 1fr}
+    #heroCards{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
     #heroCards > .dch{grid-column:1/-1}
   }
   /* Hero Gear: troop cards side by side on wide screens */

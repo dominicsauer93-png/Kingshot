@@ -85,7 +85,11 @@ function renderBuildings(){
   $("#buildBody").innerHTML=state.buildings.map((bl,k)=>{ const r=bldRem(bl);
     return `<button class="lrow${bldDone(bl)?" is-done":""}" data-i="${k}"><span style="min-width:0"><span class="lt" style="display:block"><span class="faint mono">${k+1}.</span> ${esc(bl.n)}</span><span class="ls">${bldDone(bl)?`${esc(bldTop(bl))} ✓ · max for now`:`${esc(r.cur)} → TG 8`}</span></span><span class="lv">${bldDone(bl)?tagH("ok","max"):`${fmt(r.tg)} TG<br><span class="faint" style="font-weight:500">${fmt(r.ttg)} TTG</span>`}</span></button>`; }).join("");
   bindAll($("#buildBody"),".lrow",b=>openBuildingSheet(state.buildings[+b.dataset.i]));
-  $("#bldTotals").innerHTML=`<span>Wood <b>${fmtBig(w)}</b></span><span>Bread <b>${fmtBig(w)}</b></span><span>Stone <b>${fmtBig(s)}</b></span><span>Iron <b>${fmtBig(i)}</b></span><span>Truegold <b class="gold">${fmt(tg)}</b></span><span>Tempered TG <b class="gold">${fmt(ttg)}</b></span>`;
+  // needed vs in the bag; bread costs aren't in the level tables, so bread is assumed to match wood (not confirmed)
+  const bagN=n=>{ const r=(state.resources||[]).find(x=>(x.n||"").toLowerCase()===n.toLowerCase()); return r?num(resGet(r)):0; };
+  const sup=[["Bread*",w,bagN("Bread"),fmtBig],["Wood",w,bagN("Wood"),fmtBig],["Stone",s,bagN("Stone"),fmtBig],["Iron",i,bagN("Iron"),fmtBig],["Truegold",tg,num(t.have),fmt],["Tempered TG",ttg,num(t.ttgHave),fmt]];
+  $("#bldTotals").className="supgrid"; $("#bldTotals").innerHTML=sup.map(([n,need,have,f])=>{ const ok=have>=need;
+    return `<div class="sup"><span class="faint">${n}</span><b>${f(need)}</b><span class="${ok?"ok":"warn"}">${ok?"covered ✓":f(need-have)+" short"}</span></div>`; }).join("")+`<p class="faint fs13 sup-note">Needed to TG 8 · * bread assumed equal to wood — not confirmed yet</p>`;
   on("addBuild",()=>{ const bl={n:"New building",stepIdx:0,note:"",d:false}; state.buildings.push(bl); afterEdit(); openBuildingSheet(bl); });
 }
 function openTGSheet(){ const t=state.tg; openSheet({title:"Truegold in hand",build(f){

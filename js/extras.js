@@ -100,7 +100,7 @@ function renderBagCheck(){
 
 /* ---------- Home: what's out of date — the console can't read the game, so it says what to refresh ---------- */
 function freshList(){ const out=[], bc=state.bagCheck||{}, bd=bc.d?Math.round((new Date(fcToday())-new Date(bc.d))/864e5):null;
-  if(bd==null||bd>2) out.push({t:bd==null?"Bag numbers never checked":`Bag numbers checked ${bd} days ago`,go:()=>{ const b=$("#bagCheck"); if(b){ b.scrollIntoView({behavior:"smooth",block:"center"}); const i=b.querySelector("input"); if(i) i.focus(); } }});
+  // the bag check is already a step in Today ("Update your bag"), so it isn't repeated here
   const st=staleShops(); if(st.length) out.push({t:`${st.length} shop price list${st.length>1?"s are":" is"} ${STALE_DAYS}+ days old`,go:()=>openCamSheet(true)});
   const vd=VALUE_DB.filter(d=>vOnNow(d)&&staleDays(d.seen)>STALE_DAYS); if(vd.length) out.push({t:`${vd.length} pack price${vd.length>1?"s":""} not seen for ${STALE_DAYS}+ days`,go:()=>setTab("Shop","Paid")});
   (state.packs||[]).filter(p=>p.d&&PACK_DAYS[p.kind]&&!p.bought&&!p.resetDay).forEach(p=>out.push({t:`${p.t}: set the date you bought it`,go:()=>openPackSheet(p)}));
