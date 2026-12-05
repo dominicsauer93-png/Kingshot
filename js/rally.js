@@ -11,7 +11,7 @@ function renderRally(){
     tileH({id:"cDef",label:"Defender win rate",value:dp.toFixed(0)+"%",color:`var(--${col(dp)==="ok"?"green":col(dp)==="warn"?"amber":"red"})`,sub:`${fmt(num(c.defW))} W · ${fmt(num(c.defL))} L`,p:dp,cls:col(dp)})+
     tileH({id:"cLeth",label:"Squads' Lethality",value:num(c.leth).toFixed(1)+"%",sub:"main goal"})+
     tileH({id:"cHp",label:"Squads' Health",value:num(c.hp).toFixed(1)+"%",sub:"raise via Battle Tier VI"});
-  ["cAtt","cDef","cLeth","cHp"].forEach(id=>on(id,openCombatSheet));
+  ["cAtt","cDef","cLeth","cHp"].forEach(id=>on(id,openCombatSheet)); renderStats();
   // pillars
   const pl=$("#pillars");
   const prow=(p,i)=>{ const ratio=p.b>0?p.v/p.b:1, cls=ratio>=1?"ok":ratio>=0.85?"warn":"bad";
@@ -45,6 +45,38 @@ function openCombatSheet(){
     f.appendChild(frow(fld("Squads' Lethality %",{type:"num",decimal:true,value:c.leth,get:()=>c.leth,set:v=>c.leth=v}),fld("Squads' Health %",{type:"num",decimal:true,value:c.hp,get:()=>c.hp,set:v=>c.hp=v})));
   }});
 }
+/* ---------- Battle stats: the game's stats screen (Battle Results, Military, City Defenses) ---------- */
+const STAT_TROOPS=[["inf","Infantry"],["cav","Cavalry"],["arc","Archer"]], STAT_KINDS=[["att","Attack"],["def","Defense"],["hp","Health"],["leth","Lethality"]];
+const STAT_MIL=[["queue","March queue",""],["deploy","Deployment capacity",""],["march","March speed up","%"],["trainCap","Training capacity",""],["trainSpd","Training speed","%"],["healSpd","Healing speed","%"],["sqAtt","Squads' Attack","%"],["sqDef","Squads' Defense","%"]];
+const STAT_CITY=[["defAtt","Defender Squads' Attack"],["defDef","Defender Squads' Defense"],["terAtt","Territory Defender Attack"],["terDef","Territory Defender Defense"]];
+function statsInit(){ const c=state.combat; if(!c.mil) c.mil={}; if(!c.troops) c.troops={}; STAT_TROOPS.forEach(([k])=>{ if(!c.troops[k]) c.troops[k]={}; }); if(!c.city) c.city={}; return c; }
+const pctTxt=v=>v===""||v==null?"—":num(v).toFixed(1)+"%";
+function renderStats(){ const box=$("#statsBody"); if(!box) return; const c=statsInit();
+  const W=num(c.wins), L=num(c.losses), kd=num(c.troopLosses)>0?num(c.kills)/num(c.troopLosses):0;
+  const row=(t,v)=>`<div class="drow stx"><span class="dt"><b>${t}</b></span><span class="dv">${v}</span></div>`;
+  box.innerHTML=`<div class="card dcard"><div class="dch"><h3>Battle results</h3><span class="faint fs13">${c.statsDate?esc(c.statsDate)+" · ":""}tap to update ›</span></div>
+    ${row("Victories · losses",`${fmt(W)} · ${fmt(L)}`)}${row("Win ratio",W+L?(W/(W+L)*100).toFixed(1)+"%":"—")}${row("Kills · troops lost",`${fmtBig(num(c.kills))} · ${fmtBig(num(c.troopLosses))}`)}${row("Kills per troop lost",kd?kd.toFixed(2):"—")}${row("Successful scouts",fmt(num(c.scouts)))}
+    <div class="dsub">Military</div>${STAT_MIL.map(([k,t,u])=>row(t,u?pctTxt(c.mil[k]):(c.mil[k]===""||c.mil[k]==null?"—":fmt(num(c.mil[k]))))).join("")}${row("Squads' Lethality",pctTxt(c.leth))}${row("Squads' Health",pctTxt(c.hp))}</div>
+    <div class="u-padding-0-overflow-hidden card mt"><table class="gcalc"><tr><th></th>${STAT_TROOPS.map(([,t])=>`<th>${t}</th>`).join("")}</tr>${STAT_KINDS.map(([k,t])=>`<tr><td>${t}</td>${STAT_TROOPS.map(([tk])=>`<td class="mono">${pctTxt(c.troops[tk][k])}</td>`).join("")}</tr>`).join("")}</table></div>
+    <div class="card dcard mt"><div class="dch"><h3>City defenses</h3></div>${STAT_CITY.map(([k,t])=>row(t,pctTxt(c.city[k]))).join("")}</div>`;
+  box.querySelectorAll(".dcard,.card").forEach(el=>{ el.style.cursor="pointer"; el.onclick=openStatsSheet; }); }
+function openStatsSheet(){ const c=statsInit(), n=(o,k,t,dec)=>fld(t,{type:"num",decimal:!!dec,allowEmpty:true,value:o[k],get:()=>o[k],set:v=>o[k]=v});
+  const h=t=>{ const d=document.createElement("div"); d.className="dsub"; d.textContent=t; return d; };
+  openSheet({title:"Battle stats",sub:"From the game: Governor → Stats.",build(f){
+    f.appendChild(fld("Date of these stats",{type:"date",value:c.statsDate||"",set:v=>c.statsDate=v}));
+    f.appendChild(h("Battle results"));
+    f.appendChild(frow(n(c,"wins","Battle victories"),n(c,"losses","Battle losses")));
+    f.appendChild(frow(n(c,"attW","Attacker victory"),n(c,"attL","Attacker defeat")));
+    f.appendChild(frow(n(c,"defW","Defensive victory"),n(c,"defL","Defensive defeat")));
+    f.appendChild(frow(n(c,"kills","Kills"),n(c,"troopLosses","Losses (troops)")));
+    f.appendChild(n(c,"scouts","Successful scouts"));
+    f.appendChild(h("Military"));
+    for(let i=0;i<STAT_MIL.length;i+=2) f.appendChild(frow(...STAT_MIL.slice(i,i+2).map(([k,t,u])=>n(c.mil,k,t+(u?" %":""),!!u))));
+    f.appendChild(frow(n(c,"leth","Squads' Lethality %",1),n(c,"hp","Squads' Health %",1)));
+    STAT_TROOPS.forEach(([tk,tt])=>{ f.appendChild(h(tt)); f.appendChild(frow(...STAT_KINDS.slice(0,2).map(([k,t])=>n(c.troops[tk],k,t+" %",1)))); f.appendChild(frow(...STAT_KINDS.slice(2).map(([k,t])=>n(c.troops[tk],k,t+" %",1)))); });
+    f.appendChild(h("City defenses"));
+    f.appendChild(frow(...STAT_CITY.slice(0,2).map(([k,t])=>n(c.city,k,t+" %",1)))); f.appendChild(frow(...STAT_CITY.slice(2).map(([k,t])=>n(c.city,k,t+" %",1))));
+  }}); }
 function openPillarSheet(p){
   openSheet({title:p.name,sub:"Power for this pillar vs the in-game benchmark.",build(f){
     f.appendChild(frow(fld("Your power",{type:"num",value:p.v,get:()=>p.v,set:v=>p.v=v,hint:"shorthand works: 12.5m"}),fld("Benchmark",{type:"num",value:p.b,get:()=>p.b,set:v=>p.b=v})));

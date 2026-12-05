@@ -674,17 +674,53 @@
   "combat": {
     "attW": 213,
     "attL": 363,
-    "defW": 828,
+    "defW": 829,
     "defL": 70,
     "leth": 87,
     "hp": 78.8,
     "troopStatus": "T9 → T10 transition. T11 not unlocked. Attack losses are mostly deliberate KvK point hits on stronger targets — not a true read of attack strength.",
-    "wins": 958,
-    "losses": 422,
-    "scouts": 30,
-    "kills": 11233098,
-    "troopLosses": 3048960,
-    "statsDate": "2026-11-09"
+    "wins": 1042,
+    "losses": 433,
+    "scouts": 31,
+    "kills": 12795461,
+    "troopLosses": 3066770,
+    "statsDate": "2026-12-05",
+    "mil": {
+      "queue": 6,
+      "deploy": 125800,
+      "march": 10,
+      "trainCap": 1443,
+      "trainSpd": 247.9,
+      "healSpd": 427.8,
+      "sqAtt": 357.7,
+      "sqDef": 361.7
+    },
+    "troops": {
+      "inf": {
+        "att": 305.1,
+        "def": 300.6,
+        "hp": 413.3,
+        "leth": 421.1
+      },
+      "cav": {
+        "att": 240.5,
+        "def": 241.5,
+        "hp": 366.3,
+        "leth": 365.6
+      },
+      "arc": {
+        "att": 292.4,
+        "def": 285.9,
+        "hp": 413.6,
+        "leth": 421.8
+      }
+    },
+    "city": {
+      "defAtt": 0,
+      "defDef": 0,
+      "terAtt": 10,
+      "terDef": 10
+    }
   },
   "resources": [
     {
