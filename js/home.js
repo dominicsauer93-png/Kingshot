@@ -117,7 +117,7 @@ function renderHome(){
 function renderKpis(){ const box=$("#kpis"); if(!box) return;
   const A=typeof vPlanAll==="function"?vPlanAll():null, w=typeof weekDelta==="function"?weekDelta("power"):null;
   const K=[
-    A?{v:money(A.spare),l:`${A.M.label.slice(0,3)} spare`,c:"y",go:()=>setTab("Shop","Paid")}:null,
+    A?(A.spare<1?{v:"✓",l:`${A.M.label.slice(0,3)} budget used`,c:"g",go:()=>setTab("Shop","Paid")}:{v:money(A.spare),l:`${A.M.label.slice(0,3)} spare`,c:"y",go:()=>setTab("Shop","Paid")}):null,
     {v:fmtK(num(state.stars)),l:"Stars ⭐",c:"",go:()=>setTab("Shop","Paid")},
     w?{v:`${w.d>=0?"+":"−"}${fmtBig(Math.abs(w.d))}`,l:"power/wk",c:w.d>=0?"g":"r",go:()=>setTab("Progress","Overview")}:{v:"—",l:"power/wk",c:""},
     (()=>{ const N=typeof blockerNeeds==="function"?blockerNeeds():{}, LB={mg:"Mythic Gear",threads:"Threads",designs:"Designs",mith:"Mithril",gen:"General shards"};
@@ -390,15 +390,24 @@ const GR_PREP=[
   [/viking/i,()=>["Send every march to reinforce online members (Bear joiners lead)","Move one Infantry/Cavalry march to the HQ for waves 10 and 20"]],
   [/armament/i,()=>["Small speedups only — keep big ones for KvK"]],
   [/fantasy theater/i,()=>["Do the daily Theater Notes missions (10 am Brisbane reset) → Amulets","Climb before claiming — Floor 7 = 6,800 tokens + Fanstars","Shop: Mythic Gear chest? 1,000 · Mithril? 500 · Truegold 200 (cheapest tier)"]]];
-function renderGetReady(){ setTimeout(()=>{ on("grAll",openAllEventsSheet); on("grAdd",()=>openEventSheet(null)); },0); const box=$("#getReady"); if(!box) return; const t=new Date(gameToday()+"T00:00:00");
+// Eternity's Reach: exact countdown to the next run (9 pm Brisbane = 11:00 UTC), shown at the top of Get ready
+function erCountdownH(){ const e=(state.events||[]).find(x=>/eternity/i.test(x.n||"")); if(!e) return ""; const live=activeOcc(e), o=nextOcc(e); if(live||!o||o.past) return "";
+  const [h,m]=String(e.time||"21:00").split(":").map(Number), g=new Date(gameToday()+"T00:00:00Z"), at=new Date(g.getTime()+o.days*864e5+((h-10+24)%24)*36e5+(m||0)*6e4);
+  const ms=at-Date.now(); if(ms<0) return ""; const d=Math.floor(ms/864e5), hh=Math.floor(ms%864e5/36e5);
+  return `<button class="drow ercd" id="erCd"><span class="dt"><b>Eternity's Reach in ${d?d+"d ":""}${hh}h</b><span>${at.toLocaleDateString(undefined,{weekday:"short",day:"numeric",month:"short"})}, ${at.toLocaleTimeString(undefined,{hour:"numeric",minute:"2-digit"})} · recall a march every 60 s</span></span><span class="chev" aria-hidden="true">›</span></button>`; }
+function renderGetReady(){ setTimeout(()=>{ on("grAll",openAllEventsSheet); on("grAdd",()=>openEventSheet(null)); on("grMore",()=>{ state.ui.grAll=!state.ui.grAll; scheduleSave(); renderGetReady(); }); on("erCd",()=>{ const e=(state.events||[]).find(x=>/eternity/i.test(x.n||"")); if(e) openEventSheet(e); }); },0); const box=$("#getReady"); if(!box) return; const t=new Date(gameToday()+"T00:00:00");
   const L=(state.events||[]).map(e=>{ const live=activeOcc(e), o=nextOcc(e); return {e,live,o}; })
     .filter(x=>x.live||(x.o&&!x.o.past&&x.o.days<=30)).sort((a,b)=>(a.live?-1:a.o.days)-(b.live?-1:b.o.days));
   const banner=(liveEvents()[0]||{}).e, seen=new Set();
-  const rows=L.filter(({e})=>e!==banner).map(({e,live,o})=>{ const P=GR_PREP.find(([re])=>re.test(e.n||"")), lines=(P?P[1](e):[esc(spendFor(e))].filter(Boolean)).filter(l=>{ const k=l.replace(/<[^>]+>/g,""); if(seen.has(k)) return false; seen.add(k); return true; }); if(!lines.length) return "";
-    return `<div class="gr-r"><span class="gr-w ${live?"ok":o.days<=3?"warn":""}">${live?"now":o.days===0?"today":o.days===1?"tmrw":`${o.days}d`}</span><div class="gr-b"><b>${esc(e.n)}</b><ul>${lines.map(l=>`<li>${heroAvSm(heroIn(l).replace(/-/g," "))}${l}</li>`).join("")}</ul></div></div>`; }).filter(Boolean);
+  const erTop=erCountdownH();
+  const rows=L.filter(({e})=>e!==banner&&!(erTop&&/eternity/i.test(e.n||""))).map(({e,live,o})=>{ const P=GR_PREP.find(([re])=>re.test(e.n||"")), lines=(P?P[1](e):[esc(spendFor(e))].filter(Boolean)).filter(l=>{ const k=l.replace(/<[^>]+>/g,""); if(seen.has(k)) return false; seen.add(k); return true; }); if(!lines.length) return "";
+    const wd=live?"":new Date(t.getTime()+o.days*864e5).toLocaleDateString(undefined,{weekday:"short"});
+    return `<div class="gr-r"><span class="gr-w ${live?"ok":o.days<=3?"warn":""}">${live?"now":o.days===0?"today":o.days===1?"tmrw":`${o.days}d`}${wd?`<small>${wd}</small>`:""}</span><div class="gr-b"><b>${esc(e.n)}</b><ul>${lines.map(l=>`<li>${heroAvSm(heroIn(l).replace(/-/g," "))}${l}</li>`).join("")}</ul></div></div>`; }).filter(Boolean);
   // heroes: widgets + shards, whatever the calendar says
   const W=grWidgets(3), sh=(typeof shardOrder==="function"?shardOrder():[]).filter(r=>hasStars(r)&&num(r.pos)<SHARD_MAX).slice(0,2);
   const hero=[...W.map(w=>`${esc(w.h)} widgets ${grOk(w.have,w.nd)} for Lv ${w.lvl+1}`),...sh.map(r=>`${esc(r.n)} shards ${grOk(num(r.have),SHARD_LEAF[num(r.pos)])} for ${esc(starLabel(num(r.pos)+1))}`)].filter(l=>!seen.has(l.replace(/<[^>]+>/g,"")));
-  box.innerHTML=`<div class="dch"><h3>Get ready</h3><span class="faint fs12">next 30 days</span><button class="link" id="grAll">All ›</button><button class="link" id="grAdd">+ Add</button></div>${rows.join("")||'<p class="dnote">Nothing on the calendar for 30 days.</p>'}
+  const grOpen=!!state.ui.grAll, shown=grOpen?rows:rows.slice(0,4);
+  box.innerHTML=`<div class="dch"><h3>Get ready</h3><span class="faint fs12">next 30 days</span><button class="link" id="grAll">All ›</button><button class="link" id="grAdd">+ Add</button></div>${erTop}${shown.join("")||'<p class="dnote">Nothing on the calendar for 30 days.</p>'}
+    ${rows.length>4?`<button class="drow bcall" id="grMore"><span class="dt"><b>${grOpen?"Show fewer":`Show ${rows.length-4} more`}</b></span><span class="chev" aria-hidden="true">${grOpen?"‹":"›"}</span></button>`:""}
     ${hero.length?`<div class="gr-r"><span class="gr-w" title="Heroes">${icoI("star")}</span><div class="gr-b"><b>Widgets & shards</b><ul>${hero.map(l=>`<li>${heroAvSm(heroIn(l).replace(/-/g," "))}${l}</li>`).join("")}</ul></div></div>`:""}`; }
 

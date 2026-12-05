@@ -87,7 +87,7 @@ function renderBagCheck(){
   const sub=it=>{ const n=need[it[3]]; return n&&n.need?`<small class="${n.short?"warn":"ok"}" title="${esc(n.what)}">${n.short?`${fmt(n.short)} short for next`:"enough for next ✓"}</small>`:""; };
   const row=(it,i)=>`<label class="bcrow"><span class="bcl">${BLK.includes(it[3])?'<i class="bdot" aria-hidden="true"></i><span class="sr-only">Blocker: </span>':""}${it[0]}${sub(it)}</span><em data-ch="${i}">${ch(it)}</em><input inputmode="numeric" data-i="${i}" value="${fmt(val(it))}"></label>`;
   let n=0;
-  box.innerHTML=`<div class="dch"><h3>My bag</h3>${days==null?'<span class="pill a">not checked yet</span>':days===0?'<span class="pill g">checked today</span>':`<span class="pill${days>2?" a":""}">checked ${days} day${days>1?"s":""} ago</span>`}<button class="link" id="bcSave">Save ✓</button></div>
+  box.innerHTML=`<div class="dch"><h3>My bag</h3>${days==null?'<span class="pill a">not checked yet</span>':days===0?'<span class="pill g">checked today</span>':`<span class="pill${days>2?" a":""}">checked ${days} day${days>1?"s":""} ago</span>`}<button class="link" id="bcSave">Save ✓</button></div><p class="faint fs12 bcnote">▲▼ = change since your last save</p>
     ${GROUPS.map(([t,ic,items])=>{ const vis=items.map(it=>[it,n++]).filter(([it])=>allBag||key(it)); return vis.length?`<div class="bcgrp"><div class="bcgh">${icoI(ic)} ${t}</div>${vis.map(([it,i])=>row(it,i)).join("")}</div>`:""; }).join("")}
     <button class="drow bcall" id="bcAll"><span class="dt"><b>${allBag?"Show only what blocks you":`Show all ${ALL.length} items`}</b></span><span class="chev" aria-hidden="true">${allBag?"‹":"›"}</span></button>
     ${(()=>{ const st=staleShops(); return st.length?`<button class="drow" id="bcStale" style="width:100%;background:none;border-left:0;border-right:0;border-bottom:0;color:var(--text)"><span class="dt"><b>${icoI("camera")} ${st.length} shop${st.length>1?"s":""} not checked for ${STALE_DAYS}+ days</b></span><span class="chev">›</span></button>`:""; })()}`;
@@ -120,6 +120,8 @@ function renderTimelines(){
   const box=$("#timelines"); if(!box) return;
   const N=blockerNeeds(), rows=[["threads","Threads"],["mg","Mythic Gear"],["designs","Designs"],["gen","General shards"],["mith","Mithril"]].filter(([k])=>N[k]);
   const days=incomeDays("fh");
+  { const sm=$("#tlFold .dch .faint"); if(sm){ const S=rows.map(([k,l])=>{ const n=N[k], r=incomeRate(k), d=n.short&&r>0?Math.ceil(n.short/r):null; return !n.short?`${l} ✓`:d?`${l} ~${d<7?d+"d":Math.round(d/7)+"wk"}`:null; }).filter(Boolean).slice(0,2);
+    sm.textContent=(S.length?S.join(" · "):"when you reach each goal")+" ›"; } }
   box.innerHTML=(days<7?`<p class="faint" style="margin:0 0 6px;font-size:14px">Learning your income — ${days}/7 days of bag updates.</p>`:"")+
     rows.map(([k,l])=>{ const n=N[k], r=incomeRate(k), d=n.short&&r?Math.ceil(n.short/r):null;
       const when=!n.short?'<b class="ok">ready ✓</b>':r==null?'<span class="faint">tracking…</span>':r<=0?'<b class="bad">none coming in</b>':`<b class="${d<=7?"ok":d<=28?"warn":"bad"}">~${d<7?d+" day"+(d>1?"s":""):Math.round(d/7)+" week"+(Math.round(d/7)>1?"s":"")}</b>`;
