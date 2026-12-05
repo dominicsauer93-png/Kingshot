@@ -144,7 +144,7 @@ function initTheme(){
    ===================================================================== */
 const TABS=["Home","Upgrade","Heroes","Governor","Town","Shop","Progress","Data"], NAV=TABS; // phones show 5 + More (CSS hides Shop, Progress, Settings there)
 const MORE_TABS=["Shop","Progress","Data"];
-const SUBS={Heroes:["Formations","Shards","Hero Gear","Widgets"],Governor:["Gov Gear","Charms","Pets","Masters"],Town:["Research","Buildings","Troops","Resources"],Shop:["Free shops","Paid"],Progress:["Overview","Mystic Trials"],Data:["Account","Sync","Reminders","Update all"]};
+const SUBS={Heroes:["Formations","Shards","Hero Gear","Widgets"],Governor:["Gov Gear","Charms","Pets","Masters"],Town:["Research","Buildings","Troops","Resources","Gathering"],Shop:["Free shops","Paid"],Progress:["Overview","Mystic Trials"],Data:["Account","Sync","Reminders","Update all"]};
 const TAB_ALIAS={Army:"Town",Build:"Town",Base:"Town",Gear:"Governor",Power:"Progress",Supply:"Heroes",Rally:"Heroes",Plan:"Shop",Events:"Home",Vault:"Data",Settings:"Data"};
 const SUB_ALIAS={Roster:"Formations",Heroes:"Formations",Governor:"Gov Gear",T11:"Research"}; // old tab names
 const TAB_ICON={
