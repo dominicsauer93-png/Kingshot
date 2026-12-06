@@ -1110,8 +1110,12 @@
           "t": "g"
         }
       ],
-      "em": 4,
-      "lvlCost": ""
+      "em": 5,
+      "lvlCost": "",
+      "bookNext": {
+        "what": "",
+        "books": ""
+      }
     },
     {
       "n": "Cassia",
@@ -1189,7 +1193,7 @@
           "t": "g"
         }
       ],
-      "em": 4,
+      "em": 9,
       "lvlCost": "",
       "bookNext": {
         "what": "",
