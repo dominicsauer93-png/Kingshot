@@ -11,7 +11,7 @@
   "dust": {
     "current": 190,
     "target": 3582,
-    "gold": 1010000
+    "gold": 1280000
   },
   "nodes": [
     {
@@ -1958,7 +1958,7 @@
     ]
   },
   "ui": {
-    "tab": "Town",
+    "tab": "Heroes",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -1999,9 +1999,9 @@
       "Plan": "Shop guide",
       "Heroes": "Hero Gear",
       "Shop": "Paid",
-      "Governor": "Masters",
+      "Governor": "Gov Gear",
       "Progress": "Overview",
-      "Town": "Research"
+      "Town": "Buildings"
     },
     "t11Open": {
       "nodes": false,
@@ -2030,7 +2030,7 @@
     ],
     "bvNow": true,
     "freshAll": true,
-    "upF": "Heroes",
+    "upF": "All",
     "bvAll": true,
     "roleSel": "arena",
     "bcMore": true,
@@ -2284,7 +2284,7 @@
     ],
     "planDate": "2026-12-02",
     "chests": {
-      "lucky": 0,
+      "lucky": 54,
       "custom": 0,
       "log": [
         {
@@ -4322,7 +4322,7 @@
   "masterNotesV": 2,
   "pets": {
     "have": {
-      "food": 29810,
+      "food": 38610,
       "manuals": 2388,
       "potions": 181,
       "tmCommon": 44,
