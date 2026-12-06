@@ -346,7 +346,7 @@ const M_TAB={a:{em:[8,16,24,32,40,48,56,64,72,80],pw:86400,buff:"+0.6% Attack + 
   b:{em:[20,40,80,120,160,200,240,280,320,360],pw:144000,buff:"+0.8% Lethality + Health"},
   d:{em:[20,40,60,80,100,120,140,160,180,200],pw:144000,buff:"+0.8% Lethality + Health"}};
 const M_TAB_OF={Cassia:"b",Guinevere:"c",Isnor:"c",Olander:"d"}; // best guess — others use the 8-step table
-const M_COST_OK={Cassia:1,Roman:1}; // tables checked against the game's advancement screen (Cassia 20 → 360, Roman 8 → 80, 6 Dec 2026)
+const M_COST_OK={Cassia:1,Roman:1,Aena:1}; // tables checked against the game's advancement screen (Cassia 20 → 360, Roman and Aena 8 → 80, 6 Dec 2026)
 const mTab=m=>M_TAB[m.ctab||M_TAB_OF[m.n]||"a"];
 // em[k] = Emblems to break through level 10·(k+1). A master sitting on a breakpoint (20, 50 …) still has to break it,
 // so the next cost belongs to that breakpoint: Lv 20 → em[1], Lv 25 → em[2] (break 30). Checked: Catherine Lv 50 = 40, Olander Lv 20 = 40.
