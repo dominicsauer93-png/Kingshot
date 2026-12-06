@@ -1993,7 +1993,7 @@
       "Shop": "Paid",
       "Governor": "Masters",
       "Progress": "Overview",
-      "Town": "Gathering"
+      "Town": "Research"
     },
     "t11Open": {
       "nodes": false,
@@ -2001,7 +2001,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "T11": true
+      "Bag": true
     },
     "tierAll": false,
     "progKey": "power",
