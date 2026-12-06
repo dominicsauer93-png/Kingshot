@@ -349,8 +349,8 @@ const M_TAB={a:{em:[8,16,24,32,40,48,56,64,72,80],pw:86400,buff:"+0.6% Attack + 
   f:{em:[5,10,15,20,25,30,35,40,45,50],pw:43200,buff:"+0.6% Defense"},
   g:{em:[5,10,15,20,25,30,35,40,45,50],pw:43200,buff:"+0.6% Attack"},
   h:{em:[6,12,18,24,30,36,42,48,54,60],pw:57600,buff:"+0.4% Attack + Defense"}};
-const M_TAB_OF={Cassia:"b",Pan:"f",Valora:"g",Wilson:"h",Guinevere:"e",Isnor:"c",Olander:"d"}; // best guess — others use the 8-step table
-const M_COST_OK={Cassia:1,Roman:1,Aena:1,Guinevere:1,Pan:1,Valora:1,Wilson:1,Isnor:1,Olander:1}; // tables checked against the game's advancement screen (Cassia 20 → 360, Roman and Aena 8 → 80, Guinevere 12 → 120, Pan and Valora 5 → 50, Wilson 6 → 60, Isnor 10 → 100, Olander 20 → 200, 6 Dec 2026)
+const M_TAB_OF={Cassia:"b",Pan:"f",Valora:"g",Wilson:"h",Guinevere:"e",Isnor:"c",Olander:"d"}; // each master's table; a custom master falls back to the 8-step table (shown as est.)
+const M_COST_OK={Cassia:1,Roman:1,Aena:1,Guinevere:1,Pan:1,Valora:1,Wilson:1,Isnor:1,Olander:1,Catherine:1}; // tables checked against the game's advancement screen (Cassia 20 → 360, Roman and Aena 8 → 80, Guinevere 12 → 120, Pan and Valora 5 → 50, Wilson 6 → 60, Isnor 10 → 100, Olander 20 → 200, Catherine 8 → 80, 6 Dec 2026 — all ten masters confirmed)
 const mTab=m=>M_TAB[m.ctab||M_TAB_OF[m.n]||"a"];
 // em[k] = Emblems to break through level 10·(k+1). A master sitting on a breakpoint (20, 50 …) still has to break it,
 // so the next cost belongs to that breakpoint: Lv 20 → em[1], Lv 25 → em[2] (break 30). Checked: Catherine Lv 50 = 40, Olander Lv 20 = 40.
