@@ -1168,8 +1168,12 @@
           "t": "c"
         }
       ],
-      "em": 4,
-      "lvlCost": ""
+      "em": 12,
+      "lvlCost": 60,
+      "bookNext": {
+        "what": "",
+        "books": ""
+      }
     },
     {
       "n": "Aena",
