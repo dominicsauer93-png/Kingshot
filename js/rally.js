@@ -349,7 +349,10 @@ const M_TAB_OF={Cassia:"b",Guinevere:"c",Isnor:"c",Olander:"d"}; // best guess �
 const mTab=m=>M_TAB[m.ctab||M_TAB_OF[m.n]||"a"];
 // em[k] = Emblems to break through level 10·(k+1). A master sitting on a breakpoint (20, 50 …) still has to break it,
 // so the next cost belongs to that breakpoint: Lv 20 → em[1], Lv 25 → em[2] (break 30). Checked: Catherine Lv 50 = 40, Olander Lv 20 = 40.
-const mNextCost=m=>{ if(m.lvlCost!==""&&m.lvlCost!=null&&num(m.lvlCost)) return num(m.lvlCost); const l=num(m.l); if(l>=100) return 0; const i=Math.max(0,Math.ceil(l/10)-1); return mTab(m).em[i]||0; };
+// a cost you type in belongs to the breakpoint it was entered for — after you level up it stops applying and the table estimate returns
+const mBreak=m=>Math.max(0,Math.ceil(num(m.l)/10)-1);
+const mCostSure=m=>m.lvlCost!==""&&m.lvlCost!=null&&!!num(m.lvlCost)&&(m.lvlCostFor==null||m.lvlCostFor===mBreak(m));
+const mNextCost=m=>{ if(mCostSure(m)) return num(m.lvlCost); const l=num(m.l); if(l>=100) return 0; return mTab(m).em[mBreak(m)]||0; };
 function openMastResSheet(){ const R=mRes(); openSheet({title:"Emblems & books",sub:"Shared master materials.",build(f){
   f.appendChild(fld("Universal Master Emblems",{type:"num",value:R.emblems,get:()=>R.emblems,set:v=>R.emblems=v}));
   f.appendChild(fld("Universal Emblems you get per week (about)",{type:"num",value:R.rate,get:()=>R.rate,allowEmpty:true,set:v=>R.rate=v,hint:"Used to say how many days a side upgrade delays Cassia."}));
@@ -362,7 +365,7 @@ const mAllMax=m=>{ const caps=MASTER_SKILL_MAX[m.n]; return !!caps&&[0,1,2,3].ev
 const mNextLv=lv=>Math.min(100,(Math.floor(lv/10)+1)*10);
 // Emblems for the next level: own Emblems are free, the rest comes from the shared pool
 function mEmblem(m){ const lv=num(m.l); if(lv>=100) return {lv,cost:0,own:0,sh:0,st:"max"};
-  const cost=mNextCost(m), own=num(m.em), sh=Math.max(0,cost-own); return {lv,cost,own,sh,st:!cost?"unknown":sh===0?"free":"shared"}; }
+  const cost=mNextCost(m), own=num(m.em), sh=Math.max(0,cost-own); return {lv,cost,own,sh,sure:mCostSure(m),st:!cost?"unknown":sh===0?"free":"shared"}; }
 // skill books go to the best master first, one step each, until the books run out
 function mBookQueue(){ let left=num(mRes().books);
   return (state.masters||[]).filter(m=>m.bookNext&&num(m.bookNext.books)&&!mAllMax(m)).sort((a,b)=>mastRank(a)-mastRank(b)).map(m=>{ const n=num(m.bookNext.books), short=Math.max(0,n-left), ok=short===0; if(ok) left-=n; return {m,what:m.bookNext.what||"next skill",n,ok,short}; }); }
@@ -374,8 +377,8 @@ function mastBannerH(){ const R=mRes(), U=num(R.emblems), st=mStudy(), Q=mBookQu
   const nextRow=next?`<button class="drow mp-r mq" data-n="${esc(next.m.n)}"><span class="dt"><b>${st&&busy?"Next study":"Start"}: ${nxt}</b><span>${next.ok?"you have the books ✓":`${fmt(next.short)} books short`}</span></span><span class="dv ${next.ok?"ok":"warn"}">${next.ok?"ready ✓":"short"}</span></button>`:"";
   let emb="";
   if(C){ const e=mEmblem(C), left=Math.max(0,e.sh-U);
-    emb=`<button class="drow mp-r mq" data-n="Cassia"><span class="dt"><b>Emblems: Cassia ${e.lv} → ${mNextLv(e.lv)}</b><span>${fmt(e.cost)} needed · ${fmt(e.own)} own + ${fmt(U)} shared</span></span><span class="dv ${e.st==="free"||left===0?"ok":"warn"}">${e.st==="free"||left===0?"ready ✓":`${fmt(left)} short`}</span></button>`; }
-  const free=M.filter(m=>mEmblem(m).st==="free").map(m=>m.n);
+    emb=`<button class="drow mp-r mq" data-n="Cassia"><span class="dt"><b>Emblems: Cassia ${e.lv} → ${mNextLv(e.lv)}</b><span>${fmt(e.cost)} needed${e.sure?"":" (est.)"} · ${fmt(e.own)} own + ${fmt(U)} shared</span></span><span class="dv ${e.st==="free"||left===0?"ok":"warn"}">${e.st==="free"||left===0?"ready ✓":`${fmt(left)} short`}</span></button>`; }
+  const free=M.filter(m=>mEmblem(m).st==="free").map(m=>m.n+(mEmblem(m).sure?"":" (est.)"));
   const freeRow=`<p class="dnote">${free.length?`<b class="ok">Free level-ups (own Emblems cover them):</b> ${esc(free.join(", "))}`:"No master can level up from its own Emblems yet."} Own Emblems never slow Cassia; shared ones do.</p>`;
   return `<div class="card dcard"><div class="dch"><h3>Do this next</h3><button class="link" id="mpRes">Emblems & books <svg class="ico-inline" aria-hidden="true"><use href="#i-pen"/></svg></button></div>
     <button class="drow mp-r" id="mStudyBtn"><span class="dt"><b>${stuTitle}</b><span>${stuLine}</span></span><span class="dv ${stuTag[0]}">${stuTag[1]}</span></button>
@@ -389,6 +392,7 @@ function mastCardH(m,idx,Q){ const info=MASTER_INFO[m.n], rk=MASTER_RANK[m.n], l
   else if(e.st==="free"){ emTxt="own Emblems cover it ✓"; emCls="ok"; }
   else if(m.n==="Cassia"){ const left=Math.max(0,e.sh-U); emTxt=left?`${fmt(left)} short (${fmt(e.own)} own + ${fmt(U)} shared)`:"ready ✓"; emCls=left?"warn":"ok"; }
   else { emTxt=`${fmt(e.own)} of ${fmt(e.cost)} · needs ${fmt(e.sh)} shared`; emCls="warn"; }
+  if(!e.sure&&(e.st==="free"||e.st==="shared")) emTxt+=" · est.";
   const chips=S.some(x=>num(x&&x.l))?[0,1,2,3].map(i=>{ const s=S[i]||{}, cap=skillCap(m.n,i), l=num(s.l), T=s.t==="c"?"C":s.t==="g"?"G":"", cls=s.t==="c"||s.t==="g"?s.t:"";
       const stu=isStu&&num(st.skill)===i+1?" stu":"";
       if(!l) return `<span class="msk lock${stu}" title="Skill ${i+1} locked">🔒</span>`;
@@ -430,7 +434,7 @@ function openMastSheet(m){
   openSheet({title:m.n,sub:info?info.title:"Custom master",build(f){
     if(!info) f.appendChild(fld("Name",{value:m.n,set:v=>m.n=v}));
     f.appendChild(fld("Affinity level (0–100)",{type:"num",value:m.l,get:()=>m.l,set:v=>m.l=String(v),min:0,max:100}));
-    f.appendChild(frow(fld(`${m.n}'s own Emblems`,{type:"num",value:num(m.em),get:()=>m.em,set:v=>m.em=v}),fld("Emblems for next level",{type:"num",value:m.lvlCost,get:()=>m.lvlCost,allowEmpty:true,ph:String(mNextCost(Object.assign({},m,{lvlCost:""}))),set:v=>m.lvlCost=v,hint:"Leave empty to use the cost table."})));
+    f.appendChild(frow(fld(`${m.n}'s own Emblems`,{type:"num",value:num(m.em),get:()=>m.em,set:v=>m.em=v}),fld("Emblems for next level",{type:"num",value:m.lvlCost,get:()=>m.lvlCost,allowEmpty:true,ph:String(mNextCost(Object.assign({},m,{lvlCost:""}))),set:v=>{ m.lvlCost=v; m.lvlCostFor=v===""?null:mBreak(m); },hint:"Type the cost from the game's advancement screen. It applies to this level only; after you level up the app goes back to an estimate (marked est.)."})));
     f.appendChild(fld("Cost table",{type:"select",value:m.ctab||M_TAB_OF[m.n]||"a",options:[["a","8 → 80 Emblems · 86,400 power · Attack + Defense"],["c","10 → 100 · 108,000 power · Lethality + Health"],["b","20 → 360 · 144,000 power · Lethality + Health"],["d","20 → 200 · 144,000 power · Lethality + Health"]],set:v=>m.ctab=v}));
     const bn=m.bookNext||(m.bookNext={what:"",books:""});
     f.appendChild(frow(fld("Next skill step",{value:bn.what,ph:"e.g. Skill 3 4 → 5",set:v=>bn.what=v}),fld("Books for it",{type:"num",value:bn.books,get:()=>bn.books,allowEmpty:true,set:v=>bn.books=v})));

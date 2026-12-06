@@ -1027,7 +1027,8 @@
       "bookNext": {
         "what": "",
         "books": ""
-      }
+      },
+      "lvlCostFor": 8
     },
     {
       "n": "Valora",
@@ -1057,7 +1058,8 @@
       "bookNext": {
         "what": "Skill 3 4 → 5",
         "books": 408
-      }
+      },
+      "lvlCostFor": 8
     },
     {
       "n": "Roman",
@@ -1115,7 +1117,8 @@
       "bookNext": {
         "what": "",
         "books": ""
-      }
+      },
+      "lvlCostFor": 5
     },
     {
       "n": "Cassia",
@@ -1227,7 +1230,8 @@
       "bookNext": {
         "what": "",
         "books": ""
-      }
+      },
+      "lvlCostFor": 4
     },
     {
       "n": "Catherine",
@@ -1256,7 +1260,8 @@
       "bookNext": {
         "what": "",
         "books": ""
-      }
+      },
+      "lvlCostFor": 4
     },
     {
       "n": "Olander",
@@ -1285,7 +1290,8 @@
       "bookNext": {
         "what": "",
         "books": ""
-      }
+      },
+      "lvlCostFor": 1
     }
   ],
   "dustSrc": [
