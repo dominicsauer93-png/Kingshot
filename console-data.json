@@ -1907,7 +1907,7 @@
     "log": []
   },
   "today": {
-    "routineDate": "2026-12-06",
+    "routineDate": "2026-12-07",
     "kvkDate": "",
     "bearDate": "2026-09-15",
     "kvkPeriod": 14,
@@ -1964,7 +1964,7 @@
     ]
   },
   "ui": {
-    "tab": "Governor",
+    "tab": "Home",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -3797,6 +3797,28 @@
     },
     {
       "d": "2026-12-06",
+      "v": {
+        "power": 381183835,
+        "leth": 87,
+        "hp": 78.8,
+        "kills": 12795461,
+        "kd": 4.172,
+        "attWR": 36.98,
+        "defWR": 92.21,
+        "p:Building": 9988067,
+        "p:Troop": 221351146,
+        "p:Hero": 34984641,
+        "p:Hero Gear": 17096076,
+        "p:Governor Gear": 10012320,
+        "p:Governor Charm": 13864800,
+        "p:Tech": 30006945,
+        "p:Pet": 23976840,
+        "p:Master": 19903000,
+        "stars": 486
+      }
+    },
+    {
+      "d": "2026-12-07",
       "v": {
         "power": 381183835,
         "leth": 87,
