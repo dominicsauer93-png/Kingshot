@@ -1218,8 +1218,8 @@
           "t": "g"
         }
       ],
-      "em": 0,
-      "lvlCost": "",
+      "em": 2,
+      "lvlCost": 50,
       "bookNext": {
         "what": "",
         "books": ""
@@ -1228,11 +1228,11 @@
     {
       "n": "Catherine",
       "l": "50",
-      "em": 0,
+      "em": 4,
       "lvlCost": 40,
       "skills": [
         {
-          "l": 3,
+          "l": 4,
           "t": "g"
         },
         {
