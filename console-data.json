@@ -10,7 +10,7 @@
   },
   "dust": {
     "current": 190,
-    "target": 4084,
+    "target": 3582,
     "gold": 1010000
   },
   "nodes": [
@@ -221,7 +221,7 @@
     },
     {
       "name": "Truegold Legionaries (Rally Capacity)",
-      "cur": 9,
+      "cur": 10,
       "max": 12,
       "costs": [
         83,
@@ -2001,7 +2001,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Mystic": true
+      "T11": true
     },
     "tierAll": false,
     "progKey": "power",
