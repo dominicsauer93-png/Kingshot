@@ -346,13 +346,15 @@ const M_TAB={a:{em:[8,16,24,32,40,48,56,64,72,80],pw:86400,buff:"+0.6% Attack + 
   b:{em:[20,40,80,120,160,200,240,280,320,360],pw:144000,buff:"+0.8% Lethality + Health"},
   d:{em:[20,40,60,80,100,120,140,160,180,200],pw:144000,buff:"+0.8% Lethality + Health"}};
 const M_TAB_OF={Cassia:"b",Guinevere:"c",Isnor:"c",Olander:"d"}; // best guess — others use the 8-step table
+const M_COST_OK={Cassia:1}; // tables checked against the game's advancement screen (Cassia: 20 → 360, 6 Dec 2026)
 const mTab=m=>M_TAB[m.ctab||M_TAB_OF[m.n]||"a"];
 // em[k] = Emblems to break through level 10·(k+1). A master sitting on a breakpoint (20, 50 …) still has to break it,
 // so the next cost belongs to that breakpoint: Lv 20 → em[1], Lv 25 → em[2] (break 30). Checked: Catherine Lv 50 = 40, Olander Lv 20 = 40.
 // a cost you type in belongs to the breakpoint it was entered for — after you level up it stops applying and the table estimate returns
 const mBreak=m=>Math.max(0,Math.ceil(num(m.l)/10)-1);
-const mCostSure=m=>m.lvlCost!==""&&m.lvlCost!=null&&!!num(m.lvlCost)&&(m.lvlCostFor==null||m.lvlCostFor===mBreak(m));
-const mNextCost=m=>{ if(mCostSure(m)) return num(m.lvlCost); const l=num(m.l); if(l>=100) return 0; return mTab(m).em[mBreak(m)]||0; };
+const mTyped=m=>m.lvlCost!==""&&m.lvlCost!=null&&!!num(m.lvlCost)&&(m.lvlCostFor==null||m.lvlCostFor===mBreak(m));
+const mCostSure=m=>mTyped(m)||!!M_COST_OK[m.n];
+const mNextCost=m=>{ if(mTyped(m)) return num(m.lvlCost); const l=num(m.l); if(l>=100) return 0; return mTab(m).em[mBreak(m)]||0; };
 function openMastResSheet(){ const R=mRes(); openSheet({title:"Emblems & books",sub:"Shared master materials.",build(f){
   f.appendChild(fld("Universal Master Emblems",{type:"num",value:R.emblems,get:()=>R.emblems,set:v=>R.emblems=v}));
   f.appendChild(fld("Universal Emblems you get per week (about)",{type:"num",value:R.rate,get:()=>R.rate,allowEmpty:true,set:v=>R.rate=v,hint:"Used to say how many days a side upgrade delays Cassia."}));
