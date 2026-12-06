@@ -1964,7 +1964,7 @@
     ]
   },
   "ui": {
-    "tab": "Heroes",
+    "tab": "Governor",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2005,7 +2005,7 @@
       "Plan": "Shop guide",
       "Heroes": "Hero Gear",
       "Shop": "Paid",
-      "Governor": "Gov Gear",
+      "Governor": "Masters",
       "Progress": "Overview",
       "Town": "Buildings"
     },
