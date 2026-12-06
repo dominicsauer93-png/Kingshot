@@ -245,7 +245,7 @@ function renderHeroCards(){
   if(g8.length) hc.innerHTML+=`<div class="dch mt"><h3>Coming in Gen 8</h3><span class="faint fs13">~7 Dec 2026</span></div>`+g8.map(([n,d])=>`<div class="drow">${heroAv(n)}<span class="dt"><b>${esc(n)}</b><span>${esc(d.rarity)} ${esc(d.type)} · ${esc(d.role)}</span><span class="faint">Joiner skill: ${esc(d.join)}</span></span></div>`).join("");
   bindAll($("#heroCards"),".hcard",b=>openHeroSheet(b.dataset.h));
   hc.querySelectorAll(".htf .chip").forEach(b=>b.onclick=()=>{ state.ui.heroType=b.dataset.t; scheduleSave(); renderHeroCards(); });
-  const m=$("#heroMore"); m.hidden=mine.length<=6||tf!=="All"; m.textContent=all?"Show top 6":`Show all ${mine.length} heroes`; m.onclick=()=>{ state.ui.heroAll=!all; scheduleSave(); renderHeroCards(); };
+  const m=$("#heroMore"); m.hidden=mine.length<=6||tf!=="All"; m.textContent=all?"Show fewer":`Show all ${mine.length} heroes`; m.onclick=()=>{ state.ui.heroAll=!all; scheduleSave(); renderHeroCards(); };
 }
 function openHeroSheet(n){
   openSheet({title:n,sub:"Stars, shards, widget and troop type — all in one place.",build(f){

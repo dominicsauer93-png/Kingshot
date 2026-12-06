@@ -18,7 +18,7 @@
   (function(){ try{ var t=localStorage.getItem("kingshot-theme"); if(t!=="light"&&t!=="auto") t="dark"; if(t==="auto") t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"; document.documentElement.setAttribute("data-theme",t); }catch(e){ document.documentElement.setAttribute("data-theme","dark"); } })();
 </script>
 <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/app.css?v=132">
+<link rel="stylesheet" href="css/app.css?v=133">
 </head>
 <body>
 <a class="skip" id="skipLink" href="#main">Skip to content</a>
@@ -212,10 +212,6 @@
         </div>
       </div></details>
       </section>
-      <section class="sec" data-sub="Troops" data-key="Troop Plan">
-        <h2>Troops</h2>
-        <div class="list" id="troopBody"></div>
-      </section>
       <section class="sec" data-sub="Buildings" data-key="Build Order — TG6→TG8">
         <div class="tiles t2" id="tgTiles"></div>
         <div class="note-line" id="tgNote"></div>
@@ -224,8 +220,10 @@
         <button class="add" id="addBuild">+ Add building</button>
         <div class="card mt"><h3>Supplies for all buildings → TG 8</h3><div class="kv" id="bldTotals"></div></div>
       </section>
+      <section class="sec" data-sub="Resources" data-key="Troop Plan">
+        <div class="card dcard"><div class="dch"><h3>Troops</h3><span class="faint fs13">tap to update counts</span></div><div class="list" id="troopBody"></div></div>
+      </section>
       <section class="sec" data-sub="Resources" data-key="Resources &amp; Speedups">
-        <h2>Resources &amp; speedups</h2>
         <div class="u-min-240px grid" id="resBody"></div>
         <button class="add" id="addRes">+ Add material</button>
       </section>
@@ -239,6 +237,7 @@
     <div class="page" data-tab="Progress" hidden>
       <div class="phead"><div><h1>Progress</h1></div></div>
       <nav class="subnav" aria-label="Progress sections"></nav>
+      <div class="ovgrid">
       <section class="sec" data-sub="Overview" data-key="This week">
         <h2>This week</h2>
         <div id="weekReport"></div>
@@ -262,6 +261,7 @@
         <div class="card dcard" id="pillars"></div>
         <div class="legend"><span><span class="u-background-green sw"></span>Ahead</span><span><span class="u-background-amber sw"></span>Slightly behind</span><span><span class="u-background-red sw"></span>Well behind</span><span><span class="u-background-text-opacity-55 sw"></span>Benchmark</span></div>
       </section>
+      </div>
       <section class="sec" data-sub="Mystic Trials" data-key="Mystic Trials">
         <h2>Mystic Trials</h2>
         <div class="list" id="mysticBody"></div>
@@ -332,14 +332,15 @@
             <div class="form">
               <details class="dfold" id="scSetup"><summary>Connection settings ›</summary>
               <div class="frow"><label class="f"><span>Owner</span><input id="scOwner" placeholder="your-username" autocomplete="off"></label><label class="f"><span>Repo</span><input id="scRepo" autocomplete="off"></label></div>
-              <div class="frow"><label class="f"><span>Branch</span><input id="scBranch" placeholder="main" autocomplete="off"></label><label class="f"><span>File path</span><input id="scPath" autocomplete="off"></label></div>
+              <label class="f"><span>Branch</span><input id="scBranch" placeholder="main" autocomplete="off"></label>
+              <label class="f"><span>File path</span><input id="scPath" autocomplete="off"></label>
               <label class="f"><span>Device name</span><input id="scDev" placeholder="e.g. PC, Phone, iPad" autocomplete="off"><em>Shown on each sync, so you can tell devices apart. Stays on this device.</em></label>
               <label class="f"><span>Fine-grained token</span><input id="scTok" type="password" placeholder="github_pat_…" autocomplete="off"><em>Contents: Read + Write, this repo only.</em></label>
               <label class="fcheck"><input type="checkbox" class="cbx" id="scOn"> Auto-push my edits</label>
-              <button class="btn danger" id="scForget">Forget token on this device</button>
               </details>
               <div class="u-justify-content-flex-start rowb"><button class="btn primary" id="scSave">Save &amp; connect</button><button class="btn" id="scPull"><svg class="icoi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg> Get latest</button><button class="btn" id="scPush"><svg class="icoi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V9M7 13.5l5-5 5 5M5 4h14"/></svg> Save to GitHub</button></div>
               <div class="info" id="syncStatus" role="status">Not connected</div>
+              <button class="linkdanger" id="scForget">Forget token on this device</button>
             </div>
           </div>
         </div>
@@ -384,16 +385,16 @@
 
 <div id="toast" role="status" aria-live="polite"><span id="toastMsg"></span><button class="btn" id="toastUndo"></button></div>
 
-<script src="js/core.js?v=132"></script>
-<script src="js/ui.js?v=132"></script>
-<script src="js/home.js?v=132"></script>
-<script src="js/rally.js?v=132"></script>
-<script src="js/gear.js?v=132"></script>
-<script src="js/base.js?v=132"></script>
-<script src="js/data.js?v=132"></script>
-<script src="js/shops.js?v=132"></script>
-<script src="js/extras.js?v=132"></script>
-<script src="js/value.js?v=132"></script>
-<script src="js/boot.js?v=132"></script>
+<script src="js/core.js?v=133"></script>
+<script src="js/ui.js?v=133"></script>
+<script src="js/home.js?v=133"></script>
+<script src="js/rally.js?v=133"></script>
+<script src="js/gear.js?v=133"></script>
+<script src="js/base.js?v=133"></script>
+<script src="js/data.js?v=133"></script>
+<script src="js/shops.js?v=133"></script>
+<script src="js/extras.js?v=133"></script>
+<script src="js/value.js?v=133"></script>
+<script src="js/boot.js?v=133"></script>
 </body>
 </html>

@@ -104,7 +104,7 @@ function renderHeroGear(){
     const sec=document.createElement("div"); sec.className="card dcard mt";
     sec.innerHTML=`<div class="dch"><h3><span class="hgtroop">${hgIcon(TROOP_ICON[type])}${type}</span></h3><span class="faint fs13">${esc(next)}</span></div>`;
     pieces.forEach(r=>{ const L=num(r.lvC), st=hgState(r), b=document.createElement("button"); b.className="drow hgrow "+st.cls;
-      b.innerHTML=`${rank.has(r)?`<span class="dn${prio.now.has(r)?" go":""}">${rank.get(r)}</span>`:`<span class="hgr-ic">${hgIcon(SLOT_ICON[slotName(r.slot).toLowerCase()]||SLOT_ICON.helm)}</span>`}
+      b.innerHTML=`<span class="hgr-ic">${hgIcon(SLOT_ICON[slotName(r.slot).toLowerCase()]||SLOT_ICON.helm)}${rank.has(r)?`<i class="hgr-n${prio.now.has(r)?" go":""}" title="Order to do it in — 1 first">${rank.get(r)}</i>`:""}</span>
         <span class="dt"><b>${esc(slotName(r.slot))} <span class="u-font-weight-500 faint">· Lv ${L} · M${num(r.mC)}</span></b><span>${st.tag} ${st.line}</span><span class="pbar"><i class="${st.cls==="s-ready"||st.cls==="s-done"?"ok":st.cls==="s-block"?"bad":""}" style="width:${pc(L,Math.max(num(r.lvT),L))}%"></i></span></span>
         <span class="dv">${hgBonus(L).toFixed(1)}%<small>${esc(slotStat(r.slot))}</small></span>`;
       b.onclick=()=>openHgSheet(r); sec.appendChild(b); });
@@ -144,7 +144,8 @@ function renderWidgets(){
   const R=w.rows.some(r=>r.rally)?w.rows.filter(r=>r.rally):w.rows;
   const total=R.reduce((s,r)=>s+widRem(num(r.lvl)),0), haveSum=R.reduce((s,r)=>s+num(r.have),0);
   const low=widNextRow(); // shared with Home
-  $("#widTiles").innerHTML=low?stepTileH("wTot",`Next: ${esc(low.hero)} Lv ${num(low.lvl)} → ${num(low.lvl)+1}`,num(low.have),widNext(num(low.lvl)),total,x=>fmt(x)+" widgets"):tileH({id:"wTot",label:"Widgets (rally heroes)",value:"All maxed",txt:true});
+  const lN=low?widNext(num(low.lvl)):0, lH=low?num(low.have):0;
+  $("#widTiles").innerHTML=low?tileH({id:"wTot",label:`Next: ${esc(low.hero)} Lv ${num(low.lvl)} → ${num(low.lvl)+1}`,value:lH>=lN?"Ready ✓":`${fmt(lN-lH)} short`,txt:true,sub:`${fmt(lH)} / ${fmt(lN)} widgets`,p:pc(lH,lN),cls:lH>=lN?"ok":""}):tileH({id:"wTot",label:"Widgets (rally heroes)",value:"All maxed",txt:true});
   $("#widTiles").insertAdjacentHTML("beforeend",tileH({id:"wHave",label:"In hand · rally heroes",value:`${fmt(haveSum)} widgets`,sub:`still needed ${fmt(Math.max(0,total))}`,p:total>0?pc(haveSum,haveSum+total):100}));
   on("wTot",()=>low&&openWidSheet(low));
   const b=$("#widBody");
@@ -241,7 +242,7 @@ function renderPets(){
   const row=r=>{ const sk=PET_SKILL[r.n], info=PET_INFO[r.n], lv=num(r.lvl), mx=num(r.max), goal=num(r.tgt)||mx, done=goal>0&&lv>=goal, nextAdv=(Math.floor(lv/10)+1)*10;
     const what=sk&&sk[0]?sk[0]:sk&&sk[2]?sk[2]:info?`Gen ${info.gen}`:"";
     const nx=!lv?"not owned yet":done?'<span class="ok">at target ✓</span>':`next Lv ${mx&&nextAdv>mx?mx:nextAdv}`;
-    return `<button class="drow prow" data-i="${P.rows.indexOf(r)}">${sk&&sk[1]<=10?`<span class="dn${sk[1]===1?" go":""}">${sk[1]}</span>`:'<span class="dn">·</span>'}<span class="dt"><b>${esc(r.n||"Pet")}</b><span>${esc(what)} · ${nx}</span><span class="pbar"><i style="width:${pc(lv,goal)}%"${done?' class="ok"':""}></i></span></span><span class="dv">${lv}<small>/ ${goal||"?"}</small></span></button>`; };
+    return `<button class="drow prow" data-i="${P.rows.indexOf(r)}">${sk&&sk[1]<=10?`<span class="dn${sk[1]===1?" go":""}">${sk[1]}</span>`:'<span class="dn ok" aria-hidden="true">✓</span>'}<span class="dt"><b>${esc(r.n||"Pet")}</b><span>${esc(what)} · ${nx}</span><span class="pbar"><i style="width:${pc(lv,goal)}%"${done?' class="ok"':""}></i></span></span><span class="dv">${lv}<small>/ ${goal||"?"}</small></span></button>`; };
   const sorted=P.rows.slice().sort((a,c)=>petRank(a)-petRank(c)), act=sorted.filter(r=>!atGoal(r)), mxd=sorted.filter(atGoal);
   b.className="card dcard mt"; b.removeAttribute("style");
   b.innerHTML=`<div class="dch"><h3>Your pets</h3><span class="faint fs13">ranked for a rally leader · tap to edit</span></div>`+act.map(row).join("")+
@@ -279,7 +280,7 @@ const SHARD_MAX=SHARD_LEAF.length; // 30 = 5★ max
 const starLabel=p=>p>=SHARD_MAX?"5★ Max":`${Math.floor(p/6)}★ T${p%6}`;
 const starGlyphs=p=>{ const s=Math.min(5,Math.floor(p/6)); return "★".repeat(s)+"☆".repeat(5-s); };
 // goal label on each hero row: 5★ heroes (main lineups) vs heroes that stop lower
-const shardGoalTag=(p,t)=>t>=SHARD_MAX?`<span class="tag gold sh3-goal">${p<24?"4★ first, then 5★":"Goal 5★"}</span> `:`<span class="tag plain sh3-goal">${p>=t?"Stop here":`Stop at ${Math.floor(t/6)}★${t%6?" T"+t%6:""}`}</span> `;
+const shardGoalTag=(p,t)=>t>=SHARD_MAX?`<span class="tag gold sh3-goal">${p<24?"4★ first, then 5★":"Goal 5★"}</span> `:(p>=t?"":`<span class="tag plain sh3-goal">Stop at ${Math.floor(t/6)}★${t%6?" T"+t%6:""}</span> `);
 const fmtSoon=d=>{ const t=new Date(d+"T00:00:00"); return isNaN(t)?d:t.toLocaleDateString("en-AU",{day:"numeric",month:"short"}); };
 const STAR_OPTS=Array.from({length:SHARD_MAX+1},(_,i)=>[String(i),starLabel(i)]);
 const hasStars=r=>r.pos!=null&&r.pos!=="";

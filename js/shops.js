@@ -169,7 +169,7 @@ function renderShopGuide(){
   const tile=([n,when])=>{ const s=SHOP_DB[idx(n)]; if(!s) return ""; const b=liveBuys(s,N).need, seen=new Set(), top=b.filter(x=>!seen.has(x.k)&&seen.add(x.k)).slice(0,2);
     const old=staleDays(s.seen)>STALE_DAYS;
     const done=shopDone(n,when);
-    return `<div class="sgtile${done?" sgdone":""}" data-i="${idx(n)}" role="button" tabindex="0"><span class="sgt-h"><b>${esc(sgShort(n))}</b><small>${old?`<span class="warn">seen ${staleDays(s.seen)}d ago</span>`:esc(when)}</small></span>`+
+    return `<div class="sgtile${done?" sgdone":""}" data-i="${idx(n)}"><span class="sgt-h"><button class="sgt-open" data-i="${idx(n)}" aria-label="${esc(n)} — details"><b>${esc(sgShort(n))}</b> <span aria-hidden="true">›</span></button><small>${old?`<span class="warn">seen ${staleDays(s.seen)}d ago</span>`:esc(when)}</small></span>`+
       (top.length?top.map(x=>`<span class="sgt-buy">${esc(x.it[0].replace(/ \(.*\)/,""))}<em>${fmt(x.it[1])}</em></span>`).join(""):'<span class="sgt-none">Nothing you need ✓</span>')+
       (top.length?`<button class="sgtick" data-n="${esc(n)}" data-w="${esc(when)}" aria-label="Bought from ${esc(n)} this ${esc(when)}">${done?"✓ bought":"Mark bought"}</button>`:"")+`</div>`; };
   const shopBody=i=>{ const s=SHOP_DB[i]; return liveBuysH(s,N)+(s.best.length?`<div class="sgbest"><b>Usually buy</b><ol>${s.best.map(x=>`<li>${esc(x)}</li>`).join("")}</ol></div>`:"")+
@@ -188,7 +188,7 @@ function renderShopGuide(){
   on("sgCam",()=>openCamSheet(true));
   host.querySelectorAll(".sgtick").forEach(b=>b.onclick=e=>{ e.stopPropagation(); const n=b.dataset.n, w=b.dataset.w, T=state.shopTicks||(state.shopTicks={}), k=shopPeriod(w), snap=JSON.stringify(state); if(T[n]===k) delete T[n]; else T[n]=k; afterEdit(); toast(T[n]?`${sgShort(n)}: bought this ${w==="Daily"?"day":w==="Weekly"?"week":"cycle"} ✓`:`${sgShort(n)}: unticked`,snap); });
   const withBuys=SG_REGULAR.filter(([n])=>{ const sh=SHOP_DB[idx(n)]; return sh&&liveBuys(sh,N).need.length; }), nDone=withBuys.filter(([n,w])=>shopDone(n,w)).length, sgh=host.querySelector(".sghead b"); if(sgh) sgh.insertAdjacentHTML("afterend",` <span class="pill${nDone===withBuys.length?" g":""}" style="margin-left:6px">${nDone} / ${withBuys.length} shops done</span>`);
-  host.querySelectorAll(".sgtile").forEach(t=>t.onclick=()=>{ const i=+t.dataset.i, sh=SHOP_DB[i]; openSheet({title:sh.n,sub:`${sh.cur}${sh.when?" · "+sh.when:""}`,build(f){ f.innerHTML=shopBody(i); }}); });
+  host.querySelectorAll(".sgtile").forEach(t=>t.onclick=e=>{ if(e.target.closest(".sgtick")) return; const i=+t.dataset.i, sh=SHOP_DB[i]; openSheet({title:sh.n,sub:`${sh.cur}${sh.when?" · "+sh.when:""}`,build(f){ f.innerHTML=shopBody(i); }}); });
   on("sgAll",()=>openSheet({title:"All shops & packs",sub:"Tap one to see what it sells.",build(f){
     f.innerHTML=`<h3 class="sgsec">Shops</h3><div class="card dcard sggrp">${regIdx.map(fold).join("")}</div><h3 class="sgsec">Event shops</h3><div class="card dcard sggrp">${evIdx.map(fold).join("")}</div><h3 class="sgsec">Packs</h3><div class="card dcard sggrp">${packIdx.map(fold).join("")}</div>
       <h3 class="sgsec">Reference</h3><div class="card dcard sggrp"><details class="fold"><summary><span class="grow">How I pick</span></summary><div class="fbody"><ul class="sgrules">${SHOP_RULES.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div></details>

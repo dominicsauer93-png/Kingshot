@@ -391,8 +391,10 @@ const GR_PREP=[
   [/armament/i,()=>["Small speedups only — keep big ones for KvK"]],
   [/fantasy theater/i,()=>["Do the daily Theater Notes missions (10 am Brisbane reset) → Amulets","Climb before claiming — Floor 7 = 6,800 tokens + Fanstars","Shop: Mythic Gear chest? 1,000 · Mithril? 500 · Truegold 200 (cheapest tier)"]]];
 // sidebar list: show only whole rows that fit above the Update button
-function fitSideUp(){ const su=$("#sideUp"); if(!su) return; const B=[...su.querySelectorAll("button")]; B.forEach(b=>b.hidden=false);
-  requestAnimationFrame(()=>{ const bottom=su.getBoundingClientRect().bottom; B.forEach(b=>{ if(b.getBoundingClientRect().bottom>bottom+1) b.hidden=true; }); su.hidden=!B.some(b=>!b.hidden); }); }
+function fitSideUp(){ const su=$("#sideUp"); if(!su) return; const B=[...su.querySelectorAll("button")]; if(!B.length){ su.hidden=true; return; } su.hidden=false; B.forEach(b=>b.hidden=false);
+  requestAnimationFrame(()=>{ const f=$("#quickBtn"), fr=f&&getComputedStyle(f).display!=="none"?f.getBoundingClientRect():null;
+    const bottom=Math.min(su.getBoundingClientRect().bottom,fr&&fr.left<su.getBoundingClientRect().right?fr.top-8:Infinity);
+    B.forEach(b=>{ if(b.getBoundingClientRect().bottom>bottom+1) b.hidden=true; }); su.hidden=!B.some(b=>!b.hidden); }); }
 addEventListener("resize",()=>fitSideUp());
 // Eternity's Reach: exact countdown to the next run (9 pm Brisbane = 11:00 UTC), shown at the top of Get ready
 function erCountdownH(){ const e=(state.events||[]).find(x=>/eternity/i.test(x.n||"")); if(!e) return ""; const live=activeOcc(e), o=nextOcc(e); if(live||!o||o.past) return "";
