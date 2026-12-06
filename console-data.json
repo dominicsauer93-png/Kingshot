@@ -1001,7 +1001,7 @@
     {
       "n": "Pan",
       "l": "90",
-      "note": "Best for Archers · Lethality research\nSKILLS = Growth only → spend books on Cassia first, Pan last\n1. Skill 2 Good Steward 4→5 — 3,200 books (XP ✓, Close 1 ✓)\n2. Then Skill 4 Ways and Means 9→10 — unlocks after step 1 (900 books, XP ✓)",
+      "note": "Best for Archers · Lethality research\nSkills: all four at MAX — no books needed\nNEXT: level 90 → 100 (needs Emblems) — Kindred Soul unlocks the research tree",
       "skills": [
         {
           "l": 5,
@@ -1025,14 +1025,14 @@
       "em": 15,
       "lvlCost": "",
       "bookNext": {
-        "what": "Skill 2 Good Steward 4 → 5",
-        "books": 3200
+        "what": "",
+        "books": ""
       }
     },
     {
       "n": "Valora",
       "l": "90",
-      "note": "Best for Infantry · Health research · Bear Hunt\nNEXT SKILLS (after Cassia)\n1. Skill 3 4→5 — 4,000 books (XP ✓)\n2. Skill 2 4→5 — 3,200 books + Relationship Close 2 ✗\n3. Then Skill 4 Savage Advantage 9→10 — unlocks after steps 1+2 (900 books, XP ✓)",
+      "note": "Best for Infantry · Health research · Bear Hunt\nNEXT SKILL: Skill 3 4→5 (408 books); then Skill 4 Savage Advantage 9→10 (900 books)\nSkills 1 and 2 are MAX",
       "skills": [
         {
           "l": 10,
@@ -1116,7 +1116,7 @@
     {
       "n": "Cassia",
       "l": "40",
-      "note": "Best for ALL troops · Defense research\nKindred Soul: +20% Lethality + Health (best combat buff)\nBOOKS GO HERE FIRST (skill books in hand: 3,388)\n1. Skill 1 Recruiter 6→7 — ready now (1,800 books ✓, XP ✓)\n2. Gift Cassia to Casual 1 Affinity — unlocks Skill 4 (+5,000 Rally Capacity) and Skill 2\n3. Skill 3 Commando 4→5 (Lethality + Health) — 3,000 books ✓, XP 53,400 / 595,800 ✗ (tap Learn)\n4. Skill 2 Firepower 5→6 (Attack + Defense) — 2,500 books ✓, XP ✓, needs Casual 1\nNEXT LEVEL: 40 → 50 (needs Emblems)",
+      "note": "Best for ALL troops · Defense research\nKindred Soul: +20% Lethality + Health (best combat buff)\nBOOKS GO HERE FIRST (books in hand: see Emblems & books)\n1. Skill 1 Recruiter 6→7 — ready now (1,800 books ✓, XP ✓)\n2. Gift Cassia to Casual 1 Affinity — unlocks Skill 4 (+5,000 Rally Capacity) and Skill 2\n3. Skill 3 Commando 4→5 (Lethality + Health) — 3,000 books ✓, XP 53,400 / 595,800 ✗ (tap Learn)\n4. Skill 2 Firepower 5→6 (Attack + Defense) — 2,500 books ✓, XP ✓, needs Casual 1\nNEXT LEVEL: 40 → 50 (needs Emblems)",
       "skills": [
         {
           "l": 6,
@@ -5400,7 +5400,13 @@
     "emblems": 13,
     "books": 1976,
     "rate": "",
-    "seen": "2026-11-09"
+    "seen": "2026-11-09",
+    "study": {
+      "m": "Roman",
+      "skill": 1,
+      "what": "Combat skill 1",
+      "ends": 1796708971345
+    }
   },
   "formations": [
     {
