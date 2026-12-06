@@ -154,7 +154,7 @@ function renderPlan(){
   renderShopsPacks(); renderReminders(); renderShopGuide(); renderBestValue();
 }
 function renderData(){
-  $("#idstrip").innerHTML=idFields.map(([k,l])=>tileH({label:l,value:esc(k==="day"?kingdomDay():k==="power"&&num(state.account.power)>0?fmtBig(num(state.account.power)):(state.account[k]||"—")),txt:true})).join("");
+  $("#idstrip").innerHTML=idFields.map(([k,l])=>tileH({label:l,value:esc(k==="day"?kingdomDay():k==="power"&&num(state.account.power)>0?fmtBig(num(state.account.power)):(k==="tc"?String(state.account[k]||"—").replace(/^Truegold Lv\.?\s*/i,"TG "):state.account[k]||"—")),txt:true})).join("");
   $$("#idstrip .tile").forEach(t=>t.onclick=openAccountSheet);
 }
 function openAccountSheet(){ const a=state.account; openSheet({title:"Account",sub:"Your governor details.",build(f){

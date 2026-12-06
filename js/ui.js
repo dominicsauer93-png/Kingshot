@@ -145,9 +145,9 @@ function initTheme(){
    ===================================================================== */
 const TABS=["Home","Upgrade","Heroes","Governor","Town","Shop","Progress","Data"], NAV=TABS; // phones show 5 + More (CSS hides Shop, Progress, Settings there)
 const MORE_TABS=["Shop","Progress","Data"];
-const SUBS={Heroes:["Formations","Shards","Hero Gear","Widgets"],Governor:["Gov Gear","Charms","Pets","Masters"],Town:["Research","Buildings","Troops","Resources","Gathering"],Shop:["Free shops","Paid"],Progress:["Overview","Mystic Trials"],Data:["Account","Sync","Reminders","Update all"]};
+const SUBS={Heroes:["Formations","Shards","Hero Gear","Widgets"],Governor:["Gov Gear","Charms","Pets","Masters"],Town:["Research","Buildings","Resources","Gathering"],Shop:["Free shops","Paid"],Progress:["Overview","Mystic Trials"],Data:["Account","Sync","Reminders","Update all"]};
 const TAB_ALIAS={Army:"Town",Build:"Town",Base:"Town",Gear:"Governor",Power:"Progress",Supply:"Heroes",Rally:"Heroes",Plan:"Shop",Events:"Home",Vault:"Data",Settings:"Data"};
-const SUB_ALIAS={Roster:"Formations",Heroes:"Formations",Governor:"Gov Gear",T11:"Research"}; // old tab names
+const SUB_ALIAS={Roster:"Formations",Heroes:"Formations",Governor:"Gov Gear",T11:"Research",Troops:"Resources"}; // old tab names
 const TAB_ICON={
   Home:'<path d="M4 21V10l3-2V4h3v2l2-1.5L14 6V4h3v4l3 2v11h-6v-5h-4v5z"/>',
   Upgrade:'<path d="M12 20V5M6 11l6-6 6 6"/><path d="M5 20h14"/>',
@@ -191,12 +191,13 @@ function setTab(tab,sub,scroll,fromHistory){
   else if(scroll!==false) window.scrollTo({top:0,behavior:"instant"});
   if(changed&&navReady){ const h=page.querySelector(".phead h1"); if(h){ h.tabIndex=-1; h.focus({preventScroll:true}); } } // screen readers hear the new page
   if(changed) scheduleSave(true);
+  if(typeof fitSideUp==="function") fitSideUp(); // the sidebar list re-measures: room differs per page
 }
 function tabFromHash(){
   let [t,s]=(location.hash||"").replace(/^#/,"").split("/");
   const tabSlug=x=>slug(x)===t||slug(lbl(x))===t;
   let tab=TABS.find(tabSlug)||TAB_ALIAS[Object.keys(TAB_ALIAS).find(k=>slug(k)===t)]; if(!tab) return null;
-  if(s==="heroes"||s==="roster") s="formations"; if(s==="governor") s="gov-gear"; if(s==="t11") s="research"; // old link names
+  if(s==="heroes"||s==="roster") s="formations"; if(s==="governor") s="gov-gear"; if(s==="t11") s="research"; if(s==="troops") s="resources"; // old link names
   if(s==="shop-guide") s="free-shops"; if(s==="best-value"||s==="shops-packs") s="paid";
   const subSlug=x=>slug(x)===s||slug(lbl(x))===s;
   let sub=SUBS[tab]&&SUBS[tab].find(subSlug);

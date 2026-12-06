@@ -207,9 +207,7 @@ function renderWeekly(){
   const done=(state.doneLog||[]).filter(x=>x.d>first.d);
   const up=(state.events||[]).map(e=>({e,o:nextOcc(e)})).filter(x=>x.o&&!x.o.past&&x.o.days>0&&x.o.days<=7).sort((x,y)=>x.o.days-y.o.days).slice(0,5);
   const mo=(state.packMonths||{})[gameToday().slice(0,7)];
-  const spark=H.filter(x=>x.d>=first.d).map(x=>num(x.v.power)), lo=Math.min(...spark), hi=Math.max(...spark);
   box.innerHTML=`<div class="card"><div class="rowb"><b style="font-size:16px">${esc(fd(first.d))} → ${esc(fd(last.d))}</b><span>${sgn(dlt("power"))} power</span></div>
-    <div class="wspark">${spark.map(v=>`<i style="height:${hi>lo?20+80*(v-lo)/(hi-lo):60}%"></i>`).join("")}</div>
     <div class="rcrows">
       <div class="rcrow"><span>Hero stars</span><b class="mono">${sgn(dlt("stars"))}</b></div>
       <div class="rcrow"><span>Lethality / Health</span><b class="mono">${sgn(dlt("leth"))} / ${sgn(dlt("hp"))}</b></div>
@@ -225,12 +223,12 @@ function weekDelta(key){ const H=(state.history||[]).slice().sort((a,b)=>a.d.loc
   return {d:num(last.v[key])-num(first.v[key]),spark:H.filter(x=>x.d>=first.d).map(x=>num(x.v[key])),from:first.d}; }
 function reportCard(id,{title,pkey,rows,doneRe}){
   const box=$("#"+id); if(!box) return;
-  const w=pkey?weekDelta(pkey):null, sp=w?w.spark:[], lo=Math.min(...sp), hi=Math.max(...sp);
+  const w=pkey?weekDelta(pkey):null;
   const done=(state.doneLog||[]).filter(x=>w&&x.d>w.from&&doneRe&&doneRe.test(x.t));
   const sgn=v=>v>0?`<span class="ok">+${fmtBig(v)}</span>`:v<0?`<span class="bad">−${fmtBig(-v)}</span>`:'<span class="faint">no change</span>';
-  box.innerHTML=`<div class="rowb"><b style="font-size:16px">${esc(title)}</b>${w?`<span>${sgn(w.d)} power <span class="faint">this week</span></span>`:""}</div>`+
-    (sp.length>1&&hi>lo?`<div class="wspark">${sp.map(v=>`<i style="height:${hi>lo?20+80*(v-lo)/(hi-lo):60}%"></i>`).join("")}</div>`:"")+
-    `<div class="rcrows">${rows.filter(Boolean).map(([a,b])=>`<div class="rcrow"><span>${a}</span><b>${b}</b></div>`).join("")}</div>`+
+  const R2=rows.filter(Boolean), slim=!R2.length&&!done.length; box.classList.toggle("rslim",slim); // nothing but the power line: a one-line strip, not a card
+  box.innerHTML=`<div class="rowb"><b style="font-size:16px">${esc(title)}</b>${w?`<span>${sgn(w.d)} power <span class="faint">since ${esc(fd(w.from))}</span></span>`:""}</div>`+
+    (R2.length?`<div class="rcrows">${R2.map(([a,b])=>`<div class="rcrow"><span>${a}</span><b>${b}</b></div>`).join("")}</div>`:"")+
     (done.length?`<p style="margin:10px 0 4px"><b>Done this week</b></p><ul class="wdone">${done.slice(-5).reverse().map(x=>`<li><span>${esc(String(x.t).replace(/^Done:\s*/,""))}</span><span class="wd-d">${esc(fd(x.d))}</span></li>`).join("")}</ul>`:""); }
 function renderReports(){ // power trend + done list; the tiles and next-up list below carry the numbers
   reportCard("hgReport",{title:"Hero Gear",pkey:"p:Hero Gear",doneRe:/helm|gloves|chest|boots|imbue|mastery/i,rows:[
