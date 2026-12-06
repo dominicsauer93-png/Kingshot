@@ -344,9 +344,10 @@ const mRes=()=>state.masterRes||(state.masterRes={emblems:0,books:0,rate:""});
 const M_TAB={a:{em:[8,16,24,32,40,48,56,64,72,80],pw:86400,buff:"+0.6% Attack + Defense"},
   c:{em:[10,20,30,40,50,60,70,80,90,100],pw:108000,buff:"+0.6% Lethality + Health"},
   b:{em:[20,40,80,120,160,200,240,280,320,360],pw:144000,buff:"+0.8% Lethality + Health"},
-  d:{em:[20,40,60,80,100,120,140,160,180,200],pw:144000,buff:"+0.8% Lethality + Health"}};
-const M_TAB_OF={Cassia:"b",Guinevere:"c",Isnor:"c",Olander:"d"}; // best guess — others use the 8-step table
-const M_COST_OK={Cassia:1,Roman:1,Aena:1}; // tables checked against the game's advancement screen (Cassia 20 → 360, Roman and Aena 8 → 80, 6 Dec 2026)
+  d:{em:[20,40,60,80,100,120,140,160,180,200],pw:144000,buff:"+0.8% Lethality + Health"},
+  e:{em:[12,24,36,48,60,72,84,96,108,120],pw:108000,buff:"+0.6% Lethality + Health"}};
+const M_TAB_OF={Cassia:"b",Guinevere:"e",Isnor:"c",Olander:"d"}; // best guess — others use the 8-step table
+const M_COST_OK={Cassia:1,Roman:1,Aena:1,Guinevere:1}; // tables checked against the game's advancement screen (Cassia 20 → 360, Roman and Aena 8 → 80, Guinevere 12 → 120, 6 Dec 2026)
 const mTab=m=>M_TAB[m.ctab||M_TAB_OF[m.n]||"a"];
 // em[k] = Emblems to break through level 10·(k+1). A master sitting on a breakpoint (20, 50 …) still has to break it,
 // so the next cost belongs to that breakpoint: Lv 20 → em[1], Lv 25 → em[2] (break 30). Checked: Catherine Lv 50 = 40, Olander Lv 20 = 40.
@@ -437,7 +438,7 @@ function openMastSheet(m){
     if(!info) f.appendChild(fld("Name",{value:m.n,set:v=>m.n=v}));
     f.appendChild(fld("Affinity level (0–100)",{type:"num",value:m.l,get:()=>m.l,set:v=>m.l=String(v),min:0,max:100}));
     f.appendChild(frow(fld(`${m.n}'s own Emblems`,{type:"num",value:num(m.em),get:()=>m.em,set:v=>m.em=v}),fld("Emblems for next level",{type:"num",value:m.lvlCost,get:()=>m.lvlCost,allowEmpty:true,ph:String(mNextCost(Object.assign({},m,{lvlCost:""}))),set:v=>{ m.lvlCost=v; m.lvlCostFor=v===""?null:mBreak(m); },hint:"Type the cost from the game's advancement screen. It applies to this level only; after you level up the app goes back to an estimate (marked est.)."})));
-    f.appendChild(fld("Cost table",{type:"select",value:m.ctab||M_TAB_OF[m.n]||"a",options:[["a","8 → 80 Emblems · 86,400 power · Attack + Defense"],["c","10 → 100 · 108,000 power · Lethality + Health"],["b","20 → 360 · 144,000 power · Lethality + Health"],["d","20 → 200 · 144,000 power · Lethality + Health"]],set:v=>m.ctab=v}));
+    f.appendChild(fld("Cost table",{type:"select",value:m.ctab||M_TAB_OF[m.n]||"a",options:[["a","8 → 80 Emblems · 86,400 power · Attack + Defense"],["c","10 → 100 · 108,000 power · Lethality + Health"],["b","20 → 360 · 144,000 power · Lethality + Health"],["d","20 → 200 · 144,000 power · Lethality + Health"],["e","12 → 120 · 108,000 power · Lethality + Health"]],set:v=>m.ctab=v}));
     const bn=m.bookNext||(m.bookNext={what:"",books:""});
     f.appendChild(frow(fld("Next skill step",{value:bn.what,ph:"e.g. Skill 3 4 → 5",set:v=>bn.what=v}),fld("Books for it",{type:"num",value:bn.books,get:()=>bn.books,allowEmpty:true,set:v=>bn.books=v})));
     const how=infoBox(); f.appendChild(how);
