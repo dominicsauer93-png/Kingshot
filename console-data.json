@@ -1950,7 +1950,7 @@
     ]
   },
   "ui": {
-    "tab": "Data",
+    "tab": "Governor",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -5371,7 +5371,12 @@
     "fh": {
       "learned": [
         457888,
-        457888
+        457888,
+        87751,
+        87751,
+        87751,
+        87751,
+        87751
       ]
     },
     "gov": {
@@ -5389,38 +5394,7 @@
       "you": 72090
     }
   },
-  "pgPending": [
-    {
-      "k": "fh",
-      "a": "Hero Gear",
-      "base": 16657321,
-      "d": "2026-12-03"
-    },
-    {
-      "k": "fh",
-      "a": "Hero Gear",
-      "base": 16657321,
-      "d": "2026-12-03"
-    },
-    {
-      "k": "fh",
-      "a": "Hero Gear",
-      "base": 16657321,
-      "d": "2026-12-03"
-    },
-    {
-      "k": "fh",
-      "a": "Hero Gear",
-      "base": 16657321,
-      "d": "2026-12-03"
-    },
-    {
-      "k": "fh",
-      "a": "Hero Gear",
-      "base": 16657321,
-      "d": "2026-12-03"
-    }
-  ],
+  "pgPending": [],
   "webMonthly": true,
   "masterRes": {
     "emblems": 13,
