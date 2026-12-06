@@ -2,7 +2,7 @@
   "account": {
     "tc": "Truegold Lv. 8",
     "day": "485",
-    "power": "372200233",
+    "power": "381183835",
     "vip": "9",
     "spender": "Low–mid",
     "goal": "Main",
@@ -611,63 +611,63 @@
   "pillars": [
     {
       "name": "Building",
-      "v": 9966435,
+      "v": 9988067,
       "b": 8537269,
       "g": "S",
       "pct": 97
     },
     {
       "name": "Troop",
-      "v": 209604012,
+      "v": 221351146,
       "b": 226297575,
       "g": "A",
       "pct": 95
     },
     {
       "name": "Hero",
-      "v": 35646447,
+      "v": 34984641,
       "b": 23484260,
       "g": "SS",
       "pct": 98
     },
     {
       "name": "Hero Gear",
-      "v": 16657321,
+      "v": 17096076,
       "b": 14161916,
       "g": "S",
       "pct": 96
     },
     {
       "name": "Governor Gear",
-      "v": 9767520,
+      "v": 10012320,
       "b": 11480409,
       "g": "A",
       "pct": 96
     },
     {
       "name": "Governor Charm",
-      "v": 13666400,
+      "v": 13864800,
       "b": 9383040,
       "g": "SS",
       "pct": 99
     },
     {
       "name": "Tech",
-      "v": 29680945,
+      "v": 30006945,
       "b": 14483939,
       "g": "SSS",
       "pct": 98
     },
     {
       "name": "Pet",
-      "v": 23794560,
+      "v": 23976840,
       "b": 22741171,
       "g": "S",
       "pct": 98
     },
     {
       "name": "Master",
-      "v": 19867000,
+      "v": 19903000,
       "b": 45930800,
       "g": "C",
       "pct": 94
@@ -1776,7 +1776,7 @@
     },
     {
       "k": "Radiant Spire (ALL stats — full power)",
-      "v": "46",
+      "v": "41",
       "log": [
         {
           "d": "2026-09-15",
@@ -1833,6 +1833,10 @@
         {
           "d": "2026-11-24",
           "v": 46
+        },
+        {
+          "d": "2026-12-06",
+          "v": 41
         }
       ]
     }
@@ -1997,7 +2001,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Buildings": true
+      "Mystic": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -3780,22 +3784,22 @@
     {
       "d": "2026-12-06",
       "v": {
-        "power": 372200233,
+        "power": 381183835,
         "leth": 87,
         "hp": 78.8,
         "kills": 12795461,
         "kd": 4.172,
         "attWR": 36.98,
         "defWR": 92.21,
-        "p:Building": 9966435,
-        "p:Troop": 209604012,
-        "p:Hero": 35646447,
-        "p:Hero Gear": 16657321,
-        "p:Governor Gear": 9767520,
-        "p:Governor Charm": 13666400,
-        "p:Tech": 29680945,
-        "p:Pet": 23794560,
-        "p:Master": 19867000,
+        "p:Building": 9988067,
+        "p:Troop": 221351146,
+        "p:Hero": 34984641,
+        "p:Hero Gear": 17096076,
+        "p:Governor Gear": 10012320,
+        "p:Governor Charm": 13864800,
+        "p:Tech": 30006945,
+        "p:Pet": 23976840,
+        "p:Master": 19903000,
         "stars": 486
       }
     }
