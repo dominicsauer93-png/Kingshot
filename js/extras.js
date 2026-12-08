@@ -78,6 +78,8 @@ function tgNextNeed(){ if(typeof BUILD_TIERS==="undefined"||!state.buildings) re
   return tg?{need:tg,what:`next ${n} building step${n>1?"s":""} need ${fmt(tg)} Truegold`}:null; }
 
 /* ---------- Home: bag check ---------- */
+let bagSnap=null; // current bag values, for "checked today" when the bag is updated elsewhere (Update all)
+function markBagChecked(){ if(!bagSnap) renderBagCheck(); if(!bagSnap) return; state.bagCheck={d:fcToday(),v:bagSnap()}; renderBagCheck(); }
 function renderBagCheck(){
   const box=$("#bagCheck"); if(!box) return;
   const bc=state.bagCheck||{}, prev=bc.v||{}, days=bc.d?Math.round((new Date(fcToday())-new Date(bc.d))/864e5):null;
@@ -88,6 +90,7 @@ function renderBagCheck(){
     ["Governor","shield",[T("threads"),M("Satin"),M("Vision"),T("designs"),M("Guides"),M("Master Emblems"),M("Skill books")]],
     ["Town","flask",[M("Truegold"),M("Tempered TG"),M("TG Dust"),M("Gold")]]];
   const ALL=GROUPS.flatMap(g=>g[2]), val=it=>num(it[1]()[it[2]]);
+  bagSnap=()=>Object.fromEntries(ALL.map(it=>[it[3],val(it)]));
   const ch=it=>{ const p=prev[it[3]]; if(p==null) return ""; const d=val(it)-num(p); return d>0?`<span class="ok">▲ ${fmt(d)}</span>`:d<0?`<span class="bad">▼ ${fmt(-d)}</span>`:""; };
   const key=it=>BLK.includes(it[3])||!!(need[it[3]]&&need[it[3]].need), allBag=!!state.ui.bagAll; // short list = what blocks your next upgrades
   const sub=it=>{ const n=need[it[3]]; return n&&n.need?`<small class="${n.short?"warn":"ok"}" title="${esc(n.what)}">${n.short?`${fmt(n.short)} short for next`:"enough for next ✓"}</small>`:""; };
@@ -101,7 +104,7 @@ function renderBagCheck(){
   on("bcAll",()=>{ state.ui.bagAll=!allBag; scheduleSave(); renderBagCheck(); });
   box.querySelectorAll("[data-i]").forEach(x=>{ const it=ALL[+x.dataset.i]; x.onfocus=()=>x.select(); x.onkeydown=e=>{ if(e.key==="Enter") x.blur(); };
     x.onchange=()=>{ if(!/\d/.test(x.value)){ x.value=fmt(val(it)); return; } it[1]()[it[2]]=Math.max(0,Math.round(num(x.value))); x.value=fmt(val(it)); box.querySelector(`[data-ch="${x.dataset.i}"]`).innerHTML=ch(it); scheduleSave(); }; });
-  on("bcSave",()=>{ state.bagCheck={d:fcToday(),v:Object.fromEntries(ALL.map(it=>[it[3],val(it)]))}; afterEdit(); toast("Bag saved"); });
+  on("bcSave",()=>{ state.bagCheck={d:fcToday(),v:bagSnap()}; afterEdit(); toast("Bag saved"); });
 }
 
 /* ---------- Home: what's out of date — the console can't read the game, so it says what to refresh ---------- */
