@@ -981,7 +981,8 @@
       "tgt": 30,
       "soon": "2026-12-07",
       "note": "Gen 8 — S for rally/KvK and Bear lead. General shards go here first. Goal 5★",
-      "rally": false
+      "rally": true,
+      "focus": true
     },
     {
       "n": "Diego",
@@ -991,7 +992,8 @@
       "tgt": 30,
       "soon": "2026-12-07",
       "note": "Gen 8 — S for KvK lead. Roulette hero (fan guides; check in game): spins give his shards, so General shards go to Luna. Goal 5★ after Luna",
-      "rally": false
+      "rally": true,
+      "focus": true
     },
     {
       "n": "Liz",
@@ -1971,7 +1973,7 @@
     ]
   },
   "ui": {
-    "tab": "Data",
+    "tab": "Heroes",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2010,7 +2012,7 @@
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
-      "Heroes": "Hero Gear",
+      "Heroes": "Shards",
       "Shop": "Paid",
       "Governor": "Charms",
       "Progress": "Overview",
@@ -4879,6 +4881,10 @@
     {
       "d": "2026-12-03",
       "t": "Ultra Value Monthly Card renewed"
+    },
+    {
+      "d": "2026-12-08",
+      "t": "New hero removed"
     }
   ],
   "bagCheck": {
