@@ -24,6 +24,10 @@ Full guide, ranking table and full history: the Eternity's Reach event note in `
 - Hall of Heroes sells every season except the newest. Seasons: S7 Ava, Wee & Woo, Charles · S6 Triton, Sophia, Yang · S5 Long Fei, Thrud, Vivian · S4 Margot, Rosa, Alcar · S3 Eric, Petra, Jaeger · S2 Zoe, Hilde, Marlin · S1 Helga, Jabel, Amadeus, Saul.
 - Only use confirmed numbers; mark guesses.
 
+## Templates
+- `templates/` holds the repeating patterns: pack price ladder (`packs.md`), event layouts (`event-types.md`), icon key (`icons.md`) and the fewest screenshots to ask for (`checklist.md`).
+- When the user says "use the templates", or sends a new event, read `templates/README.md` first: fill in what the templates already know (mark it `(template)`) and only ask for what `checklist.md` lists.
+
 ## Truegold building levels
 - Every building's level ladder lives in `BUILD_TIERS` in `js/core.js`; the top step listed is the highest level out so far ("max for now").
 - When TG 9 / TG 10 come out, append their steps (to, wood, stone, iron, TG, TTG) to each building there. Buildings at the old top then continue automatically — nothing else to change. Only use confirmed costs; mark guesses.
