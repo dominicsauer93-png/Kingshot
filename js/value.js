@@ -10,7 +10,9 @@ const VALUE_ITEMS=[["tg","Truegold"],["gen","General shards"],["designs","Charm 
 const GEMS_PER_SHARD=1500; // gems count as Hero Roulette spins: ~1 shard per 1,500 gems
 const VALUE_DB=[
   {n:"Truegold Weekly Card",seen:"2026-10-19",a:7.99,pc:"4,600%",on:"always",wk:true,y:{tg:144}},
-  {n:"Intel Monthly Pass",seen:"2026-10-19",a:7.99,pc:"4,625%",on:"always",y:{tg:105,gems:2500}},
+  {n:"Intel Monthly Card — Epic",seen:"2026-12-08",a:7.99,pc:"5,350%",on:"always",y:{tg:130,gems:2500},x:"80× 1h speedups · 2,500 VIP points · 50 Gov gear chests (?) · 28× 100 Enhancement XP",note:"80 Truegold now + 50 from Intel missions (10 and 50 missions)"},
+  {n:"Intel Monthly Card — Mythic",seen:"2026-12-08",a:14.99,pc:"5,500%",on:"always",y:{tg:250,gems:5000},x:"200× 1h speedups · 4,000 VIP points · 125 Gov gear chests (?) · 28× 100 Enhancement XP",note:"200 Truegold now + 50 from Intel missions"},
+  {n:"Sign-in & Earn It (Epic, 7 days)",seen:"2026-12-08",a:1.49,pc:"7,111%",on:"always",y:{designs:2,guides:2,tg:10,gen:2},x:"1K gem box (?) · 4× 1h speedups · 10 red scrolls (?) · 2 map scrolls (?)",note:"Cheap — log in 7 days to collect it all"},
   {n:"Truegold Dust Weekly Card",seen:"2026-10-19",a:7.99,on:"always",wk:true,y:{dust:180}},
   {n:"Truegold Myth",seen:"2026-10-26",a:14.99,pc:"4,900%",on:"always",y:{dust:430,gems:5000}},
   {n:"Weekly Benefits — Mythic Governor Charm",seen:"2026-10-26",a:14.99,pc:"6,500%",on:"always",wk:true,y:{designs:150,gems:5000}},
