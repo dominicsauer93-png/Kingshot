@@ -98,6 +98,11 @@ const SHOP_DB=[
    skip:["Leftover essence is lost when it ends — spend it all"],
    items:[["28 Forgehammers",200,40],["Mithril",160,25],["100 thread spools",40,100],["20 Truegold",40,50],["Hero shard (3 heroes)",20,1075],["32 Charm Designs or Guides",80,100],["28 Lucky chests",200,100],["8–9 × 1 h speedups",40,100]],
    note:"Essence: Value Pack A$7.99 = 300 (1 a day) is the best per dollar."},
+  {n:"Adventure Stall",cur:"Adventure Coins (you had 85 on 8 Dec)",when:"Waypost Sojourner, 5 days (8–13 Dec 2026, ends 00:00 UTC = 10 am Brisbane)",seen:"2026-12-08",
+   best:["Every day: 68 Truegold (30) × 2 — the best deal here, Truegold is 328 / 1,242","Custom Mythic Hero Gear chest (100) × 10 — you have 0 Mythic Gear","180 Gilded Threads (20) — you have 95","28 Charm Designs (20) — you have 199","Every day: 12 General Mythic shards (50) × 2","Mithril (40) if coins are left — cheaper than any other shop"],
+   skip:["Forgehammers (90 for 100) — only if coins are left after the list above","Satin (18K) — you have 7,099","Speedups, pet food, pet chest, taming marks, house puzzle piece","Coins are short (about 1,750 from the shell milestones + daily tasks) — spend only on the list above"],
+   items:[["Truegold × 68 (HOT, 2 a day)",30,2],["General Mythic shard × 12 (HOT, 2 a day)",50,2],["Forgehammer × 90 (HOT, 2 a day)",100,2],["Mithril × 1",40,25],["Custom Mythic Hero Gear chest × 1",100,10],["Orange puzzle with a house (?) × 1",10,300],["Lucky Hero Gear chest × 36","? (cut off)","?"],["Forgehammer × 36","? (cut off)","?"],["Truegold × 18","? (cut off)","?"],["Artisan's Vision × 34",20,100],["Gilded Threads × 180",20,100],["Satin × 18K",20,100],["Charm Design × 28",20,100],["Charm Guide × 28",20,100],["Pet food × 5,400",20,50],["Pet chest (?) × 8",25,50],["Common taming mark × 12",100,50],["1 h speedup × 10",10,200],["1 h learning speedup × 10",10,200],["1 h training speedup × 10",10,200],["5 min speedup × 10",1,9999]],
+   note:"Coins: shell milestones (50 / 200 / 500 / 1,000 / 2,000 / 3,000 / 5,000 shells → 25 / 75 / 150 / 200 / 300 / 400 / 600 coins), Daily Drill tasks (login 10, spend 350 → 15, spend 600 → 20, spend 1,000 → 30), and coin packs: Free (5 coins, daily — claim it), Ordinary 1 A$1.49 = 20 coins (3,600%), Ordinary 2 A$2.99 = 40 (3,600%), Ordinary 3 A$7.99 = 80 (3,300%), Uncommon A$14.99 = 120 (3,000%); Rare / Epic / Mythic are under 3,000% — skip. Daily Drill also pays for spending 50 / 150 coins (1 / 2 General shards) — so spend some coins every day. Waypost Sojourner pass (Minstrel Legends, 4,500%) bought 8 Dec: 150 gems a level, shells, keys, Lucky chests, General shards; after 4,500 points every 500 more = an extra supply chest."},
   {n:"Weekly Benefits Card — Mythic",cur:"A$14.99 each",when:"Weekly (7 days), up to 5 cards",seen:"2026-10-26",
    best:["Governor Charm — 150 Designs + 150 Guides (best Designs per A$: 10)"],
    skip:["Governor Gear — its 90 gold chests are random, Threads not guaranteed","Hero Gear — hammers aren't the blocker","Pet, Building"],
@@ -145,7 +150,7 @@ const EVENT_SHOPS=[
   [/officer project/i,"Officer Project"],[/fishing/i,"Fishing Tournament"],[/sanctuary/i,"Sanctuary Battle"],[/tri-alliance/i,"Tidal Shop"],
   [/alliance mobilization/i,"Alliance Mobilization"],[/armament/i,"Armament Competition"],[/strongest governor/i,"Strongest Governor"],
   [/merchant empire/i,"Merchant Empire"],[/alliance brawl/i,"Alliance Brawl"],[/golden glaives/i,"Golden Glaives"],[/flamedragon|dragon banquet/i,"Flamedragon Tyrant"],
-  [/halloween/i,"Halloween Party"],[/fantasy theater/i,"Theater Shop (Fantasy Theater)"],[/mystic trial/i,"Trial Shop"],[/finder'?s fortune/i,"Finder's Fortune"]];
+  [/halloween/i,"Halloween Party"],[/fantasy theater/i,"Theater Shop (Fantasy Theater)"],[/mystic trial/i,"Trial Shop"],[/finder'?s fortune/i,"Finder's Fortune"],[/waypost|adventure stall/i,"Adventure Stall"]];
 const evShopSaved=name=>SHOP_DB.some(x=>x.n===name);
 const STALE_DAYS=45; // shop / deal data older than this gets a "check" marker
 const staleDays=d=>d?Math.round((new Date(gameToday())-new Date(d))/864e5):0;
@@ -156,7 +161,7 @@ function eventShopProgress(){ const all=[...new Set(EVENT_SHOPS.map(x=>x[1]))]; 
 
 // the page: a simple shopping list first (one tile per shop, what to buy right now), details tucked below
 const SG_REGULAR=[["Trial Shop","Weekly"],["Arena Shop","Weekly"],["Alliance Championship Shop","Weekly"],["KvK Shop (Kingdom of Power)","Weekly"],["Swordland Shop","Every 2 weeks"],["Tidal Shop","Every 2 weeks"],["Alliance Shop — weekly","Weekly"],["Alliance Shop — daily","Daily"]];
-const SG_EVENT=["Theater Shop (Fantasy Theater)","Halloween Party","Alliance Mobilization","Fishing Tournament","Hall of Heroes","Champagne Fair","Dragon's Caravan","Exclusive Gear Fund"];
+const SG_EVENT=["Theater Shop (Fantasy Theater)","Halloween Party","Alliance Mobilization","Fishing Tournament","Hall of Heroes","Champagne Fair","Dragon's Caravan","Adventure Stall","Exclusive Gear Fund"];
 // weekly tick-list: a shop ticked this period shows done; it resets when the shop refreshes
 function shopPeriod(when){ const t=gameToday(); if(/daily/i.test(when)) return t; const wk=weekKey(); if(/2 weeks/i.test(when)){ const n=Math.floor(new Date(wk+"T00:00:00Z").getTime()/(7*864e5)); return "2w"+Math.floor(n/2); } return wk; }
 const shopDone=(n,when)=>(state.shopTicks||{})[n]===shopPeriod(when);
