@@ -2011,7 +2011,7 @@
       "Base": "Troops",
       "Plan": "Shop guide",
       "Heroes": "Hero Gear",
-      "Shop": "Paid",
+      "Shop": "Free shops",
       "Governor": "Charms",
       "Progress": "Overview",
       "Town": "Buildings"
@@ -5605,5 +5605,8 @@
     "until": "2026-12-07",
     "target": 465
   },
-  "heroCheck": "2026-11-11"
+  "heroCheck": "2026-11-11",
+  "shopCoins": {
+    "Adventure Stall": 85
+  }
 }
