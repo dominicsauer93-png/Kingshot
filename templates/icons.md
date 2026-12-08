@@ -7,7 +7,7 @@ The small number in the bottom-right corner of an icon is how many you get.
 |---|---|
 | Gold block | Truegold |
 | Orange puzzle piece | General Mythic shard (any Mythic hero except Amadeus and Helga) |
-| Orange puzzle piece with a house | Not confirmed — ask |
+| Orange puzzle piece with a house | Mythic General Decoration Component — upgrades certain Mythic decorations |
 | Purple puzzle piece | Epic general shard |
 | Silver hammer with a gold crown | Forgehammer |
 | Blue crystal | Mithril |
@@ -29,7 +29,7 @@ The small number in the bottom-right corner of an icon is how many you get.
 | Meat leg "10" | Pet food ×10 |
 | Gold key | Gold key (chest key) |
 | Blue diamond | Gems |
-| Gold "V" badge with 100 / 1K | VIP points (assumed) |
+| Gold "V" badge with 100 / 1K | VIP points |
 | Purple chest with spool | Governor gear materials chest (assumed) |
 | Blue arrows "1 hr" | 1 h general speedup — book = learning, helmet = training, hammer = building |
 | Green arrows "5 min" | 5 min speedup |

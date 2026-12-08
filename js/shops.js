@@ -22,6 +22,7 @@ const ITEM_KEY=[
   ["Orange puzzle piece","General Mythic shard — any Mythic hero except Amadeus and Helga"],
   ["Purple puzzle piece","Epic general shard — not for your Mythic heroes"],
   ["Blue crystal","Mithril"],["Red / gold bottle","Elite Spices (master affinity)"],
+  ["Orange puzzle piece with a house","Mythic General Decoration Component — upgrades certain Mythic decorations"],
   ["Grey claw stone","Common taming mark"],["Lion badge","Pet promotion medallion"]
 ];
 const SHOP_DB=[
@@ -37,7 +38,7 @@ const SHOP_DB=[
   {n:"Trial Shop",cur:"Trial crystals",when:"Refreshes weekly",seen:"2026-10-26",
    best:["Mithril × 1 (2,500) — cheapest Mithril anywhere","Lucky Hero Gear chests (250, 20) — chance of Mythic, 15× cheaper than Arena","General Mythic shards (500, 10) — cheapest shards anywhere → Ava","Charm Designs (250, 40) — cheapest Designs"],
    skip:["Speedups, Guides unless Designs are covered"],
-   items:[["Mithril",2500,1],["General Mythic shard",500,10],["100 Enhancement XP",50,30],["Lucky Hero Gear chest",250,20],["Orange puzzle with a house (?)",1000,10],["Charm Design",250,40],["Charm Guide",250,40],["Truegold Dust",50,400],["Gov gear gold chest (random)",500,20],["1 h speedup",300,200]],
+   items:[["Mithril",2500,1],["General Mythic shard",500,10],["100 Enhancement XP",50,30],["Lucky Hero Gear chest",250,20],["Mythic General Decoration Component",1000,10],["Charm Design",250,40],["Charm Guide",250,40],["Truegold Dust",50,400],["Gov gear gold chest (random)",500,20],["1 h speedup",300,200]],
    note:"Best shop overall — check it every week."},
   {n:"Swordland Shop",cur:"Swordland coins",when:"Refreshes every 14 days",seen:"2026-10-26",
    best:["Gilded Threads × 50 (100 each) — your gov gear blocker","Charles shards (2,500, 6) — a second Charles source","Satin (1 each) with spare coins"],
@@ -100,8 +101,8 @@ const SHOP_DB=[
    note:"Essence: Value Pack A$7.99 = 300 (1 a day) is the best per dollar."},
   {n:"Adventure Stall",cur:"Adventure Coins (you had 85 on 8 Dec)",when:"Waypost Sojourner, 5 days (8–13 Dec 2026, ends 00:00 UTC = 10 am Brisbane)",seen:"2026-12-08",
    best:["Every day: 68 Truegold (30) × 2 — the best deal here, Truegold is 328 / 1,242","Custom Mythic Hero Gear chest (100) × 10 — you have 0 Mythic Gear","18 Truegold (10) × 50 — almost as cheap as the daily 68","180 Gilded Threads (20) — you have 95","28 Charm Designs (20) — you have 199","Every day: 12 General Mythic shards (50) × 2","36 Lucky Hero Gear chests (50) — chance of Mythic Gear, after the above","Mithril (40) if coins are left — cheaper than any other shop"],
-   skip:["Forgehammers — only with leftover coins; the daily 90 for 100 beats 36 for 50","Satin (18K) — you have 7,099","Speedups, pet food, pet chest, taming marks, house puzzle piece","Coins are short (about 1,750 from the shell milestones + daily tasks) — spend only on the list above"],
-   items:[["Truegold × 68 (HOT, 2 a day)",30,2],["General Mythic shard × 12 (HOT, 2 a day)",50,2],["Forgehammer × 90 (HOT, 2 a day)",100,2],["Mithril × 1",40,25],["Custom Mythic Hero Gear chest × 1",100,10],["Orange puzzle with a house (?) × 1",10,300],["Lucky Hero Gear chest × 36",50,30],["Forgehammer × 36",50,30],["Truegold × 18",10,50],["Artisan's Vision × 34",20,100],["Gilded Threads × 180",20,100],["Satin × 18K",20,100],["Charm Design × 28",20,100],["Charm Guide × 28",20,100],["Pet food × 5,400",20,50],["Pet chest (?) × 8",25,50],["Common taming mark × 12",100,50],["1 h speedup × 10",10,200],["1 h learning speedup × 10",10,200],["1 h training speedup × 10",10,200],["5 min speedup × 10",1,9999]],
+   skip:["Forgehammers — only with leftover coins; the daily 90 for 100 beats 36 for 50","Satin (18K) — you have 7,099","Speedups, pet food, pet chest, taming marks","Coins are short (about 1,750 from the shell milestones + daily tasks) — spend only on the list above"],
+   items:[["Truegold × 68 (HOT, 2 a day)",30,2],["General Mythic shard × 12 (HOT, 2 a day)",50,2],["Forgehammer × 90 (HOT, 2 a day)",100,2],["Mithril × 1",40,25],["Custom Mythic Hero Gear chest × 1",100,10],["Mythic General Decoration Component × 1",10,300],["Lucky Hero Gear chest × 36",50,30],["Forgehammer × 36",50,30],["Truegold × 18",10,50],["Artisan's Vision × 34",20,100],["Gilded Threads × 180",20,100],["Satin × 18K",20,100],["Charm Design × 28",20,100],["Charm Guide × 28",20,100],["Pet food × 5,400",20,50],["Pet chest (?) × 8",25,50],["Common taming mark × 12",100,50],["1 h speedup × 10",10,200],["1 h learning speedup × 10",10,200],["1 h training speedup × 10",10,200],["5 min speedup × 10",1,9999]],
    note:"Coins: shell milestones (50 / 200 / 500 / 1,000 / 2,000 / 3,000 / 5,000 shells → 25 / 75 / 150 / 200 / 300 / 400 / 600 coins), Daily Drill tasks (login 10, spend 350 → 15, spend 600 → 20, spend 1,000 → 30), and coin packs: Free (5 coins, daily — claim it), Ordinary 1 A$1.49 = 20 coins (3,600%), Ordinary 2 A$2.99 = 40 (3,600%), Ordinary 3 A$7.99 = 80 (3,300%), Uncommon A$14.99 = 120 (3,000%); Rare / Epic / Mythic are under 3,000% — skip. Daily Drill also pays for spending 50 / 150 coins (1 / 2 General shards) — so spend some coins every day. Waypost Sojourner pass (Minstrel Legends, 4,500%) bought 8 Dec: 150 gems a level, shells, keys, Lucky chests, General shards; after 4,500 points every 500 more = an extra supply chest."},
   {n:"Weekly Benefits Card — Mythic",cur:"A$14.99 each",when:"Weekly (7 days), up to 5 cards",seen:"2026-10-26",
    best:["Governor Charm — 150 Designs + 150 Guides (best Designs per A$: 10)"],
