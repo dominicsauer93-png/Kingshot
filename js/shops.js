@@ -156,7 +156,7 @@ const SHOP_DB=[
   {n:"Bank",cur:"Gems",when:"Deals tab — deposit locks for 24 h",seen:"2026-12-08",
    best:["Deposit the full 6,500 gems every day — you get them back plus 5% (325 gems) after 24 h. Free: about 2,275 gems a week, 9,750 a month."],
    skip:[],
-   items:[["Deposit (max 6,500 gems, 24 h)","6,500 gems","daily"],["Interest 5%","+325 gems","daily"]],
+   items:[["Deposit, once a day (back after 24 h)",6500,1],["Get back: deposit + 5%","6,825 gems",1]],
    note:"Max deposit is 6,500 gems (told by Dom, 8 Dec). Collect and re-deposit each day."},
   {n:"Top-up Deals",cur:"Top-up points",when:"Daily target + single top-up ladder",seen:"2026-12-08",
    best:["You've already claimed the 500 / 2,500 / 5,000 / 10,000 / 25,000 single top-up rewards"],
