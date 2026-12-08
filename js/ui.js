@@ -104,7 +104,9 @@ function fld(label,o){
       i.value=show(o.value); if(o.ph) i.placeholder=o.ph;
       i.oninput=()=>{ const raw=i.value.trim(); let v=raw===""&&o.allowEmpty?"":num(raw);
         if(v!==""&&o.min!=null) v=Math.max(o.min,v); if(v!==""&&o.max!=null) v=Math.min(o.max,v); o.set(v); afterEdit(); };
-      i.onfocus=()=>{ i.value=i.value.replace(/,/g,""); setTimeout(()=>i.select(),0); };
+      let justFocused=false; // a tap selects the number, so typing replaces it instead of adding to it
+      i.onfocus=()=>{ i.value=i.value.replace(/,/g,""); justFocused=true; setTimeout(()=>i.select(),0); };
+      i.onmouseup=e=>{ if(justFocused){ e.preventDefault(); justFocused=false; } };
       i.onblur=()=>{ if(o.get) i.value=show(o.get()); };
     } else {
       i.value=o.value||""; if(o.ph) i.placeholder=o.ph; if(o.list) i.setAttribute("list",o.list);
