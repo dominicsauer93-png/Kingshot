@@ -1239,7 +1239,7 @@
     },
     {
       "n": "Catherine",
-      "l": "50",
+      "l": "60",
       "em": 4,
       "lvlCost": 40,
       "skills": [
@@ -1248,7 +1248,7 @@
           "t": "g"
         },
         {
-          "l": 2,
+          "l": 3,
           "t": "g"
         },
         {
@@ -1964,7 +1964,7 @@
     ]
   },
   "ui": {
-    "tab": "Data",
+    "tab": "Shop",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2015,7 +2015,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Shards": true
+      "Masters": true
     },
     "tierAll": false,
     "progKey": "power",
