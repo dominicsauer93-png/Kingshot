@@ -904,8 +904,8 @@
     {
       "n": "Thrud",
       "need": 800,
-      "have": 90,
-      "pos": 26,
+      "have": 0,
+      "pos": 27,
       "tgt": 26,
       "rally": false
     },
@@ -920,7 +920,7 @@
     {
       "n": "Sophia",
       "need": 100,
-      "have": 1,
+      "have": 4,
       "pos": 29,
       "tgt": 29,
       "rally": false
@@ -937,7 +937,7 @@
     {
       "n": "Long Fei",
       "need": 400,
-      "have": 29,
+      "have": 31,
       "pos": 28,
       "tgt": 27,
       "rally": false
@@ -970,7 +970,7 @@
       "n": "Luna",
       "need": 0,
       "have": 0,
-      "pos": null,
+      "pos": 0,
       "tgt": 30,
       "soon": "2026-12-07",
       "note": "Gen 8 — S for rally/KvK and Bear lead. General shards go here first. Goal 5★",
@@ -980,7 +980,7 @@
       "n": "Diego",
       "need": 0,
       "have": 0,
-      "pos": null,
+      "pos": 0,
       "tgt": 30,
       "soon": "2026-12-07",
       "note": "Gen 8 — S for KvK lead. Roulette hero (fan guides; check in game): spins give his shards, so General shards go to Luna. Goal 5★ after Luna",
@@ -990,7 +990,7 @@
       "n": "Liz",
       "need": 0,
       "have": 0,
-      "pos": null,
+      "pos": 0,
       "tgt": 24,
       "soon": "2026-12-07",
       "note": "Gen 8 — mainly garrison. Own shards only. Stop at 4★",
@@ -1864,8 +1864,8 @@
   "govGear": {
     "targetIdx": 18,
     "have": {
-      "satin": 7099,
-      "threads": 95,
+      "satin": 8378,
+      "threads": 135,
       "vision": 619
     },
     "pieces": [
@@ -2015,7 +2015,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Bag": true
+      "Shards": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -3873,7 +3873,7 @@
         "p:Tech": 30006945,
         "p:Pet": 23976840,
         "p:Master": 19903000,
-        "stars": 486
+        "stars": 487
       }
     }
   ],
@@ -4491,7 +4491,7 @@
       }
     ]
   },
-  "shardGeneral": 464,
+  "shardGeneral": 517,
   "shardRallySet": true,
   "eventTicks": {
     "key": "Wavebound Voyage|2026-10-20",
@@ -4587,9 +4587,9 @@
       "got": {
         "2026-10": 580,
         "2026-11": 8531,
-        "2026-12": 1526
+        "2026-12": 1660
       },
-      "seen": 95,
+      "seen": 135,
       "log": {
         "2026-11-17": 549,
         "2026-11-16": 509,
@@ -4612,7 +4612,7 @@
         "2026-12-07": 737,
         "2026-12-05": 737,
         "2026-12-06": 95,
-        "2026-12-08": 95
+        "2026-12-08": 135
       }
     },
     "designs": {
@@ -4686,9 +4686,9 @@
       "got": {
         "2026-10": 358,
         "2026-11": 3225,
-        "2026-12": 1284
+        "2026-12": 1796
       },
-      "seen": 464,
+      "seen": 517,
       "log": {
         "2026-11-17": 256,
         "2026-11-16": 231,
@@ -4711,7 +4711,7 @@
         "2026-12-07": 418,
         "2026-12-05": 418,
         "2026-12-06": 464,
-        "2026-12-08": 464
+        "2026-12-08": 517
       }
     }
   },
