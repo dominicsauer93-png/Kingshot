@@ -1971,7 +1971,7 @@
     ]
   },
   "ui": {
-    "tab": "Shop",
+    "tab": "Data",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2006,7 +2006,7 @@
     },
     "sub": {
       "Rally": "Heroes",
-      "Data": "Update all",
+      "Data": "Sync",
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
@@ -2039,7 +2039,10 @@
     "bvPick": [
       "tg",
       "gen",
-      "designs"
+      "designs",
+      "lucky",
+      "dust",
+      "widgets"
     ],
     "bvNow": true,
     "freshAll": true,
