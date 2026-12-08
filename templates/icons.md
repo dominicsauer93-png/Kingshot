@@ -27,6 +27,10 @@ The small number in the bottom-right corner of an icon is how many you get.
 | Blue bottle "EXP" 5K / 10K | Hero XP |
 | Orange book with a sword / flag | Conquest / Expedition skill book |
 | Meat leg "10" | Pet food ×10 |
+| Brown leather patch "100" | 100 Hero Gear Enhancement XP |
+| Chest marked "S8" | Season 8 chest (not confirmed — probably Gen 8 heroes) |
+| Gold hexagon coin | Mystery coins (Mystery Shop) |
+| Red gem with crown | Kingdom Stars |
 | Gold key | Gold key (chest key) |
 | Blue diamond | Gems |
 | Gold "V" badge with 100 / 1K | VIP points |
