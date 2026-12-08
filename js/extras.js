@@ -78,6 +78,8 @@ function tgNextNeed(){ if(typeof BUILD_TIERS==="undefined"||!state.buildings) re
   return tg?{need:tg,what:`next ${n} building step${n>1?"s":""} need ${fmt(tg)} Truegold`}:null; }
 
 /* ---------- Home: bag check ---------- */
+let bagSnap=null; // current bag values, for "checked today" when the bag is updated elsewhere (Update all)
+function markBagChecked(){ if(!bagSnap) renderBagCheck(); if(!bagSnap) return; state.bagCheck={d:fcToday(),v:bagSnap()}; renderBagCheck(); }
 function renderBagCheck(){
   const box=$("#bagCheck"); if(!box) return;
   const bc=state.bagCheck||{}, prev=bc.v||{}, days=bc.d?Math.round((new Date(fcToday())-new Date(bc.d))/864e5):null;
@@ -88,6 +90,7 @@ function renderBagCheck(){
     ["Governor","shield",[T("threads"),M("Satin"),M("Vision"),T("designs"),M("Guides"),M("Master Emblems"),M("Skill books")]],
     ["Town","flask",[M("Truegold"),M("Tempered TG"),M("TG Dust"),M("Gold")]]];
   const ALL=GROUPS.flatMap(g=>g[2]), val=it=>num(it[1]()[it[2]]);
+  bagSnap=()=>Object.fromEntries(ALL.map(it=>[it[3],val(it)]));
   const ch=it=>{ const p=prev[it[3]]; if(p==null) return ""; const d=val(it)-num(p); return d>0?`<span class="ok">▲ ${fmt(d)}</span>`:d<0?`<span class="bad">▼ ${fmt(-d)}</span>`:""; };
   const key=it=>BLK.includes(it[3])||!!(need[it[3]]&&need[it[3]].need), allBag=!!state.ui.bagAll; // short list = what blocks your next upgrades
   const sub=it=>{ const n=need[it[3]]; return n&&n.need?`<small class="${n.short?"warn":"ok"}" title="${esc(n.what)}">${n.short?`${fmt(n.short)} short for next`:"enough for next ✓"}</small>`:""; };
@@ -101,7 +104,7 @@ function renderBagCheck(){
   on("bcAll",()=>{ state.ui.bagAll=!allBag; scheduleSave(); renderBagCheck(); });
   box.querySelectorAll("[data-i]").forEach(x=>{ const it=ALL[+x.dataset.i]; x.onfocus=()=>x.select(); x.onkeydown=e=>{ if(e.key==="Enter") x.blur(); };
     x.onchange=()=>{ if(!/\d/.test(x.value)){ x.value=fmt(val(it)); return; } it[1]()[it[2]]=Math.max(0,Math.round(num(x.value))); x.value=fmt(val(it)); box.querySelector(`[data-ch="${x.dataset.i}"]`).innerHTML=ch(it); scheduleSave(); }; });
-  on("bcSave",()=>{ state.bagCheck={d:fcToday(),v:Object.fromEntries(ALL.map(it=>[it[3],val(it)]))}; afterEdit(); toast("Bag saved"); });
+  on("bcSave",()=>{ state.bagCheck={d:fcToday(),v:bagSnap()}; afterEdit(); toast("Bag saved"); });
 }
 
 /* ---------- Home: what's out of date — the console can't read the game, so it says what to refresh ---------- */
@@ -137,6 +140,10 @@ function renderTimelines(){
 /* ---------- Shop guide: live advice from the bag ---------- */
 const ITEM_RES=[[/(?<!Tempered )Truegold(?! Dust)/i,"tg",1],[/Custom Mythic Hero Gear chest/i,"mg",1],[/Lucky Hero Gear/i,"mg",2],[/Mithril/i,"mith",1],[/Gilded Threads/i,"threads",1],[/Charm Design/i,"designs",1],[/General Mythic shard/i,"gen",1],[/Forgehammer/i,"fh",1]];
 const RES_LABEL={tg:"Truegold",mg:"Mythic Gear",mith:"Mithril",threads:"Threads",designs:"Designs",gen:"General shards",fh:"Hammers"};
+// how hard each material is to get (4 = hardest … 0 = easy), from every shop in SHOP_DB, 8 Dec 2026.
+// Hard ones (3+) are worth buying even when you're not short right now — "stock up" — because chances are rare.
+const SCARCITY={mg:4,mith:3,threads:2,designs:1,gen:0,tg:0,fh:0}; // full reasons: templates/scarcity.md
+const scarce=k=>SCARCITY[k]||0;
 // how many come in one buy: "Truegold × 68", "28 Forgehammers", "Satin × 18K"
 function itemQty(name){ const m=String(name).match(/×\s*([\d.,]+)\s*(K)?/i)||String(name).match(/^([\d.,]+)\s*(K)?\s+[A-Za-z]/i); if(!m) return 1; let v=parseFloat(m[1].replace(/,/g,"")); if(m[2]) v*=1000; return v>0?v:1; }
 const unitCost=it=>it[1]/itemQty(it[0]);
@@ -147,13 +154,16 @@ function liveBuys(shop,N){
   // event shops use their own tokens: don't compare their prices with the regular shops
   const cheap={}; SHOP_DB.filter(sh=>!(typeof SG_EVENT!=="undefined"&&SG_EVENT.includes(sh.n))).forEach(sh=>(sh.items||[]).forEach(it=>{ const m=typeof it[1]==="number"&&ITEM_RES.find(([re])=>re.test(it[0])); if(m) cheap[m[1]+m[2]]=Math.min(cheap[m[1]+m[2]]||Infinity,unitCost(it)); }));
   const pricey=x=>["mith","gen","mg"].includes(x.k)&&!(typeof SG_EVENT!=="undefined"&&SG_EVENT.includes(shop.n))&&unitCost(x.it)>2*cheap[x.k+x.sub];
-  const order=["mg","threads","designs","tg","mith","gen","fh"];
-  const need=L.filter(x=>N[x.k]&&N[x.k].short>0&&!pricey(x)).sort((a,b)=>order.indexOf(a.k)-order.indexOf(b.k)||a.sub-b.sub||unitCost(a.it)-unitCost(b.it));
-  const covered=L.filter(x=>!(N[x.k]&&N[x.k].short>0));
+  // rank by shortage AND how hard it is to get: a rare item you have enough of for now ("stock up")
+  // still ranks above a common one you're short of. Only guaranteed Mythic chests count as stock-ups (not Lucky chests).
+  const isShort=x=>!!(N[x.k]&&N[x.k].short>0), stock=x=>!isShort(x)&&scarce(x.k)>=3&&x.sub===1;
+  const score=x=>scarce(x.k)+(isShort(x)?1.5:0)-(x.sub-1)*3; // Lucky chests (sub 2) are only a chance at Mythic Gear
+  const need=L.filter(x=>(isShort(x)||stock(x))&&!pricey(x)).map(x=>Object.assign(x,{stock:stock(x)})).sort((a,b)=>score(b)-score(a)||a.sub-b.sub||unitCost(a.it)-unitCost(b.it));
+  const covered=L.filter(x=>!isShort(x)&&!stock(x));
   return {need,covered,N}; }
 function liveBuysH(shop,N){
-  const {need,covered}=liveBuys(shop,N); if(!need.length&&!covered.length) return "";
-  return `<div class="sglive"><b>Right now</b> <span class="faint">from your bag</span><ol>${need.slice(0,4).map(x=>`<li><b>${esc(x.it[0])}</b> — ${fmt(x.it[1])}${x.it[2]!=null?` · limit ${typeof x.it[2]==="number"?fmt(x.it[2]):esc(x.it[2])}`:""}<br><span class="faint">${esc(RES_LABEL[x.k])} short ${fmt(N[x.k].short)} — ${esc(N[x.k].what)}</span></li>`).join("")}</ol>`+
+  const r=liveBuys(shop,N), {need,covered}=r; N=r.N; if(!need.length&&!covered.length) return "";
+  return `<div class="sglive"><b>Right now</b> <span class="faint">from your bag</span><ol>${need.slice(0,4).map(x=>`<li><b>${esc(x.it[0])}</b> — ${fmt(x.it[1])}${x.it[2]!=null?` · limit ${typeof x.it[2]==="number"?fmt(x.it[2]):esc(x.it[2])}`:""}<br><span class="faint">${x.stock?`Stock up — enough for your next step, but ${esc(RES_LABEL[x.k])} is hard to get`:`${esc(RES_LABEL[x.k])} short ${fmt(N[x.k].short)} — ${esc(N[x.k].what)}`}</span></li>`).join("")}</ol>`+
     (covered.length?`<span class="faint">Covered for now: ${[...new Set(covered.map(x=>RES_LABEL[x.k]))].join(", ")} ✓</span>`:"")+`</div>`; }
 
 /* ---------- Event battle card (full screen while the event runs) ---------- */

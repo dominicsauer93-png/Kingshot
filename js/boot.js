@@ -46,6 +46,7 @@ function renderUpdate(){
     b.append(sub("Charms"),ls([L("Charm Guides",C,"guides",{d:6}),L("Charm Designs",C,"designs",{d:6})]));
     b.append(sub("Pets"),ls([L("Pet Food",P,"food",{d:9}),L("Growth Manuals",P,"manuals",{d:6}),L("Nutrient Potions",P,"potions",{d:6}),L("Medallions",P,"medals",{d:5}),L("Common Taming Marks",P,"tmCommon",{d:6}),L("Advanced Taming Marks",P,"tmAdv",{d:6})]));
     b.append(sub("Governor Gear"),ls([L("Satin",G,"satin",{d:7}),L("Gilded Threads",G,"threads",{d:6}),L("Artisan's Vision",G,"vision",{d:5})]));
+    b.addEventListener("change",()=>typeof markBagChecked==="function"&&markBagChecked()); // updating here counts as a bag check, same as Save on Home
   });
   group("Widgets","Widgets","level + in hand per hero",b=>{
     b.append(mx([[{h:"Level <small>/10</small>"},{h:"In hand"}]],state.widgets.rows.map(r=>({h:`${heroAvSm(r.hero)}<span>${esc(r.hero||"Hero")}</span>`,

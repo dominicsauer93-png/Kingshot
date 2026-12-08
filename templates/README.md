@@ -9,6 +9,7 @@ When Dom says "use the templates", Claude fills in everything the template alrea
 | `event-types.md` | The event layouts seen so far (coin-shop event, ranking event, pass, weekly shop) and what each one needs |
 | `icons.md` | What the icons mean, so screenshots can be read without asking |
 | `checklist.md` | The fewest screenshots to send for each event type |
+| `scarcity.md` | How hard each material is to get — use it to rank buys (notes for Claude, not shown in the app) |
 
 ## How to use them (for Dom)
 Say, for example: **"New coin-shop event called X, use the templates"** and send only the screenshots in `checklist.md`.

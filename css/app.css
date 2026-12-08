@@ -519,6 +519,7 @@
   /* shop page: needs chips, live event card, regular-shop rows, where-to-buy */
   .sgneeds{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
   .sgneed{font-size:14px;padding:4px 10px;border-radius:999px;background:var(--amber-soft);color:var(--amber-text)}
+  .sgneed.sc4,.sgneed.sc3{background:var(--red-soft);color:var(--red)}
   .sgev{margin-top:10px;border-color:color-mix(in srgb,var(--acc) 55%,var(--line))}
   .sgev-h{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
   .sgev-h small{display:block;color:var(--faint);font-size:13px}

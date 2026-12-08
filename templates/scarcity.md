@@ -1,0 +1,17 @@
+# How hard each material is to get
+
+For Claude's decisions — not shown in the app (the app only uses the level, `SCARCITY` in `js/extras.js`).
+Worked out from every shop and pack in `SHOP_DB`, 8 Dec 2026. Shop supply only: free drops and Lucky chest odds aren't counted.
+
+| Level | Material | Where it comes from |
+|---|---|---|
+| 4 Hardest | Mythic Hero Gear | Never sold for cash. Guaranteed only from Custom Mythic chests: Arena featured row now and then (12,000 coins), Fantasy Theater, Adventure Stall (100 coins, limit 10). Lucky chests are only a chance. |
+| 3 Hard | Mithril | Arena (3 a week, 10,000 coins each), Trial (1 a week, 2,500). Events: Dragon's Caravan, Fantasy Theater, Adventure Stall (40 coins). No cash pack. |
+| 2 Medium | Gilded Threads | Alliance Championship weekly, Swordland and Tidal every 2 weeks, Dragon's Caravan, Adventure Stall (180 for 20 coins). No cash pack. |
+| 1 Many sources | Charm Designs / Guides | Trial (40 a week), Swordland, Tidal, KvK, many events, weekly Charm card (cash). Needed in big numbers. |
+| 0 Easy | General shards, Truegold, Forgehammers | Almost every shop and pack. |
+
+## How to use it
+- Rank buys by shortage **and** scarcity: a hard item you're not short of yet can beat a common one you are short of.
+- Level 3+ guaranteed items (Custom Mythic chests, cheap Mithril) are "stock up" buys when a shop has them cheap.
+- Spend cash where only cash or rare events get the item; earn common items from free shops.
