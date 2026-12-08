@@ -131,7 +131,7 @@ const SHOP_DB=[
   {n:"Dragon Value Pack",cur:"A$7.99",when:"Dragon Essence event, 1 a day",seen:"2026-10-19",
    best:["300 essence + 2,500 gems — best essence per A$"],skip:["Bigger Dragon packs (~25 essence per A$)"],items:[["Value — 300 essence, 2,500 gems","A$7.99","3,630%"]]},
   {n:"Path of Honor (Hero Rally paid track)",cur:"A$14.99",when:"Hero Rally (~14 days), 31 levels × 90 points",seen:"2026-12-08",
-   best:["Pick 40 General Mythic shards over the rally hero (Charles in Oct, Liz in Dec) — bought 8 Dec, General shards picked for Luna","4,800 gems + 140 Truegold + 12 keys make it good value overall — November maybe"],
+   best:["Choose General shards or the rally hero (Charles in Oct, Liz in Dec) — bought 8 Dec, 40 Liz shards picked (they count for the Hero Ascension Fund)","4,800 gems + 140 Truegold + 12 keys make it good value overall — November maybe"],
    skip:["Not worth it just for Charles","Free track has no shards — resources, XP, Epic books"],
    items:[["Choose: 40 General Mythic shards OR 40 shards of the rally hero (Liz in Dec)","A$14.99","3,343%"],["4,800 gems · 140 Truegold · 12 + 12 Mythic skill books · 16 × 3 h speedups · 12 keys · 30 × 10 stamina","",""]]},
   {n:"VIP Shop",cur:"Gems (you had 207,341 on 8 Dec)",when:"Refreshes weekly",seen:"2026-12-08",
