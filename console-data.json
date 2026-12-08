@@ -2047,6 +2047,10 @@
         "Truegold Weekly Card (week 3)",
         "Weekly Benefits — Mythic Governor Charm (week 1)",
         "Weekly Benefits — Mythic Governor Charm (week 2)"
+      ],
+      "2026-12": [
+        "Weekly Benefits — Mythic Governor Charm (week 1)",
+        "Weekly Benefits — Mythic Governor Charm (week 2)"
       ]
     },
     "t11More": true
@@ -5460,7 +5464,7 @@
       }
     }
   },
-  "stars": 2007,
+  "stars": 10,
   "webOnceDone": true,
   "webOnceMonth": "2026-11",
   "webMonth": "2026-11",
