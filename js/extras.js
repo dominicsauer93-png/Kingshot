@@ -142,7 +142,7 @@ function itemQty(name){ const m=String(name).match(/×\s*([\d.,]+)\s*(K)?/i)||St
 const unitCost=it=>it[1]/itemQty(it[0]);
 function liveBuys(shop,N){
   N=N||blockerNeeds();
-  const L=(shop.items||[]).filter(it=>typeof it[1]==="number").map(it=>{ const m=ITEM_RES.find(([re])=>re.test(it[0])); return m?{it,k:m[1],sub:m[2]}:null; }).filter(Boolean);
+  const L=(shop.items||[]).filter(it=>typeof it[1]==="number"&&!/not every week|sold out/i.test(it[0])).map(it=>{ const m=ITEM_RES.find(([re])=>re.test(it[0])); return m?{it,k:m[1],sub:m[2]}:null; }).filter(Boolean);
   // Mithril, General shards and Lucky chests are far cheaper in some shops — skip them where they cost over 2× the cheapest
   // event shops use their own tokens: don't compare their prices with the regular shops
   const cheap={}; SHOP_DB.filter(sh=>!(typeof SG_EVENT!=="undefined"&&SG_EVENT.includes(sh.n))).forEach(sh=>(sh.items||[]).forEach(it=>{ const m=typeof it[1]==="number"&&ITEM_RES.find(([re])=>re.test(it[0])); if(m) cheap[m[1]+m[2]]=Math.min(cheap[m[1]+m[2]]||Infinity,unitCost(it)); }));
