@@ -1870,9 +1870,9 @@
   "govGear": {
     "targetIdx": 18,
     "have": {
-      "satin": 8902,
+      "satin": 11062,
       "threads": 145,
-      "vision": 646
+      "vision": 651
     },
     "pieces": [
       {
@@ -1970,7 +1970,7 @@
     ]
   },
   "ui": {
-    "tab": "Home",
+    "tab": "Data",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2021,7 +2021,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Shards": true
+      "Widgets": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -2351,8 +2351,8 @@
   "charms": {
     "targetLvl": 10,
     "have": {
-      "guides": 391,
-      "designs": 211
+      "guides": 395,
+      "designs": 223
     },
     "rows": [
       {
@@ -4436,10 +4436,10 @@
   "pets": {
     "have": {
       "food": 38610,
-      "manuals": 2388,
-      "potions": 181,
-      "tmCommon": 44,
-      "tmAdv": 7,
+      "manuals": 2499,
+      "potions": 200,
+      "tmCommon": 63,
+      "tmAdv": 8,
       "medals": 69
     },
     "rows": [
@@ -4529,7 +4529,7 @@
       }
     ]
   },
-  "shardGeneral": 517,
+  "shardGeneral": 532,
   "shardRallySet": true,
   "eventTicks": {
     "key": "Wavebound Voyage|2026-10-20",
@@ -4658,9 +4658,9 @@
       "got": {
         "2026-10": 608,
         "2026-11": 46516,
-        "2026-12": 746
+        "2026-12": 967
       },
-      "seen": 211,
+      "seen": 223,
       "log": {
         "2026-11-17": 261,
         "2026-11-16": 181,
@@ -4683,7 +4683,7 @@
         "2026-12-07": 245,
         "2026-12-05": 245,
         "2026-12-06": 199,
-        "2026-12-08": 211
+        "2026-12-08": 223
       }
     },
     "fh": {
@@ -4724,9 +4724,9 @@
       "got": {
         "2026-10": 358,
         "2026-11": 3225,
-        "2026-12": 1796
+        "2026-12": 2323
       },
-      "seen": 517,
+      "seen": 532,
       "log": {
         "2026-11-17": 256,
         "2026-11-16": 231,
@@ -4749,7 +4749,7 @@
         "2026-12-07": 418,
         "2026-12-05": 418,
         "2026-12-06": 464,
-        "2026-12-08": 517
+        "2026-12-08": 532
       }
     }
   },
