@@ -207,7 +207,7 @@ const heroType=n=>(state.heroInfo&&state.heroInfo[n]&&state.heroInfo[n].type)||(
 /* ---------- hero avatar badge: initial, coloured by troop type ---------- */
 const AV_COL={Infantry:"av-i",Archer:"av-a",Cavalry:"av-c"};
 // hero portraits cropped from the game's hero list (heroes/img/<slug>.webp); a letter tile for anyone without one
-const HERO_IMG=new Set(["alcar", "amadeus", "amane", "ava", "charles", "chenko", "diana", "edwin", "eric", "fahd", "forrest", "gordon", "helga", "hilde", "howard", "jabel", "jaeger", "long-fei", "margot", "marlin", "olive", "petra", "quinn", "rosa", "saul", "seth", "sophia", "thrud", "triton", "vivian", "wee-woo", "yang", "yeonwoo", "zoe"]);
+const HERO_IMG=new Set(["alcar", "amadeus", "amane", "ava", "charles", "chenko", "diana", "diego", "edwin", "eric", "fahd", "forrest", "gordon", "helga", "hilde", "howard", "jabel", "jaeger", "liz", "long-fei", "luna", "margot", "marlin", "olive", "petra", "quinn", "rosa", "saul", "seth", "sophia", "thrud", "triton", "vivian", "wee-woo", "yang", "yeonwoo", "zoe"]);
 // the hero a line is about (name at the start), for a portrait next to it
 const heroIn=t=>{ const x=String(t||"").replace(/<[^>]+>/g,"").trim().toLowerCase(); return [...HERO_IMG].map(k=>[k,k.replace(/-/g," ")]).sort((a,b)=>b[1].length-a[1].length).find(([k,n])=>x.startsWith(n)||x.startsWith(n.replace(" "," & ")))?.[0]||""; };
 const heroAvSm=n=>{ const k=slug(n||""); return HERO_IMG.has(k)?`<img class="hav sm" src="heroes/img/${k}.webp" alt="" width="28" height="28" loading="lazy" decoding="async">`:""; };

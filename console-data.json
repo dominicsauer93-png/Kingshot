@@ -979,7 +979,6 @@
       "have": 0,
       "pos": 0,
       "tgt": 30,
-      "soon": "2026-12-07",
       "note": "Gen 8 — S for rally/KvK and Bear lead. General shards go here first. Goal 5★",
       "rally": true,
       "focus": true
@@ -990,7 +989,6 @@
       "have": 0,
       "pos": 0,
       "tgt": 30,
-      "soon": "2026-12-07",
       "note": "Gen 8 — S for KvK lead. Roulette hero (fan guides; check in game): spins give his shards, so General shards go to Luna. Goal 5★ after Luna",
       "rally": true,
       "focus": true
@@ -1001,7 +999,6 @@
       "have": 0,
       "pos": 0,
       "tgt": 24,
-      "soon": "2026-12-07",
       "note": "Gen 8 — mainly garrison. Own shards only. Stop at 4★",
       "rally": false
     }

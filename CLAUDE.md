@@ -21,7 +21,7 @@ Full guide, ranking table and full history: the Eternity's Reach event note in `
 - Bag screenshots may arrive in `bag/inbox/` — read them, update the bag in `console-data.json` (resources + speedups in minutes, dust/gold, heroGear.have, govGear.have, charms.have, pets.have, tg, shardGeneral), set `bagCheck` to today (`d` = date, `v` = the new values, like the app's Save does), then delete them (keep the README).
 - Hero screenshots may arrive in `heroes/inbox/` — read them, update hero data in `console-data.json` (goldShards stars/shards, widgets, heroGear, heroInfo, formations), then delete them (keep the README).
 - Rules: only packs at 3,000%+; rank by blockers (Mythic Gear, Gilded Threads, Charm Designs); heroes to 4★; monthly budget A$100, resets on the 1st.
-- Hall of Heroes sells every season except the newest. Seasons: S7 Ava, Wee & Woo, Charles · S6 Triton, Sophia, Yang · S5 Long Fei, Thrud, Vivian · S4 Margot, Rosa, Alcar · S3 Eric, Petra, Jaeger · S2 Zoe, Hilde, Marlin · S1 Helga, Jabel, Amadeus, Saul.
+- Hall of Heroes sells every season except the newest. Seasons: S8 Diego, Liz, Luna (out 7 Dec 2026) · S7 Ava, Wee & Woo, Charles · S6 Triton, Sophia, Yang · S5 Long Fei, Thrud, Vivian · S4 Margot, Rosa, Alcar · S3 Eric, Petra, Jaeger · S2 Zoe, Hilde, Marlin · S1 Helga, Jabel, Amadeus, Saul.
 - Only use confirmed numbers; mark guesses.
 
 ## Templates
