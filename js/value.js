@@ -23,7 +23,7 @@ const VALUE_DB=[
   {n:"Candy Party Pack II",seen:"2026-10-27",a:7.99,pc:"4,400%",on:/halloween/i,y:{tg:70,gems:2500}},
   {n:"Mobilization Booster Pack",seen:"2026-10-30",a:2.99,pc:"4,000%",on:/alliance mobilization/i,y:{gen:4,tg:20,gems:1000},note:"1 a day during the event"},
   {n:"Victorious Mobilization Pack",seen:"2026-10-30",a:2.99,pc:"4,000%",on:/alliance mobilization/i,y:{tg:20,gems:1000},note:"1 a day · + 24 Artisan's Vision"},
-  {n:"Minstrel Legends (Waypost Sojourner pass)",seen:"2026-12-08",a:7.99,pc:"4,500%",on:/waypost/i,est:true,y:{gen:8,lucky:8,gems:2500},x:"300 + 2 × 100 + 3 × 10K hero XP · 4 keys · 10 Conquest + Expedition books · doubles Daily Drill rewards (coins, shells)",note:"Bought 8 Dec — price read from the 2,500 bubble, confirm"},
+  {n:"Minstrel Legends (Waypost Sojourner pass)",seen:"2026-12-08",a:7.99,pc:"4,500%",on:/waypost/i,y:{gen:8,lucky:8,gems:2500},x:"300 + 2 × 100 + 3 × 10K hero XP · 4 keys · 10 Conquest + Expedition books · doubles Daily Drill rewards (coins, shells)",note:"Bought 8 Dec for A$7.99"},
   {n:"Ordinary Adventure Coin Pack 1",seen:"2026-12-08",a:1.49,pc:"3,600%",on:/waypost/i,alt:true,est:true,y:{designs:28,tg:45,gen:5,gems:500},note:"20 coins (pick one in Adventure Stall) · 1 a day"},
   {n:"Ordinary Adventure Coin Pack 2",seen:"2026-12-08",a:2.99,pc:"3,600%",on:/waypost/i,alt:true,est:true,y:{designs:56,tg:90,gen:10,gems:1000},note:"40 coins (pick one in Adventure Stall) · 1 a day"},
   {n:"Fishing Pro pass",seen:"2026-10-27",a:7.99,pc:"3,000%",on:/fishing/i,est:true,y:{tg:50,gen:2}},
