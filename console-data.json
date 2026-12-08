@@ -2021,7 +2021,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Widgets": true
+      "Buildings": true
     },
     "tierAll": false,
     "progKey": "power",
