@@ -137,6 +137,10 @@ function renderTimelines(){
 /* ---------- Shop guide: live advice from the bag ---------- */
 const ITEM_RES=[[/(?<!Tempered )Truegold(?! Dust)/i,"tg",1],[/Custom Mythic Hero Gear chest/i,"mg",1],[/Lucky Hero Gear/i,"mg",2],[/Mithril/i,"mith",1],[/Gilded Threads/i,"threads",1],[/Charm Design/i,"designs",1],[/General Mythic shard/i,"gen",1],[/Forgehammer/i,"fh",1]];
 const RES_LABEL={tg:"Truegold",mg:"Mythic Gear",mith:"Mithril",threads:"Threads",designs:"Designs",gen:"General shards",fh:"Hammers"};
+// how hard each material is to get (4 = hardest … 0 = easy), from every shop in SHOP_DB, 8 Dec 2026.
+// Hard ones (3+) are worth buying even when you're not short right now — "stock up" — because chances are rare.
+const SCARCITY={mg:4,mith:3,threads:2,designs:1,gen:0,tg:0,fh:0}; // full reasons: templates/scarcity.md
+const scarce=k=>SCARCITY[k]||0;
 // how many come in one buy: "Truegold × 68", "28 Forgehammers", "Satin × 18K"
 function itemQty(name){ const m=String(name).match(/×\s*([\d.,]+)\s*(K)?/i)||String(name).match(/^([\d.,]+)\s*(K)?\s+[A-Za-z]/i); if(!m) return 1; let v=parseFloat(m[1].replace(/,/g,"")); if(m[2]) v*=1000; return v>0?v:1; }
 const unitCost=it=>it[1]/itemQty(it[0]);
@@ -147,13 +151,16 @@ function liveBuys(shop,N){
   // event shops use their own tokens: don't compare their prices with the regular shops
   const cheap={}; SHOP_DB.filter(sh=>!(typeof SG_EVENT!=="undefined"&&SG_EVENT.includes(sh.n))).forEach(sh=>(sh.items||[]).forEach(it=>{ const m=typeof it[1]==="number"&&ITEM_RES.find(([re])=>re.test(it[0])); if(m) cheap[m[1]+m[2]]=Math.min(cheap[m[1]+m[2]]||Infinity,unitCost(it)); }));
   const pricey=x=>["mith","gen","mg"].includes(x.k)&&!(typeof SG_EVENT!=="undefined"&&SG_EVENT.includes(shop.n))&&unitCost(x.it)>2*cheap[x.k+x.sub];
-  const order=["mg","threads","designs","tg","mith","gen","fh"];
-  const need=L.filter(x=>N[x.k]&&N[x.k].short>0&&!pricey(x)).sort((a,b)=>order.indexOf(a.k)-order.indexOf(b.k)||a.sub-b.sub||unitCost(a.it)-unitCost(b.it));
-  const covered=L.filter(x=>!(N[x.k]&&N[x.k].short>0));
+  // rank by shortage AND how hard it is to get: a rare item you have enough of for now ("stock up")
+  // still ranks above a common one you're short of. Only guaranteed Mythic chests count as stock-ups (not Lucky chests).
+  const isShort=x=>!!(N[x.k]&&N[x.k].short>0), stock=x=>!isShort(x)&&scarce(x.k)>=3&&x.sub===1;
+  const score=x=>scarce(x.k)+(isShort(x)?1.5:0)-(x.sub-1)*3; // Lucky chests (sub 2) are only a chance at Mythic Gear
+  const need=L.filter(x=>(isShort(x)||stock(x))&&!pricey(x)).map(x=>Object.assign(x,{stock:stock(x)})).sort((a,b)=>score(b)-score(a)||a.sub-b.sub||unitCost(a.it)-unitCost(b.it));
+  const covered=L.filter(x=>!isShort(x)&&!stock(x));
   return {need,covered,N}; }
 function liveBuysH(shop,N){
-  const {need,covered}=liveBuys(shop,N); if(!need.length&&!covered.length) return "";
-  return `<div class="sglive"><b>Right now</b> <span class="faint">from your bag</span><ol>${need.slice(0,4).map(x=>`<li><b>${esc(x.it[0])}</b> — ${fmt(x.it[1])}${x.it[2]!=null?` · limit ${typeof x.it[2]==="number"?fmt(x.it[2]):esc(x.it[2])}`:""}<br><span class="faint">${esc(RES_LABEL[x.k])} short ${fmt(N[x.k].short)} — ${esc(N[x.k].what)}</span></li>`).join("")}</ol>`+
+  const r=liveBuys(shop,N), {need,covered}=r; N=r.N; if(!need.length&&!covered.length) return "";
+  return `<div class="sglive"><b>Right now</b> <span class="faint">from your bag</span><ol>${need.slice(0,4).map(x=>`<li><b>${esc(x.it[0])}</b> — ${fmt(x.it[1])}${x.it[2]!=null?` · limit ${typeof x.it[2]==="number"?fmt(x.it[2]):esc(x.it[2])}`:""}<br><span class="faint">${x.stock?`Stock up — enough for your next step, but ${esc(RES_LABEL[x.k])} is hard to get`:`${esc(RES_LABEL[x.k])} short ${fmt(N[x.k].short)} — ${esc(N[x.k].what)}`}</span></li>`).join("")}</ol>`+
     (covered.length?`<span class="faint">Covered for now: ${[...new Set(covered.map(x=>RES_LABEL[x.k]))].join(", ")} ✓</span>`:"")+`</div>`; }
 
 /* ---------- Event battle card (full screen while the event runs) ---------- */

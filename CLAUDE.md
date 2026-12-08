@@ -25,7 +25,7 @@ Full guide, ranking table and full history: the Eternity's Reach event note in `
 - Only use confirmed numbers; mark guesses.
 
 ## Templates
-- `templates/` holds the repeating patterns: pack price ladder (`packs.md`), event layouts (`event-types.md`), icon key (`icons.md`) and the fewest screenshots to ask for (`checklist.md`).
+- `templates/` holds the repeating patterns: pack price ladder (`packs.md`), event layouts (`event-types.md`), icon key (`icons.md`), the fewest screenshots to ask for (`checklist.md`) and how hard each material is to get (`scarcity.md`) — check it before recommending buys.
 - When the user says "use the templates", or sends a new event, read `templates/README.md` first: fill in what the templates already know (mark it `(template)`) and only ask for what `checklist.md` lists.
 
 ## Truegold building levels

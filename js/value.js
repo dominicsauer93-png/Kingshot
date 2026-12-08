@@ -144,15 +144,16 @@ function vPick(keys,onlyNow,budget,already,extra){
       const g=[...gain(x.d),...(par?gain(par.d):[])]; if(!g.length) return; // only packs that still fill a gap you ticked
       if(vPc(x.d)&&vPc(x.d)<3000) return; // your rule: 3,000% or more
       if(vWorth(x.d,need).ratio<0.95) return; // and worth at least what you'd pay for the same items elsewhere
-      // one score, three factors: share of each gap it fills per A$ (×2 for blockers) × the game's value %
-      const sc=g.reduce((t,p)=>t+p.v*(VALUE_BLOCKERS.includes(p.k)?2:1),0)/cost*((vPc(x.d)||3000)/4000)*Math.max(.25,vWorth(x.d,need).ratio);
+      // one score, three factors: share of each gap it fills per A$ (×3 Lucky chests — Mythic Gear is the hardest to get; ×2 Designs) × the game's value %
+      const sc=g.reduce((t,p)=>t+p.v*vScW(p.k),0)/cost*((vPc(x.d)||3000)/4000)*Math.max(.25,vWorth(x.d,need).ratio);
       if(!best||sc>best.sc) best={x,par,sc}; });
     if(!best) break;
     const add=x=>{ const g=gain(x.d), why=g.map(p=>[p.k,Math.min(vY(x.d,p.k),rem[p.k]),vY(x.d,p.k)>=rem[p.k]]); x.used=true; picked.push({d:x.d,c:x.c,why}); left-=x.d.a; g.forEach(p=>rem[p.k]=Math.max(0,rem[p.k]-vY(x.d,p.k))); };
     if(best.par) add(best.par); add(best.x); }
   return {picked,left,need,rem}; }
 // "best" mixes three things: how much of your gaps it fills per A$, blockers count double, higher value % ranks higher
-const VALUE_BLOCKERS=["designs","lucky"]; // Charm Designs + Lucky chests (Mythic Gear) — Threads have no paid deal yet
+const VALUE_BLOCKERS=["designs","lucky"];
+const vScW=k=>k==="lucky"?3:VALUE_BLOCKERS.includes(k)?2:1; // weight by how hard it is to get (see SCARCITY in extras.js) // Charm Designs + Lucky chests (Mythic Gear) — Threads have no paid deal yet
 const vPc=d=>num(String(d.pc||"").replace(/[^\d.]/g,""));
 const vWhen=d=>{ if(d.on==="always") return "any time"; const e=(state.events||[]).find(x=>d.on.test(x.n||"")); if(!e) return "event only"; const o=nextOcc(e); return o&&!o.past?`${e.n} · ${whenTxt(o)}`:e.n; };
 // weekly cards: one a week — week 2 from 7 days after the month (or today) starts
