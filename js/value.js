@@ -24,8 +24,8 @@ const VALUE_DB=[
   {n:"Mobilization Booster Pack",seen:"2026-10-30",a:2.99,pc:"4,000%",on:/alliance mobilization/i,y:{gen:4,tg:20,gems:1000},note:"1 a day during the event"},
   {n:"Victorious Mobilization Pack",seen:"2026-10-30",a:2.99,pc:"4,000%",on:/alliance mobilization/i,y:{tg:20,gems:1000},note:"1 a day · + 24 Artisan's Vision"},
   {n:"Minstrel Legends (Waypost Sojourner pass)",seen:"2026-12-08",a:7.99,pc:"4,500%",on:/waypost/i,y:{gen:8,lucky:8,gems:2500},x:"300 + 2 × 100 + 3 × 10K hero XP · 4 keys · 10 Conquest + Expedition books · doubles Daily Drill rewards (coins, shells)",note:"Bought 8 Dec for A$7.99"},
-  {n:"Ordinary Adventure Coin Pack 1",seen:"2026-12-08",a:1.49,pc:"3,600%",on:/waypost/i,alt:true,est:true,y:{designs:28,tg:45,gen:5,gems:500},note:"20 coins (pick one in Adventure Stall) · 1 a day"},
-  {n:"Ordinary Adventure Coin Pack 2",seen:"2026-12-08",a:2.99,pc:"3,600%",on:/waypost/i,alt:true,est:true,y:{designs:56,tg:90,gen:10,gems:1000},note:"40 coins (pick one in Adventure Stall) · 1 a day"},
+  {n:"Ordinary Adventure Coin Pack 1",seen:"2026-12-08",a:1.49,pc:"3,600%",on:/waypost/i,alt:true,est:true,y:{designs:28,tg:45,gen:5},x:"+ 500 gems",note:"20 coins (pick one in Adventure Stall) · 1 a day"},
+  {n:"Ordinary Adventure Coin Pack 2",seen:"2026-12-08",a:2.99,pc:"3,600%",on:/waypost/i,alt:true,est:true,y:{designs:56,tg:90,gen:10},x:"+ 1,000 gems",note:"40 coins (pick one in Adventure Stall) · 1 a day"},
   {n:"Fishing Pro pass",seen:"2026-10-27",a:7.99,pc:"3,000%",on:/fishing/i,est:true,y:{tg:50,gen:2}},
   {n:"Fishing Master pass",seen:"2026-10-27",a:14.99,pc:"4,000%",on:/fishing/i,est:true,y:{tg:75}},
   {n:"Treasure Cove — all 5 days",seen:"2026-11-05",a:39.95,pc:"4,860%",on:/treasure cove/i,set:5,y:{designs:385,tg:170,gen:20,gems:25000,guides:85,fh:36},x:"38 Gov Gear chests · 20 Pet Advancement chests · 100× 1h speedups",note:"5 packs × A$7.99, one unlocks each day — only worth it if you buy all 5 (grand prize: pick 300 Charm Designs)"},
@@ -207,7 +207,7 @@ function renderBestValue(){
     `<div class="wallet"><div class="wrow"><div class="wring"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="${RR}" fill="none" stroke="var(--track)" stroke-width="13"/>${ring}</svg><div class="wrt"><b>A$${Math.round(spentTot)}</b><small>of A$${M.bud}</small></div></div>
       <div class="wleg">${seg.map(([l,v,c])=>`<div><span><i style="background:${c}"></i>${l}</span><b>A$${v.toFixed(0)}</b></div>`).join("")}</div></div>
       <div class="bvtools">${[["bvCmp","Compare packs"],["bvCheap","Cheapest source"],["bvWeb","Cheaper Stars"],["bvNever","Never buy"]].map(([id,t])=>`<button class="chip" id="${id}">${t}</button>`).join("")}</div>
-      <div class="wpills"><button class="wp" id="bvStars"><b class="gold">${fmt(M.stars)} ⭐</b><span>Stars <svg class="ico-inline" aria-hidden="true"><use href="#i-pen"/></svg></span></button><button class="wp" id="bvBud"><b class="ok">A$${A.spare.toFixed(2)}</b><span>left <svg class="ico-inline" aria-hidden="true"><use href="#i-pen"/></svg></span></button><div class="wp"><b>${nBought} / ${nAll}</b><span>bought</span></div></div></div>`+
+      <div class="wpills"><button class="wp" id="bvStars"><b class="gold">${fmt(num(state.stars))} ⭐</b><span>Stars${M.stars>num(state.stars)?` · +${fmt(M.stars-num(state.stars))} to come`:""} <svg class="ico-inline" aria-hidden="true"><use href="#i-pen"/></svg></span></button><button class="wp" id="bvBud"><b class="ok">A$${A.spare.toFixed(2)}</b><span>left <svg class="ico-inline" aria-hidden="true"><use href="#i-pen"/></svg></span></button><div class="wp"><b>${nBought} / ${nAll}</b><span>bought</span></div></div></div>`+
     nextH+
     `<div class="card dcard mt"><div class="dch"><h3>${esc(M.label)} list</h3><button class="pill" id="bvItems">${keys.length} item${keys.length===1?"":"s"} <svg class="ico-inline" aria-hidden="true"><use href="#i-pen"/></svg></button><button class="link" id="bvWhy">Why? ›</button></div>
       <div class="lprog"><span class="mbar"><i style="width:${nAll?nBought/nAll*100:0}%;background:var(--acc)"></i></span><span>${nBought} of ${nAll}</span></div>
@@ -247,7 +247,7 @@ function renderBestValue(){
     f.appendChild(fld("Buy the A$7.99 web pack (499 + 499 Stars) each month",{type:"check",value:state.webMonthly!==false,set:v=>state.webMonthly=v}));
     f.appendChild(fld("I've bought the once-only A$14.99 pack (999 + 999)",{type:"check",value:!!state.webOnceDone,set:v=>state.webOnceDone=v}));
     const i=infoBox(); f.appendChild(i);
-    const rf=()=>{ i.innerHTML=`≈ <b>A$${(num(state.stars)*STAR_A).toFixed(2)}</b> of packs. In-game Star prices (assumed): A$2.99 = 199 · A$7.99 = 499 · A$14.99 = 999.`; }; rf(); return rf; }}));
+    const rf=()=>{ const M2=vPlanMonth(), add=M2.stars-num(state.stars); i.innerHTML=`≈ <b>A$${(num(state.stars)*STAR_A).toFixed(2)}</b> of packs.${add>0?` This month&#39;s plan also counts <b>${fmt(add)}</b> Stars from web packs not bought yet → <b>${fmt(M2.stars)}</b> to spend.`:""} In-game Star prices (assumed): A$2.99 = 199 · A$7.99 = 499 · A$14.99 = 999.`; }; rf(); return rf; }}));
   // ticking: a plan pack → a bought record for this month; a Star pack → Stars in; untick undoes it
   host.querySelectorAll("input[data-p]").forEach(c=>c.onchange=()=>{ const {p}=order[+c.dataset.p], snap=JSON.stringify(state);
     const r={t:vName(p),aud:p.d.a,kind:"once",d:true,auto:M.key,bought:fcToday(),note:`${M.label} plan${p.d.pc?" · "+p.d.pc:""}`}; if(p.pay==="stars") r.viaStars=true; if(p.pay==="mix"){ r.aud=Math.round(p.cashCost*100)/100; r.addStars=-p.starCost; r.note+=` · ${fmt(p.starCost)} ⭐ + A$${r.aud.toFixed(2)}`; }

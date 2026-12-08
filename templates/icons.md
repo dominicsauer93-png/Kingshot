@@ -1,0 +1,38 @@
+# Icon key — what the pictures mean
+
+The app's own short list is `ITEM_KEY` in `js/shops.js`. This is the longer version for reading screenshots.
+The small number in the bottom-right corner of an icon is how many you get.
+
+| Icon | Item |
+|---|---|
+| Gold block | Truegold |
+| Orange puzzle piece | General Mythic shard (any Mythic hero except Amadeus and Helga) |
+| Orange puzzle piece with a house | Mythic General Decoration Component — upgrades certain Mythic decorations |
+| Purple puzzle piece | Epic general shard |
+| Silver hammer with a gold crown | Forgehammer |
+| Blue crystal | Mithril |
+| Red and gold chest | Custom Mythic Hero Gear chest (1 Mythic Gear of your choice) |
+| Grey chest with "?" and armour | Lucky Hero Gear chest (small chance of Mythic Gear) |
+| Gold chest with spool, scroll, cloth | Governor gear materials chest (random) |
+| Thread spool | Gilded Threads |
+| Rolled scroll with ribbon (orange) | Artisan's Vision |
+| Blue cloth roll | Satin |
+| Paper with a gem | Charm Design |
+| Gold book with a gem | Charm Guide |
+| Bag with a paw print | Pet food |
+| Chest with paw, lion badge, bottle | Pet item chest (not confirmed) |
+| Grey stone with claw marks | Common taming mark |
+| Lion badge | Pet promotion medallion |
+| Red / gold bottle | Elite Spices (master affinity) |
+| Blue bottle "EXP" 5K / 10K | Hero XP |
+| Orange book with a sword / flag | Conquest / Expedition skill book |
+| Meat leg "10" | Pet food ×10 |
+| Gold key | Gold key (chest key) |
+| Blue diamond | Gems |
+| Gold "V" badge with 100 / 1K | VIP points |
+| Purple chest with spool | Governor gear materials chest (assumed) |
+| Blue arrows "1 hr" | 1 h general speedup — book = learning, helmet = training, hammer = building |
+| Green arrows "5 min" | 5 min speedup |
+| Gold shell coin | The event's shop coin (example: Adventure Coins) |
+| Blue shell | The event's points (fill the milestone bar) |
+| Rolled map / scroll (pass) | The pass's points |

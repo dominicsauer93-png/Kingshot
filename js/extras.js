@@ -68,8 +68,14 @@ function blockerNeeds(){
   const cn=charmNextList(3), cd=cn.reduce((t,r)=>t+CHARM_COSTS[num(r.lvl)][1],0); if(cd) out.designs={need:cd,what:`next ${cn.length} charm levels need ${fmt(cd)} Designs`};
   const gh=genHold&&genHold(); if(gh) out.gen={need:num(gh.target),what:`saving ${fmt(num(gh.target))} General shards for ${gh.for} (${gh.until})`};
   const ava=(state.goldShards||[]).find(r=>r.n==="Ava"); if(!gh&&ava&&hasStars(ava)&&num(ava.pos)<SHARD_MAX) out.gen={need:Math.max(0,SHARD_LEAF[num(ava.pos)]-num(ava.have)),what:`Ava's next star needs ${SHARD_LEAF[num(ava.pos)]} shards`};
-  Object.entries(out).forEach(([k,o])=>{ o.have=bagVal(k); o.short=Math.max(0,o.need-o.have); });
+  const tn=tgNextNeed(); if(tn) out.tg=tn;
+  Object.entries(out).forEach(([k,o])=>{ o.have=k==="tg"?num((state.tg||{}).have):bagVal(k); o.short=Math.max(0,o.need-o.have); });
   return out; }
+
+// Truegold for your next 3 building steps (same rule as Best Value)
+function tgNextNeed(){ if(typeof BUILD_TIERS==="undefined"||!state.buildings) return null;
+  let tg=0, n=0; for(const b of state.buildings.filter(b=>!bldDone(b)&&BUILD_TIERS[b.n])){ const st=BUILD_TIERS[b.n].steps; for(let i=b.stepIdx||0;i<st.length&&n<3;i++,n++) tg+=num(st[i].tg); if(n>=3) break; }
+  return tg?{need:tg,what:`next ${n} building step${n>1?"s":""} need ${fmt(tg)} Truegold`}:null; }
 
 /* ---------- Home: bag check ---------- */
 function renderBagCheck(){
@@ -129,17 +135,20 @@ function renderTimelines(){
 }
 
 /* ---------- Shop guide: live advice from the bag ---------- */
-const ITEM_RES=[[/Custom Mythic Hero Gear chest/i,"mg",1],[/Lucky Hero Gear/i,"mg",2],[/Mithril/i,"mith",1],[/Gilded Threads/i,"threads",1],[/Charm Design/i,"designs",1],[/General Mythic shard/i,"gen",1],[/Forgehammer/i,"fh",1]];
-const RES_LABEL={mg:"Mythic Gear",mith:"Mithril",threads:"Threads",designs:"Designs",gen:"General shards",fh:"Hammers"};
+const ITEM_RES=[[/(?<!Tempered )Truegold(?! Dust)/i,"tg",1],[/Custom Mythic Hero Gear chest/i,"mg",1],[/Lucky Hero Gear/i,"mg",2],[/Mithril/i,"mith",1],[/Gilded Threads/i,"threads",1],[/Charm Design/i,"designs",1],[/General Mythic shard/i,"gen",1],[/Forgehammer/i,"fh",1]];
+const RES_LABEL={tg:"Truegold",mg:"Mythic Gear",mith:"Mithril",threads:"Threads",designs:"Designs",gen:"General shards",fh:"Hammers"};
+// how many come in one buy: "Truegold × 68", "28 Forgehammers", "Satin × 18K"
+function itemQty(name){ const m=String(name).match(/×\s*([\d.,]+)\s*(K)?/i)||String(name).match(/^([\d.,]+)\s*(K)?\s+[A-Za-z]/i); if(!m) return 1; let v=parseFloat(m[1].replace(/,/g,"")); if(m[2]) v*=1000; return v>0?v:1; }
+const unitCost=it=>it[1]/itemQty(it[0]);
 function liveBuys(shop,N){
   N=N||blockerNeeds();
   const L=(shop.items||[]).filter(it=>typeof it[1]==="number").map(it=>{ const m=ITEM_RES.find(([re])=>re.test(it[0])); return m?{it,k:m[1],sub:m[2]}:null; }).filter(Boolean);
   // Mithril, General shards and Lucky chests are far cheaper in some shops — skip them where they cost over 2× the cheapest
   // event shops use their own tokens: don't compare their prices with the regular shops
-  const cheap={}; SHOP_DB.filter(sh=>!(typeof SG_EVENT!=="undefined"&&SG_EVENT.includes(sh.n))).forEach(sh=>(sh.items||[]).forEach(it=>{ const m=typeof it[1]==="number"&&ITEM_RES.find(([re])=>re.test(it[0])); if(m) cheap[m[1]+m[2]]=Math.min(cheap[m[1]+m[2]]||Infinity,it[1]); }));
-  const pricey=x=>["mith","gen","mg"].includes(x.k)&&x.it[1]>2*cheap[x.k+x.sub];
-  const order=["mg","threads","designs","mith","gen","fh"];
-  const need=L.filter(x=>N[x.k]&&N[x.k].short>0&&!pricey(x)).sort((a,b)=>order.indexOf(a.k)-order.indexOf(b.k)||a.sub-b.sub||a.it[1]-b.it[1]);
+  const cheap={}; SHOP_DB.filter(sh=>!(typeof SG_EVENT!=="undefined"&&SG_EVENT.includes(sh.n))).forEach(sh=>(sh.items||[]).forEach(it=>{ const m=typeof it[1]==="number"&&ITEM_RES.find(([re])=>re.test(it[0])); if(m) cheap[m[1]+m[2]]=Math.min(cheap[m[1]+m[2]]||Infinity,unitCost(it)); }));
+  const pricey=x=>["mith","gen","mg"].includes(x.k)&&!(typeof SG_EVENT!=="undefined"&&SG_EVENT.includes(shop.n))&&unitCost(x.it)>2*cheap[x.k+x.sub];
+  const order=["mg","threads","designs","tg","mith","gen","fh"];
+  const need=L.filter(x=>N[x.k]&&N[x.k].short>0&&!pricey(x)).sort((a,b)=>order.indexOf(a.k)-order.indexOf(b.k)||a.sub-b.sub||unitCost(a.it)-unitCost(b.it));
   const covered=L.filter(x=>!(N[x.k]&&N[x.k].short>0));
   return {need,covered,N}; }
 function liveBuysH(shop,N){

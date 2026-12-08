@@ -22,6 +22,7 @@ const ITEM_KEY=[
   ["Orange puzzle piece","General Mythic shard — any Mythic hero except Amadeus and Helga"],
   ["Purple puzzle piece","Epic general shard — not for your Mythic heroes"],
   ["Blue crystal","Mithril"],["Red / gold bottle","Elite Spices (master affinity)"],
+  ["Orange puzzle piece with a house","Mythic General Decoration Component — upgrades certain Mythic decorations"],
   ["Grey claw stone","Common taming mark"],["Lion badge","Pet promotion medallion"]
 ];
 const SHOP_DB=[
@@ -37,7 +38,7 @@ const SHOP_DB=[
   {n:"Trial Shop",cur:"Trial crystals",when:"Refreshes weekly",seen:"2026-10-26",
    best:["Mithril × 1 (2,500) — cheapest Mithril anywhere","Lucky Hero Gear chests (250, 20) — chance of Mythic, 15× cheaper than Arena","General Mythic shards (500, 10) — cheapest shards anywhere → Ava","Charm Designs (250, 40) — cheapest Designs"],
    skip:["Speedups, Guides unless Designs are covered"],
-   items:[["Mithril",2500,1],["General Mythic shard",500,10],["100 Enhancement XP",50,30],["Lucky Hero Gear chest",250,20],["Orange puzzle with a house (?)",1000,10],["Charm Design",250,40],["Charm Guide",250,40],["Truegold Dust",50,400],["Gov gear gold chest (random)",500,20],["1 h speedup",300,200]],
+   items:[["Mithril",2500,1],["General Mythic shard",500,10],["100 Enhancement XP",50,30],["Lucky Hero Gear chest",250,20],["Mythic General Decoration Component",1000,10],["Charm Design",250,40],["Charm Guide",250,40],["Truegold Dust",50,400],["Gov gear gold chest (random)",500,20],["1 h speedup",300,200]],
    note:"Best shop overall — check it every week."},
   {n:"Swordland Shop",cur:"Swordland coins",when:"Refreshes every 14 days",seen:"2026-10-26",
    best:["Gilded Threads × 50 (100 each) — your gov gear blocker","Charles shards (2,500, 6) — a second Charles source","Satin (1 each) with spare coins"],
@@ -99,9 +100,9 @@ const SHOP_DB=[
    items:[["28 Forgehammers",200,40],["Mithril",160,25],["100 thread spools",40,100],["20 Truegold",40,50],["Hero shard (3 heroes)",20,1075],["32 Charm Designs or Guides",80,100],["28 Lucky chests",200,100],["8–9 × 1 h speedups",40,100]],
    note:"Essence: Value Pack A$7.99 = 300 (1 a day) is the best per dollar."},
   {n:"Adventure Stall",cur:"Adventure Coins (you had 85 on 8 Dec)",when:"Waypost Sojourner, 5 days (8–13 Dec 2026, ends 00:00 UTC = 10 am Brisbane)",seen:"2026-12-08",
-   best:["Every day: 68 Truegold (30) × 2 — the best deal here, Truegold is 328 / 1,242","Custom Mythic Hero Gear chest (100) × 10 — you have 0 Mythic Gear","180 Gilded Threads (20) — you have 95","28 Charm Designs (20) — you have 199","Every day: 12 General Mythic shards (50) × 2","Mithril (40) if coins are left — cheaper than any other shop"],
-   skip:["Forgehammers (90 for 100) — only if coins are left after the list above","Satin (18K) — you have 7,099","Speedups, pet food, pet chest, taming marks, house puzzle piece","Coins are short (about 1,750 from the shell milestones + daily tasks) — spend only on the list above"],
-   items:[["Truegold × 68 (HOT, 2 a day)",30,2],["General Mythic shard × 12 (HOT, 2 a day)",50,2],["Forgehammer × 90 (HOT, 2 a day)",100,2],["Mithril × 1",40,25],["Custom Mythic Hero Gear chest × 1",100,10],["Orange puzzle with a house (?) × 1",10,300],["Lucky Hero Gear chest × 36","? (cut off)","?"],["Forgehammer × 36","? (cut off)","?"],["Truegold × 18","? (cut off)","?"],["Artisan's Vision × 34",20,100],["Gilded Threads × 180",20,100],["Satin × 18K",20,100],["Charm Design × 28",20,100],["Charm Guide × 28",20,100],["Pet food × 5,400",20,50],["Pet chest (?) × 8",25,50],["Common taming mark × 12",100,50],["1 h speedup × 10",10,200],["1 h learning speedup × 10",10,200],["1 h training speedup × 10",10,200],["5 min speedup × 10",1,9999]],
+   best:["Every day: 68 Truegold (30) × 2 — the best deal here","Custom Mythic Hero Gear chest (100) × 10 — your #1 blocker","18 Truegold (10) × 50 — almost as cheap as the daily 68","180 Gilded Threads (20) — blocker","28 Charm Designs (20) — blocker","Every day: 12 General Mythic shards (50) × 2","36 Lucky Hero Gear chests (50) — chance of Mythic Gear, after the above","Mithril (40) if coins are left — cheaper than any other shop"],
+   skip:["Forgehammers — only with leftover coins; the daily 90 for 100 beats 36 for 50","Satin (18K) — you have plenty","Speedups, pet food, pet chest, taming marks, Decoration Components (not a priority)","Coins are short (about 1,750 from the shell milestones + daily tasks) — spend only on the list above"],
+   items:[["Truegold × 68 (HOT, 2 a day)",30,2],["General Mythic shard × 12 (HOT, 2 a day)",50,2],["Forgehammer × 90 (HOT, 2 a day)",100,2],["Mithril × 1",40,25],["Custom Mythic Hero Gear chest × 1",100,10],["Mythic General Decoration Component × 1",10,300],["Lucky Hero Gear chest × 36",50,30],["Forgehammer × 36",50,30],["Truegold × 18",10,50],["Artisan's Vision × 34",20,100],["Gilded Threads × 180",20,100],["Satin × 18K",20,100],["Charm Design × 28",20,100],["Charm Guide × 28",20,100],["Pet food × 5,400",20,50],["Pet chest (?) × 8",25,50],["Common taming mark × 12",100,50],["1 h speedup × 10",10,200],["1 h learning speedup × 10",10,200],["1 h training speedup × 10",10,200],["5 min speedup × 10",1,9999]],
    note:"Coins: shell milestones (50 / 200 / 500 / 1,000 / 2,000 / 3,000 / 5,000 shells → 25 / 75 / 150 / 200 / 300 / 400 / 600 coins), Daily Drill tasks (login 10, spend 350 → 15, spend 600 → 20, spend 1,000 → 30), and coin packs: Free (5 coins, daily — claim it), Ordinary 1 A$1.49 = 20 coins (3,600%), Ordinary 2 A$2.99 = 40 (3,600%), Ordinary 3 A$7.99 = 80 (3,300%), Uncommon A$14.99 = 120 (3,000%); Rare / Epic / Mythic are under 3,000% — skip. Daily Drill also pays for spending 50 / 150 coins (1 / 2 General shards) — so spend some coins every day. Waypost Sojourner pass (Minstrel Legends, 4,500%) bought 8 Dec: 150 gems a level, shells, keys, Lucky chests, General shards; after 4,500 points every 500 more = an extra supply chest."},
   {n:"Weekly Benefits Card — Mythic",cur:"A$14.99 each",when:"Weekly (7 days), up to 5 cards",seen:"2026-10-26",
    best:["Governor Charm — 150 Designs + 150 Guides (best Designs per A$: 10)"],
@@ -165,18 +166,13 @@ const SG_EVENT=["Theater Shop (Fantasy Theater)","Halloween Party","Alliance Mob
 // weekly tick-list: a shop ticked this period shows done; it resets when the shop refreshes
 function shopPeriod(when){ const t=gameToday(); if(/daily/i.test(when)) return t; const wk=weekKey(); if(/2 weeks/i.test(when)){ const n=Math.floor(new Date(wk+"T00:00:00Z").getTime()/(7*864e5)); return "2w"+Math.floor(n/2); } return wk; }
 const shopDone=(n,when)=>(state.shopTicks||{})[n]===shopPeriod(when);
+const curShort=sh=>String(sh.cur||"").replace(/\s*\(.*$/,"").trim();
 const sgShort=n=>n.replace(/ \(.*\)$/,"").replace(/ Shop$/,"").replace(/^Alliance Shop — /,"Alliance ").replace(/^Alliance Championship$/,"Alliance Champ.");
 function renderShopGuide(){
   const host=$("#shopGuide"); if(!host) return;
   // (budget notes live on Packs)
   const N=blockerNeeds(), idx=n=>SHOP_DB.findIndex(s=>s.n===n);
   const fdS=s=>s?new Date(s+"T00:00:00").toLocaleDateString(undefined,{day:"numeric",month:"short"}):"";
-  const tile=([n,when])=>{ const s=SHOP_DB[idx(n)]; if(!s) return ""; const b=liveBuys(s,N).need, seen=new Set(), top=b.filter(x=>!seen.has(x.k)&&seen.add(x.k)).slice(0,2);
-    const old=staleDays(s.seen)>STALE_DAYS;
-    const done=shopDone(n,when);
-    return `<div class="sgtile${done?" sgdone":""}" data-i="${idx(n)}"><span class="sgt-h"><button class="sgt-open" data-i="${idx(n)}" aria-label="${esc(n)} — details"><b>${esc(sgShort(n))}</b> <span aria-hidden="true">›</span></button><small>${old?`<span class="warn">seen ${staleDays(s.seen)}d ago</span>`:esc(when)}</small></span>`+
-      (top.length?top.map(x=>`<span class="sgt-buy">${esc(x.it[0].replace(/ \(.*\)/,""))}<em>${fmt(x.it[1])}</em></span>`).join(""):'<span class="sgt-none">Nothing you need ✓</span>')+
-      (top.length?`<button class="sgtick" data-n="${esc(n)}" data-w="${esc(when)}" aria-label="Bought from ${esc(n)} this ${esc(when)}">${done?"✓ bought":"Mark bought"}</button>`:"")+`</div>`; };
   const shopBody=i=>{ const s=SHOP_DB[i]; return liveBuysH(s,N)+(s.best.length?`<div class="sgbest"><b>Usually buy</b><ol>${s.best.map(x=>`<li>${esc(x)}</li>`).join("")}</ol></div>`:"")+
       (s.skip.length?`<div class="sgskip"><b>Skip</b><ul>${s.skip.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:"")+
       (s.items.length?`<details class="fold mt"><summary><span class="grow">Everything it sells</span><small class="faint">seen ${fdS(s.seen)}</small></summary><div class="fbody" style="padding:0"><table class="gtable"><thead><tr><th>Item</th><th>Cost</th><th>${typeof s.items[0][2]==="number"?"Limit":"%"}</th></tr></thead><tbody>${s.items.map(([a,b,c])=>`<tr><td>${esc(a)}</td><td class="mono">${typeof b==="number"?fmt(b):esc(b)}</td><td class="mono">${typeof c==="number"?fmt(c):esc(c)}</td></tr>`).join("")}</tbody></table></div></details>`:"")+
@@ -184,16 +180,54 @@ function renderShopGuide(){
   const fold=i=>{ const s=SHOP_DB[i]; return `<details class="fold sgshop"><summary><span class="grow">${esc(s.n)}</span><small class="faint">${esc(s.cur)}</small></summary><div class="fbody">${shopBody(i)}</div></details>`; };
   const regIdx=SG_REGULAR.map(([n])=>idx(n)).filter(i=>i>=0), evIdx=SG_EVENT.map(idx).filter(i=>i>=0), packIdx=SHOP_DB.map((_,i)=>i).filter(i=>!regIdx.includes(i)&&!evIdx.includes(i));
   const ep=eventShopProgress();
-  const liveEv=liveEvents().map(x=>eventShopFor(x.e)).filter(x=>x&&x.saved&&idx(x.name)>=0&&!SG_REGULAR.some(r=>r[0]===x.name)&&SHOP_DB[idx(x.name)].items.some(it=>typeof it[1]==="number")).map(x=>[x.name,"On now"]).filter((x,i,a)=>a.findIndex(y=>y[0]===x[0])===i);
-  const blk=["mg","threads","designs","mith","gen"].filter(k=>N[k]&&N[k].short).map(k=>`${RES_LABEL[k]} <b>${fmt(N[k].short)}</b> short`);
-  // the page is just what to buy; everything else opens in a panel
-  host.innerHTML=`<div class="card sghead"><b style="font-size:16px">Buy now</b>${blk.length?`<p class="sgblk">Short of: ${blk.join(" · ")}</p>`:""}</div>`+
-    `<div class="sgtiles">${liveEv.map(tile).join("")}${SG_REGULAR.map(tile).join("")}</div>`+
+  const openShop=i=>{ const sh=SHOP_DB[i]; openSheet({title:sh.n,sub:`${sh.cur}${sh.when?" · "+sh.when:""}`,build(f){ f.innerHTML=shopBody(i); }}); };
+  // live event shops: [shop name, event, occurrence]
+  const liveEv=[]; liveEvents().forEach(x=>{ const m=eventShopFor(x.e); if(m&&m.saved&&idx(m.name)>=0&&!SG_REGULAR.some(r=>r[0]===m.name)&&SHOP_DB[idx(m.name)].items.some(it=>typeof it[1]==="number")&&!liveEv.some(y=>y[0]===m.name)) liveEv.push([m.name,x.e,x.a]); });
+  const KEYS=["mg","threads","designs","tg","mith","gen"];
+  const short=KEYS.filter(k=>N[k]&&N[k].short>0);
+  // 1. needs bar
+  const needH=`<div class="card sghead"><b style="font-size:16px">What you're short of</b>${short.length?`<div class="sgneeds">${short.map(k=>`<span class="sgneed" title="${esc(N[k].what)}">${esc(RES_LABEL[k])} <b>${fmt(N[k].short)}</b></span>`).join("")}</div>`:`<p class="sgblk ok">Nothing blocking right now ✓</p>`}</div>`;
+  // 2. live event card(s)
+  const C=state.shopCoins||{}, BT=state.shopBest||{};
+  const evCard=([name,ev,a])=>{ const i=idx(name), sh=SHOP_DB[i], start=new Date(gameToday()+"T00:00:00Z"); start.setUTCDate(start.getUTCDate()-(a.day-1));
+    const sKey=start.toISOString().slice(0,10), end=ev.endOpen?null:new Date(start.getTime()+a.len*864e5), left=end?end-Date.now():0;
+    const endTxt=end?`Ends in ${left>864e5?Math.floor(left/864e5)+"d ":""}${Math.floor(left%864e5/36e5)}h · ${end.toLocaleString(undefined,{weekday:"short",day:"numeric",month:"short",hour:"numeric",minute:"2-digit"})}`:"End date not set";
+    const per=line=>/every day|a day\b/i.test(line)?gameToday():sKey, done=(line,j)=>BT[name+"|"+j]===per(line);
+    const live=liveBuys(sh,N).need, cur=curShort(sh);
+    return `<div class="card sgev"><div class="sgev-h"><div><b class="sgev-t">${esc(sgShort(name))}</b><small>${esc(ev.n)} · day ${a.day} of ${a.len}</small></div><label class="sgcoins">${esc(cur)}<input inputmode="numeric" data-coin="${esc(name)}" value="${C[name]!=null?fmt(num(C[name])):""}" placeholder="0" aria-label="${esc(cur)} you have"></label></div>
+      <p class="sgev-end${end&&left<864e5?" warn":""}">${icoI("clock")} ${esc(endTxt)}</p>
+      ${sh.best.length?`<ol class="sgchk">${sh.best.map((x,j)=>`<li><label><input type="checkbox" data-best="${esc(name)}|${j}" data-per="${per(x)}"${done(x,j)?" checked":""}><span>${esc(x)}</span></label>${/every day|a day\b/i.test(x)?'<small class="pill">daily</small>':""}</li>`).join("")}</ol>`:""}
+      ${live.length?`<p class="faint fs13">From your bag: ${[...new Set(live.map(x=>RES_LABEL[x.k]))].map(esc).join(", ")} still short.</p>`:""}
+      <button class="link" data-open="${i}">Everything it sells &amp; notes ›</button></div>`; };
+  // 3. this week: one short row per regular shop
+  const resetAt=when=>{ const t=Date.now(), d=new Date(t); const mid=Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate());
+    if(/daily/i.test(when)) return new Date(mid+864e5);
+    const wkStart=mid-((d.getUTCDay()+6)%7)*864e5; if(!/2 weeks/i.test(when)) return new Date(wkStart+7*864e5);
+    const n=Math.floor(wkStart/(7*864e5)); return new Date((Math.floor(n/2)+1)*2*7*864e5); };
+  const rFmt=dt=>dt.toLocaleString(undefined,{weekday:"short",hour:"numeric",minute:"2-digit"});
+  const withBuys=[], none=[];
+  SG_REGULAR.forEach(([n,when])=>{ const i=idx(n); if(i<0) return; const sh=SHOP_DB[i], seen=new Set(), top=liveBuys(sh,N).need.filter(x=>!seen.has(x.k)&&seen.add(x.k)).slice(0,3); (top.length?withBuys:none).push({n,when,i,sh,top}); });
+  const nDone=withBuys.filter(r=>shopDone(r.n,r.when)).length;
+  const wkRow=r=>{ const done=shopDone(r.n,r.when), old=staleDays(r.sh.seen)>STALE_DAYS, cur=curShort(r.sh);
+    return `<div class="sgrow${done?" sgdone":""}"><button class="sgr-open" data-open="${r.i}"><span class="sgr-h"><b>${esc(sgShort(r.n))}</b><small>${old?`<span class="warn">seen ${staleDays(r.sh.seen)}d ago</span>`:`${esc(r.when)} · resets ${esc(rFmt(resetAt(r.when)))}`}</small></span>
+      <span class="sgr-buys">${r.top.map(x=>`<span>${esc(x.it[0].replace(/ \(.*\)/,""))} <em>${fmt(x.it[1])} ${esc(cur)}</em></span>`).join("")}</span></button>
+      <button class="sgtick" data-n="${esc(r.n)}" data-w="${esc(r.when)}" aria-pressed="${done}" aria-label="${done?"Bought":"Mark bought"}: ${esc(r.n)}">${done?"✓":"Done?"}</button></div>`; };
+  const weekH=`<div class="card sgweek"><div class="dch"><h3>Regular shops</h3><span class="pill${nDone===withBuys.length?" g":""}">${nDone} / ${withBuys.length} done</span></div>
+    ${withBuys.map(wkRow).join("")}${none.length?`<p class="faint fs13 sgnone">Nothing needed: ${none.map(r=>`<button class="link" data-open="${r.i}">${esc(sgShort(r.n))}</button>`).join(", ")}</p>`:""}</div>`;
+  // 4. where to buy each thing you're short of (shops you can use now)
+  const usable=[...liveEv.map(x=>[x[0],true]),...SG_REGULAR.map(([n])=>[n,false])];
+  const fmtU=v=>v>=10?fmt(Math.round(v)):v>=1?(Math.round(v*10)/10).toString():(Math.round(v*100)/100).toString();
+  const srcRows=short.map(k=>{ const L=[]; usable.forEach(([n,isLive])=>{ const sh=SHOP_DB[idx(n)]; if(!sh) return; (sh.items||[]).filter(it=>typeof it[1]==="number").forEach(it=>{ const m=ITEM_RES.find(([re])=>re.test(it[0])); if(m&&m[1]===k&&m[2]===1) L.push({n,isLive,u:unitCost(it),cur:curShort(sh),i:idx(n)}); }); });
+      const best={}; L.forEach(x=>{ if(!best[x.n]||x.u<best[x.n].u) best[x.n]=x; }); const B=Object.values(best).sort((a,b)=>b.isLive-a.isLive);
+      return B.length?`<div class="sgsrc"><b>${esc(RES_LABEL[k])} <small class="faint">${fmt(N[k].short)} short</small></b><span>${B.slice(0,4).map(x=>`<button class="link" data-open="${x.i}">${esc(sgShort(x.n))}</button> ${fmtU(x.u)} ${esc(x.cur)} each${x.isLive?' <span class="pill g">on now</span>':""}`).join("<br>")}</span></div>`:""; }).join("");
+  const srcH=srcRows?`<details class="fold card mt sgwhere"><summary><span class="grow"><b>Where to buy what you're short of</b></span></summary><div class="fbody">${srcRows}<p class="faint fs13">Each shop uses its own coins — buy where you have coins to spare.</p></div></details>`:"";
+  host.innerHTML=needH+liveEv.map(evCard).join("")+weekH+srcH+
     `<div class="dlinks"><button class="link" id="sgAll">All shops &amp; packs ›</button><button class="link" id="sgSrc">Where supplies come from ›</button>${ep.missing.length?`<button class="link" id="sgCam">${icoI("camera")} ${ep.missing.length} shops to capture ›</button>`:""}</div>`;
   on("sgCam",()=>openCamSheet(true));
+  host.querySelectorAll("[data-open]").forEach(b=>b.onclick=()=>openShop(+b.dataset.open));
   host.querySelectorAll(".sgtick").forEach(b=>b.onclick=e=>{ e.stopPropagation(); const n=b.dataset.n, w=b.dataset.w, T=state.shopTicks||(state.shopTicks={}), k=shopPeriod(w), snap=JSON.stringify(state); if(T[n]===k) delete T[n]; else T[n]=k; afterEdit(); toast(T[n]?`${sgShort(n)}: bought this ${w==="Daily"?"day":w==="Weekly"?"week":"cycle"} ✓`:`${sgShort(n)}: unticked`,snap); });
-  const withBuys=SG_REGULAR.filter(([n])=>{ const sh=SHOP_DB[idx(n)]; return sh&&liveBuys(sh,N).need.length; }), nDone=withBuys.filter(([n,w])=>shopDone(n,w)).length, sgh=host.querySelector(".sghead b"); if(sgh) sgh.insertAdjacentHTML("afterend",` <span class="pill${nDone===withBuys.length?" g":""}" style="margin-left:6px">${nDone} / ${withBuys.length} shops done</span>`);
-  host.querySelectorAll(".sgtile").forEach(t=>t.onclick=e=>{ if(e.target.closest(".sgtick")) return; const i=+t.dataset.i, sh=SHOP_DB[i]; openSheet({title:sh.n,sub:`${sh.cur}${sh.when?" · "+sh.when:""}`,build(f){ f.innerHTML=shopBody(i); }}); });
+  host.querySelectorAll("[data-best]").forEach(c=>c.onchange=()=>{ const T=state.shopBest||(state.shopBest={}); if(c.checked) T[c.dataset.best]=c.dataset.per; else delete T[c.dataset.best]; scheduleSave(); });
+  host.querySelectorAll("[data-coin]").forEach(x=>{ x.onfocus=()=>x.select(); x.onkeydown=e=>{ if(e.key==="Enter") x.blur(); }; x.onchange=()=>{ const T=state.shopCoins||(state.shopCoins={}); if(/\d/.test(x.value)){ T[x.dataset.coin]=Math.max(0,Math.round(num(x.value))); x.value=fmt(T[x.dataset.coin]); } else delete T[x.dataset.coin]; scheduleSave(); }; });
   on("sgAll",()=>openSheet({title:"All shops & packs",sub:"Tap one to see what it sells.",build(f){
     f.innerHTML=`<h3 class="sgsec">Shops</h3><div class="card dcard sggrp">${regIdx.map(fold).join("")}</div><h3 class="sgsec">Event shops</h3><div class="card dcard sggrp">${evIdx.map(fold).join("")}</div><h3 class="sgsec">Packs</h3><div class="card dcard sggrp">${packIdx.map(fold).join("")}</div>
       <h3 class="sgsec">Reference</h3><div class="card dcard sggrp"><details class="fold"><summary><span class="grow">How I pick</span></summary><div class="fbody"><ul class="sgrules">${SHOP_RULES.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div></details>
