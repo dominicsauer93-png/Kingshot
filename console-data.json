@@ -5502,7 +5502,7 @@
     }
   },
   "pgPending": [],
-  "webMonthly": true,
+  "webMonthly": false,
   "masterRes": {
     "emblems": 37,
     "books": 471,
