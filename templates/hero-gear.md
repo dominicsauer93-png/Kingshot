@@ -1,0 +1,25 @@
+# Hero Gear — Mastery and Red Gear (notes for Claude, not shown in the app)
+
+Source: Kingshot Optimizer tables (forgehammer-costs, imbuement-costs), infographics by #685 Zoro / Strat Game Sloth, sent by Dom 9 Dec 2026.
+The app already uses these numbers (`hgFhCumulative`, `hgMythFromMastery`, `HG_ASCEND_STEPS` in `js/core.js`) — all checked and matching.
+
+## Mastery 0 → 20 (per piece)
+- Step to level m costs 10 × m Forgehammers; from Mastery 11 it also costs (m − 10) Mythic Gear.
+- 0 → 10: 550 FH. 0 → 20: 2,100 FH + 55 Mythic Gear.
+
+## Red Gear imbuement (per piece)
+| Gear level | Mastery needed | Mithril | Mythic Gear | Bonus unlocked |
+|---|---|---|---|---|
+| 100 (ascend) | 10 | — | 2 | — |
+| 120 | 11 | 10 | 3 | **Expedition**: troop Attack (Helm/Chest) or Defense (Gloves/Boots) +20% |
+| 140 | 12 | 20 | 5 | Conquest: Hero Health +7.5% |
+| 160 | 13 | 30 | 5 | **Expedition**: troop Defense (Helm/Chest) or Attack (Gloves/Boots) +30% |
+| 180 | 14 | 40 | 10 | Conquest: Hero Attack (Helm/Chest) or Hero Defense (Gloves/Boots) +15% |
+| 200 | 15 | 50 | 10 | **Expedition**: troop Attack (Helm/Chest) or Defense (Gloves/Boots) +50% |
+- Totals 100 → 200: 150 Mithril + 35 Mythic Gear. With Mastery 20: 90 Mythic Gear a piece. Full set (12): 1,800 Mithril + 1,080 Mythic Gear.
+- Ascension needs gear level 100 and Mastery 10+. Enhancement continues from 101.
+
+## How to use it
+- **Expedition** bonuses (120, 160, 200) work in all normal battles: rallies, Bear, KvK, events. **Conquest** bonuses (140, 180) only count in Arena and Conquest. So 120 → 160 → 200 are the milestones that matter for Dom's goals; 140 and 180 are mainly stepping stones.
+- Guide's advice: free-to-play stop at 120; competitive aim for 160 (60 Mithril + 15 Mythic Gear cumulative).
+- Mythic Gear and Mithril are the scarcest items (see `scarcity.md`) — check Dom's targets against this before suggesting buys.
