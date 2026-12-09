@@ -748,17 +748,6 @@ const MASTER_RANK={
   Aena:[9,"Cavalry · Growth skills only"],
   Catherine:[10,"Reward skills only (Trial Crystals, Pet Adventure, Terror, Journeys) · Infantry research"]};
 const mastRank=m=>(MASTER_RANK[m.n]||[99])[0];
-function masterHowTo(m,info){
-  const lv=Math.max(0,Math.min(100,Math.floor(num(m.l))));
-  const steps=[];
-  if(lv>=100) steps.push(`<b>Kindred Soul reached</b> — spend <b>Master Emblems</b> in this master's research tree.`);
-  else { const next=Math.min(100,(Math.floor(lv/10)+1)*10);
-    steps.push(`<b>Next goal:</b> level ${lv} → ${next}${next===100?" (Kindred Soul — unlocks the research tree)":""}. Each 10-level breakpoint needs <b>Emblems</b> to break through.`); }
-  steps.push(`<b>Gifts:</b> Copper Horn (~10), Silver Goblet (~100), Elite Spice (~1,000 affinity) — all add to the same total.`);
-  if(info&&info.tip==="skip") steps.push(`<b>Realm Journey only:</b> she levels naturally from normal journeys — don't spend Adventure Supplies on her.`);
-  else steps.push(`<b>Lostlands:</b> good target for Adventure Supplies until 1,000 affinity (then they settle in your town). Realm Journey adds random progress.`);
-  return steps.map(t=>`<li>${t}</li>`).join("");
-}
 function paintMastNext(){
   const el=document.getElementById("mastNext"); if(!el) return;
   const c=(state.masters||[]).map(m=>({m,info:MASTER_INFO[m.n],lv:num(m.l)}))
