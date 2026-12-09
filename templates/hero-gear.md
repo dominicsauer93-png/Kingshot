@@ -29,7 +29,7 @@ The app already uses these numbers (`hgFhCumulative`, `hgMythFromMastery`, `HG_A
 - Guide's advice: free-to-play stop at 120; competitive aim for 160 (60 Mithril + 15 Mythic Gear cumulative).
 - Mythic Gear and Mithril are the scarcest items (see `scarcity.md`) — check Dom's targets against this before suggesting buys.
 
-## From a YouTuber's Lucky-chest video (sent by Dom 9 Dec 2026; not the Optimizer)
+## From a YouTuber's Lucky-chest video (sent by Dom 9 Dec 2026; read from poor auto-captions, so numbers are approximate)
 - Lucky Hero Gear chests: about 1.5% Mythic Gear per chest over ~9,200 opened (game says 1%), about 68 XP a chest.
 - Once in Red gear, the bottleneck is Mithril + Mythic Gear, not XP or Forgehammers.
 - His view: the Optimizer over-weights Forgehammers vs Mithril, and ranks archer/cavalry Health level with their Lethality. He maxes **Infantry Gloves + Chest (Health) first** — infantry is ~60% of a march and takes the damage. The app's order (`HG_STAT_ORDER`, Lethality first) follows the Optimizer; ask Dom before changing it.
