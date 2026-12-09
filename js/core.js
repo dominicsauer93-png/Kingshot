@@ -724,12 +724,12 @@ const resShow=v=>{ const t=String(v==null?"":v).trim(); return t===""?"":fmtBig(
 // game facts per master (from the in-game Masters screen) — levels and notes stay in state
 const MASTER_INFO={
   Valora:   {title:"Bear Hunter",         talent:"Hunter Instinct",    research:"Squads' Health",    best:"Infantry",   ks:"+15% Squads' Attack",                        unlock:"Generation 3 Heroes", tip:"skip", ev:"Bear Hunt"},
-  Pan:      {title:"Palace Administrator",talent:"Efficient Reserves", research:"Squads' Lethality", best:"Archers",    ks:"+15% Squads' Defense",                       unlock:"Generation 3 Heroes"},
-  Roman:    {title:"Arena Champion",      talent:"Star Belligerent",   research:"Squads' Attack",    best:"Cavalry",    ks:"+15% Squads' Attack · +15% Squads' Defense", unlock:"Generation 3 Heroes"},
+  Pan:      {title:"Palace Administrator",talent:"Efficient Reserves", research:"Squads' Lethality", best:"Archers",    ks:"+15% Squads' Defense",                       unlock:"Generation 3 Heroes", ev:"Daily tasks"},
+  Roman:    {title:"Arena Champion",      talent:"Star Belligerent",   research:"Squads' Attack",    best:"Cavalry",    ks:"+15% Squads' Attack · +15% Squads' Defense", unlock:"Generation 3 Heroes", ev:"Arena battles"},
   Cassia:   {title:"Battle Master",       talent:"Horn of Valor",      research:"Squads' Defense",   best:"All squads", ks:"+20% Squads' Lethality · +20% Squads' Health", unlock:"Truegold 5", ev:"Rallies (+5,000 Rally Capacity, skill 4)"},
-  Guinevere:{title:"Queen of Holy Sword", talent:"Holy Sword Domain",  research:"Squads' Defense",   best:"All squads", ks:"+15% Squads' Lethality · +15% Squads' Health", unlock:"Generation 4 Heroes"},
+  Guinevere:{title:"Queen of Holy Sword", talent:"Holy Sword Domain",  research:"Squads' Defense",   best:"All squads", ks:"+15% Squads' Lethality · +15% Squads' Health", unlock:"Generation 4 Heroes", ev:"Swordland (all her skills are for this event)"},
   Wilson:   {title:"Royal Herald",        talent:"Trade Decree",       research:"Squads' Health",    best:"Infantry",   ks:"+10% Squads' Attack · +10% Squads' Defense", unlock:"Generation 4 Heroes", ev:"Viking Vengeance"},
-  Aena:     {title:"Caravan Queen",       talent:"Beneficent Mogul",   research:"Squads' Lethality", best:"Cavalry",    ks:"+15% Squads' Attack · +15% Squads' Defense", unlock:"Generation 5 Heroes"},
+  Aena:     {title:"Caravan Queen",       talent:"Beneficent Mogul",   research:"Squads' Lethality", best:"Cavalry",    ks:"+15% Squads' Attack · +15% Squads' Defense", unlock:"Generation 5 Heroes", ev:"Merchant Empire (all her skills are for caravans)"},
   Isnor:    {title:"Legendary Explorer",  talent:"Old Hand",           research:"Squads' Attack",    best:"Archers",    ks:"+15% Squads' Lethality · +15% Squads' Health", unlock:"Generation 5 Heroes", ev:"Eternity's Reach (Copper Ore)"},
   Olander:  {title:"Calculating Strategist",talent:"Battlefield Insight",research:"Squads' Lethality", best:"All squads", ks:"+20% Squads' Lethality · +20% Squads' Health", unlock:"Generation 6 Heroes", ev:"KvK"},
   Catherine:{title:"The Countess",        talent:"Conquest Boons",     research:"Squads' Attack",    best:"Infantry",   ks:"+15% Squads' Attack · +15% Squads' Defense", unlock:"Generation 6 Heroes", ev:"Mystic Trials crystals, Pet Adventure, Conquest chests"}
