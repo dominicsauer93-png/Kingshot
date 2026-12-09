@@ -436,8 +436,9 @@ function renderMasters(){
 }
 function openMastSheet(m){
   const info=MASTER_INFO[m.n];
-  openSheet({title:m.n,sub:info?`${info.title} · best for ${info.best}`:"Custom master",build(f){
+  openSheet({title:m.n,sub:info?info.title:"Custom master",build(f){
     if(!info) f.appendChild(fld("Name",{value:m.n,set:v=>m.n=v}));
+    else { const use=document.createElement("p"); use.className="mse-use"; use.innerHTML=`<b>Used for:</b> ${esc(info.best)} — ${esc(info.research)} research. At level 100: ${esc(info.ks.replace(/Squads' /g,""))}.`; f.appendChild(use); }
     f.appendChild(frow(fld("Affinity level (0–100)",{type:"num",value:m.l,get:()=>m.l,set:v=>m.l=String(v),min:0,max:100}),fld(`Own Emblems`,{type:"num",value:num(m.em),get:()=>m.em,set:v=>m.em=v})));
     // skills: one compact grid — level on top, type underneath (0 = locked)
     const skOf=i=>{ if(!Array.isArray(m.skills)) m.skills=[{l:0},{l:0},{l:0},{l:0}]; return m.skills[i]||(m.skills[i]={l:0}); };
@@ -455,7 +456,6 @@ function openMastSheet(m){
     const mb=document.createElement("div"); mb.className="fbody form"; more.appendChild(mb);
     mb.appendChild(fld("Emblems for next level",{type:"num",value:m.lvlCost,get:()=>m.lvlCost,allowEmpty:true,ph:String(mNextCost(Object.assign({},m,{lvlCost:""}))),set:v=>{ m.lvlCost=v; m.lvlCostFor=v===""?null:mBreak(m); },hint:"Type the cost from the game's advancement screen. It applies to this level only; after you level up the app uses the cost table."}));
     mb.appendChild(fld("Cost table",{type:"select",value:m.ctab||M_TAB_OF[m.n]||"a",options:[["a","8 → 80 Emblems · 86,400 power · Attack + Defense"],["c","10 → 100 · 108,000 power · Lethality + Health"],["b","20 → 360 · 144,000 power · Lethality + Health"],["d","20 → 200 · 144,000 power · Lethality + Health"],["e","12 → 120 · 108,000 power · Lethality + Health"],["f","5 → 50 · 43,200 power · Defense"],["g","5 → 50 · 43,200 power · Attack"],["h","6 → 60 · 57,600 power · Attack + Defense"]],set:v=>m.ctab=v}));
-    if(info){ const facts=infoBox(); facts.innerHTML=`<b>Research:</b> ${esc(info.research)}<br><b>Kindred Soul:</b> ${esc(info.ks)}`; mb.appendChild(facts); }
     mb.appendChild(fld("Your note",{type:"area",rows:3,value:m.note,set:v=>m.note=v}));
     f.appendChild(more); },
     onDelete:()=>{ const i=state.masters.indexOf(m); if(i>-1) state.masters.splice(i,1); }});
