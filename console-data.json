@@ -2,7 +2,7 @@
   "account": {
     "tc": "Truegold Lv. 8",
     "day": "485",
-    "power": "381183835",
+    "power": "385801486",
     "vip": "9",
     "spender": "Low–mid",
     "goal": "Main",
@@ -1886,7 +1886,7 @@
     }
   ],
   "tg": {
-    "have": 482,
+    "have": 554,
     "need": 1242,
     "ttgHave": 46,
     "ttgNeed": 144
@@ -1894,9 +1894,9 @@
   "govGear": {
     "targetIdx": 18,
     "have": {
-      "satin": 11062,
-      "threads": 325,
-      "vision": 656
+      "satin": 12728,
+      "threads": 345,
+      "vision": 661
     },
     "pieces": [
       {
@@ -1994,7 +1994,7 @@
     ]
   },
   "ui": {
-    "tab": "Town",
+    "tab": "Data",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2037,7 +2037,7 @@
       "Shop": "Paid",
       "Governor": "Masters",
       "Progress": "Overview",
-      "Town": "Research"
+      "Town": "Buildings"
     },
     "t11Open": {
       "nodes": false,
@@ -2045,7 +2045,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Bag": true
+      "Power": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -2409,8 +2409,8 @@
   "charms": {
     "targetLvl": 10,
     "have": {
-      "guides": 395,
-      "designs": 223
+      "guides": 403,
+      "designs": 269
     },
     "rows": [
       {
@@ -3975,7 +3975,7 @@
     {
       "d": "2026-12-10",
       "v": {
-        "power": 381183835,
+        "power": 385801486,
         "leth": 87,
         "hp": 78.8,
         "kills": 12795461,
@@ -4515,7 +4515,7 @@
   "masterNotesV": 2,
   "pets": {
     "have": {
-      "food": 38610,
+      "food": 83210,
       "manuals": 2499,
       "potions": 200,
       "tmCommon": 63,
@@ -4609,7 +4609,7 @@
       }
     ]
   },
-  "shardGeneral": 532,
+  "shardGeneral": 540,
   "shardRallySet": true,
   "eventTicks": {
     "key": "Wavebound Voyage|2026-10-20",
@@ -4707,9 +4707,9 @@
       "got": {
         "2026-10": 580,
         "2026-11": 8531,
-        "2026-12": 1984
+        "2026-12": 2326
       },
-      "seen": 325,
+      "seen": 345,
       "log": {
         "2026-11-17": 549,
         "2026-11-16": 509,
@@ -4733,7 +4733,7 @@
         "2026-12-05": 737,
         "2026-12-06": 95,
         "2026-12-08": 325,
-        "2026-12-09": 325
+        "2026-12-09": 345
       }
     },
     "designs": {
@@ -4741,9 +4741,9 @@
       "got": {
         "2026-10": 608,
         "2026-11": 46516,
-        "2026-12": 967
+        "2026-12": 1234
       },
-      "seen": 223,
+      "seen": 269,
       "log": {
         "2026-11-17": 261,
         "2026-11-16": 181,
@@ -4767,7 +4767,7 @@
         "2026-12-05": 245,
         "2026-12-06": 199,
         "2026-12-08": 223,
-        "2026-12-09": 223
+        "2026-12-09": 269
       }
     },
     "fh": {
@@ -4809,9 +4809,9 @@
       "got": {
         "2026-10": 358,
         "2026-11": 3225,
-        "2026-12": 2323
+        "2026-12": 2858
       },
-      "seen": 532,
+      "seen": 540,
       "log": {
         "2026-11-17": 256,
         "2026-11-16": 231,
@@ -4835,7 +4835,7 @@
         "2026-12-05": 418,
         "2026-12-06": 464,
         "2026-12-08": 532,
-        "2026-12-09": 532
+        "2026-12-09": 540
       }
     }
   },
@@ -4993,26 +4993,26 @@
     }
   ],
   "bagCheck": {
-    "d": "2026-12-09",
+    "d": "2026-12-10",
     "v": {
-      "gen": 532,
+      "gen": 540,
       "mg": 3,
       "mith": 27,
       "fh": 813,
       "m:Gear XP": 300,
       "m:Lucky chests": 54,
       "m:Custom Mythic chests": 0,
-      "threads": 325,
-      "m:Satin": 11062,
-      "m:Vision": 656,
-      "designs": 223,
-      "m:Guides": 395,
+      "threads": 345,
+      "m:Satin": 12728,
+      "m:Vision": 661,
+      "designs": 269,
+      "m:Guides": 403,
       "m:Master Emblems": 37,
       "m:Skill books": 471,
-      "m:Truegold": 482,
+      "m:Truegold": 554,
       "m:Tempered TG": 46,
       "m:TG Dust": 887,
-      "m:Gold": 1280000
+      "m:Gold": 1600000
     }
   },
   "noShop": [
@@ -5053,7 +5053,7 @@
         },
         "VI": {
           "Survival Techniques": 1,
-          "Assault Techniques": 2,
+          "Assault Techniques": 3,
           "Regimental Expansion": 1,
           "Close Combat": 0,
           "Targeted Sniping": 0,
@@ -5073,8 +5073,8 @@
       }
     },
     "current": {
-      "n": "",
-      "ends": ""
+      "n": "Targeted Sniping VI",
+      "ends": "2026-12-19T15:12:29.918Z"
     },
     "war": {
       "seen": "2026-10-30",
