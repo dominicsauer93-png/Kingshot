@@ -1,7 +1,12 @@
 # Hero Gear — Mastery and Red Gear (notes for Claude, not shown in the app)
 
-Source: Kingshot Optimizer tables (forgehammer-costs, imbuement-costs), infographics by #685 Zoro / Strat Game Sloth, sent by Dom 9 Dec 2026.
+Source: Kingshot Optimizer tables (xp-costs, forgehammer-costs, imbuement-costs), infographics by #685 Zoro / Strat Game Sloth, sent by Dom 9 Dec 2026.
 The app already uses these numbers (`hgFhCumulative`, `hgMythFromMastery`, `HG_ASCEND_STEPS` in `js/core.js`) — all checked and matching.
+
+## Enhancement XP (per piece)
+- Cumulative XP: Epic 0 → 80 = 34,820 · Mythic 0 → 100 = 73,320 · Red 101 → 200 = 501,050 · total 0 → 200 = 574,370.
+- App's `HG_XP_KNOTS` matches the guide at every level checked (5, 75, 80, 95, 100, 105, 110, 115, 190, 195, 200).
+- Red levels are where the XP goes: 100 → 200 costs about 7× the whole Mythic climb.
 
 ## Mastery 0 → 20 (per piece)
 - Step to level m costs 10 × m Forgehammers; from Mastery 11 it also costs (m − 10) Mythic Gear.

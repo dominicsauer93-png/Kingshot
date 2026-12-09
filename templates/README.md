@@ -10,7 +10,7 @@ When Dom says "use the templates", Claude fills in everything the template alrea
 | `icons.md` | What the icons mean, so screenshots can be read without asking |
 | `checklist.md` | The fewest screenshots to send for each event type |
 | `scarcity.md` | How hard each material is to get — use it to rank buys (notes for Claude, not shown in the app) |
-| `hero-gear.md` | Mastery and Red Gear imbuement costs, and which milestones give Expedition vs Conquest bonuses (notes for Claude) |
+| `hero-gear.md` | Hero Gear XP, Mastery and Red Gear imbuement costs, and which milestones give Expedition vs Conquest bonuses (notes for Claude) |
 
 ## How to use them (for Dom)
 Say, for example: **"New coin-shop event called X, use the templates"** and send only the screenshots in `checklist.md`.
