@@ -11,7 +11,7 @@
   "dust": {
     "current": 887,
     "target": 3582,
-    "gold": 1280000
+    "gold": 1600000
   },
   "nodes": [
     {
@@ -1994,7 +1994,7 @@
     ]
   },
   "ui": {
-    "tab": "Governor",
+    "tab": "Town",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2037,7 +2037,7 @@
       "Shop": "Paid",
       "Governor": "Masters",
       "Progress": "Overview",
-      "Town": "Research"
+      "Town": "Buildings"
     },
     "t11Open": {
       "nodes": false,
