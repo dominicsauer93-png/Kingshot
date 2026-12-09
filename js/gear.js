@@ -90,7 +90,7 @@ function renderHeroGear(){
   d.innerHTML=(prio.length?`<b>Next up</b>`+top.map((r,i)=>`<br><span class="hgnum${prio.now.has(r)?" go":""}">${i+1}</span> ${esc(r.type)} <b>${esc(slotName(r.slot))}</b> <span class="faint">${hgState(r).cls==="s-block"?"mastery":"imbue"}</span> · ${stat(r)}`).join(""):"<b>All pieces fully imbued ✓</b>")+
     (lack?`<br><span class="u-font-size-14px faint">Get ${MATN[lack]} from ${SRC[lack]}.</span>`:"");
   if(plan.length){ const pb={fh:num(hg.have.fh),mith:num(hg.have.mith),mg:num(hg.have.mg)};
-    d.innerHTML=`<b>Optimiser plan</b> <span class="faint">${hg.planDate?"· "+esc(fd(hg.planDate)):""} · checked with Quaad</span>`+plan.map((x,i)=>{
+    d.innerHTML=`<b>Your plan</b> <span class="faint">${hg.planDate?"· "+esc(fd(hg.planDate)):""} · all to 120, then main pieces to Mastery 15</span>`+plan.map((x,i)=>{
       const cost=[["fh","hammers"],["mg","Mythic"],["mith","Mithril"]].filter(([k])=>num(x[k])).map(([k,l])=>{ const ok=pb[k]>=num(x[k]); pb[k]-=num(x[k]); return `<span class="${ok?"ok":"warn"}">${fmt(num(x[k]))} ${l} ${ok?"✓":"✗"}</span>`; }).join(" · ");
       return `<div class="hgplan"><span class="hgnum">${i+1}</span><span class="hgp-t">${esc(x.type)} <b>${esc(x.slot)}</b> <span class="faint">${esc(hgPlanWhat(x))}</span>${x.gain?` <span class="gold">+${x.gain}%</span>`:""}<br><span class="hgp-c">${cost}</span></span><button class="didit hgp-done" data-i="${i}">✓ Done</button></div>`; }).join("")+
       `<span class="u-font-size-14px faint">Tap Done after you do it in game — it spends the materials and updates the piece.</span>`;
