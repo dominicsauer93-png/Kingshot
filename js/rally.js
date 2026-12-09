@@ -438,23 +438,26 @@ function openMastSheet(m){
   const info=MASTER_INFO[m.n];
   openSheet({title:m.n,sub:info?info.title:"Custom master",build(f){
     if(!info) f.appendChild(fld("Name",{value:m.n,set:v=>m.n=v}));
-    f.appendChild(fld("Affinity level (0–100)",{type:"num",value:m.l,get:()=>m.l,set:v=>m.l=String(v),min:0,max:100}));
-    f.appendChild(frow(fld(`${m.n}'s own Emblems`,{type:"num",value:num(m.em),get:()=>m.em,set:v=>m.em=v}),fld("Emblems for next level",{type:"num",value:m.lvlCost,get:()=>m.lvlCost,allowEmpty:true,ph:String(mNextCost(Object.assign({},m,{lvlCost:""}))),set:v=>{ m.lvlCost=v; m.lvlCostFor=v===""?null:mBreak(m); },hint:"Type the cost from the game's advancement screen. It applies to this level only; after you level up the app uses the cost table."})));
-    f.appendChild(fld("Cost table",{type:"select",value:m.ctab||M_TAB_OF[m.n]||"a",options:[["a","8 → 80 Emblems · 86,400 power · Attack + Defense"],["c","10 → 100 · 108,000 power · Lethality + Health"],["b","20 → 360 · 144,000 power · Lethality + Health"],["d","20 → 200 · 144,000 power · Lethality + Health"],["e","12 → 120 · 108,000 power · Lethality + Health"],["f","5 → 50 · 43,200 power · Defense"],["g","5 → 50 · 43,200 power · Attack"],["h","6 → 60 · 57,600 power · Attack + Defense"]],set:v=>m.ctab=v}));
+    else { const use=document.createElement("p"); use.className="mse-use"; use.innerHTML=`<b>Used for:</b> ${esc(info.best)} — ${esc(info.research)} research. At level 100: ${esc(info.ks.replace(/Squads' /g,""))}.${info.ev?`<br><b>Events:</b> ${esc(info.ev)}`:""}`; f.appendChild(use); }
+    f.appendChild(frow(fld("Affinity level (0–100)",{type:"num",value:m.l,get:()=>m.l,set:v=>m.l=String(v),min:0,max:100}),fld(`Own Emblems`,{type:"num",value:num(m.em),get:()=>m.em,set:v=>m.em=v})));
+    // skills: one compact grid — level on top, type underneath (0 = locked)
+    const skOf=i=>{ if(!Array.isArray(m.skills)) m.skills=[{l:0},{l:0},{l:0},{l:0}]; return m.skills[i]||(m.skills[i]={l:0}); };
+    const sk=document.createElement("div"); sk.className="mskgrid";
+    [0,1,2,3].forEach(i=>{ const s=skOf(i), cap=skillCap(m.n,i), c=document.createElement("div");
+      c.appendChild(fld(`Skill ${i+1}${cap?` /${cap}`:""}`,{type:"num",value:s.l,get:()=>s.l,set:v=>s.l=v,min:0,max:cap||99}));
+      c.appendChild(fld("",{type:"select",value:s.t||"",options:[["","—"],["c","Combat"],["g","Growth"]],set:v=>s.t=v}));
+      sk.appendChild(c); });
+    f.appendChild(sk);
+    const hint=document.createElement("p"); hint.className="faint fs13"; hint.textContent="Skill level 0 = locked."; f.appendChild(hint);
     const bn=m.bookNext||(m.bookNext={what:"",books:""});
     f.appendChild(frow(fld("Next skill step",{value:bn.what,ph:"e.g. Skill 3 4 → 5",set:v=>bn.what=v}),fld("Books for it",{type:"num",value:bn.books,get:()=>bn.books,allowEmpty:true,set:v=>bn.books=v})));
-    const how=infoBox(); f.appendChild(how);
-    const sk=document.createElement("div"); sk.className="stack"; f.appendChild(sk);
-    const skOf=i=>{ if(!Array.isArray(m.skills)) m.skills=[{l:0},{l:0},{l:0},{l:0}]; return m.skills[i]||(m.skills[i]={l:0}); };
-    [0,1,2,3].forEach(i=>{ const s=skOf(i), cap=skillCap(m.n,i);
-      const row=document.createElement("div"); row.className="frow";
-      row.appendChild(fld(`Skill ${i+1} level${cap?` (max ${cap})`:""}`,{type:"num",value:s.l,get:()=>s.l,set:v=>s.l=v,min:0,max:cap||99,hint:"0 = locked"}));
-      row.appendChild(fld(`Skill ${i+1} type`,{type:"select",value:s.t||"",options:[["","—"],["c","Combat"],["g","Growth"]],set:v=>s.t=v}));
-      sk.appendChild(row); });
-    if(info){ const facts=infoBox(); facts.innerHTML=`<b>Talent:</b> ${esc(info.talent)}<br><b>Research:</b> ${esc(info.research)} · best for ${esc(info.best)}<br><b>Kindred Soul:</b> ${esc(info.ks)}<br><b>Unlocks with:</b> ${esc(info.unlock)}`; f.appendChild(facts); }
-    f.appendChild(fld("Your note",{type:"area",rows:5,value:m.note,set:v=>m.note=v}));
-    const r=()=>{ how.innerHTML=`<ol>${masterHowTo(m,info)}</ol><div>${esc(mastSkillLine(m))}</div>`; };
-    r(); return r; },
+    // rarely needed: tucked away
+    const more=document.createElement("details"); more.className="fold"; more.innerHTML="<summary>More</summary>";
+    const mb=document.createElement("div"); mb.className="fbody form"; more.appendChild(mb);
+    mb.appendChild(fld("Emblems for next level",{type:"num",value:m.lvlCost,get:()=>m.lvlCost,allowEmpty:true,ph:String(mNextCost(Object.assign({},m,{lvlCost:""}))),set:v=>{ m.lvlCost=v; m.lvlCostFor=v===""?null:mBreak(m); },hint:"Type the cost from the game's advancement screen. It applies to this level only; after you level up the app uses the cost table."}));
+    mb.appendChild(fld("Cost table",{type:"select",value:m.ctab||M_TAB_OF[m.n]||"a",options:[["a","8 → 80 Emblems · 86,400 power · Attack + Defense"],["c","10 → 100 · 108,000 power · Lethality + Health"],["b","20 → 360 · 144,000 power · Lethality + Health"],["d","20 → 200 · 144,000 power · Lethality + Health"],["e","12 → 120 · 108,000 power · Lethality + Health"],["f","5 → 50 · 43,200 power · Defense"],["g","5 → 50 · 43,200 power · Attack"],["h","6 → 60 · 57,600 power · Attack + Defense"]],set:v=>m.ctab=v}));
+    mb.appendChild(fld("Your note",{type:"area",rows:3,value:m.note,set:v=>m.note=v}));
+    f.appendChild(more); },
     onDelete:()=>{ const i=state.masters.indexOf(m); if(i>-1) state.masters.splice(i,1); }});
 }
 

@@ -1621,3 +1621,10 @@
   #scSetup > * + *{margin-top:14px}
   #scSetup .frow{margin-top:14px}
   @media (min-width:1100px){ .ovgrid #combatTiles{grid-template-columns:repeat(2,minmax(0,1fr))} }
+
+/* master sheet: four skills side by side */
+.mskgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.mskgrid>div{display:flex;flex-direction:column;gap:4px}
+.mskgrid label.f>span:empty{display:none}
+.mskgrid select{padding-left:8px;padding-right:22px;background-position:calc(100% - 14px) 50%,calc(100% - 9px) 50%;font-size:14px}
+.mse-use{margin:0;color:var(--muted,var(--faint));font-size:14px;line-height:1.4}

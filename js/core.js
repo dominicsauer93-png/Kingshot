@@ -723,16 +723,16 @@ const resShow=v=>{ const t=String(v==null?"":v).trim(); return t===""?"":fmtBig(
 /* ---------- masters ---------- */
 // game facts per master (from the in-game Masters screen) — levels and notes stay in state
 const MASTER_INFO={
-  Valora:   {title:"Bear Hunter",         talent:"Hunter Instinct",    research:"Squads' Health",    best:"Infantry",   ks:"+15% Squads' Attack",                        unlock:"Generation 3 Heroes", tip:"skip"},
-  Pan:      {title:"Palace Administrator",talent:"Efficient Reserves", research:"Squads' Lethality", best:"Archers",    ks:"+15% Squads' Defense",                       unlock:"Generation 3 Heroes"},
-  Roman:    {title:"Arena Champion",      talent:"Star Belligerent",   research:"Squads' Attack",    best:"Cavalry",    ks:"+15% Squads' Attack · +15% Squads' Defense", unlock:"Generation 3 Heroes"},
-  Cassia:   {title:"Battle Master",       talent:"Horn of Valor",      research:"Squads' Defense",   best:"All squads", ks:"+20% Squads' Lethality · +20% Squads' Health", unlock:"Truegold 5"},
-  Guinevere:{title:"Queen of Holy Sword", talent:"Holy Sword Domain",  research:"Squads' Defense",   best:"All squads", ks:"+15% Squads' Lethality · +15% Squads' Health", unlock:"Generation 4 Heroes"},
-  Wilson:   {title:"Royal Herald",        talent:"Trade Decree",       research:"Squads' Health",    best:"Infantry",   ks:"+10% Squads' Attack · +10% Squads' Defense", unlock:"Generation 4 Heroes"},
-  Aena:     {title:"Caravan Queen",       talent:"Beneficent Mogul",   research:"Squads' Lethality", best:"Cavalry",    ks:"+15% Squads' Attack · +15% Squads' Defense", unlock:"Generation 5 Heroes"},
-  Isnor:    {title:"Legendary Explorer",  talent:"Old Hand",           research:"Squads' Attack",    best:"Archers",    ks:"+15% Squads' Lethality · +15% Squads' Health", unlock:"Generation 5 Heroes"},
-  Olander:  {title:"Calculating Strategist",talent:"Battlefield Insight",research:"Squads' Lethality", best:"All squads", ks:"+20% Squads' Lethality · +20% Squads' Health", unlock:"Generation 6 Heroes"},
-  Catherine:{title:"The Countess",        talent:"Conquest Boons",     research:"Squads' Attack",    best:"Infantry",   ks:"+15% Squads' Attack · +15% Squads' Defense", unlock:"Generation 6 Heroes"}
+  Valora:   {title:"Bear Hunter",         talent:"Hunter Instinct",    research:"Squads' Health",    best:"Infantry",   ks:"+15% Squads' Attack",                        unlock:"Generation 3 Heroes", tip:"skip", ev:"Bear Hunt"},
+  Pan:      {title:"Palace Administrator",talent:"Efficient Reserves", research:"Squads' Lethality", best:"Archers",    ks:"+15% Squads' Defense",                       unlock:"Generation 3 Heroes", ev:"Daily tasks"},
+  Roman:    {title:"Arena Champion",      talent:"Star Belligerent",   research:"Squads' Attack",    best:"Cavalry",    ks:"+15% Squads' Attack · +15% Squads' Defense", unlock:"Generation 3 Heroes", ev:"Arena battles"},
+  Cassia:   {title:"Battle Master",       talent:"Horn of Valor",      research:"Squads' Defense",   best:"All squads", ks:"+20% Squads' Lethality · +20% Squads' Health", unlock:"Truegold 5", ev:"Rallies (+5,000 Rally Capacity, skill 4)"},
+  Guinevere:{title:"Queen of Holy Sword", talent:"Holy Sword Domain",  research:"Squads' Defense",   best:"All squads", ks:"+15% Squads' Lethality · +15% Squads' Health", unlock:"Generation 4 Heroes", ev:"Swordland (all her skills are for this event)"},
+  Wilson:   {title:"Royal Herald",        talent:"Trade Decree",       research:"Squads' Health",    best:"Infantry",   ks:"+10% Squads' Attack · +10% Squads' Defense", unlock:"Generation 4 Heroes", ev:"Viking Vengeance"},
+  Aena:     {title:"Caravan Queen",       talent:"Beneficent Mogul",   research:"Squads' Lethality", best:"Cavalry",    ks:"+15% Squads' Attack · +15% Squads' Defense", unlock:"Generation 5 Heroes", ev:"Merchant Empire (all her skills are for caravans)"},
+  Isnor:    {title:"Legendary Explorer",  talent:"Old Hand",           research:"Squads' Attack",    best:"Archers",    ks:"+15% Squads' Lethality · +15% Squads' Health", unlock:"Generation 5 Heroes", ev:"Eternity's Reach (Copper Ore)"},
+  Olander:  {title:"Calculating Strategist",talent:"Battlefield Insight",research:"Squads' Lethality", best:"All squads", ks:"+20% Squads' Lethality · +20% Squads' Health", unlock:"Generation 6 Heroes", ev:"KvK"},
+  Catherine:{title:"The Countess",        talent:"Conquest Boons",     research:"Squads' Attack",    best:"Infantry",   ks:"+15% Squads' Attack · +15% Squads' Defense", unlock:"Generation 6 Heroes", ev:"Mystic Trials crystals, Pet Adventure, Conquest chests"}
 };
 const MAIN_TROOP="Archers";
 // upgrade order for a rally leader chasing Lethality + Health (like PET_SKILL ranks)
@@ -748,17 +748,6 @@ const MASTER_RANK={
   Aena:[9,"Cavalry · Growth skills only"],
   Catherine:[10,"Reward skills only (Trial Crystals, Pet Adventure, Terror, Journeys) · Infantry research"]};
 const mastRank=m=>(MASTER_RANK[m.n]||[99])[0];
-function masterHowTo(m,info){
-  const lv=Math.max(0,Math.min(100,Math.floor(num(m.l))));
-  const steps=[];
-  if(lv>=100) steps.push(`<b>Kindred Soul reached</b> — spend <b>Master Emblems</b> in this master's research tree.`);
-  else { const next=Math.min(100,(Math.floor(lv/10)+1)*10);
-    steps.push(`<b>Next goal:</b> level ${lv} → ${next}${next===100?" (Kindred Soul — unlocks the research tree)":""}. Each 10-level breakpoint needs <b>Emblems</b> to break through.`); }
-  steps.push(`<b>Gifts:</b> Copper Horn (~10), Silver Goblet (~100), Elite Spice (~1,000 affinity) — all add to the same total.`);
-  if(info&&info.tip==="skip") steps.push(`<b>Realm Journey only:</b> she levels naturally from normal journeys — don't spend Adventure Supplies on her.`);
-  else steps.push(`<b>Lostlands:</b> good target for Adventure Supplies until 1,000 affinity (then they settle in your town). Realm Journey adds random progress.`);
-  return steps.map(t=>`<li>${t}</li>`).join("");
-}
 function paintMastNext(){
   const el=document.getElementById("mastNext"); if(!el) return;
   const c=(state.masters||[]).map(m=>({m,info:MASTER_INFO[m.n],lv:num(m.l)}))
