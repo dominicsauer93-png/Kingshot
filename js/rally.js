@@ -438,7 +438,7 @@ function openMastSheet(m){
   const info=MASTER_INFO[m.n];
   openSheet({title:m.n,sub:info?info.title:"Custom master",build(f){
     if(!info) f.appendChild(fld("Name",{value:m.n,set:v=>m.n=v}));
-    else { const use=document.createElement("p"); use.className="mse-use"; use.innerHTML=`<b>Used for:</b> ${esc(info.best)} — ${esc(info.research)} research. At level 100: ${esc(info.ks.replace(/Squads' /g,""))}.`; f.appendChild(use); }
+    else { const use=document.createElement("p"); use.className="mse-use"; use.innerHTML=`<b>Used for:</b> ${esc(info.best)} — ${esc(info.research)} research. At level 100: ${esc(info.ks.replace(/Squads' /g,""))}.${info.ev?`<br><b>Events:</b> ${esc(info.ev)}`:""}`; f.appendChild(use); }
     f.appendChild(frow(fld("Affinity level (0–100)",{type:"num",value:m.l,get:()=>m.l,set:v=>m.l=String(v),min:0,max:100}),fld(`Own Emblems`,{type:"num",value:num(m.em),get:()=>m.em,set:v=>m.em=v})));
     // skills: one compact grid — level on top, type underneath (0 = locked)
     const skOf=i=>{ if(!Array.isArray(m.skills)) m.skills=[{l:0},{l:0},{l:0},{l:0}]; return m.skills[i]||(m.skills[i]={l:0}); };
