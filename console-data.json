@@ -2166,13 +2166,13 @@
         "type": "Cavalry",
         "slot": "Helm (Lethality)",
         "lvC": 133,
-        "lvT": 159,
+        "lvT": 160,
         "mC": 12,
         "mT": 13,
-        "xp": 165600,
-        "fh": 250,
+        "xp": 118300,
+        "fh": 130,
         "mg": 13,
-        "mith": 30
+        "mith": 50
       },
       {
         "type": "Cavalry",
@@ -2202,13 +2202,13 @@
         "type": "Cavalry",
         "slot": "Boots (Lethality)",
         "lvC": 120,
-        "lvT": 159,
+        "lvT": 160,
         "mC": 12,
-        "mT": 12,
-        "xp": 211510,
-        "fh": 230,
-        "mg": 11,
-        "mith": 30
+        "mT": 13,
+        "xp": 167200,
+        "fh": 130,
+        "mg": 13,
+        "mith": 50
       },
       {
         "type": "Archer",
