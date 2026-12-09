@@ -1994,7 +1994,7 @@
     ]
   },
   "ui": {
-    "tab": "Home",
+    "tab": "Town",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2037,7 +2037,7 @@
       "Shop": "Paid",
       "Governor": "Masters",
       "Progress": "Overview",
-      "Town": "Buildings"
+      "Town": "Research"
     },
     "t11Open": {
       "nodes": false,
@@ -5053,7 +5053,7 @@
         },
         "VI": {
           "Survival Techniques": 1,
-          "Assault Techniques": 1,
+          "Assault Techniques": 2,
           "Regimental Expansion": 0,
           "Close Combat": 0,
           "Targeted Sniping": 0,
@@ -5073,8 +5073,8 @@
       }
     },
     "current": {
-      "n": "Assault Techniques VI",
-      "ends": "2026-12-09T16:43:46.412Z"
+      "n": "",
+      "ends": ""
     },
     "war": {
       "seen": "2026-10-30",
