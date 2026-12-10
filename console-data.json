@@ -1994,7 +1994,7 @@
     ]
   },
   "ui": {
-    "tab": "Home",
+    "tab": "Shop",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2060,12 +2060,8 @@
     "planOpen": true,
     "sgOpen": 10,
     "bvPick": [
-      "tg",
-      "gen",
       "designs",
-      "lucky",
-      "dust",
-      "widgets"
+      "lucky"
     ],
     "bvNow": true,
     "freshAll": true,
