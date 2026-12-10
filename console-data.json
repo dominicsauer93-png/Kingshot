@@ -2012,7 +2012,7 @@
     ]
   },
   "ui": {
-    "tab": "Upgrade",
+    "tab": "Home",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2063,7 +2063,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Power": true
+      "Bag": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -2423,8 +2423,8 @@
   "charms": {
     "targetLvl": 10,
     "have": {
-      "guides": 403,
-      "designs": 269
+      "guides": 422,
+      "designs": 325
     },
     "rows": [
       {
@@ -4758,9 +4758,9 @@
       "got": {
         "2026-10": 608,
         "2026-11": 46516,
-        "2026-12": 1234
+        "2026-12": 1556
       },
-      "seen": 269,
+      "seen": 325,
       "log": {
         "2026-11-17": 261,
         "2026-11-16": 181,
@@ -4785,7 +4785,7 @@
         "2026-12-06": 199,
         "2026-12-08": 223,
         "2026-12-09": 269,
-        "2026-12-10": 269
+        "2026-12-10": 325
       }
     },
     "fh": {
@@ -5033,8 +5033,8 @@
       "threads": 345,
       "m:Satin": 12728,
       "m:Vision": 661,
-      "designs": 269,
-      "m:Guides": 403,
+      "designs": 325,
+      "m:Guides": 422,
       "m:Master Emblems": 37,
       "m:Skill books": 471,
       "m:Truegold": 554,
