@@ -593,6 +593,24 @@
       "kind": "once",
       "note": "",
       "d": false
+    },
+    {
+      "t": "Ordinary Adventure Coin Pack 1",
+      "aud": 1.49,
+      "kind": "once",
+      "d": true,
+      "auto": "2026-12",
+      "bought": "2026-12-10",
+      "note": "December plan · 3,600%"
+    },
+    {
+      "t": "Ordinary Adventure Coin Pack 2",
+      "aud": 2.99,
+      "kind": "once",
+      "d": true,
+      "auto": "2026-12",
+      "bought": "2026-12-10",
+      "note": "December plan · 3,600%"
     }
   ],
   "trackFarm": [
@@ -1994,7 +2012,7 @@
     ]
   },
   "ui": {
-    "tab": "Shop",
+    "tab": "Home",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -4992,6 +5010,14 @@
     {
       "d": "2026-12-08",
       "t": "New hero removed"
+    },
+    {
+      "d": "2026-12-10",
+      "t": "Bought: Ordinary Adventure Coin Pack 1"
+    },
+    {
+      "d": "2026-12-10",
+      "t": "Bought: Ordinary Adventure Coin Pack 2"
     }
   ],
   "bagCheck": {
