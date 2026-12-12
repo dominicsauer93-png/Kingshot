@@ -825,7 +825,7 @@
       "need": 900,
       "have": 0,
       "pos": 18,
-      "tgt": 18,
+      "tgt": 30,
       "rally": false,
       "note": "free shards only"
     },
@@ -834,7 +834,7 @@
       "need": 940,
       "have": 5,
       "pos": 17,
-      "tgt": 24,
+      "tgt": 30,
       "rally": false,
       "note": "Paid shards only (packs). 3★ (40 shards) unlocks Expedition skill Lv 4: 20 books, have 12 (30 Nov). Skills all Lv 3. Skill 1 (+25% Lethality joiner skill) first.",
       "focus": true
@@ -854,7 +854,7 @@
       "need": 740,
       "have": 14,
       "pos": 23,
-      "tgt": 23,
+      "tgt": 30,
       "rally": false,
       "note": "free shards only"
     },
@@ -863,7 +863,7 @@
       "need": 700,
       "have": 80,
       "pos": 24,
-      "tgt": 23,
+      "tgt": 30,
       "rally": false,
       "note": "free shards only"
     },
@@ -872,7 +872,7 @@
       "need": 600,
       "have": 19,
       "pos": 24,
-      "tgt": 24,
+      "tgt": 30,
       "rally": false
     },
     {
@@ -880,7 +880,7 @@
       "need": 700,
       "have": 45,
       "pos": 23,
-      "tgt": 23,
+      "tgt": 30,
       "rally": false,
       "note": "free shards only"
     },
@@ -889,7 +889,7 @@
       "need": 700,
       "have": 33,
       "pos": 23,
-      "tgt": 23,
+      "tgt": 30,
       "rally": false,
       "note": "free shards only"
     },
@@ -898,7 +898,7 @@
       "need": 500,
       "have": 46,
       "pos": 25,
-      "tgt": 25,
+      "tgt": 30,
       "rally": false
     },
     {
@@ -906,7 +906,7 @@
       "need": 500,
       "have": 55,
       "pos": 25,
-      "tgt": 25,
+      "tgt": 30,
       "rally": false
     },
     {
@@ -914,7 +914,7 @@
       "need": 700,
       "have": 62,
       "pos": 23,
-      "tgt": 23,
+      "tgt": 30,
       "rally": false,
       "note": "free shards only"
     },
@@ -923,7 +923,7 @@
       "need": 600,
       "have": 55,
       "pos": 24,
-      "tgt": 24,
+      "tgt": 30,
       "rally": false
     },
     {
@@ -931,7 +931,7 @@
       "need": 800,
       "have": 0,
       "pos": 27,
-      "tgt": 26,
+      "tgt": 30,
       "rally": false
     },
     {
@@ -939,7 +939,7 @@
       "need": 700,
       "have": 0,
       "pos": 24,
-      "tgt": 24,
+      "tgt": 30,
       "rally": false
     },
     {
@@ -947,7 +947,7 @@
       "need": 100,
       "have": 4,
       "pos": 29,
-      "tgt": 29,
+      "tgt": 30,
       "rally": false
     },
     {
@@ -964,7 +964,7 @@
       "need": 400,
       "have": 31,
       "pos": 28,
-      "tgt": 27,
+      "tgt": 30,
       "rally": false
     },
     {
@@ -988,7 +988,7 @@
       "need": 0,
       "have": 73,
       "pos": 25,
-      "tgt": 25,
+      "tgt": 30,
       "rally": false
     },
     {
@@ -1016,7 +1016,7 @@
       "need": 0,
       "have": 0,
       "pos": 0,
-      "tgt": 24,
+      "tgt": 30,
       "note": "Gen 8 — mainly garrison. Own shards only. Stop at 4★",
       "rally": false
     }
@@ -1910,7 +1910,7 @@
     "ttgNeed": 144
   },
   "govGear": {
-    "targetIdx": 18,
+    "targetIdx": 57,
     "have": {
       "satin": 16350,
       "threads": 375,
@@ -2130,13 +2130,13 @@
         "type": "Infantry",
         "slot": "Helm (Lethality)",
         "lvC": 120,
-        "lvT": 179,
+        "lvT": 200,
         "mC": 12,
-        "mT": 15,
-        "xp": 314230,
-        "fh": 650,
-        "mg": 28,
-        "mith": 60
+        "mT": 20,
+        "xp": 448400,
+        "fh": 1320,
+        "mg": 82,
+        "mith": 140
       },
       {
         "type": "Infantry",
@@ -2146,21 +2146,21 @@
         "mC": 14,
         "mT": 20,
         "xp": 377720,
-        "fh": 800,
-        "mg": 60,
+        "fh": 1050,
+        "mg": 75,
         "mith": 140
       },
       {
         "type": "Infantry",
         "slot": "Chest (Health)",
         "lvC": 139,
-        "lvT": 179,
+        "lvT": 200,
         "mC": 13,
         "mT": 20,
-        "xp": 212400,
-        "fh": 750,
-        "mg": 35,
-        "mith": 50
+        "xp": 377720,
+        "fh": 1190,
+        "mg": 79,
+        "mith": 140
       },
       {
         "type": "Infantry",
@@ -2168,107 +2168,107 @@
         "lvC": 120,
         "lvT": 200,
         "mC": 12,
-        "mT": 15,
-        "xp": 498990,
-        "fh": 650,
-        "mg": 48,
-        "mith": 150
+        "mT": 20,
+        "xp": 448400,
+        "fh": 1320,
+        "mg": 82,
+        "mith": 140
       },
       {
         "type": "Cavalry",
         "slot": "Helm (Lethality)",
         "lvC": 133,
-        "lvT": 160,
+        "lvT": 200,
         "mC": 12,
         "mT": 20,
-        "xp": 118300,
-        "fh": 130,
-        "mg": 13,
-        "mith": 50
+        "xp": 399500,
+        "fh": 1320,
+        "mg": 82,
+        "mith": 140
       },
       {
         "type": "Cavalry",
         "slot": "Gloves (Health)",
         "lvC": 111,
-        "lvT": 139,
+        "lvT": 200,
         "mC": 11,
-        "mT": 12,
-        "xp": 155630,
-        "fh": 230,
-        "mg": 8,
-        "mith": 10
+        "mT": 20,
+        "xp": 473700,
+        "fh": 1440,
+        "mg": 87,
+        "mith": 150
       },
       {
         "type": "Cavalry",
         "slot": "Chest (Health)",
         "lvC": 105,
-        "lvT": 139,
+        "lvT": 200,
         "mC": 10,
-        "mT": 12,
-        "xp": 154080,
-        "fh": 230,
-        "mg": 8,
-        "mith": 10
+        "mT": 20,
+        "xp": 490750,
+        "fh": 1550,
+        "mg": 88,
+        "mith": 150
       },
       {
         "type": "Cavalry",
         "slot": "Boots (Lethality)",
         "lvC": 120,
-        "lvT": 160,
+        "lvT": 200,
         "mC": 12,
         "mT": 20,
-        "xp": 167200,
-        "fh": 130,
-        "mg": 13,
-        "mith": 50
+        "xp": 448400,
+        "fh": 1320,
+        "mg": 82,
+        "mith": 140
       },
       {
         "type": "Archer",
         "slot": "Helm (Lethality)",
         "lvC": 139,
-        "lvT": 179,
+        "lvT": 200,
         "mC": 12,
         "mT": 20,
-        "xp": 212400,
-        "fh": 420,
-        "mg": 22,
-        "mith": 50
+        "xp": 377720,
+        "fh": 1320,
+        "mg": 82,
+        "mith": 140
       },
       {
         "type": "Archer",
         "slot": "Gloves (Health)",
         "lvC": 119,
-        "lvT": 139,
+        "lvT": 200,
         "mC": 11,
-        "mT": 12,
-        "xp": 132530,
-        "fh": 420,
-        "mg": 8,
-        "mith": 10
+        "mT": 20,
+        "xp": 451020,
+        "fh": 1440,
+        "mg": 87,
+        "mith": 150
       },
       {
         "type": "Archer",
         "slot": "Chest (Health)",
         "lvC": 104,
-        "lvT": 139,
+        "lvT": 200,
         "mC": 11,
-        "mT": 12,
-        "xp": 127930,
-        "fh": 330,
-        "mg": 8,
-        "mith": 10
+        "mT": 20,
+        "xp": 492810,
+        "fh": 1440,
+        "mg": 87,
+        "mith": 150
       },
       {
         "type": "Archer",
         "slot": "Boots (Lethality)",
         "lvC": 139,
-        "lvT": 179,
+        "lvT": 200,
         "mC": 12,
         "mT": 20,
-        "xp": 285700,
-        "fh": 540,
-        "mg": 27,
-        "mith": 60
+        "xp": 377720,
+        "fh": 1320,
+        "mg": 82,
+        "mith": 140
       }
     ],
     "open": {
@@ -2419,7 +2419,7 @@
     }
   },
   "charms": {
-    "targetLvl": 10,
+    "targetLvl": 22,
     "have": {
       "guides": 437,
       "designs": 500
@@ -2428,101 +2428,101 @@
       {
         "type": "Cavalry",
         "lvl": 6,
-        "tgt": 6
+        "tgt": 22
       },
       {
         "type": "Cavalry",
         "lvl": 6,
-        "tgt": 6,
+        "tgt": 22,
         "st": 0
       },
       {
         "type": "Cavalry",
         "lvl": 6,
-        "tgt": 6,
+        "tgt": 22,
         "st": 1
       },
       {
         "type": "Cavalry",
         "lvl": 5,
-        "tgt": 6,
+        "tgt": 22,
         "st": 1
       },
       {
         "type": "Cavalry",
         "lvl": 5,
-        "tgt": 6
+        "tgt": 22
       },
       {
         "type": "Cavalry",
         "lvl": 5,
-        "tgt": 6
+        "tgt": 22
       },
       {
         "type": "Infantry",
         "lvl": 7,
-        "tgt": 8,
+        "tgt": 22,
         "st": 0
       },
       {
         "type": "Infantry",
         "lvl": 7,
-        "tgt": 8
+        "tgt": 22
       },
       {
         "type": "Infantry",
         "lvl": 7,
-        "tgt": 8
+        "tgt": 22
       },
       {
         "type": "Infantry",
         "lvl": 7,
-        "tgt": 8,
+        "tgt": 22,
         "st": 0
       },
       {
         "type": "Infantry",
         "lvl": 7,
-        "tgt": 8,
+        "tgt": 22,
         "st": 1
       },
       {
         "type": "Infantry",
         "lvl": 7,
-        "tgt": 8,
+        "tgt": 22,
         "st": 0
       },
       {
         "type": "Archer",
         "lvl": 7,
-        "tgt": 8,
+        "tgt": 22,
         "st": 0
       },
       {
         "type": "Archer",
         "lvl": 6,
-        "tgt": 8,
+        "tgt": 22,
         "st": 3
       },
       {
         "type": "Archer",
         "lvl": 6,
-        "tgt": 8
+        "tgt": 22
       },
       {
         "type": "Archer",
         "lvl": 9,
-        "tgt": 8
+        "tgt": 22
       },
       {
         "type": "Archer",
         "lvl": 7,
-        "tgt": 8
+        "tgt": 22
       },
       {
         "type": "Archer",
         "lvl": 7,
-        "tgt": 8,
+        "tgt": 22,
         "st": 0
       }
     ],
