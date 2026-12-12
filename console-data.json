@@ -4067,11 +4067,11 @@
   "events": [
     {
       "n": "KvK",
-      "date": "2026-10-05",
-      "every": 0,
+      "date": "2027-01-02",
+      "every": 28,
       "time": "",
-      "note": "Gov Gear Inf 1 Gold 0★→1★ (225k pts), speedups (also Armament T1), pet advances, pet combat skills on\nNEXT Gov Gear day: Cav 2 necklace Gold 0★ → 1★ (23,000 Satin · 230 Threads · 40 Vision, +61,200 power) — saved for the points",
-      "len": 7
+      "note": "Castle Battle (KvK battle) — Kingshot calendar, Sat 2 Jan. Prep days 28 Dec – 1 Jan.\nGov Gear Inf 1 Gold 0★→1★ (225k pts), speedups (also Armament T1), pet advances, pet combat skills on\nNEXT Gov Gear day: Cav 2 necklace Gold 0★ → 1★ (23,000 Satin · 230 Threads · 40 Vision, +61,200 power) — saved for the points",
+      "len": 1
     },
     {
       "n": "Bear Hunt",
@@ -4090,7 +4090,7 @@
     },
     {
       "n": "Officer Project (Type 1)",
-      "date": "2026-11-11",
+      "date": "2026-12-13",
       "every": 14,
       "time": "",
       "note": "14–15 Oct (UTC). Spend Forgehammers on hero gear mastery + level widgets. Rewards: Mythic Gear, gems, keys.",
@@ -4123,7 +4123,7 @@
     },
     {
       "n": "Alliance Championship",
-      "date": "2026-11-09",
+      "date": "2026-12-14",
       "every": 14,
       "len": 4,
       "time": "",
@@ -4160,7 +4160,7 @@
     },
     {
       "n": "Sanctuary Battle",
-      "date": "2026-11-10",
+      "date": "2026-12-15",
       "every": 14,
       "len": 3,
       "time": "",
@@ -4188,12 +4188,12 @@
     },
     {
       "n": "Hero Roulette",
-      "date": "2026-10-20",
+      "date": "2026-12-15",
       "every": 0,
-      "len": 4,
+      "len": 3,
       "time": "",
       "imp": "high",
-      "note": "Usually ~3 days. Gems 1,500 per token. 120 spins from 45 = 102,000 gems. Last run: Oct 2026, 120K gem fund."
+      "note": "Usually ~3 days. Gems 1,500 per token. 120 spins from 45 = 102,000 gems. Last run: Oct 2026, 120K gem fund.\nKingshot calendar: 15–17 Dec, then 29–31 Dec (KvK Prep Days 2–3 — spins and hero shards score Prep points then).\nPlan (12 Dec): 120 spins in EACH run (the extra shard rewards stop at 120) — ~102K gems × 2 = ~204K of 329K. Wheel on Diego. Spin the 29–31 Dec run on Prep Day 2 or 3.\nSpin milestones 5 / 15 / 35 / 70 / 120 give bonus shards 5 / 10 / 20 / 30 / 50 = 115 guaranteed per run (wheel shards on top, random)."
     },
     {
       "n": "Wavebound Voyage",
@@ -4215,7 +4215,7 @@
     },
     {
       "n": "Strongest Governor",
-      "date": "2026-10-19",
+      "date": "2026-12-14",
       "every": 0,
       "len": 7,
       "time": "",
@@ -4234,7 +4234,7 @@
     },
     {
       "n": "Defeat Nearby Beasts",
-      "date": "2026-10-20",
+      "date": "2026-12-15",
       "every": 0,
       "len": 3,
       "time": "",
@@ -4243,9 +4243,9 @@
     },
     {
       "n": "Golden Glaives",
-      "date": "2026-10-20",
+      "date": "2026-12-14",
       "every": 0,
-      "len": 1,
+      "len": 2,
       "time": "",
       "note": "Watchtower Intel → Dim Goldstone exchange. Truegold items sell out first — redeem them on day 1. Leftover stones: 10K XP, then resources.",
       "spend": "Dim Goldstone — Truegold first"
@@ -4254,8 +4254,8 @@
       "n": "Flamedragon Tyrant",
       "every": 0,
       "time": "",
-      "note": "Ends 27 Oct (calendar). Start date not confirmed.",
-      "date": "2026-10-23",
+      "note": "From the kingshot calendar: starts ~14 Dec (approximate day).",
+      "date": "2026-12-14",
       "len": 5
     },
     {
@@ -4387,7 +4387,7 @@
     },
     {
       "n": "Viking Vengeance",
-      "date": "2026-11-05",
+      "date": "2026-12-14",
       "time": "11:30",
       "len": 1,
       "every": 0,
@@ -4429,41 +4429,41 @@
       "note": ""
     },
     {
-      "n": "KvK Prep Day 1 — Best: Intel, TTG, Building, Charm (done)",
-      "date": "2026-11-30",
-      "every": 0,
+      "n": "KvK Prep Day 1 — Best: Intel, TTG, Building, Charm",
+      "date": "2026-12-28",
+      "every": 28,
       "time": "",
-      "note": "DONE (your own check, 30 Nov).\nQuaad's KvK Prep guide, Day 1.\nBEST (green tick, spend here): Intel, Chest / TTG (icon row), Building (speedups), Gov Charm\nOK: TG Dust, Research (speedups), Master Skill\nWAIT: Gathering\nDON'T: Emblem, Manuscript, Roulette, Hero shards, Pets, Troops (speedups), Gov Gear, Widget, Hammer (Forgehammers?), Mithril\n\nYOUR STOCK FOR THE BEST ROWS:\n• Gov Charm: the charm plan, 2 exchanges first then the 8 steps (1,326 Guides + 1,200 Designs).\n• Building: Construction speedups 5,575 min (92 h 55 m); General 5,969 min can top up.\n• Chest / TTG: Truegold 1,024 · Tempered TG 31 (only what your TG plan needs).\n• Intel: nothing logged in the app.",
+      "note": "Quaad's KvK Prep guide, Day 1.\nBEST (green tick, spend here): Intel, Chest / TTG (icon row), Building (speedups), Gov Charm\nOK: TG Dust, Research (speedups), Master Skill\nWAIT: Gathering\nDON'T: Emblem, Manuscript, Roulette, Hero shards, Pets, Troops (speedups), Gov Gear, Widget, Hammer (Forgehammers?), Mithril\n\nYOUR STOCK FOR THE BEST ROWS:\n• Gov Charm: the charm plan, 2 exchanges first then the 8 steps (1,326 Guides + 1,200 Designs).\n• Building: Construction speedups 5,575 min (92 h 55 m); General 5,969 min can top up.\n• Chest / TTG: Truegold 1,024 · Tempered TG 31 (only what your TG plan needs).\n• Intel: nothing logged in the app.",
       "len": 1
     },
     {
       "n": "KvK Prep Day 2 — Best: Gathering, TG Dust, Research, Master Skill, Emblem, Manuscript, Roulette, Shards",
-      "date": "2026-12-01",
-      "every": 0,
+      "date": "2026-12-29",
+      "every": 28,
       "time": "",
       "note": "Quaad's KvK Prep guide, Day 2.\nBEST (green tick, spend here): Gathering, TG Dust, Research (speedups), Master Skill, Emblem, Manuscript, Roulette, Hero shards\nOK: Chest / TTG (icon row), Building (speedups)\nWAIT: Intel\nDON'T: Pets, Troops (speedups), Gov Charm, Gov Gear, Widget, Hammer (Forgehammers?), Mithril\n\nYOUR STOCK FOR THE BEST ROWS:\n• Research: Research speedups 4,056 min (67 h 36 m) + Learning 485 min.\n• TG Dust: 1,083.\n• Master Skill: Skill books 1,976 (Masters tab for the order).\n• Emblem: Master Emblems 13.\n• Gathering: full marches.\n• Manuscript: nothing logged in the app. Roulette: only some of it counts today.",
       "len": 1
     },
     {
       "n": "KvK Prep Day 3 — Best: Intel, Roulette, Shards, Pets",
-      "date": "2026-12-02",
-      "every": 0,
+      "date": "2026-12-30",
+      "every": 28,
       "time": "",
       "note": "Quaad's KvK Prep guide, Day 3.\nBEST (green tick, spend here): Intel, Roulette, Hero shards, Pets\nOK: Emblem, Manuscript, Gov Charm\nWAIT: Gathering\nDON'T: Chest / TTG (icon row), Building (speedups), TG Dust, Research (speedups), Master Skill, Troops (speedups), Gov Gear, Widget, Hammer (Forgehammers?), Mithril\n\nYOUR STOCK FOR THE BEST ROWS:\n• Pets: advances and skills (Pets tab).\n• Shards: General Mythic shards 450 in the bag (Shards tab, focus Charles). Intel, Roulette: nothing logged in the app.\n• Missed Day 1? Charm plan is Ok today.",
       "len": 1
     },
     {
       "n": "KvK Prep Day 4 — Best: Gathering, Troops",
-      "date": "2026-12-03",
-      "every": 0,
+      "date": "2026-12-31",
+      "every": 28,
       "time": "",
       "note": "Quaad's KvK Prep guide, Day 4.\nBEST (green tick, spend here): Gathering, Troops (speedups)\nOK: Gov Charm, Widget, Hammer (Forgehammers?), Mithril\nWAIT: Intel\nDON'T: Chest / TTG (icon row), Building (speedups), TG Dust, Research (speedups), Master Skill, Emblem, Manuscript, Roulette, Hero shards, Pets, Gov Gear\n\nYOUR STOCK FOR THE BEST ROWS:\n• Troops: Training speedups 5,255 min (87 h 35 m), General can top up. Healing speedups 40,051 min: unconfirmed whether they score here.\n• Gathering: full marches.",
       "len": 1
     },
     {
       "n": "KvK Prep Day 5 — Best: Intel, Gathering, Gov Gear, Widget, Hammers, Mithril",
-      "date": "2026-12-04",
-      "every": 0,
+      "date": "2027-01-01",
+      "every": 28,
       "time": "",
       "note": "Quaad's KvK Prep guide, Day 5.\nBEST (green tick, spend here): Intel, Gathering, Gov Gear, Widget, Hammer (Forgehammers?), Mithril\nOK: Chest / TTG (icon row), Building (speedups), TG Dust, Research (speedups), Master Skill, Pets, Troops (speedups)\nWAIT: -\nDON'T: Emblem, Manuscript, Roulette, Hero shards, Gov Charm\n\nYOUR STOCK FOR THE BEST ROWS:\n• Gov Gear: Inf 1 Gold T1 2★→3★ = 35,000 Satin · 340 Threads · 55 Vision (exchange 16,400 Satin → 82 Threads first).\n• Hammers + Mithril (Mithril first, your choice): Infantry Helm and Infantry Boots Lv 119→120 + Mastery 11→12, Cavalry Boots Lv 119→120, Archer Gloves Mastery 10→11. Total 350 Forgehammers, 14 Mythic Gear, 30 Mithril (bag: 1,102 FH, 14 Mythic, 40 Mithril). Leaves 10 Mithril and 752 Forgehammers (no Mythic Gear left). Re-run on the optimiser site 30 Nov.\n• Widgets: Widgets tab.\n• Intel, Gathering.\n• Then spend whatever is left over on any Ok row.",
       "len": 1
@@ -4484,6 +4484,14 @@
       "imp": "high",
       "note": "8–13 Dec 2026 (ends 00:00 UTC = 10 am Brisbane). Shop: Adventure Stall (Adventure Coins). Pass bought 8 Dec. Repeat not known — set the next date when it shows.",
       "spend": "Buy the 2 daily Truegold (68 for 30 coins) every day, then Custom Mythic chests, Gilded Threads, Charm Designs"
+    },
+    {
+      "n": "Castle Battle (internal)",
+      "date": "2026-12-19",
+      "every": 0,
+      "len": 1,
+      "time": "",
+      "note": "Kingshot calendar: Sat 19 Dec. Internal (own kingdom) — no Prep days."
     }
   ],
   "masterNotesV": 2,
