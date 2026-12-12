@@ -161,7 +161,7 @@ const SHOP_DB=[
   {n:"Frontier Encounter",cur:"A$",when:"Deals tab, 12 days (to ~20 Dec)",seen:"2026-12-08",
    best:[],
    skip:["Adventurer A$7.99 (4,800%) and Wilderness Ranger A$30.99 (5,100%) — gems, speedups and items that aren't your blockers"],
-   items:[["Adventurer: 2,500 gems · 24 red potions · 520 blue books · 10 blue bags · 20 blue crystals","A$7.99",1],["Wilderness Ranger: 10K gems · 96 red potions · 2,000 blue books · 80 blue crystals · 20× 3h speedups","A$30.99",1]],
+   items:[["Adventurer: 2,500 gems · 24 red potions (masters) · 520 blue books · 10 blue bags · 20 blue crystals","A$7.99",1],["Wilderness Ranger: 10K gems · 96 red potions (masters) · 2,000 blue books · 80 blue crystals · 20× 3h speedups","A$30.99",1]],
    note:"21 levels; you're Lv 10. What the potions, books and crystals do is not confirmed."},
   {n:"Special Hero Pack",cur:"A$",when:"26 days",seen:"2026-12-08",
    best:[],skip:["All three — 1,700% is under your 3,000% rule"],
