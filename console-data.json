@@ -4526,7 +4526,7 @@
       {
         "n": "Cheetah",
         "lvl": 64,
-        "tgt": 0,
+        "tgt": 70,
         "max": 70
       },
       {
@@ -4538,55 +4538,55 @@
       {
         "n": "Lion",
         "lvl": 70,
-        "tgt": 0,
+        "tgt": 80,
         "max": 80
       },
       {
         "n": "Grizzly Bear",
         "lvl": 70,
-        "tgt": 0,
+        "tgt": 80,
         "max": 80
       },
       {
         "n": "Giant Rhino",
         "lvl": 60,
-        "tgt": 0,
+        "tgt": 70,
         "max": 100
       },
       {
         "n": "Mighty Bison",
         "lvl": 73,
-        "tgt": 0,
+        "tgt": 80,
         "max": 100
       },
       {
         "n": "Alpha Black Panther",
         "lvl": 90,
-        "tgt": 0,
+        "tgt": 100,
         "max": 100
       },
       {
         "n": "Great Moose",
         "lvl": 60,
-        "tgt": 0,
+        "tgt": 70,
         "max": 100
       },
       {
         "n": "Ironclad War Elephant",
         "lvl": 70,
-        "tgt": 0,
+        "tgt": 80,
         "max": 100
       },
       {
         "n": "Regal White Lion",
         "lvl": 60,
-        "tgt": 0,
+        "tgt": 70,
         "max": 100
       },
       {
         "n": "Ironclad War Bear",
         "lvl": 60,
-        "tgt": 0,
+        "tgt": 70,
         "max": 100
       }
     ]
