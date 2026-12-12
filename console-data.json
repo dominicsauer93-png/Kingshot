@@ -4090,7 +4090,7 @@
     },
     {
       "n": "Officer Project (Type 1)",
-      "date": "2026-11-11",
+      "date": "2026-12-13",
       "every": 14,
       "time": "",
       "note": "14–15 Oct (UTC). Spend Forgehammers on hero gear mastery + level widgets. Rewards: Mythic Gear, gems, keys.",
@@ -4123,7 +4123,7 @@
     },
     {
       "n": "Alliance Championship",
-      "date": "2026-11-09",
+      "date": "2026-12-14",
       "every": 14,
       "len": 4,
       "time": "",
@@ -4160,7 +4160,7 @@
     },
     {
       "n": "Sanctuary Battle",
-      "date": "2026-11-10",
+      "date": "2026-12-15",
       "every": 14,
       "len": 3,
       "time": "",
@@ -4188,7 +4188,7 @@
     },
     {
       "n": "Hero Roulette",
-      "date": "2026-10-20",
+      "date": "2026-12-15",
       "every": 0,
       "len": 4,
       "time": "",
@@ -4215,7 +4215,7 @@
     },
     {
       "n": "Strongest Governor",
-      "date": "2026-10-19",
+      "date": "2026-12-14",
       "every": 0,
       "len": 7,
       "time": "",
@@ -4234,7 +4234,7 @@
     },
     {
       "n": "Defeat Nearby Beasts",
-      "date": "2026-10-20",
+      "date": "2026-12-15",
       "every": 0,
       "len": 3,
       "time": "",
@@ -4243,9 +4243,9 @@
     },
     {
       "n": "Golden Glaives",
-      "date": "2026-10-20",
+      "date": "2026-12-14",
       "every": 0,
-      "len": 1,
+      "len": 2,
       "time": "",
       "note": "Watchtower Intel → Dim Goldstone exchange. Truegold items sell out first — redeem them on day 1. Leftover stones: 10K XP, then resources.",
       "spend": "Dim Goldstone — Truegold first"
@@ -4254,8 +4254,8 @@
       "n": "Flamedragon Tyrant",
       "every": 0,
       "time": "",
-      "note": "Ends 27 Oct (calendar). Start date not confirmed.",
-      "date": "2026-10-23",
+      "note": "From the kingshot calendar: starts ~14 Dec (approximate day).",
+      "date": "2026-12-14",
       "len": 5
     },
     {
@@ -4387,7 +4387,7 @@
     },
     {
       "n": "Viking Vengeance",
-      "date": "2026-11-05",
+      "date": "2026-12-14",
       "time": "11:30",
       "len": 1,
       "every": 0,
