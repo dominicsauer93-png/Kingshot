@@ -2012,7 +2012,7 @@
     ]
   },
   "ui": {
-    "tab": "Data",
+    "tab": "Home",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2098,7 +2098,7 @@
       ]
     },
     "progRange": "all",
-    "bagAll": false
+    "bagAll": true
   },
   "troopCounts": {
     "inf": {
@@ -5000,7 +5000,7 @@
       "mith": 27,
       "fh": 890,
       "m:Gear XP": 300,
-      "m:Lucky chests": 54,
+      "m:Lucky chests": 161,
       "m:Custom Mythic chests": 0,
       "threads": 375,
       "m:Satin": 16350,
@@ -5012,7 +5012,8 @@
       "m:Truegold": 751,
       "m:Tempered TG": 52,
       "m:TG Dust": 955,
-      "m:Gold": 1830000
+      "m:Gold": 1830000,
+      "m:Gems": 329304
     }
   },
   "noShop": [
@@ -5725,5 +5726,6 @@
   "heroCheck": "2026-11-11",
   "shopCoins": {
     "Adventure Stall": 85
-  }
+  },
+  "gems": 329304
 }
