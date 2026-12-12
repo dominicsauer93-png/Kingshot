@@ -1904,7 +1904,7 @@
     }
   ],
   "tg": {
-    "have": 675,
+    "have": 724,
     "need": 1242,
     "ttgHave": 50,
     "ttgNeed": 144
@@ -2012,7 +2012,7 @@
     ]
   },
   "ui": {
-    "tab": "Home",
+    "tab": "Data",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -4993,7 +4993,7 @@
     }
   ],
   "bagCheck": {
-    "d": "2026-12-11",
+    "d": "2026-12-12",
     "v": {
       "gen": 545,
       "mg": 7,
@@ -5009,7 +5009,7 @@
       "m:Guides": 429,
       "m:Master Emblems": 37,
       "m:Skill books": 471,
-      "m:Truegold": 675,
+      "m:Truegold": 724,
       "m:Tempered TG": 50,
       "m:TG Dust": 955,
       "m:Gold": 1600000
