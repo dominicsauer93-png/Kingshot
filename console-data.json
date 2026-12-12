@@ -2012,7 +2012,7 @@
     ]
   },
   "ui": {
-    "tab": "Home",
+    "tab": "Heroes",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2098,7 +2098,7 @@
       ]
     },
     "progRange": "all",
-    "bagAll": true
+    "bagAll": false
   },
   "troopCounts": {
     "inf": {
