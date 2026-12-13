@@ -2104,7 +2104,7 @@
     ]
   },
   "ui": {
-    "tab": "Home",
+    "tab": "Town",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2143,11 +2143,11 @@
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
-      "Heroes": "Formations",
-      "Shop": "Free shops",
-      "Governor": "Charms",
-      "Progress": "Mystic Trials",
-      "Town": "Troops"
+      "Heroes": "Widgets",
+      "Shop": "Paid",
+      "Governor": "Masters",
+      "Progress": "Overview",
+      "Town": "Research"
     },
     "t11Open": {
       "nodes": false,
@@ -2187,8 +2187,16 @@
         "Truegold Weekly Card (week 3)",
         "Weekly Benefits — Mythic Governor Charm (week 1)",
         "Weekly Benefits — Mythic Governor Charm (week 2)"
+      ],
+      "2026-12": [
+        "Weekly Benefits — Mythic Governor Charm (week 1)",
+        "Weekly Benefits — Mythic Governor Charm (week 2)",
+        "Weekly Benefits — Mythic Governor Charm (week 3)"
       ]
-    }
+    },
+    "progRange": "all",
+    "bagAll": true,
+    "planAll": true
   },
   "troopCounts": {
     "inf": {
