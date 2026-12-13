@@ -181,6 +181,43 @@ function openCompareSheet(){ const need=vNeeds(), L=VALUE_DB.filter(d=>!(vPc(d)&
   openSheet({title:"Compare every pack",sub:"Value to you per A$1 — tap one for the maths. On now first. Within 10% of each other, the higher game % ranks first. “+ extras” = items with no A$ price yet, so it's worth a bit more than shown.",build(f){
     f.innerHTML=`<div class="list">${L.map(({d,W,now},i)=>`<details class="vcmp"><summary><span class="vc-n"><b>${esc(d.n)}${vHasX(d)?' <em class="ptag">+ extras</em>':""}</b><small class="${now?"ok":"faint"}">${now?"on now":esc(vWhen(d))} · A$${d.a.toFixed(2)}${d.wk?" a week":""}</small></span><span class="vc-r ${W.ratio>=1.195?"ok":W.ratio>=0.995?"":"bad"}">${vX(W.ratio)}<small>A$${W.toYou.toFixed(0)} to you</small></span></summary>${vMathH(d,need)}</details>`).join("")}</div>`; }}); }
 const fdD=s=>new Date(s+"T00:00:00").toLocaleDateString(undefined,{day:"numeric",month:"short"});
+// what you paid for this month: logged buys (packs with auto = month), cards bought this month, and any total typed earlier
+function vBoughtRows(key){ const P=state.packs||[], mo=(state.packMonths||{})[key]||{}, R=[];
+  P.forEach((p,i)=>{ if(!p.d) return; const inM=String(p.bought||"").slice(0,7)===key;
+    if(p.auto===key&&!p.web) R.push({t:p.t,a:num(p.aud),d:p.bought,i,stars:p.viaStars?starsFor(p.aud):0});
+    else if(!p.auto&&PACK_DAYS[p.kind]&&inM) R.push({t:p.t,a:num(p.aud),d:p.bought,sub:"card · edit under My cards"}); });
+  if(state.webMonth===key) R.push({t:"Web store 499 + 499 Stars",a:7.99}); if(state.webOnceMonth===key) R.push({t:"Web store 999 + 999 Stars",a:14.99});
+  if(num(mo.spent)) R.push({t:"Earlier buys (typed total)",a:num(mo.spent),sub:mo.note||""});
+  return R.sort((a,b)=>String(b.d||"").localeCompare(String(a.d||""))); }
+// every paid pack the app knows: the value list first (so the plan sees it), then each shop's A$ items
+function vBuyCatalog(){ const out=[], seen=new Set(), words=t=>String(t).toLowerCase().replace(/[^a-z0-9& ]+/g," ").split(" ").filter(w=>w.length>2);
+  const price=c=>{ const m=String(c).match(/^A\$(\d+(?:\.\d+)?)/); return m?+m[1]:0; };
+  (typeof SHOP_DB!=="undefined"?SHOP_DB:[]).forEach(sh=>(sh.items||[]).forEach(it=>{ const a=price(it[1]); if(!a) return;
+    const hay=(sh.n+" "+it[0]).toLowerCase(), d=VALUE_DB.find(v=>Math.abs(v.a-a)<0.01&&words(v.n).every(w=>hay.includes(w)));
+    const label=String(it[0]).split(/ — |: /)[0];
+    if(d) seen.add(d.n); out.push({g:sh.n,t:d?d.n:`${sh.n} — ${label}`,show:label,sub:String(it[0]).slice(label.length).replace(/^ — |^: /,""),a,d}); }));
+  const rest=VALUE_DB.filter(d=>!seen.has(d.n)).map(d=>({g:"Other packs",t:d.n,show:d.n,sub:"",a:d.a,d}));
+  return out.concat(rest); }
+function openBuyLogSheet(M){ const C=vBuyCatalog(); let q="", day=fcToday();
+  openSheet({title:"I bought a pack",sub:`Tap what you bought — it's added to ${M.label}'s spending.`,noFoot:true,build(f){
+    f.innerHTML=`<div class="frow"><label class="f"><span>Search</span><input id="blQ" type="search" placeholder="e.g. charm, coin, rally" autocomplete="off"></label><label class="f"><span>Bought on</span><input id="blD" type="date" value="${day}"></label></div><div id="blL"></div>
+      <h3 class="sgsec">Not on the list?</h3><div class="frow"><label class="f"><span>Name</span><input id="blN" placeholder="Pack name"></label><label class="f"><span>Price (A$)</span><input id="blA" inputmode="decimal" placeholder="7.99"></label></div><button class="btn" id="blAdd">Add it</button>`;
+    const log=(t,a,d)=>{ const snap=JSON.stringify(state), P=state.packs||(state.packs=[]), key=String(day).slice(0,7);
+      let name=t; if(d&&d.wk){ const n=P.filter(p=>p.auto===key&&p.t.startsWith(d.n)).length; name=`${d.n} (week ${n+1})`; }
+      const r={t:name,aud:a,kind:"once",d:true,auto:key,bought:day,note:"logged"+(d&&d.pc?" · "+d.pc:"")}; P.push(r); afterEdit(); closeSheet(); toast(`Bought: ${name} · A$${num(a).toFixed(2)}`,snap); };
+    const draw=()=>{ const w=q.toLowerCase().split(/\s+/).filter(Boolean), L=C.filter(x=>w.every(k=>(x.g+" "+x.t+" "+x.sub).toLowerCase().includes(k)));
+      let g=""; f.querySelector("#blL").innerHTML=`<div class="card dcard">${L.map((x,i)=>{ const h=x.g!==g?`<div class="dsub">${esc(x.g)}</div>`:""; g=x.g;
+        return h+`<button class="drow" data-c="${C.indexOf(x)}"><span class="dt"><b>${esc(x.show)}</b>${x.sub?`<span>${esc(x.sub.slice(0,90))}</span>`:""}</span><span class="dv">A$${x.a.toFixed(2)}</span></button>`; }).join("")||'<p class="dnote">No match — add it below.</p>'}</div>`;
+      f.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{ const x=C[+b.dataset.c]; log(x.t,x.a,x.d); }); };
+    f.querySelector("#blQ").oninput=e=>{ q=e.target.value; draw(); };
+    f.querySelector("#blD").onchange=e=>{ if(e.target.value) day=e.target.value; };
+    f.querySelector("#blAdd").onclick=()=>{ const n=f.querySelector("#blN").value.trim(), a=num(f.querySelector("#blA").value); if(!n||!a){ toast("Add a name and a price"); return; } log(n,a,null); };
+    draw(); }}); }
+const vWaitH=picked=>{ const nd=vNeeds(), pl=vPlanNeeds(), bestNow=Math.max(0,...picked.map(p=>vWorth(p.d,nd,pl).ratio));
+      const L=VALUE_DB.filter(d=>d.on!=="always"&&!vOnNow(d)&&!(vPc(d)&&vPc(d)<3000)).map(d=>{ const W=vWorth(d,nd,pl), e=(state.events||[]).find(x=>d.on.test(x.n||"")), o=e?nextOcc(e):null; return {d,W,o}; })
+        .filter(x=>x.W.ratio>=1.2&&x.W.ratio>bestNow*0.9).sort((a,b)=>b.W.ratio-a.W.ratio).slice(0,4);
+      if(!L.length) return "";
+      return `<div class="card dcard mt"><div class="dch"><h3>Worth waiting for</h3><span class="faint fs13">beats packs on now</span></div>${L.map(({d,W,o})=>`<button class="drow vwait" data-n="${esc(d.n)}"><span class="dt"><b>${esc(d.n)}</b><span>${o&&!o.past?`back ${o.days===0?"today":`in ${o.days} day${o.days>1?"s":""}`} · keep A$${d.a.toFixed(2)} for it`:"date not known yet — tell me when it's announced"}</span></span><span class="dv ok">${vX(W.ratio)}</span></button>`).join("")}</div>`; };
 function renderBestValue(){
   const host=$("#bestValue"); if(!host) return;
   const A=vPlanAll(), {keys,M,need,rem,PAY,picked}=A;
@@ -207,25 +244,21 @@ function renderBestValue(){
   const doneRows=[...M.fund.map((f,fi)=>[f,fi]).filter(([f])=>f.got).map(([f,fi])=>fundRow(f,fi)),...M.bought.map(boughtRow)];
   const rows=[...M.fund.map((f,fi)=>[f,fi]).filter(([f])=>!f.got).map(([f,fi])=>fundRow(f,fi)),    ...order.map(({p,by},pi)=>`<label class="drow"><input type="checkbox" class="cbx" data-p="${pi}"><span class="dt"><b>${esc(vShort(p))}${isBlk(p)?' <em class="ptag r">blocker</em>':""}${by?` <em class="ptag y">by ${fdD(by)}</em>`:""}</b><span>${sub(p,null)}</span></span><span class="dv">${vPayTxt(p)}</span></label>`)];
   host.innerHTML=
-    `<div class="wallet"><div class="wrow"><div class="wring"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="${RR}" fill="none" stroke="var(--track)" stroke-width="13"/>${ring}</svg><div class="wrt"><b>A$${Math.round(spentTot)}</b><small>of A$${M.bud}</small></div></div>
-      <div class="wleg">${seg.map(([l,v,c])=>`<div><span><i style="background:${c}"></i>${l}</span><b>A$${v.toFixed(0)}</b></div>`).join("")}</div></div>
-      <div class="bvtools">${[["bvCmp","Compare packs"],["bvCheap","Cheapest source"],["bvWeb","Cheaper Stars"],["bvNever","Never buy"]].map(([id,t])=>`<button class="chip" id="${id}">${t}</button>`).join("")}</div>
-      <div class="wpills"><button class="wp" id="bvStars"><b class="gold">${fmt(num(state.stars))} ⭐</b><span>Stars${M.stars>num(state.stars)?` · +${fmt(M.stars-num(state.stars))} to come`:""} <svg class="ico-inline" aria-hidden="true"><use href="#i-pen"/></svg></span></button><button class="wp" id="bvBud"><b class="ok">A$${A.spare.toFixed(2)}</b><span>left <svg class="ico-inline" aria-hidden="true"><use href="#i-pen"/></svg></span></button><div class="wp"><b>${nBought} / ${nAll}</b><span>bought</span></div></div></div>`+
+    (()=>{ const sp=monthSpent(M.key), lf=M.bud-sp;
+      return `<div class="wallet"><div class="bvsum"><span><b>A$${sp.toFixed(2)}</b> spent in ${esc(M.label)} <span class="faint">of A$${M.bud}</span></span><button class="link" id="bvBud"><b class="${lf<0?"bad":"ok"}">A$${Math.abs(lf).toFixed(2)} ${lf<0?"over":"left"}</b> <svg class="ico-inline" aria-hidden="true"><use href="#i-pen"/></svg></button></div>
+      <div class="lprog"><span class="mbar"><i style="width:${Math.min(100,sp/M.bud*100)}%;background:${lf<0?"var(--red)":"var(--acc)"}"></i></span></div>
+      <div class="dlinks">${[["bvCmp","Compare packs"],["bvCheap","Cheapest source"],["bvWait","Worth waiting for"],["bvStars",`Stars (${fmt(num(state.stars))})`],["bvWeb","Cheaper Stars"],["bvNever","Never buy"]].map(([id,t])=>`<button class="link" id="${id}">${t} ›</button>`).join("")}</div></div>`; })()+
     nextH+
     `<div class="card dcard mt"><div class="dch"><h3>${esc(M.label)} list</h3><button class="pill" id="bvItems">${keys.length} item${keys.length===1?"":"s"} <svg class="ico-inline" aria-hidden="true"><use href="#i-pen"/></svg></button><button class="link" id="bvWhy">Why? ›</button></div>
-      <div class="lprog"><span class="mbar"><i style="width:${nAll?nBought/nAll*100:0}%;background:var(--acc)"></i></span><span>${nBought} of ${nAll}</span></div>
-      ${(showAll?rows:rows.slice(0,LIM)).join("")||`<p class="dnote">${keys.length?"Nothing on now closes what you picked.":"Pick what to plan for (✎ above)."}</p>`}
+            ${(showAll?rows:rows.slice(0,LIM)).join("")||`<p class="dnote">${keys.length?"Nothing on now closes what you picked.":"Pick what to plan for (✎ above)."}</p>`}
       ${rows.length>LIM?`<button class="drow" id="bvAll"><span class="dt"><span class="link">${showAll?"Show less":`+${rows.length-LIM} more`} ›</span></span></button>`:""}
-      ${doneRows.length?`<details class="dfold bfold"><summary class="drow"><span class="dt"><b>Bought (${doneRows.length})</b></span><span class="chev" aria-hidden="true">›</span></summary>${doneRows.join("")}</details>`:""}
-      ${keys.length?`<div class="cov">${keys.map(k=>{ const n=Math.round(need[k]); if(!n) return `<span>${vLab(k)}</span><span class="mini"><i style="width:100%;background:var(--green)"></i></span><b>✓</b>`; const got=n-Math.round(rem[k]); return `<span>${vLab(k)}</span><span class="mini"><i style="width:${Math.min(100,got/n*100)}%${got>=n?";background:var(--green)":""}"></i></span><b>${fmt(got)}/${fmt(n)}</b>`; }).join("")}</div>`:""}
       ${M.renew.length?`<p class="dnote">Also renewing: ${M.renew.map(r=>`${esc(r.t)} A$${r.a.toFixed(2)}`).join(" · ")}</p>`:""}</div>`+
-    (()=>{ const nd=vNeeds(), pl=vPlanNeeds(), bestNow=Math.max(0,...picked.map(p=>vWorth(p.d,nd,pl).ratio));
-      const L=VALUE_DB.filter(d=>d.on!=="always"&&!vOnNow(d)&&!(vPc(d)&&vPc(d)<3000)).map(d=>{ const W=vWorth(d,nd,pl), e=(state.events||[]).find(x=>d.on.test(x.n||"")), o=e?nextOcc(e):null; return {d,W,o}; })
-        .filter(x=>x.W.ratio>=1.2&&x.W.ratio>bestNow*0.9).sort((a,b)=>b.W.ratio-a.W.ratio).slice(0,4);
-      if(!L.length) return "";
-      return `<div class="card dcard mt"><div class="dch"><h3>Worth waiting for</h3><span class="faint fs13">beats packs on now</span></div>${L.map(({d,W,o})=>`<button class="drow vwait" data-n="${esc(d.n)}"><span class="dt"><b>${esc(d.n)}</b><span>${o&&!o.past?`back ${o.days===0?"today":`in ${o.days} day${o.days>1?"s":""}`} · keep A$${d.a.toFixed(2)} for it`:"date not known yet — tell me when it's announced"}</span></span><span class="dv ok">${vX(W.ratio)}</span></button>`).join("")}</div>`; })()+
+    (()=>{ const R=vBoughtRows(M.key);
+      return `<div class="card dcard mt"><div class="dch"><h3>Bought in ${esc(M.label)}</h3><span class="faint fs13">A$${monthSpent(M.key).toFixed(2)}</span></div>${(()=>{ const row=r=>`<div class="drow"><span class="dt"><b>${esc(r.t)}</b><span>${r.d?fdD(r.d):""}${r.sub?` · ${esc(r.sub)}`:""}</span></span><span class="dv">${r.stars?`${fmt(r.stars)} ⭐`:`A$${r.a.toFixed(2)}`}</span>${r.i!=null?`<button class="shr-edit bvdel" data-i="${r.i}" aria-label="Remove ${esc(r.t)}">✕</button>`:""}</div>`; return R.slice(0,3).map(row).join("")+(R.length>3?`<details class="dfold"><summary class="drow"><span class="dt"><span class="link">Show all ${R.length}</span></span></summary>${R.slice(3).map(row).join("")}</details>`:"")||'<p class="dnote">Nothing yet this month.</p>'; })()}
+      <button class="drow" id="bvLog"><span class="dt"><span class="link">+ I bought a pack ›</span></span></button></div>`; })()+
 ``;
-  on("bvCmp",openCompareSheet); host.querySelectorAll(".vwait").forEach(b=>b.onclick=()=>{ const d=VALUE_DB.find(x=>x.n===b.dataset.n); if(d) openWorthSheet(d); }); on("bvMath",()=>nx&&openWorthSheet(nx.p.d));
+  on("bvCmp",openCompareSheet); on("bvLog",()=>openBuyLogSheet(M)); on("bvWait",()=>openSheet({title:"Worth waiting for",sub:"Better value than packs on now — keep money for these.",build(f){ f.innerHTML=vWaitH(picked)||'<p class="faint">Nothing better is coming up.</p>'; f.querySelectorAll(".vwait").forEach(b=>b.onclick=()=>{ const d=VALUE_DB.find(x=>x.n===b.dataset.n); if(d) openWorthSheet(d); }); }}));
+  host.querySelectorAll(".bvdel").forEach(b=>b.onclick=()=>{ const i=+b.dataset.i, r=state.packs[i], snap=JSON.stringify(state); packStars(r,-1); state.packs.splice(i,1); afterEdit(); toast(`Removed: ${r.t}`,snap); }); host.querySelectorAll(".vwait").forEach(b=>b.onclick=()=>{ const d=VALUE_DB.find(x=>x.n===b.dataset.n); if(d) openWorthSheet(d); }); on("bvMath",()=>nx&&openWorthSheet(nx.p.d));
   on("bvAll",()=>{ state.ui.bvAll=!showAll; scheduleSave(); renderBestValue(); });
   on("bvNextSkip",()=>{ const S=state.ui.bvSkip||(state.ui.bvSkip={}); (S[M.key]||(S[M.key]=[])).push(vName(nx.p)); scheduleSave(); renderBestValue(); });
   on("bvNextBuy",()=>{ const c=host.querySelector(`input[data-p="${nxi}"]`); if(c){ c.checked=true; c.dispatchEvent(new Event("change")); } });

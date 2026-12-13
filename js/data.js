@@ -68,7 +68,7 @@ function renderShopsPacks(){
     tileH({label:"One-off buys",value:"A$"+once.toFixed(2),sub:`${own.filter(p=>p.kind==="once").length} of ${P.filter(p=>p.kind==="once").length} permanent unlocks`})+
     (nextBuy?tileH({label:"Next best buy",value:esc(nextBuy.t),txt:true,clamp:true,sub:`A$${packPrice(nextBuy).toFixed(2)}${nextBuy.first&&!nextBuy.firstDone?" first buy":""} · ${PACK_PER[nextBuy.kind]||""}${bud?(nbCost<=left?' · <span class="ok">fits budget ✓</span>':` · <span class="bad">A$${(nbCost-Math.max(0,left)).toFixed(2)} over</span>`):""}`}):tileH({label:"Next best buy",value:"All bought",txt:true}));
   on("pkBudget",openPackBudgetSheet);
-  const bought=p=>p.d&&p.kind==="once"; // owned one-off unlocks are hidden in a fold at the bottom
+  const bought=p=>p.d&&p.kind==="once"&&!p.auto; // logged month buys show under "Bought in …" above // owned one-off unlocks are hidden in a fold at the bottom
   const rows=P.map((p,i)=>({p,i})), owned=rows.filter(x=>bought(x.p));
   const packRow=({p,i})=>{ const n=packDaysLeft(p), rec=!!PACK_DAYS[p.kind];
     const sub=p.d&&rec?(p.bought||p.resetDay?packLeftH(n)+(p.resetDay?' <span class="faint">· renews on the 1st</span>':""):'<span class="bad">set the bought date <svg class="ico-inline" aria-hidden="true"><use href="#i-pen"/></svg></span>'):esc(p.note||"");
@@ -78,9 +78,9 @@ function renderShopsPacks(){
       <button class="shr-edit" data-i="${i}" aria-label="Edit ${esc(p.t)}"><svg aria-hidden="true"><use href="#i-pen"/></svg></button></div>`; };
   // this month's buys live in the plan above (always current); here: your cards, anything else you saved, what you own
   const cards=rows.filter(x=>x.p.d&&PACK_DAYS[x.p.kind]), other=rows.filter(x=>!x.p.d&&!x.p.auto);
-  $("#packList").innerHTML=`<div class="card dcard"><div class="dch"><h3>My cards</h3></div>${cards.map(packRow).join("")||'<p class="dnote">No cards ticked.</p>'}
+  $("#packList").innerHTML=`<details class="card dcard dfold"><summary class="drow"><span class="dt"><b>My cards (${cards.length})</b><span>monthly and weekly cards you own · renewals</span></span><span class="chev" aria-hidden="true">›</span></summary>${cards.map(packRow).join("")||'<p class="dnote">No cards ticked.</p>'}
     ${other.length?`<div class="dsub">Saved for later</div>${other.map(packRow).join("")}`:""}
-    ${owned.length?`<details class="dfold"><summary>Already owned (${owned.length}) <span class="faint">· untick if bought by mistake</span></summary>${owned.map(packRow).join("")}</details>`:""}</div>`;
+    ${owned.length?`<details class="dfold"><summary>Already owned (${owned.length}) <span class="faint">· untick if bought by mistake</span></summary>${owned.map(packRow).join("")}</details>`:""}</details>`;
   $$("#packList input[data-i]").forEach(c=>c.onchange=()=>{ const p=P[+c.dataset.i]; p.d=c.checked;
     if(c.checked&&PACK_DAYS[p.kind]){ p.bought=fcToday(); if(p.first) p.firstDone=true; }
     packStars(p,c.checked?1:-1); afterEdit(); });

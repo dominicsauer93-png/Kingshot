@@ -919,6 +919,7 @@
   }
   /* Packs v3: wallet ring, next best buy, list progress */
   .wallet{border-radius:16px;padding:16px;border:1px solid color-mix(in srgb,var(--gold) 40%,transparent);background:linear-gradient(135deg,var(--sh-hero1),var(--sh-hero2) 60%,var(--sh-hero3))}
+  .bvsum{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 14px;font-size:15px} .bvsum > span > b{font:800 24px var(--f-head)} .wallet .lprog{margin:10px 0 2px} .wallet .dlinks{padding:8px 0 0}
   .wrow{display:flex;gap:16px;align-items:center}
   .wring{position:relative;width:116px;height:116px;flex:none}
   .wring svg{width:100%;height:100%}
