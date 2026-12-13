@@ -2024,9 +2024,9 @@
   ],
   "tg": {
     "have": 885,
-    "need": 1242,
+    "need": 1134,
     "ttgHave": 55,
-    "ttgNeed": 144
+    "ttgNeed": 135
   },
   "govGear": {
     "targetIdx": 57,
@@ -2131,7 +2131,7 @@
     ]
   },
   "ui": {
-    "tab": "Shop",
+    "tab": "Governor",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2172,7 +2172,7 @@
       "Plan": "Shop guide",
       "Heroes": "Shards",
       "Shop": "Paid",
-      "Governor": "Masters",
+      "Governor": "Charms",
       "Progress": "Overview",
       "Town": "Buildings"
     },
@@ -4249,7 +4249,7 @@
     },
     {
       "n": "Barracks",
-      "stepIdx": 5,
+      "stepIdx": 6,
       "note": "Infantry tanks"
     },
     {
