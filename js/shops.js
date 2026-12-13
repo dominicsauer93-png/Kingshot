@@ -27,11 +27,16 @@ const ITEM_KEY=[
   ["Grey claw stone","Common taming mark"],["Lion badge","Pet promotion medallion"]
 ];
 const SHOP_DB=[
-  {n:"Hall of Heroes",cur:"Marks of Valor (1 on 13 Dec; plus 280 from the previous run — check they work here)",when:"During Hall of Heroes (seen 13 Dec, ~2d 19h left)",seen:"2026-12-13",
+  {n:"Hall of Heroes — new Marks (S8 / Luna)",cur:"New Marks of Valor (1 on 13 Dec)",when:"During Hall of Heroes (seen 13 Dec, ~2d 19h left)",seen:"2026-12-13",
    best:["Luna shard — 10 Marks (limit 370). Gen 8: counts for the Hero Ascension Fund; keep unused until KvK Prep Day 2","Get Marks with gems in A Hero's Witness (150 gems each) — keep ~204K gems for the two Roulette runs","Later: S7 widget chest (18) for Ava / Wee & Woo widgets once Luna's shards are covered","10K Enhancement XP × 10 — 1 Mark each"],
    skip:["General Mythic shard (12) — the Luna shard is cheaper for Luna","Season shard chests for heroes already at their star target"],
    items:[["Luna shard",10,370],["General Mythic shard",12,100],["S7 shard chest",9,500],["S7 widget chest",18,300],["S6 shard chest",8,500],["S6 widget chest",16,300],["S5 shard chest",7,500],["S5 widget chest",14,300],["S4 shard chest",6,500],["S4 widget chest",12,300],["S3 shard chest",5,500],["S3 widget chest",10,300],["S2 shard chest",5,500],["S2 widget chest",10,300],["S1 shard chest",5,550],["S1 widget chest",10,300],["Epic shard (purple)",3,550],["10K Enhancement XP",1,10]],
    note:"Each chest gives 1 shard or 1 widget of your choice from that season. Dec run: S8's Luna shard is sold on its own; no S8 widget chest."},
+  {n:"Hall of Heroes — old Marks (previous run)",cur:"Old Marks of Valor (278 on 13 Dec)",when:"Still open next to the new shop (seen 13 Dec, ~2d 19h left)",seen:"2026-12-13",
+   best:["10K Enhancement XP × 10 — 1 Mark each","Amadeus widgets (S1 widget chest, 10) × 16 → Lv 6 → 7 (160) — his shards only come from VIP","Triton widgets (S6 widget chest, 18) × 7 with the rest (126) — top up from the Alliance Championship shop (S6 widget chest, 850)","Yang widgets (S6, 18) — later","Spend all 278 before it closes: 16 × S1 widget chest (160) + 6 × S6 widget chest (108) + 10 × 10K XP (10) = 278"],
+   skip:["Ava shards (10) — Ava is already 4★","Triton / Yang shards — both at their star target","General shards (12) when a season chest has your hero cheaper"],
+   items:[["Ava shard",10,370],["General Mythic shard",12,100],["S6 shard chest",9,500],["S6 widget chest",18,300],["S5 shard chest",8,500],["S5 widget chest",16,300],["S4 shard chest",7,500],["S4 widget chest",14,300],["S3 shard chest",6,500],["S3 widget chest",12,300],["S2 shard chest",5,500],["S2 widget chest",10,300],["S1 shard chest",5,550],["S1 widget chest",10,300],["Epic shard (purple)",3,550],["10K Enhancement XP",1,10]],
+   note:"Each chest gives 1 shard or 1 widget of your choice from that season (see Seasons below)."},
   {n:"A Hero's Witness (Marks of Valor)",cur:"A$ / gems",when:"With Hall of Heroes (ends ~16 Dec)",seen:"2026-12-13",
    best:["Use Gems: 1 Mark for 150 gems, up to 100 (check the price stays 150)","Common pack A$7.99 (3,060%, 1 a day) — 120 Marks = 12 Luna shards + 2,500 gems; only if the month's budget has room after the Charm card"],
    skip:["Uncommon to Mythic packs — under 3,000%"],
