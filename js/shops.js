@@ -10,7 +10,7 @@ const SHOP_RULES=[
   "Shards: every hero to 4★ is the goal. 5★ costs 600 per hero — only Charles, Ava, Yang and Wee & Woo (main lineups, 30 Nov). Everyone else stops at 4★.",
   "Hall of Heroes sells every season except the newest — Gen 8 (Diego, Liz, Luna) came out 7 Dec 2026, so S7 (Ava, Wee & Woo, Charles) should unlock next.",
   "From ~1 Mar 2027 (predicted, Gen 9): Gen 7 heroes join the gold key loot pool — free S7 shards, so don't spend on Charles.",
-  "Monthly budget A$100 — resets on the 1st."
+  "Monthly budget A$150 (from 13 Dec 2026) — resets on the 1st."
 ];
 // seasons, for the Hall of Heroes chests
 const HERO_SEASON={S1:"Helga, Jabel, Amadeus, Saul (shards: Jabel, Saul only)",S2:"Zoe, Hilde, Marlin",S3:"Eric, Petra, Jaeger",S4:"Margot, Rosa, Alcar",S5:"Long Fei, Thrud, Vivian",S6:"Triton, Sophia, Yang",S7:"Ava, Wee & Woo, Charles"};
