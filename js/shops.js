@@ -27,7 +27,7 @@ const ITEM_KEY=[
   ["Grey claw stone","Common taming mark"],["Lion badge","Pet promotion medallion"]
 ];
 const SHOP_DB=[
-  {n:"Hall of Heroes",cur:"Marks of Valor (1 on 13 Dec)",when:"During Hall of Heroes (seen 13 Dec, ~2d 19h left)",seen:"2026-12-13",
+  {n:"Hall of Heroes",cur:"Marks of Valor (1 on 13 Dec; plus 280 from the previous run — check they work here)",when:"During Hall of Heroes (seen 13 Dec, ~2d 19h left)",seen:"2026-12-13",
    best:["Luna shard — 10 Marks (limit 370). Gen 8: counts for the Hero Ascension Fund; keep unused until KvK Prep Day 2","Get Marks with gems in A Hero's Witness (150 gems each) — keep ~204K gems for the two Roulette runs","Later: S7 widget chest (18) for Ava / Wee & Woo widgets once Luna's shards are covered","10K Enhancement XP × 10 — 1 Mark each"],
    skip:["General Mythic shard (12) — the Luna shard is cheaper for Luna","Season shard chests for heroes already at their star target"],
    items:[["Luna shard",10,370],["General Mythic shard",12,100],["S7 shard chest",9,500],["S7 widget chest",18,300],["S6 shard chest",8,500],["S6 widget chest",16,300],["S5 shard chest",7,500],["S5 widget chest",14,300],["S4 shard chest",6,500],["S4 widget chest",12,300],["S3 shard chest",5,500],["S3 widget chest",10,300],["S2 shard chest",5,500],["S2 widget chest",10,300],["S1 shard chest",5,550],["S1 widget chest",10,300],["Epic shard (purple)",3,550],["10K Enhancement XP",1,10]],
