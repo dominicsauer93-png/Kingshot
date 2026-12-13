@@ -9,7 +9,7 @@
     "dayAnchor": "2025-06-14"
   },
   "dust": {
-    "current": 955,
+    "current": 985,
     "target": 3582,
     "gold": 1830000
   },
@@ -1087,7 +1087,7 @@
       "n": "Luna",
       "need": 0,
       "have": 0,
-      "pos": 0,
+      "pos": 2,
       "tgt": 30,
       "note": "Gen 8 — S for rally/KvK and Bear lead. General shards go here first. Goal 5★",
       "rally": true,
@@ -1106,7 +1106,7 @@
     {
       "n": "Liz",
       "need": 0,
-      "have": 0,
+      "have": 20,
       "pos": 0,
       "tgt": 30,
       "note": "Gen 8 — mainly garrison. Own shards only. Stop at 4★",
@@ -1996,9 +1996,9 @@
     }
   ],
   "tg": {
-    "have": 751,
+    "have": 776,
     "need": 1242,
-    "ttgHave": 52,
+    "ttgHave": 55,
     "ttgNeed": 144
   },
   "govGear": {
@@ -2104,7 +2104,7 @@
     ]
   },
   "ui": {
-    "tab": "Data",
+    "tab": "Heroes",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2139,11 +2139,11 @@
     },
     "sub": {
       "Rally": "Heroes",
-      "Data": "Sync",
+      "Data": "Update all",
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
-      "Heroes": "Hero Gear",
+      "Heroes": "Shards",
       "Shop": "Paid",
       "Governor": "Masters",
       "Progress": "Overview",
@@ -2155,7 +2155,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Power": true
+      "Bag": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -2520,7 +2520,7 @@
     "targetLvl": 22,
     "have": {
       "guides": 437,
-      "designs": 500
+      "designs": 503
     },
     "rows": [
       {
@@ -4085,7 +4085,7 @@
         "p:Tech": 30006945,
         "p:Pet": 23976840,
         "p:Master": 19903000,
-        "stars": 487
+        "stars": 489
       }
     }
   ],
@@ -4855,9 +4855,9 @@
       "got": {
         "2026-10": 608,
         "2026-11": 46516,
-        "2026-12": 2834
+        "2026-12": 3332
       },
-      "seen": 500,
+      "seen": 503,
       "log": {
         "2026-11-17": 261,
         "2026-11-16": 181,
@@ -4885,7 +4885,7 @@
         "2026-12-09": 269,
         "2026-12-11": 353,
         "2026-12-12": 500,
-        "2026-12-13": 500
+        "2026-12-13": 503
       }
     },
     "fh": {
@@ -5131,25 +5131,25 @@
     }
   ],
   "bagCheck": {
-    "d": "2026-12-12",
+    "d": "2026-12-13",
     "v": {
       "gen": 572,
       "mg": 8,
       "mith": 27,
       "fh": 890,
-      "m:Gear XP": 300,
+      "m:Gear XP": 100300,
       "m:Lucky chests": 161,
       "m:Custom Mythic chests": 0,
       "threads": 375,
       "m:Satin": 16350,
       "m:Vision": 686,
-      "designs": 500,
+      "designs": 503,
       "m:Guides": 437,
       "m:Master Emblems": 37,
       "m:Skill books": 471,
-      "m:Truegold": 751,
-      "m:Tempered TG": 52,
-      "m:TG Dust": 955,
+      "m:Truegold": 776,
+      "m:Tempered TG": 55,
+      "m:TG Dust": 985,
       "m:Gold": 1830000,
       "m:Gems": 329304
     }
