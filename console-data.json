@@ -2120,7 +2120,7 @@
   },
   "heroGear": {
     "have": {
-      "xp": 300,
+      "xp": 100300,
       "fh": 890,
       "mg": 8,
       "mith": 27
@@ -2607,7 +2607,7 @@
       {
         "hero": "Amadeus",
         "lvl": 7,
-        "have": 11,
+        "have": 27,
         "rally": true
       },
       {
@@ -2643,7 +2643,7 @@
       {
         "hero": "Triton",
         "lvl": 2,
-        "have": 0,
+        "have": 6,
         "rally": true
       },
       {
