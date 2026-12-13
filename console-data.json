@@ -2104,7 +2104,7 @@
     ]
   },
   "ui": {
-    "tab": "Town",
+    "tab": "Shop",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2144,7 +2144,7 @@
       "Base": "Troops",
       "Plan": "Shop guide",
       "Heroes": "Widgets",
-      "Shop": "Paid",
+      "Shop": "Free shops",
       "Governor": "Masters",
       "Progress": "Overview",
       "Town": "Research"
@@ -5020,6 +5020,10 @@
     {
       "d": "2026-12-13",
       "t": "New hero removed"
+    },
+    {
+      "d": "2026-12-13",
+      "t": "Trial: bought this week ✓"
     }
   ],
   "bagCheck": {
@@ -5746,7 +5750,7 @@
   ],
   "shopTicks": {
     "Swordland Shop": "2w1483",
-    "Trial Shop": "2026-11-16"
+    "Trial Shop": "2026-12-07"
   },
   "genHold": {
     "for": "Gen 8",
