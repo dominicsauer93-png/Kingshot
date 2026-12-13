@@ -953,7 +953,7 @@
     {
       "n": "Marlin",
       "need": 700,
-      "have": 80,
+      "have": 82,
       "pos": 24,
       "tgt": 30,
       "rally": false,
@@ -979,7 +979,7 @@
     {
       "n": "Eric",
       "need": 700,
-      "have": 33,
+      "have": 34,
       "pos": 23,
       "tgt": 30,
       "rally": false,
@@ -988,7 +988,7 @@
     {
       "n": "Rosa",
       "need": 500,
-      "have": 46,
+      "have": 48,
       "pos": 25,
       "tgt": 30,
       "rally": false
@@ -996,7 +996,7 @@
     {
       "n": "Petra",
       "need": 500,
-      "have": 55,
+      "have": 56,
       "pos": 25,
       "tgt": 30,
       "rally": false
@@ -1004,7 +1004,7 @@
     {
       "n": "Margot",
       "need": 700,
-      "have": 62,
+      "have": 63,
       "pos": 23,
       "tgt": 30,
       "rally": false,
@@ -1021,7 +1021,7 @@
     {
       "n": "Thrud",
       "need": 800,
-      "have": 0,
+      "have": 1,
       "pos": 27,
       "tgt": 30,
       "rally": false
@@ -1029,7 +1029,7 @@
     {
       "n": "Triton",
       "need": 700,
-      "have": 0,
+      "have": 26,
       "pos": 24,
       "tgt": 30,
       "rally": false
@@ -1037,7 +1037,7 @@
     {
       "n": "Sophia",
       "need": 100,
-      "have": 4,
+      "have": 20,
       "pos": 29,
       "tgt": 30,
       "rally": false
@@ -1045,7 +1045,7 @@
     {
       "n": "Ava",
       "need": 940,
-      "have": 0,
+      "have": 1,
       "pos": 24,
       "tgt": 30,
       "rally": true,
@@ -1062,7 +1062,7 @@
     {
       "n": "Yang",
       "need": 300,
-      "have": 1,
+      "have": 20,
       "pos": 27,
       "tgt": 30,
       "rally": true
@@ -1078,7 +1078,7 @@
     {
       "n": "Vivian",
       "need": 0,
-      "have": 73,
+      "have": 79,
       "pos": 25,
       "tgt": 30,
       "rally": false
@@ -2143,7 +2143,7 @@
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
-      "Heroes": "Shards",
+      "Heroes": "Widgets",
       "Shop": "Paid",
       "Governor": "Masters",
       "Progress": "Overview",
