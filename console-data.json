@@ -2143,7 +2143,7 @@
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
-      "Heroes": "Hero Gear",
+      "Heroes": "Widgets",
       "Shop": "Paid",
       "Governor": "Masters",
       "Progress": "Overview",
@@ -2711,7 +2711,7 @@
       {
         "hero": "Ava",
         "lvl": 9,
-        "have": 0,
+        "have": 18,
         "rally": true
       },
       {
@@ -5128,6 +5128,10 @@
     {
       "d": "2026-12-13",
       "t": "New pack removed"
+    },
+    {
+      "d": "2026-12-13",
+      "t": "New hero removed"
     }
   ],
   "bagCheck": {
