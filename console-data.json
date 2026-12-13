@@ -2748,6 +2748,24 @@
         "hero": "Thrud",
         "lvl": 3,
         "have": 9
+      },
+      {
+        "hero": "Luna",
+        "lvl": 0,
+        "have": 0,
+        "rally": true
+      },
+      {
+        "hero": "Diego",
+        "lvl": 0,
+        "have": 0,
+        "rally": true
+      },
+      {
+        "hero": "Liz",
+        "lvl": 0,
+        "have": 0,
+        "rally": false
       }
     ],
     "rallySet": true
