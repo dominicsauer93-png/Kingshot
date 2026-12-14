@@ -11,6 +11,10 @@ Dom is a low spender (A$150/month), already past the early targets → aim for t
 | Isnor | Eternity's Reach specialist. Skill 4 Backchannels first (Lv2: +20 Guides, +1,000 Copper Ore/min; Lv10: +100 Guides, +5,000/min), then Skill 3 Unexpected Benefits (Lv3 +18, Lv5 +30, Lv10 +60 Charm Designs). Skill 4 Lv3 needs total skill 16. Skills 1–2 low. Talent Old Hand = event lethality/health. B tier F2P. | Lv40 1/1/3/2 → Lv50 1/1/5/2 | Lv50, 7/1/3/2 (Skill 4 → 2 on 14 Dec) → Skill 3 to 5 |
 | Catherine | Material engine: Countess chests give Manuscripts + General Master Emblems (monthly avg at Lv60: ~540 chests, 2,700 Manuscripts, ~19 emblems; Lv70: 630 / 3,150 / 22). Priority 3 > 4 > 1 >>> 2. Skill 3 Beastly Bounty (chests per Terror rally 1/3/4 at Lv40/60/70), Skill 4 Traveler Honors (Journey chests; Lv4: 2 every 8 activities), Skill 1 Mystic Privileges (Trial Crystals +6/+24/+30%), Skill 2 Pet Master keep at 1. S+ tier F2P. Lv80 = same build, +1 chest/day only. | Lv40 1/1/1/1 (free) → Lv60 4/1/3/4 → Lv70 5/1/4/4 (stop) | Lv60, 4/3/2/1 → Skill 3 to 3, Skill 4 to 4, then Lv70 + Skill 3 to 4, Skill 1 to 5 |
 | Olander | KvK master. Skill 2 Meritocracy only (Lv1 +5 Kingdom Coins/+1 shop item type; Lv6 +30/+2 types; max +50/+3) — Lv6 ≈ 1,000 Manuscripts per KvK shop reset. Skill 1 Oration low. Skills 3 Combat Fervor (KvK lethality/health +1.5%→+30%) and 4 Combined Arms (rally capacity) whale-focused. Talent Battlefield Insight KvK atk/def +6/+12/+30%. Save general emblems for Wilson and Catherine. | Lv20 1/1/0/0 → Lv40 1/6/1/1 | Lv20, 3/0/0/0 → unlock Skill 2, Lv40, Skill 2 to 6 |
+| Valora | Bear Hunt: hammers and gear XP. Priority skills 2, 3. S tier. | Lv50 7/4/4/4 (same early and late) | Lv90, 10/5/4/9 — past target |
+| Pan | Intel missions and shop rewards. Priority skills 1, 4. S tier. | Lv40 4/1/1/4 → Lv60 5/2/1/4 | Lv90, all max — done |
+| Roman | Arena tokens and discounted items. Priority skills 2, 3. A tier. | Lv30 1/4/4/0 → Lv50 1/6/6/1 | Lv60, 8/7/7/7 — past target |
+| Cassia | Expensive; save general emblems. Priority skill 1. C tier (resource efficiency) — but her skills give battle stats and Kindred Soul is +20% Lethality/Health. | Lv10 3/0/0/0 → Lv30 3/1/1/0 | Lv40, 6/5/4/0 — past target |
 
 Materials (from the guide):
 - Guinevere Lv50: 173,200 Affinity · 180 Guinevere Emblems · 931,200 Learning XP · 10,800 Manuscripts. Full max: 854,450 / 660 / 21.4M / 156,500 + 25,000 research emblems.
@@ -21,6 +25,9 @@ Materials (from the guide):
 - Catherine Lv60: 156,070 Affinity · 168 Catherine Emblems · 2,332,800 XP · 12,600 Manuscripts. Lv70: 222,820 / 224 / 3,542,400 / 19,600. Max: 513,070 / 440 / 11.0M / 57,000 + 25,000 research emblems.
 - Olander Lv40 (1/6/1/1): 201,990 Affinity · 200 Olander Emblems · 906,000 XP · 7,500 Manuscripts. Max: 1,571,540 / 1,100 / 48.7M / 345,000 + 25,000 research emblems.
 
-Order between masters for XP/Manuscripts (my reading of the series): Catherine first (her chests repay the Manuscripts), then Guinevere Skill 1, Wilson Skills 2–3, Isnor Skills 4/3, Olander Skill 2 to 6; Aena nothing more. Dom's goal is battle ability, so Olander Skill 3 (KvK) is the long-term combat sink once Catherine feeds Manuscripts.
+Blackted tier list (11/10, ranked by RESOURCE EFFICIENCY, not combat power): S+ Wilson, Catherine · S Valora, Pan · A Guinevere, Roman · B Isnor, Olander · C Cassia · D Aena.
+Server waves: Gen 3 (~day 113) Valora, Pan, Roman · TG5 (~155) Cassia · Gen 4 (~197) Guinevere, Wilson · Gen 5 (~281) Aena, Isnor · Gen 6 (~365) Catherine, Olander.
+
+Agreed order for Dom's XP/Manuscripts (14 Dec 2026): 1 Catherine Skills 3→3, 4→4 · 2 Wilson Skill 2→10, Skill 3→9 · 3 Guinevere Skill 1→9 · 4 Cassia combat skills (battle goal) · 5 Olander Lv40 + Skill 2→6 · 6 Isnor Skill 3→5. Stop: Valora, Pan, Roman (past targets), Aena. Dom's goal is battle ability, so Olander Skill 3 (KvK) is the long-term combat sink once Catherine feeds Manuscripts.
 Combat value of a master comes from Kindred Soul / relationship and its research, not these event skills.
 More masters to add as Dom sends the rest of the series (01–10).

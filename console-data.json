@@ -1144,7 +1144,7 @@
     {
       "n": "Pan",
       "l": "90",
-      "note": "Best for Archers · Lethality research\nSkills: all four at MAX — no books needed\nNEXT: level 90 → 100 (needs Emblems) — Kindred Soul unlocks the research tree",
+      "note": "Guide target: Lv60 5/2/1/4 — you're past it (all skills max). Done.\nBest for Archers · Lethality research\nSkills: all four at MAX — no books needed\nNEXT: level 90 → 100 (needs Emblems) — Kindred Soul unlocks the research tree",
       "skills": [
         {
           "l": 5,
@@ -1176,7 +1176,7 @@
     {
       "n": "Valora",
       "l": "90",
-      "note": "Best for Infantry · Health research · Bear Hunt\nNEXT SKILL: Skill 3 4→5 (408 books); then Skill 4 Savage Advantage 9→10 (900 books)\nSkills 1 and 2 are MAX",
+      "note": "Guide target (Blackted, low spender): Lv50 7/4/4/4 — you're well past it (Lv90, 10/5/4/9). More here is optional; Catherine and Wilson come first.\nBest for Infantry · Health research · Bear Hunt\nNEXT SKILL: Skill 3 4→5 (408 books); then Skill 4 Savage Advantage 9→10 (900 books)\nSkills 1 and 2 are MAX",
       "skills": [
         {
           "l": 10,
@@ -1207,7 +1207,7 @@
     {
       "n": "Roman",
       "l": "60",
-      "note": "Best for Cavalry · Attack research\nNEXT: level 60 → 70 (needs Emblems)\nSkills: 8 / 7 / 7 / 7 of 10 — Combat skills 1 + 4 first\nSTUDYING NOW (6 Dec): Combat skill 1, about 1d 22h left. Only one study runs at a time, so Cassia's Recruiter 6→7 (1,800 books) starts next.",
+      "note": "Guide target: Lv50 1/6/6/1 (priority skills 2 and 3: Arena tokens, discounted items) — you're past it (Lv60, 8/7/7/7). More here is optional.\nBest for Cavalry · Attack research\nNEXT: level 60 → 70 (needs Emblems)\nSkills: 8 / 7 / 7 / 7 of 10 — Combat skills 1 + 4 first\nSTUDYING NOW (6 Dec): Combat skill 1, about 1d 22h left. Only one study runs at a time, so Cassia's Recruiter 6→7 (1,800 books) starts next.",
       "skills": [
         {
           "l": 8,
@@ -1266,7 +1266,7 @@
     {
       "n": "Cassia",
       "l": "40",
-      "note": "Best for ALL troops · Defense research\nKindred Soul: +20% Lethality + Health (best combat buff)\nBOOKS GO HERE FIRST (books in hand: see Emblems & books)\n1. Skill 1 Recruiter 6→7 — ready now (1,800 books ✓, XP ✓)\n2. Gift Cassia to Casual 1 Affinity — unlocks Skill 4 (+5,000 Rally Capacity) and Skill 2\n3. Skill 3 Commando 4→5 (Lethality + Health) — 3,000 books ✓, XP 53,400 / 595,800 ✗ (tap Learn)\n4. Skill 2 Firepower 5→6 (Attack + Defense) — 2,500 books ✓, XP ✓, needs Casual 1\nNEXT LEVEL: 40 → 50 (needs Emblems)",
+      "note": "Best for ALL troops · Defense research\nKindred Soul: +20% Lethality + Health (best combat buff)\nGuide rates her C (resource efficiency, target Lv30 3/1/1/0 — you're past it), but her skills add battle stats, which is your goal. ORDER: after Catherine (Skills 3+4) and Wilson (Skills 2+3), then here.\n1. Skill 1 Recruiter 6→7 — ready now (1,800 books ✓, XP ✓)\n2. Gift Cassia to Casual 1 Affinity — unlocks Skill 4 (+5,000 Rally Capacity) and Skill 2\n3. Skill 3 Commando 4→5 (Lethality + Health) — 3,000 books ✓, XP 53,400 / 595,800 ✗ (tap Learn)\n4. Skill 2 Firepower 5→6 (Attack + Defense) — 2,500 books ✓, XP ✓, needs Casual 1\nNEXT LEVEL: 40 → 50 (needs Emblems)",
       "skills": [
         {
           "l": 6,
