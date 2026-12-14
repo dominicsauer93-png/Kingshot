@@ -100,3 +100,8 @@ More masters to add as Dom sends the rest of the series (01–10).
 ## Value per Manuscript, Dom's next steps (14 Dec 2026)
 Isnor Survival 1→2 300 (ER) · Olander Meritocracy 1→2 500 (coins) · Cassia Insp. Mobilization 1→2 800 (+5K rally cap) · Olander Combat Fervor 1→2 800 (+1.5% L/H KvK, needs Lv 30) · Guinevere Royal Guidance 5→6 1,200 (+1.5% L/H Swordland) · Catherine S3 2,000 (chests) · Wilson S2 2,100 (badges) · Cassia Firepower 5→6 2,500 (+0.5% A/D all) · Cassia Commando 4→5 3,000 (+0.5% L/H all) · Valora S3 4,000 (+1 hammer). Dom has 471 Manuscripts.
 Order changed 14 Dec: Valora down to #7 (remaining steps cost 4,900 for small gains); Cassia to #3.
+
+## Skill gates (Dom, 14 Dec 2026)
+- A skill's "Affinity N" gate means the CLASS reached at master level N (Affinity 40 = Casual 1), not just the level. A master shown at Lv 60 in the app has not broken Casual 3 yet (the app's "Lv 60 → 70" Emblem cost is that breakthrough).
+- So today: Catherine Skill 3 → 3 and Wilson Skill 2 → 8 each need their Lv 60 class first (48 / 36 Emblems); Cassia Skill 4 needs Casual 1 (120); Olander Skill 2 needs Acquaintance 2 (40); Guinevere Royal Guidance 6 needs Casual 2 (60).
+- Learning XP differs per skill and per master (Dom) — not tracked as one pool in the app.
