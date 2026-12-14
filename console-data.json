@@ -2131,7 +2131,7 @@
     ]
   },
   "ui": {
-    "tab": "Data",
+    "tab": "Progress",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2171,9 +2171,9 @@
       "Base": "Troops",
       "Plan": "Shop guide",
       "Heroes": "Shards",
-      "Shop": "Paid",
+      "Shop": "Free shops",
       "Governor": "Masters",
-      "Progress": "Overview",
+      "Progress": "Mystic Trials",
       "Town": "Buildings"
     },
     "t11Open": {
