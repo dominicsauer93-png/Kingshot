@@ -374,16 +374,20 @@ const mNextLv=lv=>Math.min(100,(Math.floor(lv/10)+1)*10);
 function mEmblem(m){ const lv=num(m.l); if(lv>=100) return {lv,cost:0,own:0,sh:0,st:"max"};
   const cost=mNextCost(m), own=num(m.em), sh=Math.max(0,cost-own); return {lv,cost,own,sh,sure:mCostSure(m),st:!cost?"unknown":sh===0?"free":"shared"}; }
 // skill books go to the best master first, one step each, until the books run out
-function mBookQueue(){ let left=num(mRes().books);
-  return (state.masters||[]).filter(m=>m.bookNext&&(m.bookNext.what||num(m.bookNext.books))&&!mAllMax(m)).sort((a,b)=>mastRank(a)-mastRank(b)).map(m=>{ const n=num(m.bookNext.books);
-    if(!n) return {m,what:m.bookNext.what,n:0,ok:false,short:0,unk:true};
-    const short=Math.max(0,n-left), ok=short===0; if(ok) left-=n; return {m,what:m.bookNext.what||"next skill",n,ok,short}; }); }
+const M_CLASS=["Stranger","Acquaintance 1","Acquaintance 2","Acquaintance 3","Casual 1","Casual 2","Casual 3","Close 1","Close 2","Close 3","Kindred Soul"];
+const mClassDone=m=>mBreak(m)*10; // highest class level already broken through (Lv 60 shown = Casual 3 not yet broken)
+// a skill step's gate ("Affinity 60") is the class at that level: locked until that breakthrough is done
+const mGateOk=m=>!num(m.bookNext&&m.bookNext.gate)||mClassDone(m)>=num(m.bookNext.gate);
+// each master's next skill step, best first; each one is checked against the whole Manuscript pool (not a running total)
+function mBookQueue(){ const pool=num(mRes().books);
+  return (state.masters||[]).filter(m=>m.bookNext&&(m.bookNext.what||num(m.bookNext.books))&&!mAllMax(m)).sort((a,b)=>mastRank(a)-mastRank(b)).map(m=>{ const n=num(m.bookNext.books), g=num(m.bookNext.gate), lock=!mGateOk(m);
+    return {m,what:m.bookNext.what||"next skill",n,unk:!n,lock,gate:g,cls:M_CLASS[g/10]||("Lv "+g),ok:!!n&&!lock&&n<=pool,short:Math.max(0,n-pool)}; }); }
 function mastBannerH(){ const R=mRes(), U=num(R.emblems), st=mStudy(), Q=mBookQueue(), M=state.masters||[], C=mFocus(), now=Date.now();
-  const busy=st&&num(st.ends)>now, next=Q.find(q=>!st||q.m.n!==st.m)||null, nxt=next?`${esc(next.m.n)} · ${esc(next.what)}${next.unk?"":` · ${fmt(next.n)} Manuscripts`}`:"";
+  const busy=st&&num(st.ends)>now, QF=Q.filter(q=>!st||q.m.n!==st.m), next=QF.find(q=>q.ok)||QF.find(q=>!q.lock)||QF[0]||null, nxt=next?`${esc(next.m.n)} · ${esc(next.what)}${next.unk?"":` · ${fmt(next.n)} Manuscripts`}`:"";
   const stuTitle=st?`Studying: ${esc(st.m)} · ${esc(st.what||"skill "+st.skill)}`:"Study slot is free";
   const stuLine=st?(busy?`${fmtLeft(num(st.ends)-now)} left · only one study runs at a time`:"Finished — tap to collect it and start the next one"):(next?"Start the next study now":"Nothing queued — set a next skill step on a master");
   const stuTag=st?(busy?["warn",fmtLeft(num(st.ends)-now)]:["ok","done ✓"]):["ok","free"];
-  const nextRow=next?`<button class="drow mp-r mq" data-n="${esc(next.m.n)}"><span class="dt"><b>${st&&busy?"Next study":"Start"}: ${nxt}</b><span>${next.unk?"check the Manuscript cost in the game, then type it on the master":next.ok?"you have the Manuscripts ✓":`${fmt(next.short)} Manuscripts short`}</span></span><span class="dv ${next.ok?"ok":next.unk?"faint":"warn"}">${next.unk?"cost ?":next.ok?"ready ✓":"short"}</span></button>`:"";
+  const nextRow=next?`<button class="drow mp-r mq" data-n="${esc(next.m.n)}"><span class="dt"><b>${st&&busy?"Next study":"Start"}: ${nxt}</b><span>${next.lock?`locked — break ${esc(next.cls)} first (${fmt(mNextCost(next.m))} Emblems)`:next.unk?"check the Manuscript cost in the game, then type it on the master":next.ok?`you have the Manuscripts ✓ (${fmt(num(R.books))})`:`${fmt(next.short)} Manuscripts short`}</span></span><span class="dv ${next.ok?"ok":next.unk?"faint":"warn"}">${next.lock?"locked":next.unk?"cost ?":next.ok?"ready ✓":"short"}</span></button>`:"";
   let emb="";
   if(C){ const e=mEmblem(C), left=Math.max(0,e.sh-U);
     emb=`<button class="drow mp-r mq" data-n="${esc(C.n)}"><span class="dt"><b>Emblems: ${esc(C.n)} ${e.lv} → ${mNextLv(e.lv)}</b><span>${fmt(e.cost)} needed · ${fmt(e.own)} own + ${fmt(U)} shared</span></span><span class="dv ${e.st==="free"||left===0?"ok":"warn"}">${e.st==="free"||left===0?"ready ✓":`${fmt(left)} short`}</span></button>`; }
@@ -406,7 +410,7 @@ function mastCardH(m,idx,Q){ const info=MASTER_INFO[m.n], rk=MASTER_RANK[m.n], l
       if(!l) return `<span class="msk lock${stu}" title="Skill ${i+1} locked">🔒</span>`;
       const mx=skillIsMax(s,cap); return `<span class="msk ${cls}${mx?" max":""}${stu}" title="Skill ${i+1}${s.t==="c"?" · Combat":s.t==="g"?" · Growth":""}">${T}${mx?" MAX":`${l}<small>${cap?"/"+cap:""}</small>`}</span>`; }).join(""):`<span class="msk lock">Skills not set</span>`;
   const stuLine=isStu?`<div class="mc-bk"><span>Studying ${esc(st.what||"skill "+st.skill)}</span><b class="${num(st.ends)>Date.now()?"warn":"ok"}">${num(st.ends)>Date.now()?fmtLeft(num(st.ends)-Date.now())+" left":"done ✓"}</b></div>`:"";
-  const bkLine=bq?`<div class="mc-bk"><span>Next: ${esc(bq.what)}${bq.unk?"":` · ${fmt(bq.n)} Manuscripts`}</span><b class="${bq.ok?"ok":bq.unk?"faint":"warn"}">${bq.unk?"cost ?":bq.ok?"ready ✓":fmt(bq.short)+" short"}</b></div>`:"";
+  const bkLine=bq?`<div class="mc-bk"><span>Next: ${esc(bq.what)}${bq.unk?"":` · ${fmt(bq.n)} Manuscripts`}</span><b class="${bq.ok?"ok":bq.unk?"faint":"warn"}">${bq.lock?"🔒 "+esc(bq.cls)+" first":bq.unk?"cost ?":bq.ok?"ready ✓":fmt(bq.short)+" short"}</b></div>`:"";
   return `<button class="mcard${first?" first":""}" data-i="${idx}">
     <div class="mc-h"><span class="dn${first?" go":""}">${rk?rk[0]:"·"}</span><div class="mc-t"><b>${esc(m.n)}</b><small>${info?esc(info.best):"Custom"}</small></div><div class="mc-lv"><b>${lv}</b><small>/ 100</small></div></div>
     <span class="pbar"><i class="${lv>=100?"ok":""}" style="width:${Math.min(100,lv)}%"></i></span>
@@ -454,6 +458,7 @@ function openMastSheet(m){
     const hint=document.createElement("p"); hint.className="faint fs13"; hint.textContent="Skill level 0 = locked."; f.appendChild(hint);
     const bn=m.bookNext||(m.bookNext={what:"",books:""});
     f.appendChild(frow(fld("Next skill step",{value:bn.what,ph:"e.g. Skill 3 4 → 5",set:v=>bn.what=v}),fld("Manuscripts for it",{type:"num",value:bn.books,get:()=>bn.books,allowEmpty:true,set:v=>bn.books=v})));
+    f.appendChild(fld("Unlocks at (Affinity level)",{type:"num",value:bn.gate||"",get:()=>bn.gate||"",allowEmpty:true,ph:"e.g. 60",set:v=>bn.gate=v,hint:"The gate shown beside the skill level in the game. Leave empty if none. It opens once that level's class is broken through."}));
     // rarely needed: tucked away
     const more=document.createElement("details"); more.className="fold"; more.innerHTML="<summary>More</summary>";
     const mb=document.createElement("div"); mb.className="fbody form"; more.appendChild(mb);
