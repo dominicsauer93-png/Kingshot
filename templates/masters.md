@@ -37,6 +37,16 @@ More masters to add as Dom sends the rest of the series (01–10).
 - 10-level skills (Wilson 1–3): level n costs 300×(n−1) Master's Manuscripts + 25,800×(n−1) Learning XP. Total 1→10: 13,500 Manuscripts, 1,164,000 XP.
 - Wilson Skill 4 Duel Sponsorship: 500×(n−1) Manuscripts + 51,600×(n−1) XP (total 22,500 / 2,330,400); levels gated by total skill level 22 / 30 / 39.
 - Gates: Skill 2 Lv 5/8/10 need Affinity 40/60/80; Skill 3 Lv 5/8/10 need Affinity 50/70/90.
-- Same 300×(n−1) seen on Cassia (Recruiter 6→7 = 1,800) — likely shared by other 10-level skills (guess until each master's page is seen). 5-level and 20-level skills not seen yet.
+- Same 300×(n−1) seen on Cassia (Recruiter 6→7 = 1,800) — but Catherine differs, so check each master's page. 5-level and 20-level skills not seen yet.
 - The app's "skill books" = Master's Manuscripts (Dom has 471 on 14 Dec).
 - Wilson Affinity: Attack + Defense +10% at 100; class Emblems 6,12…60 (matches the app table).
+
+## Catherine (her pages, sent by Dom 14 Dec 2026 — confirmed)
+- Skills 1–3 (Mystic Privileges, Pet Master, Beastly Bounty; max 5): level n = 1,000×(n−1) Manuscripts + 172,800×(n−1) XP (total 10,000 / 1,728,000 each).
+- Skill 4 Traveler Honors (max 10): 600×(n−1) Manuscripts + 129,600×(n−1) XP (total 27,000 / 5,832,000); Lv 5/8/10 need total skill 15/20/24.
+- Gates: Skill 3 Lv 3/5 need Affinity 60/90; Skill 1 Lv 3/5 Affinity 40/70; Skill 2 Lv 3/5 Affinity 50/80.
+- Beastly Bounty: chests per winning Terror rally = level (1–5), daily cap 3/4/6/8/10.
+- Talent Conquest Boons levels with affinity (no XP/Manuscripts): Lv 11 = 3 Countess chests every 60 min, cap 10/day.
+- Affinity: Attack + Defense +15% at 100; class Emblems 8, 16 … 80 (matches app table "a").
+- Master research page 1 "Regent": 200 levels, 5 Emblems each (1,000 total), +2% Squads' Attack over the page; every 20 levels +2.4% to an Infantry stat.
+- So cost tables differ by master (Wilson 300 per level, Catherine 1,000 / 600): don't assume a pattern for others.
