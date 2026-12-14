@@ -270,9 +270,13 @@ async function uploadShots(files,label,onStep){
   let n=0;
   for(const f of files){ n++; onStep&&onStep(n,files.length);
     const path=`shops/inbox/${gameToday()}-${slug(label)}-${Date.now()}-${n}.jpg`;
-    const r=await fetch(`https://api.github.com/repos/${encodeURIComponent(syncCfg.owner)}/${encodeURIComponent(syncCfg.repo)}/contents/${path.split("/").map(encodeURIComponent).join("/")}`,
-      {method:"PUT",headers:{Authorization:`Bearer ${tok}`,Accept:"application/vnd.github+json","Content-Type":"application/json"},
-       body:JSON.stringify({message:`shop screenshot: ${label}`,content:await shrinkShot(f),branch:syncCfg.branch||"main"})});
+    const body=JSON.stringify({message:`shop screenshot: ${label}`,content:await shrinkShot(f),branch:syncCfg.branch||"main"});
+    let r;
+    for(let a=0;a<4;a++){ // 409/422 = GitHub was saving another change at the same moment: wait and try again
+      r=await fetch(`https://api.github.com/repos/${encodeURIComponent(syncCfg.owner)}/${encodeURIComponent(syncCfg.repo)}/contents/${path.split("/").map(encodeURIComponent).join("/")}`,
+        {method:"PUT",headers:{Authorization:`Bearer ${tok}`,Accept:"application/vnd.github+json","Content-Type":"application/json"},body});
+      if(r.status!==409&&r.status!==422) break;
+      await new Promise(res=>setTimeout(res,1500*(a+1))); }
     if(!r.ok) throw ghErr("upload",r.status); }
   return n; }
 // Settings → Sync: upload any screenshots under a label of your choice (shops/inbox, same as shop captures)

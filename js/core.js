@@ -739,12 +739,12 @@ const MAIN_TROOP="Archers";
 const MASTER_RANK={
   Catherine:[1,"Her chests pay back Manuscripts + Emblems for the others · Skill 3 → 3, Skill 4 → 4, then Lv 70"],
   Wilson:[2,"Skill 2 → 10 (Championship shop), then Skill 3 → 9 · Lv 80"],
-  Valora:[3,"You lead Bear · Skill 3 → 5, Skill 4 → 10"],
-  Cassia:[4,"+20% Lethality + Health · Affinity to Casual 1 (Skill 4 rally capacity), then her combat skills"],
-  Olander:[5,"KvK rally lead · Lv 40, Skill 2 → 6, then Skills 4 and 3"],
-  Guinevere:[6,"Swordland · Skill 1 → 9"],
-  Isnor:[7,"Eternity's Reach · Skill 2 Survival Skills (300, 600, 900 Manuscripts)"],
-  Roman:[8,"Arena · only with spare books"],
+  Cassia:[3,"Skill 4 rally capacity (800 a step), then Firepower + Commando — Attack/Defense/Lethality/Health in every battle"],
+  Olander:[4,"KvK rally lead · Lv 40, then Combat Fervor + Combined Arms (800, 1,500 …)"],
+  Guinevere:[5,"Swordland · Royal Guidance (1,200) or Skill 1 Relic Coins (1,800)"],
+  Isnor:[6,"Eternity's Reach · Skill 2 Survival Skills (300, 600, 900 Manuscripts)"],
+  Valora:[7,"Nearly done for Bear · Skill 3 (4,000) then Skill 4 (900) — small gains"],
+  Roman:[8,"Arena · only with spare Manuscripts"],
   Pan:[9,"Done (all skills max)"],
   Aena:[10,"Done (Lv 40, Skill 4 Lv 1)"]};
 // level each master should reach in the current plan (the Emblems focus goes to the first one below it)

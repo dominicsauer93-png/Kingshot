@@ -65,3 +65,43 @@ More masters to add as Dom sends the rest of the series (01–10).
 - Skill 3 Unexpected Benefits (max 10): 1,000×(n−1) Manuscripts; +6 Charm Designs a level at 200K copper. Gates Affinity 30/50/70/80.
 - Skill 4 Backchannels (max 10): 1,200×(n−1) Manuscripts; +500 copper/min and +10 Guides a level. Gates total skill 16/24/30/39 at Lv 3/5/8/10.
 - Revised (14 Dec): Skill 2 first (cheap, helps the battles); Skill 3 → 5 (7,000 Manuscripts for +12 Designs) is poor value.
+
+## Olander (his pages, sent by Dom 14 Dec 2026 — confirmed)
+- Talent Battlefield Insight (affinity, free): KvK Battle Phase +2…30% Attack and Defense (Lv 11).
+- Skill 1 Oration (max 10): 500×(n−1) Manuscripts; KvK Prep points +2% a level. Gates Affinity 10/30/50/70.
+- Skill 2 Meritocracy (max 10): 500×(n−1); +5 Kingdom Coins a level, shop items +1 at 6, +1 at 10. Gates Affinity 20/40/60/80.
+- Skill 3 Combat Fervor (max 20): KvK Battle +1.5% Lethality + Health a level. Manuscripts 2–20: 800, 1,500, 2,200, 3,000, 3,800, 4,500, 5,200, 6,000, 6,800, 7,500, 8,200, 9,000, 10,500, 12,000, 12,000, 13,500, 13,500, 15,000, 15,000 (150,000). Gates Affinity 30/50/70/80/90 at Lv 1/6/11/16/20.
+- Skill 4 Combined Arms (max 20): KvK rally capacity +7,500 a level. Same Manuscript ladder (150,000). Gates Affinity 40, total skill 24/36/48/59 at Lv 6/11/16/20.
+- Emblems 20, 40 … 200 (app table "d" ✓). Affinity: Lethality + Health +20% at 100.
+
+## Roman (his pages, sent by Dom 14 Dec 2026 — confirmed)
+- Talent Star Belligerent (free): Arena Star Chests after each match.
+- Skill 1 Teacher of Champions and Skill 4 One Desire (Arena Attack + Health, max 10): 600×(n−1) Manuscripts. Skill 4 gates total skill 22/30/39.
+- Skill 2 Winner Take All (Arena Tokens) and Skill 3 Crowd Favorite (Arena shop items/discount): 300×(n−1). Gates Aff 20/40/60/80 and 30/50/70/80.
+- Emblems 8 … 80 (table "a" ✓). Affinity: Attack + Defense +15% at 100.
+
+## Cassia — Emblems only so far: 20, 40, 80, 120 … 360 (table "b" ✓). Skill page still needed.
+
+## Valora (her pages, sent by Dom 14 Dec 2026 — confirmed)
+- Talent Hunter Instinct (free): Bear Hunt damage points up to +30% (self only).
+- Skill 1 Dance of the Hunt (max 10): 70×(n−1) Manuscripts; Bear rally capacity +30,000 a level. Dom: MAX.
+- Skill 2 Leader By Example (max 5): 400, 800, 1,600, 3,200; 100 Enhancement XP parts per hunt. Dom: MAX.
+- Skill 3 Weapon Obsession (max 5): 500, 1,000, 2,000, 4,000; +1 Forgehammer per hunt a level. Dom 4 → 5 = 4,000.
+- Skill 4 Savage Advantage (max 10): 100×(n−1); Bear squad capacity +3,000 a level; Lv 5/8/10 need total skill 18/24/29. Dom 9 → 10 = 900 (needs total 29, has 28).
+- Emblems 5 … 50 (table "g" ✓). Affinity: Attack +15% at 100.
+
+## Cassia (her pages, sent by Dom 14 Dec 2026 — confirmed)
+- Talent Horn of Valor (free): squad size limit up to +10,000.
+- Skill 1 Recruiter In Chief (max 10): 300×(n−1); free troops + Soldier's Medallions. Not a battle skill.
+- Skill 2 Firepower to Win (max 20): ALL battles +0.5% Attack + Defense a level. Manuscripts 2–20: 500, 1,000, 1,500, 2,000, 2,500, 3,000, 3,500, 4,000, 4,500, 5,000, 5,500, 6,000, 7,000, 8,000, 8,000, 9,000, 9,000, 10,000, 10,000 (100,000). Gates Affinity 20/40/60/70/80.
+- Skill 3 Commando (max 20): ALL battles +0.5% Lethality + Health a level. Same ladder as Olander's Combat Fervor (800 … 15,000; 150,000). Gates Affinity 30/50/70/80/90.
+- Skill 4 Inspiring Mobilization (max 20): rally capacity +5,000 a level. 800, 1,500, 2,200, 3,000, 3,800 … 15,000 (150,000). Opens Affinity 40; Lv 6/11/16/20 need total skill 30/45/55/69.
+
+## Value per Manuscript, Dom's next steps (14 Dec 2026)
+Isnor Survival 1→2 300 (ER) · Olander Meritocracy 1→2 500 (coins) · Cassia Insp. Mobilization 1→2 800 (+5K rally cap) · Olander Combat Fervor 1→2 800 (+1.5% L/H KvK, needs Lv 30) · Guinevere Royal Guidance 5→6 1,200 (+1.5% L/H Swordland) · Catherine S3 2,000 (chests) · Wilson S2 2,100 (badges) · Cassia Firepower 5→6 2,500 (+0.5% A/D all) · Cassia Commando 4→5 3,000 (+0.5% L/H all) · Valora S3 4,000 (+1 hammer). Dom has 471 Manuscripts.
+Order changed 14 Dec: Valora down to #7 (remaining steps cost 4,900 for small gains); Cassia to #3.
+
+## Skill gates (Dom, 14 Dec 2026)
+- A skill's "Affinity N" gate means the CLASS reached at master level N (Affinity 40 = Casual 1), not just the level. A master shown at Lv 60 in the app has not broken Casual 3 yet (the app's "Lv 60 → 70" Emblem cost is that breakthrough).
+- So today: Catherine Skill 3 → 3 and Wilson Skill 2 → 8 each need their Lv 60 class first (48 / 36 Emblems); Cassia Skill 4 needs Casual 1 (120); Olander Skill 2 needs Acquaintance 2 (40); Guinevere Royal Guidance 6 needs Casual 2 (60).
+- Learning XP differs per skill and per master (Dom) — not tracked as one pool in the app.
