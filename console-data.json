@@ -1258,7 +1258,7 @@
       "em": 5,
       "lvlCost": 36,
       "bookNext": {
-        "what": "",
+        "what": "Skill 2 Championship Publicity 7 → 8",
         "books": ""
       },
       "lvlCostFor": 5
@@ -1288,8 +1288,8 @@
       "em": 22,
       "lvlCost": "",
       "bookNext": {
-        "what": "Skill 1 Recruiter 6 → 7",
-        "books": 471
+        "what": "",
+        "books": ""
       }
     },
     {
@@ -1317,7 +1317,7 @@
       "em": 12,
       "lvlCost": 60,
       "bookNext": {
-        "what": "",
+        "what": "Skill 1 6 → 7",
         "books": ""
       }
     },
@@ -1375,7 +1375,7 @@
       "em": 2,
       "lvlCost": 50,
       "bookNext": {
-        "what": "",
+        "what": "Skill 3 3 → 4",
         "books": ""
       },
       "lvlCostFor": 4
@@ -1405,7 +1405,7 @@
       ],
       "note": "The Countess — her chests pay out Master's Manuscripts and General Master Emblems for your other masters (Blackted guide: S+ tier for F2P).\nTarget (low spender): Lv60 4/1/3/4 → Lv70 5/1/4/4 (stop there — Lv80 only adds 1 chest a day). Skill priority 3 > 4 > 1 >>> 2.\nYou: level 60, 4/3/2/1.\nNEXT: Skill 3 Beastly Bounty 2 → 3 (3 Countess chests per Terror rally), then Skill 4 Traveler Honors 1 → 4 (2 chests every 8 Journey activities). Then level 70, Skill 3 → 4, Skill 1 Mystic Privileges 4 → 5 (+30% Trial Crystals). Skill 2 Pet Master: no more.\nTalent Conquest Boons: daily Countess Chests (5 at Lv40, 6 at Lv60, 7 at Lv70). Research: Squads' Attack + Infantry milestones.",
       "bookNext": {
-        "what": "",
+        "what": "Skill 3 Beastly Bounty 2 → 3",
         "books": ""
       },
       "lvlCostFor": 4

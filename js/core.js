@@ -737,16 +737,18 @@ const MASTER_INFO={
 const MAIN_TROOP="Archers";
 // upgrade order for a rally leader chasing Lethality + Health (like PET_SKILL ranks)
 const MASTER_RANK={
-  Cassia:[1,"+20% Lethality + Health for all troops · combat skills · +Rally Capacity"],
-  Olander:[2,"+20% Lethality + Health for all troops · KvK battle: up to +30% Attack/Defense, +30% Lethality/Health, +150K rally capacity"],
-  Pan:[3,"10 levels from Kindred Soul → Archer Lethality research"],
-  Guinevere:[4,"+15% Lethality + Health for all troops"],
-  Isnor:[5,"+15% Lethality + Health · Archers · still low level"],
-  Valora:[6,"Infantry Health research · Bear Hunt"],
-  Roman:[7,"Cavalry Attack · Attack/Defense buff"],
-  Wilson:[8,"Infantry · Growth skills only"],
-  Aena:[9,"Cavalry · Growth skills only"],
-  Catherine:[10,"Reward skills only (Trial Crystals, Pet Adventure, Terror, Journeys) · Infantry research"]};
+  Catherine:[1,"Her chests pay back Manuscripts + Emblems for the others · Skill 3 → 3, Skill 4 → 4, then Lv 70"],
+  Wilson:[2,"Skill 2 → 10 (Championship shop), then Skill 3 → 9 · Lv 80"],
+  Valora:[3,"You lead Bear · Skill 3 → 5, Skill 4 → 10"],
+  Cassia:[4,"+20% Lethality + Health · Affinity to Casual 1 (Skill 4 rally capacity), then her combat skills"],
+  Olander:[5,"KvK rally lead · Lv 40, Skill 2 → 6, then Skills 4 and 3"],
+  Guinevere:[6,"Swordland · Skill 1 → 9"],
+  Isnor:[7,"Eternity's Reach · Skill 3 → 5"],
+  Roman:[8,"Arena · only with spare books"],
+  Pan:[9,"Done (all skills max)"],
+  Aena:[10,"Done (Lv 40, Skill 4 Lv 1)"]};
+// level each master should reach in the current plan (the Emblems focus goes to the first one below it)
+const MASTER_LV_TGT={Catherine:70,Wilson:80,Olander:40};
 const mastRank=m=>(MASTER_RANK[m.n]||[99])[0];
 function paintMastNext(){
   const el=document.getElementById("mastNext"); if(!el) return;
