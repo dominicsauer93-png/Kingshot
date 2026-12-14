@@ -1353,7 +1353,7 @@
     {
       "n": "Isnor",
       "l": "50",
-      "note": "Best for Archers · Attack research\nKindred Soul: +15% Lethality + Health\nDONE 14 Dec: Skill 4 Backchannels → 2 (1,000 Copper Ore a minute, +20 Charm Guides at 200K copper).\nNEXT: Skill 3 Unexpected Benefits 3 → 5 (+30 Charm Designs per event).\nTarget (Blackted guide, low spender): level 50, skills 1/1/5/2 — you're at level 50, 7/1/3/2. No more on Skills 1 and 2. Skill 4 Lv3 needs total skill level 16 (you have 13).",
+      "note": "Best for Archers · Attack research\nKindred Soul: +15% Lethality + Health\nDONE 14 Dec: Skill 4 Backchannels → 2 (1,000 Copper Ore a minute, +20 Charm Guides at 200K copper).\nNEXT: Skill 3 Unexpected Benefits 3 → 5 (+30 Charm Designs per event).\nTarget (Blackted guide, low spender): level 50, skills 1/1/5/2 — you're at level 50, 7/1/3/2. No more on Skills 1 and 2. Skill 4 Lv3 needs total skill level 16 (you have 13).\nCosts (skill pages, 14 Dec): Skill 2 Survival Skills (Eternity's Reach deployment capacity +5,000 and −6% recovery time a level) is the cheap one: 1→2 = 300 Manuscripts + 36,000 XP, 2→3 = 600, 3→4 = 900 (Lv 5 needs Affinity 40 ✓). Skill 3 3→5 = 7,000 Manuscripts for +12 Designs an event — poor value, moved behind Skill 2. Skill 4 Backchannels 2→3 = 2,400, needs total skill 16 (now 13). Skill 1 = 300×(n−1).",
       "skills": [
         {
           "l": 7,
@@ -1375,8 +1375,8 @@
       "em": 2,
       "lvlCost": 50,
       "bookNext": {
-        "what": "Skill 3 3 → 4",
-        "books": ""
+        "what": "Skill 2 Survival Skills 1 → 2",
+        "books": 300
       },
       "lvlCostFor": 4
     },

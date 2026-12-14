@@ -743,7 +743,7 @@ const MASTER_RANK={
   Cassia:[4,"+20% Lethality + Health · Affinity to Casual 1 (Skill 4 rally capacity), then her combat skills"],
   Olander:[5,"KvK rally lead · Lv 40, Skill 2 → 6, then Skills 4 and 3"],
   Guinevere:[6,"Swordland · Skill 1 → 9"],
-  Isnor:[7,"Eternity's Reach · Skill 3 → 5"],
+  Isnor:[7,"Eternity's Reach · Skill 2 Survival Skills (300, 600, 900 Manuscripts)"],
   Roman:[8,"Arena · only with spare books"],
   Pan:[9,"Done (all skills max)"],
   Aena:[10,"Done (Lv 40, Skill 4 Lv 1)"]};
