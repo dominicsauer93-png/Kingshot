@@ -5933,10 +5933,10 @@
     "rate": "",
     "seen": "2026-11-09",
     "study": {
-      "m": "Roman",
+      "m": "",
       "skill": 1,
-      "what": "Combat skill 1",
-      "ends": 1796708971345
+      "ends": 0,
+      "what": ""
     }
   },
   "formations": [
