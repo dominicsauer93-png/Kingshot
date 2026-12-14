@@ -32,3 +32,11 @@ Agreed order for Dom's XP/Manuscripts (14 Dec 2026, revised): Dom leads rallies 
 1 Catherine Skill 3→3, Skill 4→4 (pays back Manuscripts) · 2 Wilson Skill 2→10 (Championship shop) · 3 Valora Skill 3→5, Skill 4→10 (Bear rally lead) · 4 Cassia Affinity to Casual 1 (Skill 4 rally capacity), then Commando/Firepower · 5 Olander Lv40 + Skill 2→6, then Skill 4 Combined Arms + Skill 3 Combat Fervor (KvK rally lead) · 6 Guinevere Skill 1→9, Wilson Skill 3→9, Isnor Skill 3→5 · 7 Roman Arena skills when spare. Stop: Pan (max), Aena.
 Combat value of a master comes from Kindred Soul / relationship and its research, not these event skills.
 More masters to add as Dom sends the rest of the series (01–10).
+
+## Skill costs (Wilson's skill pages, sent by Dom 14 Dec 2026 — confirmed for Wilson)
+- 10-level skills (Wilson 1–3): level n costs 300×(n−1) Master's Manuscripts + 25,800×(n−1) Learning XP. Total 1→10: 13,500 Manuscripts, 1,164,000 XP.
+- Wilson Skill 4 Duel Sponsorship: 500×(n−1) Manuscripts + 51,600×(n−1) XP (total 22,500 / 2,330,400); levels gated by total skill level 22 / 30 / 39.
+- Gates: Skill 2 Lv 5/8/10 need Affinity 40/60/80; Skill 3 Lv 5/8/10 need Affinity 50/70/90.
+- Same 300×(n−1) seen on Cassia (Recruiter 6→7 = 1,800) — likely shared by other 10-level skills (guess until each master's page is seen). 5-level and 20-level skills not seen yet.
+- The app's "skill books" = Master's Manuscripts (Dom has 471 on 14 Dec).
+- Wilson Affinity: Attack + Defense +10% at 100; class Emblems 6,12…60 (matches the app table).

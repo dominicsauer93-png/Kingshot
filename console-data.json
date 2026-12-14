@@ -1236,7 +1236,7 @@
     {
       "n": "Wilson",
       "l": "60",
-      "note": "Best for Infantry · Health research\nNEXT: level 60 → 80 (needs Emblems)\nSkills (Blackted guide, low spender, target 1/10/9/1): Skill 2 Championship Publicity 7 → 10 first (badges +50%, +3 shop items), then Skill 3 Viking Bounty 6 → 9 (Viking points +45%, up to 18 chests). Skills 1 and 4: no more.",
+      "note": "Best for Infantry · Health research\nNEXT: level 60 → 80 (needs Emblems)\nSkills (Blackted guide, low spender, target 1/10/9/1): Skill 2 Championship Publicity 7 → 10 first (badges +50%, +3 shop items), then Skill 3 Viking Bounty 6 → 9 (Viking points +45%, up to 18 chests). Skills 1 and 4: no more.\nCosts (skill pages, 14 Dec): Skills 1–3 level n = 300×(n−1) Manuscripts + 25,800×(n−1) Learning XP; Skill 4 = 500×(n−1) + 51,600×(n−1). Skill 2 7→10 = 7,200 Manuscripts + 621,000 XP (Lv 10 needs Affinity 80). Skill 3 6→9 = 6,300 + 543,600 XP (Lv 8 needs Affinity 70).",
       "skills": [
         {
           "l": 8,
@@ -1259,7 +1259,7 @@
       "lvlCost": 36,
       "bookNext": {
         "what": "Skill 2 Championship Publicity 7 → 8",
-        "books": ""
+        "books": 2100
       },
       "lvlCostFor": 5
     },

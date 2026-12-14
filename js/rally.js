@@ -360,10 +360,10 @@ const mBreak=m=>Math.max(0,Math.ceil(num(m.l)/10)-1);
 const mTyped=m=>m.lvlCost!==""&&m.lvlCost!=null&&!!num(m.lvlCost)&&(m.lvlCostFor==null||m.lvlCostFor===mBreak(m));
 const mCostSure=m=>mTyped(m)||!!M_COST_OK[m.n];
 const mNextCost=m=>{ if(mTyped(m)) return num(m.lvlCost); const l=num(m.l); if(l>=100) return 0; return mTab(m).em[mBreak(m)]||0; };
-function openMastResSheet(){ const R=mRes(); openSheet({title:"Emblems & books",sub:"Shared master materials.",build(f){
+function openMastResSheet(){ const R=mRes(); openSheet({title:"Emblems & Manuscripts",sub:"Shared master materials.",build(f){
   f.appendChild(fld("Universal Master Emblems",{type:"num",value:R.emblems,get:()=>R.emblems,set:v=>R.emblems=v}));
   f.appendChild(fld("Universal Emblems you get per week (about)",{type:"num",value:R.rate,get:()=>R.rate,allowEmpty:true,set:v=>R.rate=v,hint:"About how many shared Emblems you get a week."}));
-  f.appendChild(fld("Skill books",{type:"num",value:R.books,get:()=>R.books,set:v=>R.books=v})); }}); }
+  f.appendChild(fld("Master's Manuscripts",{type:"num",value:R.books,get:()=>R.books,set:v=>R.books=v})); }}); }
 /* ---------- Masters page: a "do this next" banner, then one card per master ---------- */
 const fmtLeft=ms=>{ if(ms<=0) return "done"; const t=Math.floor(ms/6e4), d=Math.floor(t/1440), h=Math.floor(t%1440/60), mi=t%60; return d?`${d}d ${h}h`:h?`${h}h ${mi}m`:`${mi}m`; };
 const mStudy=()=>{ const s=mRes().study; return s&&s.m?s:null; };
@@ -379,20 +379,20 @@ function mBookQueue(){ let left=num(mRes().books);
     if(!n) return {m,what:m.bookNext.what,n:0,ok:false,short:0,unk:true};
     const short=Math.max(0,n-left), ok=short===0; if(ok) left-=n; return {m,what:m.bookNext.what||"next skill",n,ok,short}; }); }
 function mastBannerH(){ const R=mRes(), U=num(R.emblems), st=mStudy(), Q=mBookQueue(), M=state.masters||[], C=mFocus(), now=Date.now();
-  const busy=st&&num(st.ends)>now, next=Q.find(q=>!st||q.m.n!==st.m)||null, nxt=next?`${esc(next.m.n)} · ${esc(next.what)}${next.unk?"":` · ${fmt(next.n)} books`}`:"";
+  const busy=st&&num(st.ends)>now, next=Q.find(q=>!st||q.m.n!==st.m)||null, nxt=next?`${esc(next.m.n)} · ${esc(next.what)}${next.unk?"":` · ${fmt(next.n)} Manuscripts`}`:"";
   const stuTitle=st?`Studying: ${esc(st.m)} · ${esc(st.what||"skill "+st.skill)}`:"Study slot is free";
   const stuLine=st?(busy?`${fmtLeft(num(st.ends)-now)} left · only one study runs at a time`:"Finished — tap to collect it and start the next one"):(next?"Start the next study now":"Nothing queued — set a next skill step on a master");
   const stuTag=st?(busy?["warn",fmtLeft(num(st.ends)-now)]:["ok","done ✓"]):["ok","free"];
-  const nextRow=next?`<button class="drow mp-r mq" data-n="${esc(next.m.n)}"><span class="dt"><b>${st&&busy?"Next study":"Start"}: ${nxt}</b><span>${next.unk?"check the book cost in the game, then type it on the master":next.ok?"you have the books ✓":`${fmt(next.short)} books short`}</span></span><span class="dv ${next.ok?"ok":next.unk?"faint":"warn"}">${next.unk?"cost ?":next.ok?"ready ✓":"short"}</span></button>`:"";
+  const nextRow=next?`<button class="drow mp-r mq" data-n="${esc(next.m.n)}"><span class="dt"><b>${st&&busy?"Next study":"Start"}: ${nxt}</b><span>${next.unk?"check the Manuscript cost in the game, then type it on the master":next.ok?"you have the Manuscripts ✓":`${fmt(next.short)} Manuscripts short`}</span></span><span class="dv ${next.ok?"ok":next.unk?"faint":"warn"}">${next.unk?"cost ?":next.ok?"ready ✓":"short"}</span></button>`:"";
   let emb="";
   if(C){ const e=mEmblem(C), left=Math.max(0,e.sh-U);
     emb=`<button class="drow mp-r mq" data-n="${esc(C.n)}"><span class="dt"><b>Emblems: ${esc(C.n)} ${e.lv} → ${mNextLv(e.lv)}</b><span>${fmt(e.cost)} needed · ${fmt(e.own)} own + ${fmt(U)} shared</span></span><span class="dv ${e.st==="free"||left===0?"ok":"warn"}">${e.st==="free"||left===0?"ready ✓":`${fmt(left)} short`}</span></button>`; }
   const free=M.filter(m=>mEmblem(m).st==="free").map(m=>m.n);
   const freeRow=`<p class="dnote">${free.length?`<b class="ok">Free level-ups (own Emblems cover them):</b> ${esc(free.join(", "))}`:"No master can level up from its own Emblems yet."} Own Emblems are free to use; shared ones go to ${C?esc(C.n):"your top master"} first.</p>`;
-  return `<div class="card dcard"><div class="dch"><h3>Do this next</h3><button class="link" id="mpRes">Emblems & books <svg class="ico-inline" aria-hidden="true"><use href="#i-pen"/></svg></button></div>
+  return `<div class="card dcard"><div class="dch"><h3>Do this next</h3><button class="link" id="mpRes">Emblems & Manuscripts <svg class="ico-inline" aria-hidden="true"><use href="#i-pen"/></svg></button></div>
     <button class="drow mp-r" id="mStudyBtn"><span class="dt"><b>${stuTitle}</b><span>${stuLine}</span></span><span class="dv ${stuTag[0]}">${stuTag[1]}</span></button>
     ${nextRow}${emb}
-    <div class="mp-pool"><span><b>${fmt(U)}</b> shared Emblems</span><span><b>${R.rate?fmt(R.rate):"?"}</b> a week</span><span><b>${fmt(num(R.books))}</b> skill books</span></div>${freeRow}</div>`; }
+    <div class="mp-pool"><span><b>${fmt(U)}</b> shared Emblems</span><span><b>${R.rate?fmt(R.rate):"?"}</b> a week</span><span><b>${fmt(num(R.books))}</b> Manuscripts</span></div>${freeRow}</div>`; }
 function mastCardH(m,idx,Q){ const info=MASTER_INFO[m.n], rk=MASTER_RANK[m.n], lv=num(m.l), e=mEmblem(m), st=mStudy(), U=num(mRes().emblems), S=Array.isArray(m.skills)?m.skills:[];
   const isStu=st&&st.m===m.n, first=rk&&rk[0]===1, bq=Q.find(q=>q.m===m);
   let emTxt, emCls;
@@ -406,7 +406,7 @@ function mastCardH(m,idx,Q){ const info=MASTER_INFO[m.n], rk=MASTER_RANK[m.n], l
       if(!l) return `<span class="msk lock${stu}" title="Skill ${i+1} locked">🔒</span>`;
       const mx=skillIsMax(s,cap); return `<span class="msk ${cls}${mx?" max":""}${stu}" title="Skill ${i+1}${s.t==="c"?" · Combat":s.t==="g"?" · Growth":""}">${T}${mx?" MAX":`${l}<small>${cap?"/"+cap:""}</small>`}</span>`; }).join(""):`<span class="msk lock">Skills not set</span>`;
   const stuLine=isStu?`<div class="mc-bk"><span>Studying ${esc(st.what||"skill "+st.skill)}</span><b class="${num(st.ends)>Date.now()?"warn":"ok"}">${num(st.ends)>Date.now()?fmtLeft(num(st.ends)-Date.now())+" left":"done ✓"}</b></div>`:"";
-  const bkLine=bq?`<div class="mc-bk"><span>Next: ${esc(bq.what)}${bq.unk?"":` · ${fmt(bq.n)} books`}</span><b class="${bq.ok?"ok":bq.unk?"faint":"warn"}">${bq.unk?"cost ?":bq.ok?"ready ✓":fmt(bq.short)+" short"}</b></div>`:"";
+  const bkLine=bq?`<div class="mc-bk"><span>Next: ${esc(bq.what)}${bq.unk?"":` · ${fmt(bq.n)} Manuscripts`}</span><b class="${bq.ok?"ok":bq.unk?"faint":"warn"}">${bq.unk?"cost ?":bq.ok?"ready ✓":fmt(bq.short)+" short"}</b></div>`:"";
   return `<button class="mcard${first?" first":""}" data-i="${idx}">
     <div class="mc-h"><span class="dn${first?" go":""}">${rk?rk[0]:"·"}</span><div class="mc-t"><b>${esc(m.n)}</b><small>${info?esc(info.best):"Custom"}</small></div><div class="mc-lv"><b>${lv}</b><small>/ 100</small></div></div>
     <span class="pbar"><i class="${lv>=100?"ok":""}" style="width:${Math.min(100,lv)}%"></i></span>
@@ -453,7 +453,7 @@ function openMastSheet(m){
     f.appendChild(sk);
     const hint=document.createElement("p"); hint.className="faint fs13"; hint.textContent="Skill level 0 = locked."; f.appendChild(hint);
     const bn=m.bookNext||(m.bookNext={what:"",books:""});
-    f.appendChild(frow(fld("Next skill step",{value:bn.what,ph:"e.g. Skill 3 4 → 5",set:v=>bn.what=v}),fld("Books for it",{type:"num",value:bn.books,get:()=>bn.books,allowEmpty:true,set:v=>bn.books=v})));
+    f.appendChild(frow(fld("Next skill step",{value:bn.what,ph:"e.g. Skill 3 4 → 5",set:v=>bn.what=v}),fld("Manuscripts for it",{type:"num",value:bn.books,get:()=>bn.books,allowEmpty:true,set:v=>bn.books=v})));
     // rarely needed: tucked away
     const more=document.createElement("details"); more.className="fold"; more.innerHTML="<summary>More</summary>";
     const mb=document.createElement("div"); mb.className="fbody form"; more.appendChild(mb);
