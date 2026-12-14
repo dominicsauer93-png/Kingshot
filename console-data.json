@@ -9,7 +9,7 @@
     "dayAnchor": "2025-06-14"
   },
   "dust": {
-    "current": 1150,
+    "current": 1210,
     "target": 3582,
     "gold": 1830000
   },
@@ -480,7 +480,7 @@
     }
   ],
   "weekly": {
-    "week": "2026-12-07",
+    "week": "2026-12-14",
     "items": [
       {
         "t": "Bear Hunt — join every rally",
@@ -2023,15 +2023,15 @@
     }
   ],
   "tg": {
-    "have": 514,
+    "have": 746,
     "need": 1134,
-    "ttgHave": 84,
+    "ttgHave": 77,
     "ttgNeed": 135
   },
   "govGear": {
     "targetIdx": 57,
     "have": {
-      "satin": 77076,
+      "satin": 77116,
       "threads": 972,
       "vision": 791
     },
@@ -2172,7 +2172,7 @@
       "Plan": "Shop guide",
       "Heroes": "Shards",
       "Shop": "Paid",
-      "Governor": "Charms",
+      "Governor": "Masters",
       "Progress": "Overview",
       "Town": "Buildings"
     },
@@ -2182,7 +2182,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Bag": true
+      "Masters": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -2244,8 +2244,8 @@
     "have": {
       "xp": 100300,
       "fh": 904,
-      "mg": 11,
-      "mith": 30
+      "mg": 13,
+      "mith": 33
     },
     "rows": [
       {
@@ -4697,7 +4697,7 @@
   "masterNotesV": 2,
   "pets": {
     "have": {
-      "food": 107910,
+      "food": 118110,
       "manuals": 2691,
       "potions": 229,
       "tmCommon": 102,
@@ -4821,9 +4821,9 @@
       "got": {
         "2026-10": 6,
         "2026-11": 27,
-        "2026-12": 31
+        "2026-12": 43
       },
-      "seen": 11,
+      "seen": 13,
       "log": {
         "2026-11-17": 5,
         "2026-11-16": 5,
@@ -4852,7 +4852,7 @@
         "2026-12-13": 9,
         "2026-12-11": 7,
         "2026-12-12": 8,
-        "2026-12-14": 11
+        "2026-12-14": 13
       }
     },
     "mith": {
@@ -4860,9 +4860,9 @@
       "got": {
         "2026-10": 3,
         "2026-11": 231,
-        "2026-12": 104
+        "2026-12": 134
       },
-      "seen": 30,
+      "seen": 33,
       "log": {
         "2026-11-17": 19,
         "2026-11-16": 18,
@@ -4891,7 +4891,7 @@
         "2026-12-13": 27,
         "2026-12-11": 27,
         "2026-12-12": 27,
-        "2026-12-14": 30
+        "2026-12-14": 33
       }
     },
     "threads": {
@@ -5248,22 +5248,22 @@
     "d": "2026-12-14",
     "v": {
       "gen": 540,
-      "mg": 11,
-      "mith": 30,
+      "mg": 13,
+      "mith": 33,
       "fh": 904,
       "m:Gear XP": 100300,
       "m:Lucky chests": 161,
       "m:Custom Mythic chests": 0,
       "threads": 972,
-      "m:Satin": 77076,
+      "m:Satin": 77116,
       "m:Vision": 791,
       "designs": 505,
       "m:Guides": 455,
       "m:Master Emblems": 37,
       "m:Skill books": 471,
-      "m:Truegold": 514,
-      "m:Tempered TG": 84,
-      "m:TG Dust": 1150,
+      "m:Truegold": 746,
+      "m:Tempered TG": 77,
+      "m:TG Dust": 1210,
       "m:Gold": 1830000,
       "m:Gems": 329304
     }
