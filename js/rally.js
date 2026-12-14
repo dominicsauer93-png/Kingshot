@@ -362,7 +362,6 @@ const mCostSure=m=>mTyped(m)||!!M_COST_OK[m.n];
 const mNextCost=m=>{ if(mTyped(m)) return num(m.lvlCost); const l=num(m.l); if(l>=100) return 0; return mTab(m).em[mBreak(m)]||0; };
 function openMastResSheet(){ const R=mRes(); openSheet({title:"Emblems & Manuscripts",sub:"Shared master materials.",build(f){
   f.appendChild(fld("Universal Master Emblems",{type:"num",value:R.emblems,get:()=>R.emblems,set:v=>R.emblems=v}));
-  f.appendChild(fld("Universal Emblems you get per week (about)",{type:"num",value:R.rate,get:()=>R.rate,allowEmpty:true,set:v=>R.rate=v,hint:"About how many shared Emblems you get a week."}));
   f.appendChild(fld("Master's Manuscripts",{type:"num",value:R.books,get:()=>R.books,set:v=>R.books=v})); }}); }
 /* ---------- Masters page: a "do this next" banner, then one card per master ---------- */
 const fmtLeft=ms=>{ if(ms<=0) return "done"; const t=Math.floor(ms/6e4), d=Math.floor(t/1440), h=Math.floor(t%1440/60), mi=t%60; return d?`${d}d ${h}h`:h?`${h}h ${mi}m`:`${mi}m`; };
@@ -396,7 +395,7 @@ function mastBannerH(){ const R=mRes(), U=num(R.emblems), st=mStudy(), Q=mBookQu
   return `<div class="card dcard"><div class="dch"><h3>Do this next</h3><button class="link" id="mpRes">Emblems & Manuscripts <svg class="ico-inline" aria-hidden="true"><use href="#i-pen"/></svg></button></div>
     <button class="drow mp-r" id="mStudyBtn"><span class="dt"><b>${stuTitle}</b><span>${stuLine}</span></span><span class="dv ${stuTag[0]}">${stuTag[1]}</span></button>
     ${nextRow}${emb}
-    <div class="mp-pool"><span><b>${fmt(U)}</b> shared Emblems</span><span><b>${R.rate?fmt(R.rate):"?"}</b> a week</span><span><b>${fmt(num(R.books))}</b> Manuscripts</span></div>${freeRow}</div>`; }
+    <div class="mp-pool"><span><b>${fmt(U)}</b> shared Emblems</span><span><b>${fmt(num(R.books))}</b> Manuscripts</span></div>${freeRow}</div>`; }
 function mastCardH(m,idx,Q){ const info=MASTER_INFO[m.n], rk=MASTER_RANK[m.n], lv=num(m.l), e=mEmblem(m), st=mStudy(), U=num(mRes().emblems), S=Array.isArray(m.skills)?m.skills:[];
   const isStu=st&&st.m===m.n, first=rk&&rk[0]===1, bq=Q.find(q=>q.m===m);
   let emTxt, emCls;
