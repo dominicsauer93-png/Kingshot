@@ -1176,7 +1176,7 @@
     {
       "n": "Valora",
       "l": "90",
-      "note": "Guide target (Blackted, low spender): Lv50 7/4/4/4 — you're well past it (Lv90, 10/5/4/9). You lead Bear rallies, so keep going: Skill 3 4 → 5, then Skill 4 Savage Advantage 9 → 10 — after Catherine and Wilson Skill 2 (order #3).\nBest for Infantry · Health research · Bear Hunt\nNEXT SKILL: Skill 3 4→5 (408 books); then Skill 4 Savage Advantage 9→10 (900 books)\nSkills 1 and 2 are MAX",
+      "note": "Guide target (Blackted, low spender): Lv50 7/4/4/4 — you're well past it (Lv90, 10/5/4/9). You lead Bear rallies, so keep going: Skill 3 4 → 5, then Skill 4 Savage Advantage 9 → 10 — after Catherine and Wilson Skill 2 (order #3).\nBest for Infantry · Health research · Bear Hunt\nNEXT SKILL: Skill 3 4→5 (408 books); then Skill 4 Savage Advantage 9→10 (900 books)\nSkills 1 and 2 are MAX\nCosts (her pages, 14 Dec): Skill 1 Dance of the Hunt MAX. Skill 2 Leader By Example MAX. Skill 3 Weapon Obsession 4 → 5 = 4,000 Manuscripts for +1 Forgehammer per Bear Hunt. Skill 4 Savage Advantage 9 → 10 = 900 for +3,000 Bear squad capacity, but needs total skill 29 (now 28), so only after Skill 3. That's 4,900 Manuscripts for small gains — Valora moved down to #7 (14 Dec).",
       "skills": [
         {
           "l": 10,
@@ -1199,8 +1199,8 @@
       "em": 17,
       "lvlCost": 45,
       "bookNext": {
-        "what": "Skill 3 4 → 5",
-        "books": 408
+        "what": "Skill 3 Weapon Obsession 4 → 5",
+        "books": 4000
       },
       "lvlCostFor": 8
     },
@@ -1266,7 +1266,7 @@
     {
       "n": "Cassia",
       "l": "40",
-      "note": "Best for ALL troops · Defense research\nKindred Soul: +20% Lethality + Health (best combat buff)\nGuide rates her C (resource efficiency, target Lv30 3/1/1/0 — you're past it), but her skills add battle stats, which is your goal. ORDER #4 (after Catherine, Wilson Skill 2, Valora): Affinity to Casual 1 first — unlocks Skill 4 rally capacity + Skill 2 — then Commando and Firepower. Matters for leading rallies.\n1. Skill 1 Recruiter 6→7 — ready now (1,800 books ✓, XP ✓)\n2. Gift Cassia to Casual 1 Affinity — unlocks Skill 4 (+5,000 Rally Capacity) and Skill 2\n3. Skill 3 Commando 4→5 (Lethality + Health) — 3,000 books ✓, XP 53,400 / 595,800 ✗ (tap Learn)\n4. Skill 2 Firepower 5→6 (Attack + Defense) — 2,500 books ✓, XP ✓, needs Casual 1\nNEXT LEVEL: 40 → 50 (needs Emblems)\nEmblems (her page, 14 Dec): 20, 40, 80, 120 … 360 (Lv 40 → 50 = 120) — matches the app. Skill costs: page not received yet.",
+      "note": "Best for ALL troops · Defense research\nKindred Soul: +20% Lethality + Health (best combat buff)\nGuide rates her C (resource efficiency, target Lv30 3/1/1/0 — you're past it), but her skills add battle stats, which is your goal. ORDER #4 (after Catherine, Wilson Skill 2, Valora): Affinity to Casual 1 first — unlocks Skill 4 rally capacity + Skill 2 — then Commando and Firepower. Matters for leading rallies.\n1. Skill 1 Recruiter 6→7 — ready now (1,800 books ✓, XP ✓)\n2. Gift Cassia to Casual 1 Affinity — unlocks Skill 4 (+5,000 Rally Capacity) and Skill 2\n3. Skill 3 Commando 4→5 (Lethality + Health) — 3,000 books ✓, XP 53,400 / 595,800 ✗ (tap Learn)\n4. Skill 2 Firepower 5→6 (Attack + Defense) — 2,500 books ✓, XP ✓, needs Casual 1\nNEXT LEVEL: 40 → 50 (needs Emblems)\nEmblems (her page, 14 Dec): 20, 40, 80, 120 … 360 (Lv 40 → 50 = 120) — matches the app. Skill costs: page not received yet.\nCosts (her pages, 14 Dec): Skill 1 Recruiter = 300×(n−1). Skill 2 Firepower to Win (ALL battles +0.5% Attack + Defense a level): 5 → 6 = 2,500 (Affinity 40). Skill 3 Commando (ALL battles +0.5% Lethality + Health a level): 4 → 5 = 3,000. Skill 4 Inspiring Mobilization (rally capacity +5,000 a level): opens at Affinity 40 — you're Lv 40, so check it shows Lv 1; 1 → 2 = 800, 2 → 3 = 1,500. Talent Horn of Valor (free): squad size up to +10,000.",
       "skills": [
         {
           "l": 6,
@@ -1288,8 +1288,8 @@
       "em": 22,
       "lvlCost": "",
       "bookNext": {
-        "what": "",
-        "books": ""
+        "what": "Skill 4 Inspiring Mobilization 1 → 2",
+        "books": 800
       }
     },
     {
