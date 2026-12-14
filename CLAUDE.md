@@ -30,6 +30,7 @@ Full guide, ranking table and full history: the Eternity's Reach event note in `
 
 ## Truegold building levels
 - Every building's level ladder lives in `BUILD_TIERS` in `js/core.js`; the top step listed is the highest level out so far ("max for now").
+- The mini account (Settings → profile "mini") adds whole-tier steps Lv 30 → TG 1 … in front of each ladder (`LOW` table in core.js, from the Pandafather Truegold chart; TG/TTG only, no wood/stone/iron). Main-account ladders are unchanged.
 - When TG 9 / TG 10 come out, append their steps (to, wood, stone, iron, TG, TTG) to each building there. Buildings at the old top then continue automatically — nothing else to change. Only use confirmed costs; mark guesses.
 
 ## Releasing code changes
