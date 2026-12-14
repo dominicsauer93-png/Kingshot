@@ -730,6 +730,15 @@
       "auto": "2026-12",
       "bought": "2026-12-14",
       "note": "logged"
+    },
+    {
+      "t": "Truegold Myth Dust",
+      "aud": 14.99,
+      "kind": "once",
+      "d": true,
+      "auto": "2026-12",
+      "bought": "2026-12-15",
+      "note": "logged"
     }
   ],
   "trackFarm": [
@@ -2131,7 +2140,7 @@
     ]
   },
   "ui": {
-    "tab": "Shop",
+    "tab": "Town",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2174,7 +2183,7 @@
       "Shop": "Paid",
       "Governor": "Masters",
       "Progress": "Overview",
-      "Town": "Buildings"
+      "Town": "Research"
     },
     "t11Open": {
       "nodes": false,
@@ -5274,6 +5283,10 @@
     {
       "d": "2026-12-14",
       "t": "Logged 100 chests → 1 Mythic"
+    },
+    {
+      "d": "2026-12-14",
+      "t": "Bought: Truegold Myth Dust · A$14.99"
     }
   ],
   "bagCheck": {
