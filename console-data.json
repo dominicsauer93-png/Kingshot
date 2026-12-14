@@ -1207,7 +1207,7 @@
     {
       "n": "Roman",
       "l": "60",
-      "note": "Guide target: Lv50 1/6/6/1 (priority skills 2 and 3: Arena tokens, discounted items) — you're past it (Lv60, 8/7/7/7). Arena skills — when you have spare (order #7).\nBest for Cavalry · Attack research\nNEXT: level 60 → 70 (needs Emblems)\nSkills: 8 / 7 / 7 / 7 of 10 — Combat skills 1 + 4 first",
+      "note": "Guide target: Lv50 1/6/6/1 (priority skills 2 and 3: Arena tokens, discounted items) — you're past it (Lv60, 8/7/7/7). Arena skills — when you have spare (order #7).\nBest for Cavalry · Attack research\nNEXT: level 60 → 70 (needs Emblems)\nSkills: 8 / 7 / 7 / 7 of 10 — Combat skills 1 + 4 first\nCosts (skill pages, 14 Dec): Skill 1 Teacher of Champions and Skill 4 One Desire (Arena Attack + Health) = 600×(n−1) Manuscripts — your Skill 1 study (8 → 9) cost 4,800. Skills 2 Winner Take All and 3 Crowd Favorite = 300×(n−1). Next cheapest: Skill 2 7 → 8 = 2,100 (Affinity 60 ✓). All Arena only — when spare.",
       "skills": [
         {
           "l": 8,
@@ -1266,7 +1266,7 @@
     {
       "n": "Cassia",
       "l": "40",
-      "note": "Best for ALL troops · Defense research\nKindred Soul: +20% Lethality + Health (best combat buff)\nGuide rates her C (resource efficiency, target Lv30 3/1/1/0 — you're past it), but her skills add battle stats, which is your goal. ORDER #4 (after Catherine, Wilson Skill 2, Valora): Affinity to Casual 1 first — unlocks Skill 4 rally capacity + Skill 2 — then Commando and Firepower. Matters for leading rallies.\n1. Skill 1 Recruiter 6→7 — ready now (1,800 books ✓, XP ✓)\n2. Gift Cassia to Casual 1 Affinity — unlocks Skill 4 (+5,000 Rally Capacity) and Skill 2\n3. Skill 3 Commando 4→5 (Lethality + Health) — 3,000 books ✓, XP 53,400 / 595,800 ✗ (tap Learn)\n4. Skill 2 Firepower 5→6 (Attack + Defense) — 2,500 books ✓, XP ✓, needs Casual 1\nNEXT LEVEL: 40 → 50 (needs Emblems)",
+      "note": "Best for ALL troops · Defense research\nKindred Soul: +20% Lethality + Health (best combat buff)\nGuide rates her C (resource efficiency, target Lv30 3/1/1/0 — you're past it), but her skills add battle stats, which is your goal. ORDER #4 (after Catherine, Wilson Skill 2, Valora): Affinity to Casual 1 first — unlocks Skill 4 rally capacity + Skill 2 — then Commando and Firepower. Matters for leading rallies.\n1. Skill 1 Recruiter 6→7 — ready now (1,800 books ✓, XP ✓)\n2. Gift Cassia to Casual 1 Affinity — unlocks Skill 4 (+5,000 Rally Capacity) and Skill 2\n3. Skill 3 Commando 4→5 (Lethality + Health) — 3,000 books ✓, XP 53,400 / 595,800 ✗ (tap Learn)\n4. Skill 2 Firepower 5→6 (Attack + Defense) — 2,500 books ✓, XP ✓, needs Casual 1\nNEXT LEVEL: 40 → 50 (needs Emblems)\nEmblems (her page, 14 Dec): 20, 40, 80, 120 … 360 (Lv 40 → 50 = 120) — matches the app. Skill costs: page not received yet.",
       "skills": [
         {
           "l": 6,
@@ -1433,10 +1433,10 @@
           "t": "c"
         }
       ],
-      "note": "Calculating Strategist — KvK master\nTarget (Blackted guide, low spender): Lv20 1/1/0/0 → Lv40 1/6/1/1. Priority: Skill 2 only.\nYou: level 20, 3/0/0/0.\nNEXT: unlock Skill 2 Meritocracy (free at Lv20 — check it shows Lv1), level 20 → 40, then Skill 2 → 6 (+30 Kingdom Coins, +2 KvK shop item types — about 1,000 Manuscripts a shop reset). Skills 3–4 to their free Lv1 at level 40 only.\nThen (you lead KvK rallies): Skill 4 Combined Arms (+7,500 → +150,000 KvK rally capacity) and Skill 3 Combat Fervor (+1.5% → +30% KvK Lethality/Health) — big Manuscript sinks, fed by Catherine's chests. Order #5.\nTalent Battlefield Insight: KvK battle phase Attack/Defense +6% at Lv20, +12% at Lv40, +30% max (free, levels with affinity). Research: Squads' Lethality.",
+      "note": "Calculating Strategist — KvK master\nTarget (Blackted guide, low spender): Lv20 1/1/0/0 → Lv40 1/6/1/1. Priority: Skill 2 only.\nYou: level 20, 3/0/0/0.\nNEXT: unlock Skill 2 Meritocracy (free at Lv20 — check it shows Lv1), level 20 → 40, then Skill 2 → 6 (+30 Kingdom Coins, +2 KvK shop item types — about 1,000 Manuscripts a shop reset). Skills 3–4 to their free Lv1 at level 40 only.\nThen (you lead KvK rallies): Skill 4 Combined Arms (+7,500 → +150,000 KvK rally capacity) and Skill 3 Combat Fervor (+1.5% → +30% KvK Lethality/Health) — big Manuscript sinks, fed by Catherine's chests. Order #5.\nTalent Battlefield Insight: KvK battle phase Attack/Defense +6% at Lv20, +12% at Lv40, +30% max (free, levels with affinity). Research: Squads' Lethality.\nCosts (skill pages, 14 Dec): Skill 1 Oration (KvK Prep points +2% a level) and Skill 2 Meritocracy (Kingdom Coins + shop items) = 500×(n−1) Manuscripts. Meritocracy unlocks at Affinity 20, so it should be Lv 1 now — check in game (app shows locked). Skill 2 1→6 = 7,500 (Lv 5 needs Affinity 40). Skill 3 Combat Fervor (KvK battle +1.5% Lethality + Health a level, unlocks Affinity 30) and Skill 4 Combined Arms (KvK rally capacity +7,500 a level, unlocks Affinity 40): 2→3→4 = 800, 1,500, 2,200. Talent Battlefield Insight (free, affinity): KvK battle Attack + Defense up to +30%. Emblems: 40 for Lv 20 → 30, 60 for 30 → 40.",
       "bookNext": {
-        "what": "",
-        "books": ""
+        "what": "Skill 2 Meritocracy 1 → 2",
+        "books": 500
       },
       "lvlCostFor": 1
     }

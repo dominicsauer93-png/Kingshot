@@ -65,3 +65,19 @@ More masters to add as Dom sends the rest of the series (01–10).
 - Skill 3 Unexpected Benefits (max 10): 1,000×(n−1) Manuscripts; +6 Charm Designs a level at 200K copper. Gates Affinity 30/50/70/80.
 - Skill 4 Backchannels (max 10): 1,200×(n−1) Manuscripts; +500 copper/min and +10 Guides a level. Gates total skill 16/24/30/39 at Lv 3/5/8/10.
 - Revised (14 Dec): Skill 2 first (cheap, helps the battles); Skill 3 → 5 (7,000 Manuscripts for +12 Designs) is poor value.
+
+## Olander (his pages, sent by Dom 14 Dec 2026 — confirmed)
+- Talent Battlefield Insight (affinity, free): KvK Battle Phase +2…30% Attack and Defense (Lv 11).
+- Skill 1 Oration (max 10): 500×(n−1) Manuscripts; KvK Prep points +2% a level. Gates Affinity 10/30/50/70.
+- Skill 2 Meritocracy (max 10): 500×(n−1); +5 Kingdom Coins a level, shop items +1 at 6, +1 at 10. Gates Affinity 20/40/60/80.
+- Skill 3 Combat Fervor (max 20): KvK Battle +1.5% Lethality + Health a level. Manuscripts 2–20: 800, 1,500, 2,200, 3,000, 3,800, 4,500, 5,200, 6,000, 6,800, 7,500, 8,200, 9,000, 10,500, 12,000, 12,000, 13,500, 13,500, 15,000, 15,000 (150,000). Gates Affinity 30/50/70/80/90 at Lv 1/6/11/16/20.
+- Skill 4 Combined Arms (max 20): KvK rally capacity +7,500 a level. Same Manuscript ladder (150,000). Gates Affinity 40, total skill 24/36/48/59 at Lv 6/11/16/20.
+- Emblems 20, 40 … 200 (app table "d" ✓). Affinity: Lethality + Health +20% at 100.
+
+## Roman (his pages, sent by Dom 14 Dec 2026 — confirmed)
+- Talent Star Belligerent (free): Arena Star Chests after each match.
+- Skill 1 Teacher of Champions and Skill 4 One Desire (Arena Attack + Health, max 10): 600×(n−1) Manuscripts. Skill 4 gates total skill 22/30/39.
+- Skill 2 Winner Take All (Arena Tokens) and Skill 3 Crowd Favorite (Arena shop items/discount): 300×(n−1). Gates Aff 20/40/60/80 and 30/50/70/80.
+- Emblems 8 … 80 (table "a" ✓). Affinity: Attack + Defense +15% at 100.
+
+## Cassia — Emblems only so far: 20, 40, 80, 120 … 360 (table "b" ✓). Skill page still needed.
