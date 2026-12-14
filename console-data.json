@@ -2131,7 +2131,7 @@
     ]
   },
   "ui": {
-    "tab": "Progress",
+    "tab": "Home",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2220,7 +2220,8 @@
         "Weekly Benefits — Mythic Governor Charm (week 3)"
       ]
     },
-    "t11More": true
+    "t11More": true,
+    "bagAll": true
   },
   "troopCounts": {
     "inf": {
