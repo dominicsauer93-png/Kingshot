@@ -11,7 +11,7 @@
   "dust": {
     "current": 1665,
     "target": 3582,
-    "gold": 1990000
+    "gold": 2140000
   },
   "nodes": [
     {
@@ -2033,9 +2033,9 @@
   ],
   "tg": {
     "have": 902,
-    "need": 1134,
+    "need": 1026,
     "ttgHave": 77,
-    "ttgNeed": 135
+    "ttgNeed": 126
   },
   "govGear": {
     "targetIdx": 57,
@@ -2140,7 +2140,7 @@
     ]
   },
   "ui": {
-    "tab": "Town",
+    "tab": "Governor",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2183,7 +2183,7 @@
       "Shop": "Paid",
       "Governor": "Masters",
       "Progress": "Overview",
-      "Town": "Research"
+      "Town": "Buildings"
     },
     "t11Open": {
       "nodes": false,
@@ -2191,7 +2191,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Buildings": true
+      "Bag": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -4286,7 +4286,7 @@
     },
     {
       "n": "Barracks",
-      "stepIdx": 6,
+      "stepIdx": 7,
       "note": "Infantry tanks"
     },
     {
@@ -5292,7 +5292,7 @@
   "bagCheck": {
     "d": "2026-12-15",
     "v": {
-      "gen": 540,
+      "gen": 595,
       "mg": 14,
       "mith": 35,
       "fh": 925,
@@ -5309,7 +5309,7 @@
       "m:Truegold": 902,
       "m:Tempered TG": 77,
       "m:TG Dust": 1665,
-      "m:Gold": 1990000,
+      "m:Gold": 2140000,
       "m:Gems": 441637
     }
   },
@@ -5926,8 +5926,8 @@
   "pgPending": [],
   "webMonthly": false,
   "masterRes": {
-    "emblems": 37,
-    "books": 471,
+    "emblems": 16,
+    "books": 3340,
     "rate": "",
     "seen": "2026-11-09",
     "study": {
