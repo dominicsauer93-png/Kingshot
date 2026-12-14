@@ -11,7 +11,7 @@
   "dust": {
     "current": 1210,
     "target": 3582,
-    "gold": 1830000
+    "gold": 1990000
   },
   "nodes": [
     {
@@ -2131,7 +2131,7 @@
     ]
   },
   "ui": {
-    "tab": "Town",
+    "tab": "Heroes",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2166,11 +2166,11 @@
     },
     "sub": {
       "Rally": "Heroes",
-      "Data": "Update all",
+      "Data": "Sync",
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
-      "Heroes": "Shards",
+      "Heroes": "Hero Gear",
       "Shop": "Free shops",
       "Governor": "Masters",
       "Progress": "Overview",
@@ -5980,5 +5980,5 @@
   "shopCoins": {
     "Adventure Stall": 85
   },
-  "gems": 329304
+  "gems": 441637
 }
