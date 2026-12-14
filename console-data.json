@@ -1295,7 +1295,7 @@
     {
       "n": "Guinevere",
       "l": "50",
-      "note": "Best for ALL troops · Defense research\nKindred Soul: +15% Lethality + Health\nRelationship: Casual 1 (+7.65% Lethality + Health)\nNEXT: Advance to Casual 2 — needs 60 Guinevere tokens (have 1) → +8.25% Lethality + Health, Holy Sword Domain Lv5 → 6\nSkills (Blackted guide, low spender): Skill 1 Max Efficiency only — Relic Coins +70% at 7, +90% at 9, +100% at 10. Next: Skill 1 6 → 9, then 10. Skills 2–4 are Swordland-only — leave them.",
+      "note": "Best for ALL troops · Defense research\nKindred Soul: +15% Lethality + Health\nRelationship: Casual 1 (+7.65% Lethality + Health)\nNEXT: Advance to Casual 2 — needs 60 Guinevere tokens (have 1) → +8.25% Lethality + Health, Holy Sword Domain Lv5 → 6\nSkills (Blackted guide, low spender): Skill 1 Max Efficiency only — Relic Coins +70% at 7, +90% at 9, +100% at 10. Next: Skill 1 6 → 9, then 10. Skills 2–4 are Swordland-only — leave them.\nCosts (skill pages, 14 Dec): Skill 1 level n = 300×(n−1) Manuscripts (6→9 = 6,300; Lv 8 needs Affinity 50 ✓). Skill 2 Merciful Heart = 500×(n−1). Skill 3 Royal Guidance (Swordland +1.5% Lethality + Health a level): 5→6 = 1,200 (Affinity 50 ✓), 6→10 = 7,500 more. Skill 4 Call of Round Table (Swordland rally capacity +7,500 a level): 3→4 = 1,000, 4→5 = 1,400; Lv 6 needs total skill 24.",
       "skills": [
         {
           "l": 6,
@@ -1317,8 +1317,8 @@
       "em": 12,
       "lvlCost": 60,
       "bookNext": {
-        "what": "Skill 1 6 → 7",
-        "books": ""
+        "what": "Skill 1 Max Efficiency 6 → 7",
+        "books": 1800
       }
     },
     {

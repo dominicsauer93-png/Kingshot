@@ -50,3 +50,10 @@ More masters to add as Dom sends the rest of the series (01–10).
 - Affinity: Attack + Defense +15% at 100; class Emblems 8, 16 … 80 (matches app table "a").
 - Master research page 1 "Regent": 200 levels, 5 Emblems each (1,000 total), +2% Squads' Attack over the page; every 20 levels +2.4% to an Infantry stat.
 - So cost tables differ by master (Wilson 300 per level, Catherine 1,000 / 600): don't assume a pattern for others.
+
+## Guinevere (her pages, sent by Dom 14 Dec 2026 — confirmed)
+- Talent Holy Sword Domain (affinity, free): Swordland Showdown/Summit +2…30% Attack and Defense (Lv 11).
+- Skill 1 Max Efficiency (max 10): 300×(n−1) Manuscripts + 25,800×(n−1) XP; Relic Coins +10% a level. Gates Affinity 30/50/70 at Lv 5/8/10.
+- Skill 2 Merciful Heart (max 10): 500×(n−1) Manuscripts; free heals 100K a level in Swordland. Gates Affinity 40/60/80.
+- Skill 3 Royal Guidance (max 20): Swordland +1.5% Lethality + Health a level. Manuscripts per level 2–20: 200, 500, 700, 1,000, 1,200, 1,500, 1,700, 2,000, 2,300, 2,500, 2,700, 3,000, 3,500, 4,000, 4,000, 4,500, 4,500, 5,100, 5,100 (total 50,000). Gates Affinity 50/70/80/90 at Lv 6/11/16/20.
+- Skill 4 Call of Round Table (max 20): Swordland rally capacity +7,500 a level (150K at 20). Manuscripts 2–20: 300, 700, 1,000, 1,400, 1,800, 2,100, 2,400, 2,800, 3,200, 3,500, 3,800, 4,200, 4,900, 5,700, 5,700, 6,400, 6,400, 7,100, 7,100 (total 70,500). Gates total skill 24/36/48/59 at Lv 6/11/16/20.
