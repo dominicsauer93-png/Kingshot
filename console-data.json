@@ -1236,7 +1236,7 @@
     {
       "n": "Wilson",
       "l": "60",
-      "note": "Best for Infantry · Health research\nNEXT: level 60 → 70 (needs Emblems)\nSkills: all Growth — low priority for combat",
+      "note": "Best for Infantry · Health research\nNEXT: level 60 → 80 (needs Emblems)\nSkills (Blackted guide, low spender, target 1/10/9/1): Skill 2 Championship Publicity 7 → 10 first (badges +50%, +3 shop items), then Skill 3 Viking Bounty 6 → 9 (Viking points +45%, up to 18 chests). Skills 1 and 4: no more.",
       "skills": [
         {
           "l": 8,
@@ -1295,7 +1295,7 @@
     {
       "n": "Guinevere",
       "l": "50",
-      "note": "Best for ALL troops · Defense research\nKindred Soul: +15% Lethality + Health\nRelationship: Casual 1 (+7.65% Lethality + Health)\nNEXT: Advance to Casual 2 — needs 60 Guinevere tokens (have 1) → +8.25% Lethality + Health, Holy Sword Domain Lv5 → 6\nSkills: Combat skills 3 + 4 first (skill 4 now unlocked)",
+      "note": "Best for ALL troops · Defense research\nKindred Soul: +15% Lethality + Health\nRelationship: Casual 1 (+7.65% Lethality + Health)\nNEXT: Advance to Casual 2 — needs 60 Guinevere tokens (have 1) → +8.25% Lethality + Health, Holy Sword Domain Lv5 → 6\nSkills (Blackted guide, low spender): Skill 1 Max Efficiency only — Relic Coins +70% at 7, +90% at 9, +100% at 10. Next: Skill 1 6 → 9, then 10. Skills 2–4 are Swordland-only — leave them.",
       "skills": [
         {
           "l": 6,

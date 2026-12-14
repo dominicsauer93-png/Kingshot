@@ -1,0 +1,16 @@
+# Masters — skill paths (notes for Claude, not shown in the app)
+
+Source: Blackted "Kingshot Master Guide" series (YouTube, F2P / low-spender targets; he cites Kingshot Optimizer + kingshot.net). Sent by Dom 14 Dec 2026. Numbers not checked in game — treat as approximate.
+Dom is a low spender (A$150/month), already past the early targets → aim for the later targets.
+
+| Master | Skills that matter | Low-spender target (level · skills 1/2/3/4) | Dom 14 Dec |
+|---|---|---|---|
+| Guinevere | Skill 1 Max Efficiency only (Relic Coins +70% at 7, +90% at 9, +100% at 10). Skills 2–4 Swordland-only. Talent Holy Sword Domain = Swordland atk/def. | Lv30 7/1/1/0 → Lv50 9/1/1/1 | Lv50, 6/5/5/3 → Skill 1 to 9, then 10 |
+| Wilson | Skill 2 Championship Publicity (badges +35% at 7, +50% at 10, +3 shop items) and Skill 3 Viking Bounty (Viking points +20% at 4, +45% at 9, up to 18 chests). Skills 1 and 4 low. | Lv40 1/7/4/1 → Lv80 1/10/9/1 | Lv60, 8/7/6/4 → Skill 2 to 10, Skill 3 to 9, level 80 |
+
+Materials (from the guide):
+- Guinevere Lv50: 173,200 Affinity · 180 Guinevere Emblems · 931,200 Learning XP · 10,800 Manuscripts. Full max: 854,450 / 660 / 21.4M / 156,500 + 25,000 research emblems.
+- Wilson Lv80 (1/10/9/1): 203,380 Affinity · 216 Wilson Emblems · 2,095,200 Learning XP · 24,300 Manuscripts. Full max: 342,380 / 330 / 5.8M / 63,000 + 25,000 research emblems.
+
+Combat value of a master comes from Kindred Soul / relationship and its research, not these event skills.
+More masters to add as Dom sends the rest of the series (01–10).
