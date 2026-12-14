@@ -9,7 +9,7 @@
     "dayAnchor": "2025-06-14"
   },
   "dust": {
-    "current": 1210,
+    "current": 1665,
     "target": 3582,
     "gold": 1990000
   },
@@ -1113,7 +1113,7 @@
     {
       "n": "Luna",
       "need": 0,
-      "have": 0,
+      "have": 16,
       "pos": 12,
       "tgt": 30,
       "note": "Gen 8 — S for rally/KvK and Bear lead. General shards go here first. Goal 5★",
@@ -1123,7 +1123,7 @@
     {
       "n": "Diego",
       "need": 0,
-      "have": 0,
+      "have": 6,
       "pos": 0,
       "tgt": 30,
       "note": "Gen 8 — S for KvK lead. Roulette hero (fan guides; check in game): spins give his shards, so General shards go to Luna. Goal 5★ after Luna",
@@ -1133,7 +1133,7 @@
     {
       "n": "Liz",
       "need": 0,
-      "have": 4,
+      "have": 13,
       "pos": 8,
       "tgt": 30,
       "note": "Gen 8 — mainly garrison. Own shards only. Stop at 4★",
@@ -2023,7 +2023,7 @@
     }
   ],
   "tg": {
-    "have": 746,
+    "have": 902,
     "need": 1134,
     "ttgHave": 77,
     "ttgNeed": 135
@@ -2031,8 +2031,8 @@
   "govGear": {
     "targetIdx": 57,
     "have": {
-      "satin": 77116,
-      "threads": 972,
+      "satin": 77476,
+      "threads": 1772,
       "vision": 791
     },
     "pieces": [
@@ -2131,7 +2131,7 @@
     ]
   },
   "ui": {
-    "tab": "Home",
+    "tab": "Shop",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2166,12 +2166,12 @@
     },
     "sub": {
       "Rally": "Heroes",
-      "Data": "Sync",
+      "Data": "Update all",
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
       "Heroes": "Hero Gear",
-      "Shop": "Free shops",
+      "Shop": "Paid",
       "Governor": "Masters",
       "Progress": "Overview",
       "Town": "Buildings"
@@ -2182,7 +2182,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Masters": true
+      "Buildings": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -2244,9 +2244,9 @@
   "heroGear": {
     "have": {
       "xp": 0,
-      "fh": 904,
+      "fh": 925,
       "mg": 14,
-      "mith": 33
+      "mith": 35
     },
     "rows": [
       {
@@ -2404,11 +2404,11 @@
       "Cavalry": true,
       "Infantry": true
     },
-    "fhSeen": 904,
+    "fhSeen": 925,
     "fhGot": {
       "2026-10": 2486,
       "2026-11": 10819,
-      "2026-12": 10330
+      "2026-12": 11246
     },
     "plan": [
       {
@@ -2549,8 +2549,8 @@
   "charms": {
     "targetLvl": 22,
     "have": {
-      "guides": 455,
-      "designs": 505
+      "guides": 458,
+      "designs": 522
     },
     "rows": [
       {
@@ -4726,9 +4726,9 @@
   "pets": {
     "have": {
       "food": 118110,
-      "manuals": 2691,
-      "potions": 229,
-      "tmCommon": 102,
+      "manuals": 2734,
+      "potions": 234,
+      "tmCommon": 112,
       "tmAdv": 8,
       "medals": 69
     },
@@ -4819,7 +4819,7 @@
       }
     ]
   },
-  "shardGeneral": 540,
+  "shardGeneral": 595,
   "shardRallySet": true,
   "eventTicks": {
     "key": "Wavebound Voyage|2026-10-20",
@@ -4888,9 +4888,9 @@
       "got": {
         "2026-10": 3,
         "2026-11": 231,
-        "2026-12": 134
+        "2026-12": 166
       },
-      "seen": 33,
+      "seen": 35,
       "log": {
         "2026-11-17": 19,
         "2026-11-16": 18,
@@ -4919,7 +4919,7 @@
         "2026-12-13": 27,
         "2026-12-11": 27,
         "2026-12-12": 27,
-        "2026-12-14": 33
+        "2026-12-14": 35
       }
     },
     "threads": {
@@ -4927,9 +4927,9 @@
       "got": {
         "2026-10": 580,
         "2026-11": 8531,
-        "2026-12": 4023
+        "2026-12": 5794
       },
-      "seen": 972,
+      "seen": 1772,
       "log": {
         "2026-11-17": 549,
         "2026-11-16": 509,
@@ -4958,7 +4958,7 @@
         "2026-12-13": 972,
         "2026-12-11": 365,
         "2026-12-12": 375,
-        "2026-12-14": 972
+        "2026-12-14": 1772
       }
     },
     "designs": {
@@ -4966,9 +4966,9 @@
       "got": {
         "2026-10": 608,
         "2026-11": 46516,
-        "2026-12": 3832
+        "2026-12": 4349
       },
-      "seen": 505,
+      "seen": 522,
       "log": {
         "2026-11-17": 261,
         "2026-11-16": 181,
@@ -4997,7 +4997,7 @@
         "2026-12-13": 505,
         "2026-12-11": 353,
         "2026-12-12": 500,
-        "2026-12-14": 505
+        "2026-12-14": 522
       }
     },
     "fh": {
@@ -5005,9 +5005,9 @@
       "got": {
         "2026-10": 564,
         "2026-11": 10819,
-        "2026-12": 10330
+        "2026-12": 11246
       },
-      "seen": 904,
+      "seen": 925,
       "log": {
         "2026-11-17": 423,
         "2026-11-16": 348,
@@ -5036,7 +5036,7 @@
         "2026-12-13": 903,
         "2026-12-11": 813,
         "2026-12-12": 890,
-        "2026-12-14": 904
+        "2026-12-14": 925
       }
     },
     "gen": {
@@ -5044,9 +5044,9 @@
       "got": {
         "2026-10": 358,
         "2026-11": 3225,
-        "2026-12": 3965
+        "2026-12": 4555
       },
-      "seen": 540,
+      "seen": 595,
       "log": {
         "2026-11-17": 256,
         "2026-11-16": 231,
@@ -5075,7 +5075,7 @@
         "2026-12-13": 540,
         "2026-12-11": 545,
         "2026-12-12": 572,
-        "2026-12-14": 540
+        "2026-12-14": 595
       }
     }
   },
@@ -5277,27 +5277,27 @@
     }
   ],
   "bagCheck": {
-    "d": "2026-12-14",
+    "d": "2026-12-15",
     "v": {
       "gen": 540,
-      "mg": 13,
-      "mith": 33,
-      "fh": 904,
-      "m:Gear XP": 100300,
-      "m:Lucky chests": 161,
+      "mg": 14,
+      "mith": 35,
+      "fh": 925,
+      "m:Gear XP": 0,
+      "m:Lucky chests": 61,
       "m:Custom Mythic chests": 0,
-      "threads": 972,
-      "m:Satin": 77116,
+      "threads": 1772,
+      "m:Satin": 77476,
       "m:Vision": 791,
-      "designs": 505,
-      "m:Guides": 455,
+      "designs": 522,
+      "m:Guides": 458,
       "m:Master Emblems": 37,
       "m:Skill books": 471,
-      "m:Truegold": 746,
+      "m:Truegold": 902,
       "m:Tempered TG": 77,
-      "m:TG Dust": 1210,
-      "m:Gold": 1830000,
-      "m:Gems": 329304
+      "m:TG Dust": 1665,
+      "m:Gold": 1990000,
+      "m:Gems": 441637
     }
   },
   "noShop": [
