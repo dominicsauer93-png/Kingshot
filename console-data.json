@@ -1176,7 +1176,7 @@
     {
       "n": "Valora",
       "l": "90",
-      "note": "Guide target (Blackted, low spender): Lv50 7/4/4/4 — you're well past it (Lv90, 10/5/4/9). More here is optional; Catherine and Wilson come first.\nBest for Infantry · Health research · Bear Hunt\nNEXT SKILL: Skill 3 4→5 (408 books); then Skill 4 Savage Advantage 9→10 (900 books)\nSkills 1 and 2 are MAX",
+      "note": "Guide target (Blackted, low spender): Lv50 7/4/4/4 — you're well past it (Lv90, 10/5/4/9). You lead Bear rallies, so keep going: Skill 3 4 → 5, then Skill 4 Savage Advantage 9 → 10 — after Catherine and Wilson Skill 2 (order #3).\nBest for Infantry · Health research · Bear Hunt\nNEXT SKILL: Skill 3 4→5 (408 books); then Skill 4 Savage Advantage 9→10 (900 books)\nSkills 1 and 2 are MAX",
       "skills": [
         {
           "l": 10,
@@ -1207,7 +1207,7 @@
     {
       "n": "Roman",
       "l": "60",
-      "note": "Guide target: Lv50 1/6/6/1 (priority skills 2 and 3: Arena tokens, discounted items) — you're past it (Lv60, 8/7/7/7). More here is optional.\nBest for Cavalry · Attack research\nNEXT: level 60 → 70 (needs Emblems)\nSkills: 8 / 7 / 7 / 7 of 10 — Combat skills 1 + 4 first\nSTUDYING NOW (6 Dec): Combat skill 1, about 1d 22h left. Only one study runs at a time, so Cassia's Recruiter 6→7 (1,800 books) starts next.",
+      "note": "Guide target: Lv50 1/6/6/1 (priority skills 2 and 3: Arena tokens, discounted items) — you're past it (Lv60, 8/7/7/7). Arena skills — when you have spare (order #7).\nBest for Cavalry · Attack research\nNEXT: level 60 → 70 (needs Emblems)\nSkills: 8 / 7 / 7 / 7 of 10 — Combat skills 1 + 4 first\nSTUDYING NOW (6 Dec): Combat skill 1, about 1d 22h left. Only one study runs at a time, so Cassia's Recruiter 6→7 (1,800 books) starts next.",
       "skills": [
         {
           "l": 8,
@@ -1266,7 +1266,7 @@
     {
       "n": "Cassia",
       "l": "40",
-      "note": "Best for ALL troops · Defense research\nKindred Soul: +20% Lethality + Health (best combat buff)\nGuide rates her C (resource efficiency, target Lv30 3/1/1/0 — you're past it), but her skills add battle stats, which is your goal. ORDER: after Catherine (Skills 3+4) and Wilson (Skills 2+3), then here.\n1. Skill 1 Recruiter 6→7 — ready now (1,800 books ✓, XP ✓)\n2. Gift Cassia to Casual 1 Affinity — unlocks Skill 4 (+5,000 Rally Capacity) and Skill 2\n3. Skill 3 Commando 4→5 (Lethality + Health) — 3,000 books ✓, XP 53,400 / 595,800 ✗ (tap Learn)\n4. Skill 2 Firepower 5→6 (Attack + Defense) — 2,500 books ✓, XP ✓, needs Casual 1\nNEXT LEVEL: 40 → 50 (needs Emblems)",
+      "note": "Best for ALL troops · Defense research\nKindred Soul: +20% Lethality + Health (best combat buff)\nGuide rates her C (resource efficiency, target Lv30 3/1/1/0 — you're past it), but her skills add battle stats, which is your goal. ORDER #4 (after Catherine, Wilson Skill 2, Valora): Affinity to Casual 1 first — unlocks Skill 4 rally capacity + Skill 2 — then Commando and Firepower. Matters for leading rallies.\n1. Skill 1 Recruiter 6→7 — ready now (1,800 books ✓, XP ✓)\n2. Gift Cassia to Casual 1 Affinity — unlocks Skill 4 (+5,000 Rally Capacity) and Skill 2\n3. Skill 3 Commando 4→5 (Lethality + Health) — 3,000 books ✓, XP 53,400 / 595,800 ✗ (tap Learn)\n4. Skill 2 Firepower 5→6 (Attack + Defense) — 2,500 books ✓, XP ✓, needs Casual 1\nNEXT LEVEL: 40 → 50 (needs Emblems)",
       "skills": [
         {
           "l": 6,
@@ -1433,7 +1433,7 @@
           "t": "c"
         }
       ],
-      "note": "Calculating Strategist — KvK master\nTarget (Blackted guide, low spender): Lv20 1/1/0/0 → Lv40 1/6/1/1. Priority: Skill 2 only.\nYou: level 20, 3/0/0/0.\nNEXT: unlock Skill 2 Meritocracy (free at Lv20 — check it shows Lv1), level 20 → 40, then Skill 2 → 6 (+30 Kingdom Coins, +2 KvK shop item types — about 1,000 Manuscripts a shop reset). Skills 3–4 to their free Lv1 at level 40 only.\nLater (battle goal): Skill 3 Combat Fervor is real KvK power (+1.5% → +30% Lethality/Health) but very expensive — only once Catherine's chests are feeding Manuscripts.\nTalent Battlefield Insight: KvK battle phase Attack/Defense +6% at Lv20, +12% at Lv40, +30% max (free, levels with affinity). Research: Squads' Lethality.",
+      "note": "Calculating Strategist — KvK master\nTarget (Blackted guide, low spender): Lv20 1/1/0/0 → Lv40 1/6/1/1. Priority: Skill 2 only.\nYou: level 20, 3/0/0/0.\nNEXT: unlock Skill 2 Meritocracy (free at Lv20 — check it shows Lv1), level 20 → 40, then Skill 2 → 6 (+30 Kingdom Coins, +2 KvK shop item types — about 1,000 Manuscripts a shop reset). Skills 3–4 to their free Lv1 at level 40 only.\nThen (you lead KvK rallies): Skill 4 Combined Arms (+7,500 → +150,000 KvK rally capacity) and Skill 3 Combat Fervor (+1.5% → +30% KvK Lethality/Health) — big Manuscript sinks, fed by Catherine's chests. Order #5.\nTalent Battlefield Insight: KvK battle phase Attack/Defense +6% at Lv20, +12% at Lv40, +30% max (free, levels with affinity). Research: Squads' Lethality.",
       "bookNext": {
         "what": "",
         "books": ""

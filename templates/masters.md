@@ -28,6 +28,7 @@ Materials (from the guide):
 Blackted tier list (11/10, ranked by RESOURCE EFFICIENCY, not combat power): S+ Wilson, Catherine · S Valora, Pan · A Guinevere, Roman · B Isnor, Olander · C Cassia · D Aena.
 Server waves: Gen 3 (~day 113) Valora, Pan, Roman · TG5 (~155) Cassia · Gen 4 (~197) Guinevere, Wilson · Gen 5 (~281) Aena, Isnor · Gen 6 (~365) Catherine, Olander.
 
-Agreed order for Dom's XP/Manuscripts (14 Dec 2026): 1 Catherine Skills 3→3, 4→4 · 2 Wilson Skill 2→10, Skill 3→9 · 3 Guinevere Skill 1→9 · 4 Cassia combat skills (battle goal) · 5 Olander Lv40 + Skill 2→6 · 6 Isnor Skill 3→5. Stop: Valora, Pan, Roman (past targets), Aena. Dom's goal is battle ability, so Olander Skill 3 (KvK) is the long-term combat sink once Catherine feeds Manuscripts.
+Agreed order for Dom's XP/Manuscripts (14 Dec 2026, revised): Dom leads rallies in some events (Bear, KvK) and wants to be competitive in every mode, so combat skills count — the guide is for non-rally-leaders.
+1 Catherine Skill 3→3, Skill 4→4 (pays back Manuscripts) · 2 Wilson Skill 2→10 (Championship shop) · 3 Valora Skill 3→5, Skill 4→10 (Bear rally lead) · 4 Cassia Affinity to Casual 1 (Skill 4 rally capacity), then Commando/Firepower · 5 Olander Lv40 + Skill 2→6, then Skill 4 Combined Arms + Skill 3 Combat Fervor (KvK rally lead) · 6 Guinevere Skill 1→9, Wilson Skill 3→9, Isnor Skill 3→5 · 7 Roman Arena skills when spare. Stop: Pan (max), Aena.
 Combat value of a master comes from Kindred Soul / relationship and its research, not these event skills.
 More masters to add as Dom sends the rest of the series (01–10).
