@@ -2142,7 +2142,7 @@
     ]
   },
   "ui": {
-    "tab": "Governor",
+    "tab": "Home",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2232,7 +2232,7 @@
       ]
     },
     "t11More": true,
-    "bagAll": true
+    "bagAll": false
   },
   "troopCounts": {
     "inf": {
@@ -5306,8 +5306,8 @@
       "m:Vision": 791,
       "designs": 522,
       "m:Guides": 458,
-      "m:Master Emblems": 37,
-      "m:Skill books": 471,
+      "m:Master Emblems": 16,
+      "m:Skill books": 3340,
       "m:Truegold": 902,
       "m:Tempered TG": 77,
       "m:TG Dust": 1665,
