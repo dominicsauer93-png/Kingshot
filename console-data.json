@@ -1144,7 +1144,7 @@
     {
       "n": "Pan",
       "l": "90",
-      "note": "Best for Archers · Lethality research\nSkills: all four at MAX — no books needed\nNEXT: level 90 → 100 (needs Emblems) — Kindred Soul unlocks the research tree",
+      "note": "Guide target: Lv60 5/2/1/4 — you're past it (all skills max). Done.\nBest for Archers · Lethality research\nSkills: all four at MAX — no books needed\nNEXT: level 90 → 100 (needs Emblems) — Kindred Soul unlocks the research tree",
       "skills": [
         {
           "l": 5,
@@ -1176,7 +1176,7 @@
     {
       "n": "Valora",
       "l": "90",
-      "note": "Best for Infantry · Health research · Bear Hunt\nNEXT SKILL: Skill 3 4→5 (408 books); then Skill 4 Savage Advantage 9→10 (900 books)\nSkills 1 and 2 are MAX",
+      "note": "Guide target (Blackted, low spender): Lv50 7/4/4/4 — you're well past it (Lv90, 10/5/4/9). You lead Bear rallies, so keep going: Skill 3 4 → 5, then Skill 4 Savage Advantage 9 → 10 — after Catherine and Wilson Skill 2 (order #3).\nBest for Infantry · Health research · Bear Hunt\nNEXT SKILL: Skill 3 4→5 (408 books); then Skill 4 Savage Advantage 9→10 (900 books)\nSkills 1 and 2 are MAX",
       "skills": [
         {
           "l": 10,
@@ -1207,7 +1207,7 @@
     {
       "n": "Roman",
       "l": "60",
-      "note": "Best for Cavalry · Attack research\nNEXT: level 60 → 70 (needs Emblems)\nSkills: 8 / 7 / 7 / 7 of 10 — Combat skills 1 + 4 first\nSTUDYING NOW (6 Dec): Combat skill 1, about 1d 22h left. Only one study runs at a time, so Cassia's Recruiter 6→7 (1,800 books) starts next.",
+      "note": "Guide target: Lv50 1/6/6/1 (priority skills 2 and 3: Arena tokens, discounted items) — you're past it (Lv60, 8/7/7/7). Arena skills — when you have spare (order #7).\nBest for Cavalry · Attack research\nNEXT: level 60 → 70 (needs Emblems)\nSkills: 8 / 7 / 7 / 7 of 10 — Combat skills 1 + 4 first\nSTUDYING NOW (6 Dec): Combat skill 1, about 1d 22h left. Only one study runs at a time, so Cassia's Recruiter 6→7 (1,800 books) starts next.",
       "skills": [
         {
           "l": 8,
@@ -1236,7 +1236,7 @@
     {
       "n": "Wilson",
       "l": "60",
-      "note": "Best for Infantry · Health research\nNEXT: level 60 → 70 (needs Emblems)\nSkills: all Growth — low priority for combat",
+      "note": "Best for Infantry · Health research\nNEXT: level 60 → 80 (needs Emblems)\nSkills (Blackted guide, low spender, target 1/10/9/1): Skill 2 Championship Publicity 7 → 10 first (badges +50%, +3 shop items), then Skill 3 Viking Bounty 6 → 9 (Viking points +45%, up to 18 chests). Skills 1 and 4: no more.",
       "skills": [
         {
           "l": 8,
@@ -1266,7 +1266,7 @@
     {
       "n": "Cassia",
       "l": "40",
-      "note": "Best for ALL troops · Defense research\nKindred Soul: +20% Lethality + Health (best combat buff)\nBOOKS GO HERE FIRST (books in hand: see Emblems & books)\n1. Skill 1 Recruiter 6→7 — ready now (1,800 books ✓, XP ✓)\n2. Gift Cassia to Casual 1 Affinity — unlocks Skill 4 (+5,000 Rally Capacity) and Skill 2\n3. Skill 3 Commando 4→5 (Lethality + Health) — 3,000 books ✓, XP 53,400 / 595,800 ✗ (tap Learn)\n4. Skill 2 Firepower 5→6 (Attack + Defense) — 2,500 books ✓, XP ✓, needs Casual 1\nNEXT LEVEL: 40 → 50 (needs Emblems)",
+      "note": "Best for ALL troops · Defense research\nKindred Soul: +20% Lethality + Health (best combat buff)\nGuide rates her C (resource efficiency, target Lv30 3/1/1/0 — you're past it), but her skills add battle stats, which is your goal. ORDER #4 (after Catherine, Wilson Skill 2, Valora): Affinity to Casual 1 first — unlocks Skill 4 rally capacity + Skill 2 — then Commando and Firepower. Matters for leading rallies.\n1. Skill 1 Recruiter 6→7 — ready now (1,800 books ✓, XP ✓)\n2. Gift Cassia to Casual 1 Affinity — unlocks Skill 4 (+5,000 Rally Capacity) and Skill 2\n3. Skill 3 Commando 4→5 (Lethality + Health) — 3,000 books ✓, XP 53,400 / 595,800 ✗ (tap Learn)\n4. Skill 2 Firepower 5→6 (Attack + Defense) — 2,500 books ✓, XP ✓, needs Casual 1\nNEXT LEVEL: 40 → 50 (needs Emblems)",
       "skills": [
         {
           "l": 6,
@@ -1295,7 +1295,7 @@
     {
       "n": "Guinevere",
       "l": "50",
-      "note": "Best for ALL troops · Defense research\nKindred Soul: +15% Lethality + Health\nRelationship: Casual 1 (+7.65% Lethality + Health)\nNEXT: Advance to Casual 2 — needs 60 Guinevere tokens (have 1) → +8.25% Lethality + Health, Holy Sword Domain Lv5 → 6\nSkills: Combat skills 3 + 4 first (skill 4 now unlocked)",
+      "note": "Best for ALL troops · Defense research\nKindred Soul: +15% Lethality + Health\nRelationship: Casual 1 (+7.65% Lethality + Health)\nNEXT: Advance to Casual 2 — needs 60 Guinevere tokens (have 1) → +8.25% Lethality + Health, Holy Sword Domain Lv5 → 6\nSkills (Blackted guide, low spender): Skill 1 Max Efficiency only — Relic Coins +70% at 7, +90% at 9, +100% at 10. Next: Skill 1 6 → 9, then 10. Skills 2–4 are Swordland-only — leave them.",
       "skills": [
         {
           "l": 6,
@@ -1324,7 +1324,7 @@
     {
       "n": "Aena",
       "l": "40",
-      "note": "Best for Cavalry · Lethality research\nNEXT: level 30 → 40 (needs Emblems)\nSkills: all Growth — low priority",
+      "note": "Best for Cavalry · Lethality research\nDONE: level 40 = the guide's late target (Blackted, low spender: 1/1/1/1).\nNEXT: Skill 4 Trading Ace to Lv1 only (guaranteed Legendary caravan every 12 missions) — then stop. No more XP or Manuscripts here; they go to Guinevere and Wilson.",
       "skills": [
         {
           "l": 4,
@@ -1353,7 +1353,7 @@
     {
       "n": "Isnor",
       "l": "50",
-      "note": "Best for Archers · Attack research\nKindred Soul: +15% Lethality + Health\nNEXT: level 50 → 60 (needs Emblems)\nSkills: Combat skill 2 still locked\nSkill 4 Backchannels — UNLOCKED Lv 1 (1 Dec): 500 Copper Ore a minute in Eternity's Reach (~15K a 30-min run at Lv 1) + 10 Charm Guides once you reach 200K copper. Rank 1 got 81K from it (1 Dec). Level it up next.",
+      "note": "Best for Archers · Attack research\nKindred Soul: +15% Lethality + Health\nDONE 14 Dec: Skill 4 Backchannels → 2 (1,000 Copper Ore a minute, +20 Charm Guides at 200K copper).\nNEXT: Skill 3 Unexpected Benefits 3 → 5 (+30 Charm Designs per event).\nTarget (Blackted guide, low spender): level 50, skills 1/1/5/2 — you're at level 50, 7/1/3/2. No more on Skills 1 and 2. Skill 4 Lv3 needs total skill level 16 (you have 13).",
       "skills": [
         {
           "l": 7,
@@ -1368,7 +1368,7 @@
           "t": "g"
         },
         {
-          "l": 1,
+          "l": 2,
           "t": "g"
         }
       ],
@@ -1403,7 +1403,7 @@
           "t": "g"
         }
       ],
-      "note": "The Countess — reward skills only, low priority for books\n1. Mystic Privileges (unlocks Affinity 10): up to +30% Trial Crystals — best of her skills\n2. Pet Master (Aff 20): +Pet Adventure attempts · 3. Beastly Bounty (Aff 30): Terror chests · 4. Traveler Honors (Aff 40): Journey chests\nTalent Conquest Boons: Countess Chests from Conquest (free, levels with affinity)\nResearch: Squads' Attack + Infantry milestones, 5 Emblems per level\nLv 40 (11 Nov) — skills 1–3 open (assumed Lv 1, fix if higher), skill 4 Traveler Honors still locked",
+      "note": "The Countess — her chests pay out Master's Manuscripts and General Master Emblems for your other masters (Blackted guide: S+ tier for F2P).\nTarget (low spender): Lv60 4/1/3/4 → Lv70 5/1/4/4 (stop there — Lv80 only adds 1 chest a day). Skill priority 3 > 4 > 1 >>> 2.\nYou: level 60, 4/3/2/1.\nNEXT: Skill 3 Beastly Bounty 2 → 3 (3 Countess chests per Terror rally), then Skill 4 Traveler Honors 1 → 4 (2 chests every 8 Journey activities). Then level 70, Skill 3 → 4, Skill 1 Mystic Privileges 4 → 5 (+30% Trial Crystals). Skill 2 Pet Master: no more.\nTalent Conquest Boons: daily Countess Chests (5 at Lv40, 6 at Lv60, 7 at Lv70). Research: Squads' Attack + Infantry milestones.",
       "bookNext": {
         "what": "",
         "books": ""
@@ -1433,7 +1433,7 @@
           "t": "c"
         }
       ],
-      "note": "Calculating Strategist — KvK master\nTalent Battlefield Insight: KvK battle phase +2% → +30% Attack/Defense (free, levels with affinity)\n1. Oration (Aff 10, max 10): +KvK prep points, extra daily reward tiers\n2. Meritocracy (Aff 20, max 10): +Kingdom Coins, extra KvK shop items\n3. Combat Fervor (Aff 30, max 20): KvK battle +1.5% → +30% Lethality/Health — books here first (150K manuscripts to max)\n4. Combined Arms (Aff 40, max 20): KvK battle rally capacity +7,500 → +150,000\nResearch: Squads' Lethality, 5 Emblems per level\nSet his level, skills and own Emblems from the game",
+      "note": "Calculating Strategist — KvK master\nTarget (Blackted guide, low spender): Lv20 1/1/0/0 → Lv40 1/6/1/1. Priority: Skill 2 only.\nYou: level 20, 3/0/0/0.\nNEXT: unlock Skill 2 Meritocracy (free at Lv20 — check it shows Lv1), level 20 → 40, then Skill 2 → 6 (+30 Kingdom Coins, +2 KvK shop item types — about 1,000 Manuscripts a shop reset). Skills 3–4 to their free Lv1 at level 40 only.\nThen (you lead KvK rallies): Skill 4 Combined Arms (+7,500 → +150,000 KvK rally capacity) and Skill 3 Combat Fervor (+1.5% → +30% KvK Lethality/Health) — big Manuscript sinks, fed by Catherine's chests. Order #5.\nTalent Battlefield Insight: KvK battle phase Attack/Defense +6% at Lv20, +12% at Lv40, +30% max (free, levels with affinity). Research: Squads' Lethality.",
       "bookNext": {
         "what": "",
         "books": ""
@@ -4434,7 +4434,7 @@
       "every": 14,
       "len": 1,
       "time": "21:00",
-      "note": "⚠️ RECALL EVERY 60 SECONDS! 1 Dec: rank 14 · 404,283 (best copper ever). Rank 10 had 427,694 (23.4K short). The gap is Scattered Copper Ore: 39.8K vs 87.5K.\n~30 min game mode — gather Copper Ore\nRanking pays Charm Designs / Guides / gems:\n1st: 150 / 95 / 8,000\n2nd: 115 / 75 / 7,000\n3rd: 85 / 55 / 6,000\n4–5: 65 / 45 / 5,500\n6–10: 55 / 40 / 5,000\n11–20: 47 / 38 / 4,500\n21–50: 47 / 38 / 4,000\n51–100: 38 / 34 / 2,000\n101–200: 30 / 30 / 1,000\n201–500: 22 / 22 / 600\nYield targets: 10 Charm Guides at 75K, 100K, 150K\nFractured veins: 200 copper a second\nSkill 3: 5,000 copper per common vein (1 min cooldown)\nWinning the center is worth less than gathering\nLast run 1 Dec: rank 14 · 404,283 copper (rank 10: 427,694)\nYou vs rank 10 (1 Dec): veins 227.0K vs 214.2K (+12.8K) · common-vein bonus 85K (17) vs 60K (12) (+25K) · Cesares 52.5K vs 66K (−13.5K) · Scattered Ore 39.8K vs 87.5K (−47.7K) · Isnor 0 vs 0 · Peak 0 vs 0. Matching their Scattered Ore alone = top 10.\nBattle card counted 27 recalls, 17 paid (85K).\nYou vs rank 1 (1 Dec, 613,762, Isnor Lv 100): Master Isnor 0 vs 81K · Peak occupation 0 vs 80K · veins 227.0K vs 321.2K · Scattered Ore 39.8K vs 32.6K (you won) · Cesares 52.5K vs 54K · common-vein bonus 85K (17) vs 45K (9). Rank 1 wins on Isnor + Peak + veins, not on recalls.\nRun 17 Nov: rank 22 · 372,777 (rank 10: 451,078) — Cesares 30K vs 117K, Scattered Ore 41.5K vs 90K\nRun 3 Nov: rank 16 · 382,860 copper (rank 1: 614,237 · rank 10: 437,573)\nYou vs rank 1 (3 Nov): veins 214.6K vs 319.4K · Scattered Ore 41.3K vs 27.3K (you won) · Cesares 42K vs 42K · common-vein bonus 85K (17) vs 105K (21) · Master Isnor 0 vs 40.5K (Lv 40 vs Lv 70) · Peak occupation 0 vs 80K (Peak is heavily contested — keep skipping it) · over time 0 vs 0\nYou vs rank 10 (3 Nov, 437,573): veins 214.6K vs 244.9K (−30.3K) · common-vein bonus 85K (17) vs 105K (21) (−20K) · Scattered Ore 41.3K vs 51.7K (−10.4K) · Cesares 42K vs 36K (+6K) · Isnor 0 vs 0 · Peak 0 vs 0. Top 10 is reachable with no Peak and no Isnor.\nBattle card counted 23 recalls but only 17 paid — 6 came before the 60 s cooldown or off a common vein\nPrevious run 20 Oct: rank 20 · 370K copper (rank 1: 698K)\nBiggest gap: common-vein bonus 45K vs 115K — recall more often\nRank 1 also had 54K from Master Isnor (Lv 60 vs your Lv 30)\nRank 1 skipped Cesares and took a skill that earns over time (28K)\nRank 10 (423K) played the same way — 20 common-vein triggers vs your 9 made almost all the gap. 11 more recalls = top 10\nHistory (rank · copper):\n1 Dec: 14 · 404,283 (best copper)\n17 Nov: 22 · 372,777\n3 Nov: 16 · 382,860\n20 Oct: 20 · 370,337\n6 Oct: 21 · 355,546\n22 Sep: 61 · 230,764\n8 Sep: 49 · 291,747\n25 Aug: 13 · 383,822 (best rank)\n28 Jul: 24 · 343,471\n30 Jun: 30 · 313,112\n2 Jun: 32 · 315,402\n19 May: 30 · 325,852\n5 May: 38 · 294,054\nTop 10 needed 437.6K (3 Nov), 451.1K (17 Nov), 427.7K (1 Dec)\n2026-11-17: 21 recalls (battle card)\n2026-12-01: 27 recalls (battle card)",
+      "note": "15 Dec run: Isnor Backchannels now Lv 2 = 1,000 Copper Ore a minute passive (was 500 on 1 Dec) — about +15K copper over the run.\n⚠️ RECALL EVERY 60 SECONDS! 1 Dec: rank 14 · 404,283 (best copper ever). Rank 10 had 427,694 (23.4K short). The gap is Scattered Copper Ore: 39.8K vs 87.5K.\n~30 min game mode — gather Copper Ore\nRanking pays Charm Designs / Guides / gems:\n1st: 150 / 95 / 8,000\n2nd: 115 / 75 / 7,000\n3rd: 85 / 55 / 6,000\n4–5: 65 / 45 / 5,500\n6–10: 55 / 40 / 5,000\n11–20: 47 / 38 / 4,500\n21–50: 47 / 38 / 4,000\n51–100: 38 / 34 / 2,000\n101–200: 30 / 30 / 1,000\n201–500: 22 / 22 / 600\nYield targets: 10 Charm Guides at 75K, 100K, 150K\nFractured veins: 200 copper a second\nSkill 3: 5,000 copper per common vein (1 min cooldown)\nWinning the center is worth less than gathering\nLast run 1 Dec: rank 14 · 404,283 copper (rank 10: 427,694)\nYou vs rank 10 (1 Dec): veins 227.0K vs 214.2K (+12.8K) · common-vein bonus 85K (17) vs 60K (12) (+25K) · Cesares 52.5K vs 66K (−13.5K) · Scattered Ore 39.8K vs 87.5K (−47.7K) · Isnor 0 vs 0 · Peak 0 vs 0. Matching their Scattered Ore alone = top 10.\nBattle card counted 27 recalls, 17 paid (85K).\nYou vs rank 1 (1 Dec, 613,762, Isnor Lv 100): Master Isnor 0 vs 81K · Peak occupation 0 vs 80K · veins 227.0K vs 321.2K · Scattered Ore 39.8K vs 32.6K (you won) · Cesares 52.5K vs 54K · common-vein bonus 85K (17) vs 45K (9). Rank 1 wins on Isnor + Peak + veins, not on recalls.\nRun 17 Nov: rank 22 · 372,777 (rank 10: 451,078) — Cesares 30K vs 117K, Scattered Ore 41.5K vs 90K\nRun 3 Nov: rank 16 · 382,860 copper (rank 1: 614,237 · rank 10: 437,573)\nYou vs rank 1 (3 Nov): veins 214.6K vs 319.4K · Scattered Ore 41.3K vs 27.3K (you won) · Cesares 42K vs 42K · common-vein bonus 85K (17) vs 105K (21) · Master Isnor 0 vs 40.5K (Lv 40 vs Lv 70) · Peak occupation 0 vs 80K (Peak is heavily contested — keep skipping it) · over time 0 vs 0\nYou vs rank 10 (3 Nov, 437,573): veins 214.6K vs 244.9K (−30.3K) · common-vein bonus 85K (17) vs 105K (21) (−20K) · Scattered Ore 41.3K vs 51.7K (−10.4K) · Cesares 42K vs 36K (+6K) · Isnor 0 vs 0 · Peak 0 vs 0. Top 10 is reachable with no Peak and no Isnor.\nBattle card counted 23 recalls but only 17 paid — 6 came before the 60 s cooldown or off a common vein\nPrevious run 20 Oct: rank 20 · 370K copper (rank 1: 698K)\nBiggest gap: common-vein bonus 45K vs 115K — recall more often\nRank 1 also had 54K from Master Isnor (Lv 60 vs your Lv 30)\nRank 1 skipped Cesares and took a skill that earns over time (28K)\nRank 10 (423K) played the same way — 20 common-vein triggers vs your 9 made almost all the gap. 11 more recalls = top 10\nHistory (rank · copper):\n1 Dec: 14 · 404,283 (best copper)\n17 Nov: 22 · 372,777\n3 Nov: 16 · 382,860\n20 Oct: 20 · 370,337\n6 Oct: 21 · 355,546\n22 Sep: 61 · 230,764\n8 Sep: 49 · 291,747\n25 Aug: 13 · 383,822 (best rank)\n28 Jul: 24 · 343,471\n30 Jun: 30 · 313,112\n2 Jun: 32 · 315,402\n19 May: 30 · 325,852\n5 May: 38 · 294,054\nTop 10 needed 437.6K (3 Nov), 451.1K (17 Nov), 427.7K (1 Dec)\n2026-11-17: 21 recalls (battle card)\n2026-12-01: 27 recalls (battle card)",
       "imp": "high",
       "spend": "⚠️ RECALL 1 MARCH EVERY 60 SECONDS · GRAB EVERY SCATTERED COPPER ORE (rank 10 got 87.5K, you 39.8K) · keep hitting Cesares"
     },
