@@ -29,6 +29,39 @@ Blackted tier list (11/10, ranked by RESOURCE EFFICIENCY, not combat power): S+ 
 Server waves: Gen 3 (~day 113) Valora, Pan, Roman · TG5 (~155) Cassia · Gen 4 (~197) Guinevere, Wilson · Gen 5 (~281) Aena, Isnor · Gen 6 (~365) Catherine, Olander.
 
 Agreed order for Dom's XP/Manuscripts (14 Dec 2026, revised): Dom leads rallies in some events (Bear, KvK) and wants to be competitive in every mode, so combat skills count — the guide is for non-rally-leaders.
-1 Catherine Skill 3→3, Skill 4→4 (pays back Manuscripts) · 2 Wilson Skill 2→10 (Championship shop) · 3 Valora Skill 3→5, Skill 4→10 (Bear rally lead) · 4 Cassia Affinity to Casual 1 (Skill 4 rally capacity), then Commando/Firepower · 5 Olander Lv40 + Skill 2→6, then Skill 4 Combined Arms + Skill 3 Combat Fervor (KvK rally lead) · 6 Guinevere Skill 1→9, Wilson Skill 3→9, Isnor Skill 3→5 · 7 Roman Arena skills when spare. Stop: Pan (max), Aena.
+1 Catherine Skill 3→3, Skill 4→4 (pays back Manuscripts) · 2 Wilson Skill 2→10 (Championship shop) · 3 Valora Skill 3→5, Skill 4→10 (Bear rally lead) · 4 Cassia Affinity to Casual 1 (Skill 4 rally capacity), then Commando/Firepower · 5 Olander Lv40 + Skill 2→6, then Skill 4 Combined Arms + Skill 3 Combat Fervor (KvK rally lead) · 6 Guinevere Skill 1→9, Wilson Skill 3→9, Isnor Skill 2 Survival Skills (cheap) · 7 Roman Arena skills when spare. Stop: Pan (max), Aena.
 Combat value of a master comes from Kindred Soul / relationship and its research, not these event skills.
 More masters to add as Dom sends the rest of the series (01–10).
+
+## Skill costs (Wilson's skill pages, sent by Dom 14 Dec 2026 — confirmed for Wilson)
+- 10-level skills (Wilson 1–3): level n costs 300×(n−1) Master's Manuscripts + 25,800×(n−1) Learning XP. Total 1→10: 13,500 Manuscripts, 1,164,000 XP.
+- Wilson Skill 4 Duel Sponsorship: 500×(n−1) Manuscripts + 51,600×(n−1) XP (total 22,500 / 2,330,400); levels gated by total skill level 22 / 30 / 39.
+- Gates: Skill 2 Lv 5/8/10 need Affinity 40/60/80; Skill 3 Lv 5/8/10 need Affinity 50/70/90.
+- Same 300×(n−1) seen on Cassia (Recruiter 6→7 = 1,800) — but Catherine differs, so check each master's page. 5-level and 20-level skills not seen yet.
+- The app's "skill books" = Master's Manuscripts (Dom has 471 on 14 Dec).
+- Wilson Affinity: Attack + Defense +10% at 100; class Emblems 6,12…60 (matches the app table).
+
+## Catherine (her pages, sent by Dom 14 Dec 2026 — confirmed)
+- Skills 1–3 (Mystic Privileges, Pet Master, Beastly Bounty; max 5): level n = 1,000×(n−1) Manuscripts + 172,800×(n−1) XP (total 10,000 / 1,728,000 each).
+- Skill 4 Traveler Honors (max 10): 600×(n−1) Manuscripts + 129,600×(n−1) XP (total 27,000 / 5,832,000); Lv 5/8/10 need total skill 15/20/24.
+- Gates: Skill 3 Lv 3/5 need Affinity 60/90; Skill 1 Lv 3/5 Affinity 40/70; Skill 2 Lv 3/5 Affinity 50/80.
+- Beastly Bounty: chests per winning Terror rally = level (1–5), daily cap 3/4/6/8/10.
+- Talent Conquest Boons levels with affinity (no XP/Manuscripts): Lv 11 = 3 Countess chests every 60 min, cap 10/day.
+- Affinity: Attack + Defense +15% at 100; class Emblems 8, 16 … 80 (matches app table "a").
+- Master research page 1 "Regent": 200 levels, 5 Emblems each (1,000 total), +2% Squads' Attack over the page; every 20 levels +2.4% to an Infantry stat.
+- So cost tables differ by master (Wilson 300 per level, Catherine 1,000 / 600): don't assume a pattern for others.
+
+## Guinevere (her pages, sent by Dom 14 Dec 2026 — confirmed)
+- Talent Holy Sword Domain (affinity, free): Swordland Showdown/Summit +2…30% Attack and Defense (Lv 11).
+- Skill 1 Max Efficiency (max 10): 300×(n−1) Manuscripts + 25,800×(n−1) XP; Relic Coins +10% a level. Gates Affinity 30/50/70 at Lv 5/8/10.
+- Skill 2 Merciful Heart (max 10): 500×(n−1) Manuscripts; free heals 100K a level in Swordland. Gates Affinity 40/60/80.
+- Skill 3 Royal Guidance (max 20): Swordland +1.5% Lethality + Health a level. Manuscripts per level 2–20: 200, 500, 700, 1,000, 1,200, 1,500, 1,700, 2,000, 2,300, 2,500, 2,700, 3,000, 3,500, 4,000, 4,000, 4,500, 4,500, 5,100, 5,100 (total 50,000). Gates Affinity 50/70/80/90 at Lv 6/11/16/20.
+- Skill 4 Call of Round Table (max 20): Swordland rally capacity +7,500 a level (150K at 20). Manuscripts 2–20: 300, 700, 1,000, 1,400, 1,800, 2,100, 2,400, 2,800, 3,200, 3,500, 3,800, 4,200, 4,900, 5,700, 5,700, 6,400, 6,400, 7,100, 7,100 (total 70,500). Gates total skill 24/36/48/59 at Lv 6/11/16/20.
+
+## Isnor (his pages, sent by Dom 14 Dec 2026 — confirmed)
+- Talent Old Hand (affinity, free): Eternity's Reach +2…30% Lethality and Health (Lv 11).
+- Skill 1 Frontier Master (max 10): 300×(n−1) Manuscripts; +5% Frontier XP a level. Gates Affinity 30/50/70.
+- Skill 2 Survival Skills (max 10): 300×(n−1) Manuscripts, XP 36,000 / 72,600 / 108,600 …; ER deployment capacity +5,000 and recovery −6% a level. Gates Affinity 40/60/80 at Lv 5/8/10.
+- Skill 3 Unexpected Benefits (max 10): 1,000×(n−1) Manuscripts; +6 Charm Designs a level at 200K copper. Gates Affinity 30/50/70/80.
+- Skill 4 Backchannels (max 10): 1,200×(n−1) Manuscripts; +500 copper/min and +10 Guides a level. Gates total skill 16/24/30/39 at Lv 3/5/8/10.
+- Revised (14 Dec): Skill 2 first (cheap, helps the battles); Skill 3 → 5 (7,000 Manuscripts for +12 Designs) is poor value.

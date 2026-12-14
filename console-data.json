@@ -1207,7 +1207,7 @@
     {
       "n": "Roman",
       "l": "60",
-      "note": "Guide target: Lv50 1/6/6/1 (priority skills 2 and 3: Arena tokens, discounted items) — you're past it (Lv60, 8/7/7/7). Arena skills — when you have spare (order #7).\nBest for Cavalry · Attack research\nNEXT: level 60 → 70 (needs Emblems)\nSkills: 8 / 7 / 7 / 7 of 10 — Combat skills 1 + 4 first\nSTUDYING NOW (6 Dec): Combat skill 1, about 1d 22h left. Only one study runs at a time, so Cassia's Recruiter 6→7 (1,800 books) starts next.",
+      "note": "Guide target: Lv50 1/6/6/1 (priority skills 2 and 3: Arena tokens, discounted items) — you're past it (Lv60, 8/7/7/7). Arena skills — when you have spare (order #7).\nBest for Cavalry · Attack research\nNEXT: level 60 → 70 (needs Emblems)\nSkills: 8 / 7 / 7 / 7 of 10 — Combat skills 1 + 4 first",
       "skills": [
         {
           "l": 8,
@@ -1236,7 +1236,7 @@
     {
       "n": "Wilson",
       "l": "60",
-      "note": "Best for Infantry · Health research\nNEXT: level 60 → 80 (needs Emblems)\nSkills (Blackted guide, low spender, target 1/10/9/1): Skill 2 Championship Publicity 7 → 10 first (badges +50%, +3 shop items), then Skill 3 Viking Bounty 6 → 9 (Viking points +45%, up to 18 chests). Skills 1 and 4: no more.",
+      "note": "Best for Infantry · Health research\nNEXT: level 60 → 80 (needs Emblems)\nSkills (Blackted guide, low spender, target 1/10/9/1): Skill 2 Championship Publicity 7 → 10 first (badges +50%, +3 shop items), then Skill 3 Viking Bounty 6 → 9 (Viking points +45%, up to 18 chests). Skills 1 and 4: no more.\nCosts (skill pages, 14 Dec): Skills 1–3 level n = 300×(n−1) Manuscripts + 25,800×(n−1) Learning XP; Skill 4 = 500×(n−1) + 51,600×(n−1). Skill 2 7→10 = 7,200 Manuscripts + 621,000 XP (Lv 10 needs Affinity 80). Skill 3 6→9 = 6,300 + 543,600 XP (Lv 8 needs Affinity 70).",
       "skills": [
         {
           "l": 8,
@@ -1258,8 +1258,8 @@
       "em": 5,
       "lvlCost": 36,
       "bookNext": {
-        "what": "",
-        "books": ""
+        "what": "Skill 2 Championship Publicity 7 → 8",
+        "books": 2100
       },
       "lvlCostFor": 5
     },
@@ -1288,14 +1288,14 @@
       "em": 22,
       "lvlCost": "",
       "bookNext": {
-        "what": "Skill 1 Recruiter 6 → 7",
-        "books": 471
+        "what": "",
+        "books": ""
       }
     },
     {
       "n": "Guinevere",
       "l": "50",
-      "note": "Best for ALL troops · Defense research\nKindred Soul: +15% Lethality + Health\nRelationship: Casual 1 (+7.65% Lethality + Health)\nNEXT: Advance to Casual 2 — needs 60 Guinevere tokens (have 1) → +8.25% Lethality + Health, Holy Sword Domain Lv5 → 6\nSkills (Blackted guide, low spender): Skill 1 Max Efficiency only — Relic Coins +70% at 7, +90% at 9, +100% at 10. Next: Skill 1 6 → 9, then 10. Skills 2–4 are Swordland-only — leave them.",
+      "note": "Best for ALL troops · Defense research\nKindred Soul: +15% Lethality + Health\nRelationship: Casual 1 (+7.65% Lethality + Health)\nNEXT: Advance to Casual 2 — needs 60 Guinevere tokens (have 1) → +8.25% Lethality + Health, Holy Sword Domain Lv5 → 6\nSkills (Blackted guide, low spender): Skill 1 Max Efficiency only — Relic Coins +70% at 7, +90% at 9, +100% at 10. Next: Skill 1 6 → 9, then 10. Skills 2–4 are Swordland-only — leave them.\nCosts (skill pages, 14 Dec): Skill 1 level n = 300×(n−1) Manuscripts (6→9 = 6,300; Lv 8 needs Affinity 50 ✓). Skill 2 Merciful Heart = 500×(n−1). Skill 3 Royal Guidance (Swordland +1.5% Lethality + Health a level): 5→6 = 1,200 (Affinity 50 ✓), 6→10 = 7,500 more. Skill 4 Call of Round Table (Swordland rally capacity +7,500 a level): 3→4 = 1,000, 4→5 = 1,400; Lv 6 needs total skill 24.",
       "skills": [
         {
           "l": 6,
@@ -1317,8 +1317,8 @@
       "em": 12,
       "lvlCost": 60,
       "bookNext": {
-        "what": "",
-        "books": ""
+        "what": "Skill 1 Max Efficiency 6 → 7",
+        "books": 1800
       }
     },
     {
@@ -1353,7 +1353,7 @@
     {
       "n": "Isnor",
       "l": "50",
-      "note": "Best for Archers · Attack research\nKindred Soul: +15% Lethality + Health\nDONE 14 Dec: Skill 4 Backchannels → 2 (1,000 Copper Ore a minute, +20 Charm Guides at 200K copper).\nNEXT: Skill 3 Unexpected Benefits 3 → 5 (+30 Charm Designs per event).\nTarget (Blackted guide, low spender): level 50, skills 1/1/5/2 — you're at level 50, 7/1/3/2. No more on Skills 1 and 2. Skill 4 Lv3 needs total skill level 16 (you have 13).",
+      "note": "Best for Archers · Attack research\nKindred Soul: +15% Lethality + Health\nDONE 14 Dec: Skill 4 Backchannels → 2 (1,000 Copper Ore a minute, +20 Charm Guides at 200K copper).\nNEXT: Skill 3 Unexpected Benefits 3 → 5 (+30 Charm Designs per event).\nTarget (Blackted guide, low spender): level 50, skills 1/1/5/2 — you're at level 50, 7/1/3/2. No more on Skills 1 and 2. Skill 4 Lv3 needs total skill level 16 (you have 13).\nCosts (skill pages, 14 Dec): Skill 2 Survival Skills (Eternity's Reach deployment capacity +5,000 and −6% recovery time a level) is the cheap one: 1→2 = 300 Manuscripts + 36,000 XP, 2→3 = 600, 3→4 = 900 (Lv 5 needs Affinity 40 ✓). Skill 3 3→5 = 7,000 Manuscripts for +12 Designs an event — poor value, moved behind Skill 2. Skill 4 Backchannels 2→3 = 2,400, needs total skill 16 (now 13). Skill 1 = 300×(n−1).",
       "skills": [
         {
           "l": 7,
@@ -1375,8 +1375,8 @@
       "em": 2,
       "lvlCost": 50,
       "bookNext": {
-        "what": "",
-        "books": ""
+        "what": "Skill 2 Survival Skills 1 → 2",
+        "books": 300
       },
       "lvlCostFor": 4
     },
@@ -1403,10 +1403,10 @@
           "t": "g"
         }
       ],
-      "note": "The Countess — her chests pay out Master's Manuscripts and General Master Emblems for your other masters (Blackted guide: S+ tier for F2P).\nTarget (low spender): Lv60 4/1/3/4 → Lv70 5/1/4/4 (stop there — Lv80 only adds 1 chest a day). Skill priority 3 > 4 > 1 >>> 2.\nYou: level 60, 4/3/2/1.\nNEXT: Skill 3 Beastly Bounty 2 → 3 (3 Countess chests per Terror rally), then Skill 4 Traveler Honors 1 → 4 (2 chests every 8 Journey activities). Then level 70, Skill 3 → 4, Skill 1 Mystic Privileges 4 → 5 (+30% Trial Crystals). Skill 2 Pet Master: no more.\nTalent Conquest Boons: daily Countess Chests (5 at Lv40, 6 at Lv60, 7 at Lv70). Research: Squads' Attack + Infantry milestones.",
+      "note": "The Countess — her chests pay out Master's Manuscripts and General Master Emblems for your other masters (Blackted guide: S+ tier for F2P).\nTarget (low spender): Lv60 4/1/3/4 → Lv70 5/1/4/4 (stop there — Lv80 only adds 1 chest a day). Skill priority 3 > 4 > 1 >>> 2.\nYou: level 60, 4/3/2/1.\nNEXT: Skill 3 Beastly Bounty 2 → 3 (3 Countess chests per Terror rally), then Skill 4 Traveler Honors 1 → 4 (2 chests every 8 Journey activities). Then level 70, Skill 3 → 4, Skill 1 Mystic Privileges 4 → 5 (+30% Trial Crystals). Skill 2 Pet Master: no more.\nTalent Conquest Boons: daily Countess Chests (5 at Lv40, 6 at Lv60, 7 at Lv70). Research: Squads' Attack + Infantry milestones.\nCosts (skill pages, 14 Dec): Skills 1–3 (max 5) level n = 1,000×(n−1) Manuscripts + 172,800×(n−1) Learning XP. Skill 4 (max 10) = 600×(n−1) + 129,600×(n−1). Skill 3 2→3 = 2,000 + 345,600 XP (needs Affinity 60 ✓). Skill 4 1→4 = 3,600 + 777,600 XP; Lv 5 needs total skill level 15.",
       "bookNext": {
-        "what": "",
-        "books": ""
+        "what": "Skill 3 Beastly Bounty 2 → 3",
+        "books": 2000
       },
       "lvlCostFor": 4
     },

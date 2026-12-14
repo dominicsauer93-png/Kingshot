@@ -737,16 +737,18 @@ const MASTER_INFO={
 const MAIN_TROOP="Archers";
 // upgrade order for a rally leader chasing Lethality + Health (like PET_SKILL ranks)
 const MASTER_RANK={
-  Cassia:[1,"+20% Lethality + Health for all troops · combat skills · +Rally Capacity"],
-  Olander:[2,"+20% Lethality + Health for all troops · KvK battle: up to +30% Attack/Defense, +30% Lethality/Health, +150K rally capacity"],
-  Pan:[3,"10 levels from Kindred Soul → Archer Lethality research"],
-  Guinevere:[4,"+15% Lethality + Health for all troops"],
-  Isnor:[5,"+15% Lethality + Health · Archers · still low level"],
-  Valora:[6,"Infantry Health research · Bear Hunt"],
-  Roman:[7,"Cavalry Attack · Attack/Defense buff"],
-  Wilson:[8,"Infantry · Growth skills only"],
-  Aena:[9,"Cavalry · Growth skills only"],
-  Catherine:[10,"Reward skills only (Trial Crystals, Pet Adventure, Terror, Journeys) · Infantry research"]};
+  Catherine:[1,"Her chests pay back Manuscripts + Emblems for the others · Skill 3 → 3, Skill 4 → 4, then Lv 70"],
+  Wilson:[2,"Skill 2 → 10 (Championship shop), then Skill 3 → 9 · Lv 80"],
+  Valora:[3,"You lead Bear · Skill 3 → 5, Skill 4 → 10"],
+  Cassia:[4,"+20% Lethality + Health · Affinity to Casual 1 (Skill 4 rally capacity), then her combat skills"],
+  Olander:[5,"KvK rally lead · Lv 40, Skill 2 → 6, then Skills 4 and 3"],
+  Guinevere:[6,"Swordland · Skill 1 → 9"],
+  Isnor:[7,"Eternity's Reach · Skill 2 Survival Skills (300, 600, 900 Manuscripts)"],
+  Roman:[8,"Arena · only with spare books"],
+  Pan:[9,"Done (all skills max)"],
+  Aena:[10,"Done (Lv 40, Skill 4 Lv 1)"]};
+// level each master should reach in the current plan (the Emblems focus goes to the first one below it)
+const MASTER_LV_TGT={Catherine:70,Wilson:80,Olander:40};
 const mastRank=m=>(MASTER_RANK[m.n]||[99])[0];
 function paintMastNext(){
   const el=document.getElementById("mastNext"); if(!el) return;
@@ -779,6 +781,23 @@ const BUILD_TIERS={
   "War Academy":{from:"TG 5",steps:[_bstep("TG 5.1",48e6,9.6e6,2.4e6,90,4),_bstep("TG 5.2",48e6,9.6e6,2.4e6,90,4),_bstep("TG 5.3",48e6,9.6e6,2.4e6,90,4),_bstep("TG 5.4",48e6,9.6e6,2.4e6,90,4),_bstep("TG 6",48e6,9.6e6,2.4e6,45,9),_bstep("TG 6.1",54e6,10e6,2.7e6,108,6),_bstep("TG 6.2",54e6,10e6,2.7e6,108,6),_bstep("TG 6.3",54e6,10e6,2.7e6,108,6),_bstep("TG 6.4",54e6,10e6,2.7e6,108,6),_bstep("TG 7",54e6,10e6,2.7e6,54,13),_bstep("TG 7.1",66e6,13e6,3.3e6,108,9),_bstep("TG 7.2",66e6,13e6,3.3e6,108,9),_bstep("TG 7.3",66e6,13e6,3.3e6,108,9),_bstep("TG 7.4",66e6,13e6,3.3e6,108,9),_bstep("TG 8",66e6,13e6,3.3e6,54,18)]},
   "Embassy":{from:"TG 6",steps:[_bstep("TG 6.1",21e6,4.3e6,1.0e6,60,3),_bstep("TG 6.2",21e6,4.3e6,1.0e6,60,3),_bstep("TG 6.3",21e6,4.3e6,1.0e6,60,3),_bstep("TG 6.4",21e6,4.3e6,1.0e6,60,3),_bstep("TG 7",21e6,4.3e6,1.0e6,30,7),_bstep("TG 7.1",26e6,5.3e6,1.3e6,60,5),_bstep("TG 7.2",26e6,5.3e6,1.3e6,60,5),_bstep("TG 7.3",26e6,5.3e6,1.3e6,60,5),_bstep("TG 7.4",26e6,5.3e6,1.3e6,60,5),_bstep("TG 8",26e6,5.3e6,1.3e6,30,10)]}
 };
+// Mini account: it is lower than the main, so its ladders start at Lv 30 and add one step per TG tier.
+// Source: Truegold chart (credit #3 Pandafather), sent by Dom 14 Dec 2026 — each column = TG (and TTG) to reach that tier.
+// TG/TTG totals only: wood/stone/iron for these tiers are not known (shown as 0), and the tier is one step, not split into .1–.4.
+if(PROFILE==="mini"){
+  const LOW={ // TG 1 … TG 8 as [TG, TTG]
+    "Town Center":[[660,0],[790,0],[1190,0],[1400,0],[1675,0],[900,60],[1080,90]],
+    "Embassy":[[165,0],[195,0],[295,0],[350,0],[415,0],[225,13],[270,19]],
+    "Command Center":[[130,0],[155,0],[235,0],[280,0],[335,0],[180,13],[216,19]],
+    "Infirmary":[[130,0],[155,0],[235,0],[280,0],[335,0],[180,13],[216,19]],
+    "Range":[[295,0],[355,0],[535,0],[630,0],[750,0],[405,25],[486,37]],
+    "Stable":[[295,0],[355,0],[535,0],[630,0],[750,0],[405,25],[486,37]],
+    "Barracks":[[295,0],[355,0],[535,0],[630,0],[750,0],[405,25],[486,37]],
+    "War Academy":[[0,0],[355,0],[535,0],[630,0],[750,0],[405,25],[486,37]]};
+  for(const n in LOW){ const B=BUILD_TIERS[n]; if(!B) continue; const top=parseInt(String(B.from).replace(/\D/g,""),10)||0;
+    const pre=LOW[n].slice(0,top).map((c,k)=>_bstep("TG "+(k+1),0,0,0,c[0],c[1]));
+    BUILD_TIERS[n]={from:"Lv 30",steps:pre.concat(B.steps)}; }
+}
 const bldTop=bl=>{ const B=BUILD_TIERS[bl.n]; return B?(B.steps.length?B.steps[B.steps.length-1].to:B.from):""; }; // highest level the game has so far
 const bldDone=bl=>{ const B=BUILD_TIERS[bl.n]; return B?(bl.stepIdx||0)>=B.steps.length:!!bl.d; };
 const bldOptions=bl=>{ const B=BUILD_TIERS[bl.n]; if(!B) return []; const cur=Math.min(B.steps.length,bl.stepIdx||0);
