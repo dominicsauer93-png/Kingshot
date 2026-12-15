@@ -9,7 +9,7 @@
     "dayAnchor": "2025-06-14"
   },
   "dust": {
-    "current": 1820,
+    "current": 1900,
     "target": 3582,
     "gold": 1400000
   },
@@ -2063,7 +2063,7 @@
     }
   ],
   "tg": {
-    "have": 397,
+    "have": 419,
     "need": 486,
     "ttgHave": 7,
     "ttgNeed": 54
@@ -2171,7 +2171,7 @@
     ]
   },
   "ui": {
-    "tab": "Home",
+    "tab": "Data",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2206,7 +2206,7 @@
     },
     "sub": {
       "Rally": "Heroes",
-      "Data": "Reminders",
+      "Data": "Update all",
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
@@ -2222,7 +2222,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Widgets": true
+      "Bag": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -5349,14 +5349,14 @@
     }
   ],
   "bagCheck": {
-    "d": "2026-12-15",
+    "d": "2026-12-16",
     "v": {
       "gen": 619,
-      "mg": 14,
+      "mg": 13,
       "mith": 35,
-      "fh": 925,
+      "fh": 978,
       "m:Gear XP": 0,
-      "m:Lucky chests": 61,
+      "m:Lucky chests": 90,
       "m:Custom Mythic chests": 0,
       "threads": 1996,
       "m:Satin": 100054,
@@ -5365,10 +5365,10 @@
       "m:Guides": 548,
       "m:Master Emblems": 16,
       "m:Skill books": 3340,
-      "m:Truegold": 922,
-      "m:Tempered TG": 79,
-      "m:TG Dust": 1820,
-      "m:Gold": 1300000,
+      "m:Truegold": 397,
+      "m:Tempered TG": 7,
+      "m:TG Dust": 1900,
+      "m:Gold": 1400000,
       "m:Gems": 370876
     }
   },
