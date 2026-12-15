@@ -1151,7 +1151,7 @@
     {
       "n": "Liz",
       "need": 0,
-      "have": 13,
+      "have": 19,
       "pos": 8,
       "tgt": 30,
       "note": "Gen 8 — mainly garrison. Own shards only. Stop at 4★",
@@ -2071,9 +2071,9 @@
   "govGear": {
     "targetIdx": 57,
     "have": {
-      "satin": 100054,
-      "threads": 1996,
-      "vision": 847
+      "satin": 142470,
+      "threads": 2397,
+      "vision": 946
     },
     "pieces": [
       {
@@ -2171,7 +2171,7 @@
     ]
   },
   "ui": {
-    "tab": "Data",
+    "tab": "Home",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2222,7 +2222,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Bag": true
+      "Buildings": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -2261,7 +2261,7 @@
       ]
     },
     "t11More": true,
-    "bagAll": false
+    "bagAll": true
   },
   "troopCounts": {
     "inf": {
@@ -2590,7 +2590,7 @@
     "targetLvl": 22,
     "have": {
       "guides": 548,
-      "designs": 552
+      "designs": 584
     },
     "rows": [
       {
@@ -4788,9 +4788,9 @@
   "pets": {
     "have": {
       "food": 141560,
-      "manuals": 2734,
-      "potions": 234,
-      "tmCommon": 112,
+      "manuals": 2767,
+      "potions": 237,
+      "tmCommon": 122,
       "tmAdv": 8,
       "medals": 91
     },
@@ -4881,7 +4881,7 @@
       }
     ]
   },
-  "shardGeneral": 619,
+  "shardGeneral": 620,
   "shardRallySet": true,
   "eventTicks": {
     "key": "Wavebound Voyage|2026-10-20",
@@ -4991,9 +4991,9 @@
       "got": {
         "2026-10": 580,
         "2026-11": 8531,
-        "2026-12": 7789
+        "2026-12": 10184
       },
-      "seen": 1996,
+      "seen": 2397,
       "log": {
         "2026-11-17": 549,
         "2026-11-16": 509,
@@ -5022,7 +5022,7 @@
         "2026-12-11": 365,
         "2026-12-12": 375,
         "2026-12-13": 972,
-        "2026-12-15": 1996,
+        "2026-12-15": 2397,
         "2026-12-14": 1772
       }
     },
@@ -5031,9 +5031,9 @@
       "got": {
         "2026-10": 608,
         "2026-11": 46516,
-        "2026-12": 4896
+        "2026-12": 5475
       },
-      "seen": 552,
+      "seen": 584,
       "log": {
         "2026-11-17": 261,
         "2026-11-16": 181,
@@ -5062,7 +5062,7 @@
         "2026-12-11": 353,
         "2026-12-12": 500,
         "2026-12-13": 505,
-        "2026-12-15": 552,
+        "2026-12-15": 584,
         "2026-12-14": 522
       }
     },
@@ -5111,9 +5111,9 @@
       "got": {
         "2026-10": 358,
         "2026-11": 3225,
-        "2026-12": 5168
+        "2026-12": 5782
       },
-      "seen": 619,
+      "seen": 620,
       "log": {
         "2026-11-17": 256,
         "2026-11-16": 231,
@@ -5142,7 +5142,7 @@
         "2026-12-11": 545,
         "2026-12-12": 572,
         "2026-12-13": 540,
-        "2026-12-15": 619,
+        "2026-12-15": 620,
         "2026-12-14": 595
       }
     }
@@ -5358,14 +5358,14 @@
       "m:Gear XP": 0,
       "m:Lucky chests": 90,
       "m:Custom Mythic chests": 0,
-      "threads": 1996,
-      "m:Satin": 100054,
-      "m:Vision": 847,
-      "designs": 552,
+      "threads": 2397,
+      "m:Satin": 142470,
+      "m:Vision": 946,
+      "designs": 584,
       "m:Guides": 548,
       "m:Master Emblems": 16,
       "m:Skill books": 3340,
-      "m:Truegold": 397,
+      "m:Truegold": 419,
       "m:Tempered TG": 7,
       "m:TG Dust": 1900,
       "m:Gold": 1400000,
