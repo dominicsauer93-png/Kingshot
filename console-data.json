@@ -9,9 +9,9 @@
     "dayAnchor": "2025-06-14"
   },
   "dust": {
-    "current": 1665,
+    "current": 1820,
     "target": 3582,
-    "gold": 2140000
+    "gold": 1300000
   },
   "nodes": [
     {
@@ -2034,9 +2034,9 @@
     }
   ],
   "tg": {
-    "have": 902,
+    "have": 922,
     "need": 1026,
-    "ttgHave": 77,
+    "ttgHave": 79,
     "ttgNeed": 126
   },
   "govGear": {
@@ -2185,7 +2185,7 @@
       "Shop": "Paid",
       "Governor": "Masters",
       "Progress": "Overview",
-      "Town": "Research"
+      "Town": "Buildings"
     },
     "t11Open": {
       "nodes": false,
