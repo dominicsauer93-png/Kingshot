@@ -11,7 +11,7 @@
   "dust": {
     "current": 1820,
     "target": 3582,
-    "gold": 1300000
+    "gold": 1400000
   },
   "nodes": [
     {
@@ -2063,10 +2063,10 @@
     }
   ],
   "tg": {
-    "have": 652,
-    "need": 756,
-    "ttgHave": 43,
-    "ttgNeed": 90
+    "have": 397,
+    "need": 486,
+    "ttgHave": 7,
+    "ttgNeed": 54
   },
   "govGear": {
     "targetIdx": 57,
@@ -2214,7 +2214,7 @@
       "Shop": "Paid",
       "Governor": "Masters",
       "Progress": "Overview",
-      "Town": "Buildings"
+      "Town": "Resources"
     },
     "t11Open": {
       "nodes": false,
@@ -4266,7 +4266,7 @@
     },
     {
       "n": "War Academy",
-      "stepIdx": 12,
+      "stepIdx": 15,
       "note": "Research speed + T11 gate"
     },
     {
