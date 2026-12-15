@@ -2162,7 +2162,7 @@
     ]
   },
   "ui": {
-    "tab": "Heroes",
+    "tab": "Governor",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2203,7 +2203,7 @@
       "Plan": "Shop guide",
       "Heroes": "Formations",
       "Shop": "Paid",
-      "Governor": "Gov Gear",
+      "Governor": "Pets",
       "Progress": "Overview",
       "Town": "Buildings"
     },
@@ -4756,12 +4756,12 @@
   "masterNotesV": 2,
   "pets": {
     "have": {
-      "food": 118110,
+      "food": 141560,
       "manuals": 2734,
       "potions": 234,
       "tmCommon": 112,
       "tmAdv": 8,
-      "medals": 69
+      "medals": 91
     },
     "rows": [
       {
