@@ -2142,7 +2142,7 @@
     ]
   },
   "ui": {
-    "tab": "Heroes",
+    "tab": "Home",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2232,7 +2232,7 @@
       ]
     },
     "t11More": true,
-    "bagAll": false
+    "bagAll": true
   },
   "troopCounts": {
     "inf": {
@@ -5318,7 +5318,7 @@
       "m:Tempered TG": 77,
       "m:TG Dust": 1665,
       "m:Gold": 2140000,
-      "m:Gems": 441637
+      "m:Gems": 355976
     }
   },
   "noShop": [
@@ -6032,5 +6032,5 @@
   "shopCoins": {
     "Adventure Stall": 85
   },
-  "gems": 441637
+  "gems": 355976
 }
