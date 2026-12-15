@@ -896,27 +896,27 @@
   "resources": [
     {
       "n": "General speedup (min)",
-      "h": "5969"
+      "h": "41719"
     },
     {
       "n": "Soldier Training speedup (min)",
-      "h": "5255"
+      "h": "26155"
     },
     {
       "n": "Construction speedup (min)",
-      "h": "5575"
+      "h": "13359"
     },
     {
       "n": "Research speedup (min)",
-      "h": "4056"
+      "h": "11989"
     },
     {
       "n": "Learning speedup (min)",
-      "h": "485"
+      "h": "2385"
     },
     {
       "n": "Soldier Healing speedup (min)",
-      "h": "40051"
+      "h": "48376"
     },
     {
       "n": "Bread",
@@ -1578,7 +1578,7 @@
     },
     {
       "k": "Coliseum (Heroes + Hero Gear)",
-      "v": "36",
+      "v": "37",
       "log": [
         {
           "d": "2026-09-15",
@@ -1663,12 +1663,16 @@
         {
           "d": "2026-12-09",
           "v": 36
+        },
+        {
+          "d": "2026-12-15",
+          "v": 37
         }
       ]
     },
     {
       "k": "Forest of Life (Pets)",
-      "v": "48",
+      "v": "53",
       "log": [
         {
           "d": "2026-09-15",
@@ -1733,12 +1737,16 @@
         {
           "d": "2026-12-09",
           "v": 48
+        },
+        {
+          "d": "2026-12-15",
+          "v": 53
         }
       ]
     },
     {
       "k": "Crystal Cave (Charms)",
-      "v": "28",
+      "v": "27",
       "log": [
         {
           "d": "2026-09-15",
@@ -1807,12 +1815,16 @@
         {
           "d": "2026-11-28",
           "v": 28
+        },
+        {
+          "d": "2026-12-15",
+          "v": 27
         }
       ]
     },
     {
       "k": "Knowledge Nexus (Techs)",
-      "v": "70",
+      "v": "73",
       "log": [
         {
           "d": "2026-09-15",
@@ -1881,12 +1893,16 @@
         {
           "d": "2026-12-09",
           "v": 70
+        },
+        {
+          "d": "2026-12-15",
+          "v": 73
         }
       ]
     },
     {
       "k": "Molten Fort (Gov Gear)",
-      "v": "85",
+      "v": "87",
       "log": [
         {
           "d": "2026-09-15",
@@ -1959,6 +1975,10 @@
         {
           "d": "2026-12-09",
           "v": 85
+        },
+        {
+          "d": "2026-12-15",
+          "v": 87
         }
       ]
     },
@@ -2042,9 +2062,9 @@
   "govGear": {
     "targetIdx": 57,
     "have": {
-      "satin": 77476,
-      "threads": 1772,
-      "vision": 791
+      "satin": 100054,
+      "threads": 1996,
+      "vision": 847
     },
     "pieces": [
       {
@@ -2142,7 +2162,7 @@
     ]
   },
   "ui": {
-    "tab": "Town",
+    "tab": "Home",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2177,13 +2197,13 @@
     },
     "sub": {
       "Rally": "Heroes",
-      "Data": "Update all",
+      "Data": "Reminders",
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
       "Heroes": "Shards",
       "Shop": "Paid",
-      "Governor": "Masters",
+      "Governor": "Gov Gear",
       "Progress": "Overview",
       "Town": "Buildings"
     },
@@ -2193,7 +2213,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Bag": true
+      "Widgets": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -2232,7 +2252,7 @@
       ]
     },
     "t11More": true,
-    "bagAll": true
+    "bagAll": false
   },
   "troopCounts": {
     "inf": {
@@ -2323,7 +2343,7 @@
       {
         "type": "Cavalry",
         "slot": "Gloves (Health)",
-        "lvC": 111,
+        "lvC": 119,
         "lvT": 200,
         "mC": 11,
         "mT": 20,
@@ -2335,7 +2355,7 @@
       {
         "type": "Cavalry",
         "slot": "Chest (Health)",
-        "lvC": 105,
+        "lvC": 106,
         "lvT": 200,
         "mC": 10,
         "mT": 20,
@@ -2560,8 +2580,8 @@
   "charms": {
     "targetLvl": 22,
     "have": {
-      "guides": 458,
-      "designs": 522
+      "guides": 548,
+      "designs": 552
     },
     "rows": [
       {
@@ -2799,7 +2819,7 @@
       {
         "hero": "Diego",
         "lvl": 0,
-        "have": 0,
+        "have": 5,
         "rally": true
       },
       {
@@ -4830,7 +4850,7 @@
       }
     ]
   },
-  "shardGeneral": 595,
+  "shardGeneral": 619,
   "shardRallySet": true,
   "eventTicks": {
     "key": "Wavebound Voyage|2026-10-20",
@@ -4940,9 +4960,9 @@
       "got": {
         "2026-10": 580,
         "2026-11": 8531,
-        "2026-12": 5794
+        "2026-12": 7789
       },
-      "seen": 1772,
+      "seen": 1996,
       "log": {
         "2026-11-17": 549,
         "2026-11-16": 509,
@@ -4972,7 +4992,7 @@
         "2026-12-11": 365,
         "2026-12-12": 375,
         "2026-12-14": 1772,
-        "2026-12-15": 1772
+        "2026-12-15": 1996
       }
     },
     "designs": {
@@ -4980,9 +5000,9 @@
       "got": {
         "2026-10": 608,
         "2026-11": 46516,
-        "2026-12": 4349
+        "2026-12": 4896
       },
-      "seen": 522,
+      "seen": 552,
       "log": {
         "2026-11-17": 261,
         "2026-11-16": 181,
@@ -5012,7 +5032,7 @@
         "2026-12-11": 353,
         "2026-12-12": 500,
         "2026-12-14": 522,
-        "2026-12-15": 522
+        "2026-12-15": 552
       }
     },
     "fh": {
@@ -5060,9 +5080,9 @@
       "got": {
         "2026-10": 358,
         "2026-11": 3225,
-        "2026-12": 4555
+        "2026-12": 5168
       },
-      "seen": 595,
+      "seen": 619,
       "log": {
         "2026-11-17": 256,
         "2026-11-16": 231,
@@ -5092,7 +5112,7 @@
         "2026-12-11": 545,
         "2026-12-12": 572,
         "2026-12-14": 595,
-        "2026-12-15": 595
+        "2026-12-15": 619
       }
     }
   },
@@ -5300,25 +5320,25 @@
   "bagCheck": {
     "d": "2026-12-15",
     "v": {
-      "gen": 595,
+      "gen": 619,
       "mg": 14,
       "mith": 35,
       "fh": 925,
       "m:Gear XP": 0,
       "m:Lucky chests": 61,
       "m:Custom Mythic chests": 0,
-      "threads": 1772,
-      "m:Satin": 77476,
-      "m:Vision": 791,
-      "designs": 522,
-      "m:Guides": 458,
+      "threads": 1996,
+      "m:Satin": 100054,
+      "m:Vision": 847,
+      "designs": 552,
+      "m:Guides": 548,
       "m:Master Emblems": 16,
       "m:Skill books": 3340,
-      "m:Truegold": 902,
-      "m:Tempered TG": 77,
-      "m:TG Dust": 1665,
-      "m:Gold": 2140000,
-      "m:Gems": 355976
+      "m:Truegold": 922,
+      "m:Tempered TG": 79,
+      "m:TG Dust": 1820,
+      "m:Gold": 1300000,
+      "m:Gems": 370876
     }
   },
   "noShop": [
@@ -6032,5 +6052,5 @@
   "shopCoins": {
     "Adventure Stall": 85
   },
-  "gems": 355976
+  "gems": 370876
 }
