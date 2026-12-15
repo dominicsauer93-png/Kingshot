@@ -654,7 +654,8 @@ function petCost(r){ // cost from current level to target (or max)
   const c={food:0,manuals:0,potions:0,medals:0,kvk:0,ab:0,exact:lv%10===0};
   if(goal<=lv) return c;
   c.food=Math.max(0,Math.round(petFoodAt(T,goal)-petFoodAt(T,lv)));
-  T.forEach(([L,,m,p,md,k,ab])=>{ if(L>lv&&L<=goal){ c.manuals+=m; c.potions+=p; c.medals+=md; c.kvk+=k; c.ab+=ab; } });
+  // an advance row L is paid AT level L to break that cap (game check 15 Dec: Panther at Lv 90 needs the 'Advance to 90' row — 585/115/80)
+  T.forEach(([L,,m,p,md,k,ab])=>{ if(L>=lv&&L<goal){ c.manuals+=m; c.potions+=p; c.medals+=md; c.kvk+=k; c.ab+=ab; } });
   return c;
 }
 
