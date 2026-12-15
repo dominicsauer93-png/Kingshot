@@ -2063,10 +2063,10 @@
     }
   ],
   "tg": {
-    "have": 922,
-    "need": 1026,
-    "ttgHave": 79,
-    "ttgNeed": 126
+    "have": 652,
+    "need": 756,
+    "ttgHave": 43,
+    "ttgNeed": 90
   },
   "govGear": {
     "targetIdx": 57,
@@ -2171,7 +2171,7 @@
     ]
   },
   "ui": {
-    "tab": "Heroes",
+    "tab": "Town",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2243,7 +2243,7 @@
     ],
     "bvNow": true,
     "freshAll": true,
-    "upF": "All",
+    "upF": "Town",
     "bvAll": true,
     "roleSel": "arena",
     "bcMore": true,
@@ -4281,7 +4281,7 @@
     },
     {
       "n": "Barracks",
-      "stepIdx": 7,
+      "stepIdx": 10,
       "note": "Infantry tanks"
     },
     {
