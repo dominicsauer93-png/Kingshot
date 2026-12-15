@@ -2171,7 +2171,7 @@
     ]
   },
   "ui": {
-    "tab": "Upgrade",
+    "tab": "Town",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2210,7 +2210,7 @@
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
-      "Heroes": "Widgets",
+      "Heroes": "Hero Gear",
       "Shop": "Paid",
       "Governor": "Masters",
       "Progress": "Overview",
@@ -2227,7 +2227,7 @@
     "tierAll": false,
     "progKey": "power",
     "roleOpen": true,
-    "heroAll": true,
+    "heroAll": false,
     "evOpen": true,
     "shSpare": true,
     "petMaxOpen": true,
@@ -2243,7 +2243,7 @@
     ],
     "bvNow": true,
     "freshAll": true,
-    "upF": "Town",
+    "upF": "Governor",
     "bvAll": true,
     "roleSel": "arena",
     "bcMore": true,
@@ -2263,7 +2263,8 @@
     },
     "progRange": "all",
     "bagAll": true,
-    "planAll": true
+    "planAll": true,
+    "heroType": "All"
   },
   "troopCounts": {
     "inf": {
@@ -2286,8 +2287,8 @@
   "heroGear": {
     "have": {
       "xp": 0,
-      "fh": 925,
-      "mg": 14,
+      "fh": 978,
+      "mg": 13,
       "mith": 35
     },
     "rows": [
@@ -2446,11 +2447,11 @@
       "Cavalry": true,
       "Infantry": true
     },
-    "fhSeen": 925,
+    "fhSeen": 978,
     "fhGot": {
       "2026-10": 2486,
       "2026-11": 10819,
-      "2026-12": 11246
+      "2026-12": 12215
     },
     "plan": [
       {
@@ -2537,7 +2538,7 @@
     ],
     "planDate": "2026-12-09",
     "chests": {
-      "lucky": 61,
+      "lucky": 90,
       "custom": 0,
       "log": [
         {
@@ -4853,9 +4854,9 @@
       "got": {
         "2026-10": 6,
         "2026-11": 27,
-        "2026-12": 44
+        "2026-12": 56
       },
-      "seen": 14,
+      "seen": 13,
       "log": {
         "2026-11-17": 5,
         "2026-11-16": 5,
@@ -4884,7 +4885,7 @@
         "2026-12-11": 7,
         "2026-12-12": 8,
         "2026-12-13": 9,
-        "2026-12-15": 14,
+        "2026-12-15": 13,
         "2026-12-14": 14
       }
     },
@@ -5013,9 +5014,9 @@
       "got": {
         "2026-10": 564,
         "2026-11": 10819,
-        "2026-12": 11246
+        "2026-12": 12215
       },
-      "seen": 925,
+      "seen": 978,
       "log": {
         "2026-11-17": 423,
         "2026-11-16": 348,
@@ -5044,7 +5045,7 @@
         "2026-12-11": 813,
         "2026-12-12": 890,
         "2026-12-13": 903,
-        "2026-12-15": 925,
+        "2026-12-15": 978,
         "2026-12-14": 925
       }
     },
@@ -5947,8 +5948,8 @@
         "Ava"
       ],
       "inf": 1,
-      "cav": 1,
-      "arc": 98,
+      "cav": 0,
+      "arc": 90,
       "note": "Leads your own Bear rally"
     },
     {
