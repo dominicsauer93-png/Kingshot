@@ -739,6 +739,15 @@
       "auto": "2026-12",
       "bought": "2026-12-15",
       "note": "logged"
+    },
+    {
+      "t": "Hero Ascension Fund (Sparkling Star)",
+      "aud": 14.99,
+      "kind": "once",
+      "d": true,
+      "auto": "2026-12",
+      "bought": "2026-12-15",
+      "note": "logged"
     }
   ],
   "trackFarm": [
