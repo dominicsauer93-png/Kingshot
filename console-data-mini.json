@@ -1139,12 +1139,14 @@
     ]
   },
   "ui": {
-    "tab": "Upgrade",
+    "tab": "Data",
     "collapsed": {},
     "density": "comfortable",
     "sub": {
-      "Data": "Account",
-      "Heroes": "Formations"
+      "Data": "Reminders",
+      "Heroes": "Formations",
+      "Governor": "Gov Gear",
+      "Town": "Research"
     },
     "bvPick": [
       "tg",
@@ -1492,20 +1494,20 @@
     {
       "d": "2026-12-16",
       "v": {
+        "p:Building": 6226441,
+        "p:Troop": 28132354,
+        "p:Hero": 22066284,
+        "p:Hero Gear": 4458999,
+        "p:Governor Gear": 5867040,
+        "p:Governor Charm": 6744000,
+        "p:Tech": 6966795,
+        "p:Pet": 13996680,
+        "p:Master": 11896700,
         "power": 111512186,
         "kills": 849991,
         "kd": 1.278,
         "attWR": 76.11,
-        "defWR": 37.5,
-        "p:Building": 6351573,
-        "p:Troop": 31785722,
-        "p:Hero": 22341759,
-        "p:Hero Gear": 5317637,
-        "p:Governor Gear": 5867040,
-        "p:Governor Charm": 6908000,
-        "p:Tech": 6971475,
-        "p:Pet": 13996680,
-        "p:Master": 11972300
+        "defWR": 37.5
       }
     }
   ],
