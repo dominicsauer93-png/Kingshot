@@ -267,7 +267,7 @@ function openPetSheet(r){
     const advBox=document.createElement("div"); f.appendChild(advBox);
     const inf=infoBox(); f.appendChild(inf);
     const rf=()=>{ const lv=num(r.lvl), mx=num(r.max)||((PET_INFO[r.n]||{}).max)||0;
-      if(lv>0&&lv%10===0&&lv<mx){ if(!advBox.firstChild||advBox.dataset.lv!==String(lv)){ advBox.innerHTML=""; advBox.dataset.lv=String(lv);
+      if(lv>0&&lv%10===0&&lv<=mx){ if(!advBox.firstChild||advBox.dataset.lv!==String(lv)){ advBox.innerHTML=""; advBox.dataset.lv=String(lv);
           advBox.appendChild(fld(`Lv ${lv} advance already done`,{type:"check",value:num(r.advAt)===lv,set:v=>{ r.advAt=v?lv:0; rf(); }})); } }
       else { advBox.innerHTML=""; advBox.dataset.lv=""; }
       const c=petCost(r), sk=PET_SKILL[r.n];
