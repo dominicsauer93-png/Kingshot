@@ -2171,7 +2171,7 @@
     ]
   },
   "ui": {
-    "tab": "Heroes",
+    "tab": "Home",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2210,7 +2210,7 @@
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
-      "Heroes": "Shards",
+      "Heroes": "Formations",
       "Shop": "Free shops",
       "Governor": "Pets",
       "Progress": "Overview",
@@ -2245,7 +2245,7 @@
     "freshAll": true,
     "upF": "All",
     "bvAll": true,
-    "roleSel": "arena",
+    "roleSel": "gar",
     "bcMore": true,
     "bvSkip": {
       "2026-11": [
