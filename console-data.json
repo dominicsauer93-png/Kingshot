@@ -1007,7 +1007,7 @@
     {
       "n": "Zoe",
       "need": 600,
-      "have": 19,
+      "have": 20,
       "pos": 24,
       "tgt": 30,
       "rally": false
@@ -1024,7 +1024,7 @@
     {
       "n": "Eric",
       "need": 700,
-      "have": 34,
+      "have": 35,
       "pos": 23,
       "tgt": 30,
       "rally": false,
@@ -1033,7 +1033,7 @@
     {
       "n": "Rosa",
       "need": 500,
-      "have": 48,
+      "have": 49,
       "pos": 25,
       "tgt": 30,
       "rally": false
@@ -1058,7 +1058,7 @@
     {
       "n": "Alcar",
       "need": 600,
-      "have": 55,
+      "have": 56,
       "pos": 24,
       "tgt": 30,
       "rally": false
@@ -1066,7 +1066,7 @@
     {
       "n": "Thrud",
       "need": 800,
-      "have": 1,
+      "have": 2,
       "pos": 27,
       "tgt": 30,
       "rally": false
@@ -1074,7 +1074,7 @@
     {
       "n": "Triton",
       "need": 700,
-      "have": 26,
+      "have": 33,
       "pos": 24,
       "tgt": 30,
       "rally": false
@@ -1082,7 +1082,7 @@
     {
       "n": "Sophia",
       "need": 100,
-      "have": 20,
+      "have": 40,
       "pos": 29,
       "tgt": 30,
       "rally": false
