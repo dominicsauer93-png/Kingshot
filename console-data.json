@@ -2171,7 +2171,7 @@
     ]
   },
   "ui": {
-    "tab": "Governor",
+    "tab": "Heroes",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2206,11 +2206,11 @@
     },
     "sub": {
       "Rally": "Heroes",
-      "Data": "Update all",
+      "Data": "Sync",
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
-      "Heroes": "Hero Gear",
+      "Heroes": "Widgets",
       "Shop": "Paid",
       "Governor": "Masters",
       "Progress": "Overview",
@@ -2536,7 +2536,7 @@
     ],
     "planDate": "2026-12-09",
     "chests": {
-      "lucky": 90,
+      "lucky": 93,
       "custom": 0,
       "log": [
         {
