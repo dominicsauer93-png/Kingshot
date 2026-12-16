@@ -62,7 +62,11 @@ function renderUpdate(){
     b.append(mx([Array.from({length:k},(_,i)=>({h:String(i+1)}))],T.map(t=>({h:ti(t),cells:Array.from({length:k},(_,i)=>{ const r=state.charms.rows.filter(x=>x.type===t)[i]; return r?n(`${t} charm ${i+1} level`,r,"lvl",{min:0,max:22,d:2,set:v=>{ if(num(v)!==num(r.lvl)) r.st=0; r.lvl=v; }}):null; })})),"charm"));
     const p=document.createElement("p"); p.className="qnote"; p.textContent="Charm level, 0–22."; b.append(p); });
   group("Pets","Pets","level of each pet",b=>{
-    b.append(ls(state.pets.rows.slice().sort((a,c)=>petRank(a)-petRank(c)).map(r=>L(r.n||"Pet",r,"lvl",{min:0,max:r.max||undefined,d:3,unit:r.max?"/"+r.max:""})))); });
+    const rnd=r=>{ const lv=num(r.lvl); return lv>0&&lv%10===0&&lv<num(r.max); };
+    b.append(mx([[{h:"Level"},{h:"Advance at this level"}]],state.pets.rows.slice().sort((a,c)=>petRank(a)-petRank(c)).map(r=>({h:esc(r.n||"Pet"),cells:[
+      n(`${r.n} level`,r,"lvl",{min:0,max:r.max||undefined,d:3}),
+      rnd(r)?{type:"select",aria:`${r.n} Lv ${r.lvl} advance`,value:num(r.advAt)===num(r.lvl)?"1":"0",options:[["0","Not yet"],["1","Done"]],set:v=>r.advAt=v==="1"?num(r.lvl):0}:null]})),"pet"));
+    const p=document.createElement("p"); p.className="qnote"; p.textContent="On a round level (60, 70…) the game asks for an advance before the next level. Set it to Done once you've paid it."; b.append(p); });
   group("Gov","Governor Gear","tier of each piece",b=>{
     b.append(ls(state.govGear.pieces.slice().sort((a,c)=>byTroop(a,c,p=>p.name)).map(p=>({type:"select",label:p.name||"Piece",aria:p.name,value:String(p.cur),options:govOpts(),set:v=>p.cur=parseInt(v,10)})))); });
   group("T11","T11 nodes","level of each node",b=>{

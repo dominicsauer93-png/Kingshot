@@ -264,8 +264,13 @@ function openPetSheet(r){
   openSheet({title:r.n||"New pet",sub:(PET_SKILL[r.n]&&PET_SKILL[r.n][0])||"Pet",build(f){
     f.appendChild(fld("Pet",{value:r.n,list:"petList",set:v=>{ r.n=v; if(PET_INFO[v]) r.max=PET_INFO[v].max; }}));
     f.appendChild(frow(fld("Level",{type:"num",value:r.lvl,get:()=>r.lvl,set:v=>r.lvl=v,min:0}),fld("Target",{type:"num",value:r.tgt||"",get:()=>r.tgt||"",ph:"max",allowEmpty:true,set:v=>r.tgt=v===""?0:v}),fld("Max",{type:"num",value:r.max||"",get:()=>r.max||"",allowEmpty:true,set:v=>r.max=v===""?0:v})));
+    const advBox=document.createElement("div"); f.appendChild(advBox);
     const inf=infoBox(); f.appendChild(inf);
-    const rf=()=>{ const c=petCost(r), sk=PET_SKILL[r.n];
+    const rf=()=>{ const lv=num(r.lvl), mx=num(r.max)||((PET_INFO[r.n]||{}).max)||0;
+      if(lv>0&&lv%10===0&&lv<mx){ if(!advBox.firstChild||advBox.dataset.lv!==String(lv)){ advBox.innerHTML=""; advBox.dataset.lv=String(lv);
+          advBox.appendChild(fld(`Lv ${lv} advance already done`,{type:"check",value:num(r.advAt)===lv,set:v=>{ r.advAt=v?lv:0; rf(); }})); } }
+      else { advBox.innerHTML=""; advBox.dataset.lv=""; }
+      const c=petCost(r), sk=PET_SKILL[r.n];
       inf.innerHTML=(sk?`${sk[1]<=14?`Priority <b>#${sk[1]}</b> · `:""}${sk[0]?`<b>${esc(sk[0])}</b>`:""}${sk[2]?" · "+esc(sk[2]):""}<br>`:"")+
         (c?`To target: food <b>${c.exact?"":"~"}${fmt(c.food)}</b> · manuals <b>${fmt(c.manuals)}</b> · potions <b>${fmt(c.potions)}</b> · medallions <b>${fmt(c.medals)}</b><br>Worth <b>${fmtBig(c.kvk)}</b> KvK / SG points`:"Pick a pet from the list to see costs."); };
     rf(); return rf; },
