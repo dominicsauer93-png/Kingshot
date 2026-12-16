@@ -4,14 +4,14 @@
     "day": "",
     "power": "111512186",
     "vip": "7",
-    "spender": "",
-    "goal": "",
+    "spender": "Free to play (F2P) — no money spent",
+    "goal": "Resource store + push in events when the alliance needs it",
     "dayAnchor": "2025-09-19"
   },
   "dust": {
     "current": 1944,
     "target": 12619,
-    "gold": 5900000
+    "gold": 6350000
   },
   "nodes": [
     {
@@ -487,44 +487,7 @@
       }
     ]
   },
-  "packs": [
-    {
-      "t": "2nd construction queue",
-      "aud": 4.99,
-      "kind": "once",
-      "note": "Permanent — doubles building speed",
-      "d": false
-    },
-    {
-      "t": "Ultra Value Monthly Card",
-      "aud": 14.99,
-      "first": 7.99,
-      "kind": "month",
-      "note": "Daily gems + Stamina + 30 days VIP — best value",
-      "d": false
-    },
-    {
-      "t": "Weekly Benefits Card",
-      "aud": 7.99,
-      "kind": "week",
-      "note": "Governor gear materials + speedups",
-      "d": false
-    },
-    {
-      "t": "Extra march queue",
-      "aud": 5.99,
-      "kind": "once",
-      "note": "Permanent — more gathering and rallies",
-      "d": false
-    },
-    {
-      "t": "Intel Monthly Card",
-      "aud": 7.99,
-      "kind": "month",
-      "note": "Steady extras if you log in daily",
-      "d": false
-    }
-  ],
+  "packs": [],
   "trackFarm": [],
   "gather": {
     "cap": 14000000,
@@ -654,47 +617,55 @@
   "resources": [
     {
       "n": "General speedup (min)",
-      "h": "280"
+      "h": "18261"
     },
     {
       "n": "Soldier Training speedup (min)",
-      "h": "1761"
+      "h": "20450"
     },
     {
       "n": "Construction speedup (min)",
-      "h": "2688"
+      "h": "5595"
     },
     {
       "n": "Research speedup (min)",
-      "h": "39"
+      "h": "8565"
     },
     {
       "n": "Learning speedup (min)",
-      "h": "25"
+      "h": "1215"
     },
     {
       "n": "Soldier Healing speedup (min)",
-      "h": "30625"
+      "h": "31765"
     },
     {
       "n": "Bread",
-      "h": "35770000"
+      "h": "456020000"
     },
     {
       "n": "Wood",
-      "h": "51370000"
+      "h": "462010000"
     },
     {
       "n": "Stone",
-      "h": "20060000"
+      "h": "25190000"
     },
     {
       "n": "Iron",
-      "h": "58600000"
+      "h": "59080000"
     },
     {
       "n": "Gold",
-      "h": ""
+      "h": "6350000"
+    },
+    {
+      "n": "Hero XP",
+      "h": "246820"
+    },
+    {
+      "n": "Governor Stamina",
+      "h": "310"
     }
   ],
   "goldShards": [
@@ -1581,7 +1552,7 @@
   ],
   "pets": {
     "have": {
-      "food": 0,
+      "food": 98410,
       "manuals": 409,
       "potions": 43,
       "medals": 41,
@@ -1680,5 +1651,29 @@
     "emblems": 109,
     "books": 4564,
     "rate": ""
+  },
+  "bagCheck": {
+    "d": "2026-12-16",
+    "v": {
+      "gen": 0,
+      "mg": 21,
+      "mith": 29,
+      "fh": 223,
+      "m:Gear XP": 0,
+      "m:Lucky chests": 41,
+      "m:Custom Mythic chests": 0,
+      "threads": 2343,
+      "m:Satin": 175543,
+      "m:Vision": 377,
+      "designs": 120,
+      "m:Guides": 125,
+      "m:Master Emblems": 109,
+      "m:Skill books": 4564,
+      "m:Truegold": 2548,
+      "m:Tempered TG": 10,
+      "m:TG Dust": 1944,
+      "m:Gold": 6350000,
+      "m:Gems": 0
+    }
   }
 }
