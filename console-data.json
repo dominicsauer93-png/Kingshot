@@ -2114,7 +2114,7 @@
     "log": []
   },
   "today": {
-    "routineDate": "2026-12-16",
+    "routineDate": "2026-12-17",
     "kvkDate": "",
     "bearDate": "2026-09-15",
     "kvkPeriod": 14,
@@ -2171,7 +2171,7 @@
     ]
   },
   "ui": {
-    "tab": "Home",
+    "tab": "Data",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2206,15 +2206,15 @@
     },
     "sub": {
       "Rally": "Heroes",
-      "Data": "Account",
+      "Data": "Update all",
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
-      "Heroes": "Formations",
-      "Shop": "Free shops",
-      "Governor": "Pets",
+      "Heroes": "Hero Gear",
+      "Shop": "Paid",
+      "Governor": "Charms",
       "Progress": "Overview",
-      "Town": "Research"
+      "Town": "Buildings"
     },
     "t11Open": {
       "nodes": false,
@@ -2230,22 +2230,21 @@
     "heroAll": true,
     "evOpen": true,
     "shSpare": true,
-    "petMaxOpen": true,
+    "petMaxOpen": false,
     "weekOpen": false,
     "todayAll": true,
     "tierOpen": false,
     "planOpen": true,
     "sgOpen": 10,
     "bvPick": [
-      "tg",
-      "gen",
-      "designs"
+      "designs",
+      "lucky"
     ],
     "bvNow": true,
     "freshAll": true,
     "upF": "All",
     "bvAll": true,
-    "roleSel": "gar",
+    "roleSel": "kvkLead",
     "bcMore": true,
     "bvSkip": {
       "2026-11": [
@@ -2261,9 +2260,8 @@
         "Weekly Benefits — Mythic Governor Charm (week 3)"
       ]
     },
-    "progRange": "all",
-    "bagAll": true,
-    "planAll": true
+    "t11More": true,
+    "bagAll": true
   },
   "troopCounts": {
     "inf": {
@@ -3887,7 +3885,7 @@
       }
     },
     {
-      "d": "2026-11-21",
+      "d": "2026-11-20",
       "v": {
         "power": 352615714,
         "leth": 74.3,
@@ -3907,7 +3905,7 @@
       }
     },
     {
-      "d": "2026-11-22",
+      "d": "2026-11-23",
       "v": {
         "power": 352615714,
         "leth": 74.3,
@@ -3927,7 +3925,7 @@
       }
     },
     {
-      "d": "2026-11-27",
+      "d": "2026-11-24",
       "v": {
         "power": 352615714,
         "leth": 74.3,
@@ -3947,7 +3945,47 @@
       }
     },
     {
-      "d": "2026-11-28",
+      "d": "2026-11-25",
+      "v": {
+        "power": 352615714,
+        "leth": 74.3,
+        "hp": 69.1,
+        "attWR": 36.61,
+        "defWR": 91.83,
+        "p:Building": 9728483,
+        "p:Troop": 199332818,
+        "p:Hero": 34434630,
+        "p:Hero Gear": 15386394,
+        "p:Governor Gear": 9522720,
+        "p:Governor Charm": 13021600,
+        "p:Tech": 28960770,
+        "p:Pet": 23577960,
+        "p:Master": 16027000,
+        "stars": 483
+      }
+    },
+    {
+      "d": "2026-11-26",
+      "v": {
+        "power": 352615714,
+        "leth": 74.3,
+        "hp": 69.1,
+        "attWR": 36.61,
+        "defWR": 91.83,
+        "p:Building": 9728483,
+        "p:Troop": 199332818,
+        "p:Hero": 34434630,
+        "p:Hero Gear": 15386394,
+        "p:Governor Gear": 9522720,
+        "p:Governor Charm": 13021600,
+        "p:Tech": 28960770,
+        "p:Pet": 23577960,
+        "p:Master": 16027000,
+        "stars": 483
+      }
+    },
+    {
+      "d": "2026-11-27",
       "v": {
         "power": 352615714,
         "leth": 74.3,
@@ -4007,7 +4045,27 @@
       }
     },
     {
-      "d": "2026-12-02",
+      "d": "2026-12-01",
+      "v": {
+        "power": 352615714,
+        "leth": 74.3,
+        "hp": 69.1,
+        "attWR": 36.61,
+        "defWR": 91.83,
+        "p:Building": 9728483,
+        "p:Troop": 199332818,
+        "p:Hero": 34434630,
+        "p:Hero Gear": 15386394,
+        "p:Governor Gear": 9522720,
+        "p:Governor Charm": 13021600,
+        "p:Tech": 28960770,
+        "p:Pet": 23577960,
+        "p:Master": 16027000,
+        "stars": 485
+      }
+    },
+    {
+      "d": "2026-12-03",
       "v": {
         "power": 398649742,
         "leth": 87,
@@ -4027,9 +4085,139 @@
       }
     },
     {
-      "d": "2026-12-13",
+      "d": "2026-12-04",
+      "v": {
+        "power": 372200233,
+        "leth": 87,
+        "hp": 78.8,
+        "attWR": 36.98,
+        "defWR": 92.2,
+        "p:Building": 9966435,
+        "p:Troop": 209604012,
+        "p:Hero": 35646447,
+        "p:Hero Gear": 16657321,
+        "p:Governor Gear": 9767520,
+        "p:Governor Charm": 13666400,
+        "p:Tech": 29680945,
+        "p:Pet": 23794560,
+        "p:Master": 19867000,
+        "stars": 486
+      }
+    },
+    {
+      "d": "2026-12-07",
+      "v": {
+        "power": 372200233,
+        "leth": 87,
+        "hp": 78.8,
+        "kills": 11233098,
+        "kd": 3.684,
+        "attWR": 36.98,
+        "defWR": 92.2,
+        "p:Building": 9966435,
+        "p:Troop": 209604012,
+        "p:Hero": 35646447,
+        "p:Hero Gear": 16657321,
+        "p:Governor Gear": 9767520,
+        "p:Governor Charm": 13666400,
+        "p:Tech": 29680945,
+        "p:Pet": 23794560,
+        "p:Master": 19867000,
+        "stars": 486
+      }
+    },
+    {
+      "d": "2026-12-08",
+      "v": {
+        "power": 381183835,
+        "leth": 87,
+        "hp": 78.8,
+        "kills": 12795461,
+        "kd": 4.172,
+        "attWR": 36.98,
+        "defWR": 92.21,
+        "p:Building": 9988067,
+        "p:Troop": 221351146,
+        "p:Hero": 34984641,
+        "p:Hero Gear": 17096076,
+        "p:Governor Gear": 10012320,
+        "p:Governor Charm": 13864800,
+        "p:Tech": 30006945,
+        "p:Pet": 23976840,
+        "p:Master": 19903000,
+        "stars": 487
+      }
+    },
+    {
+      "d": "2026-12-09",
+      "v": {
+        "power": 381183835,
+        "leth": 87,
+        "hp": 78.8,
+        "kills": 12795461,
+        "kd": 4.172,
+        "attWR": 36.98,
+        "defWR": 92.21,
+        "p:Building": 9988067,
+        "p:Troop": 221351146,
+        "p:Hero": 34984641,
+        "p:Hero Gear": 17096076,
+        "p:Governor Gear": 10012320,
+        "p:Governor Charm": 13864800,
+        "p:Tech": 30006945,
+        "p:Pet": 23976840,
+        "p:Master": 19903000,
+        "stars": 487
+      }
+    },
+    {
+      "d": "2026-12-10",
       "v": {
         "power": 385801486,
+        "leth": 87,
+        "hp": 78.8,
+        "kills": 12795461,
+        "kd": 4.172,
+        "attWR": 36.98,
+        "defWR": 92.21,
+        "p:Building": 9988067,
+        "p:Troop": 221351146,
+        "p:Hero": 34984641,
+        "p:Hero Gear": 17096076,
+        "p:Governor Gear": 10012320,
+        "p:Governor Charm": 13864800,
+        "p:Tech": 30006945,
+        "p:Pet": 23976840,
+        "p:Master": 19903000,
+        "stars": 487
+      }
+    },
+    {
+      "d": "2026-12-14",
+      "v": {
+        "power": 389640798,
+        "leth": 87,
+        "hp": 78.8,
+        "kills": 12795461,
+        "kd": 4.172,
+        "attWR": 36.98,
+        "defWR": 92.21,
+        "p:Building": 9988067,
+        "p:Troop": 221351146,
+        "p:Hero": 34984641,
+        "p:Hero Gear": 17096076,
+        "p:Governor Gear": 10012320,
+        "p:Governor Charm": 13864800,
+        "p:Tech": 30006945,
+        "p:Pet": 23976840,
+        "p:Master": 19903000,
+        "stars": 507
+      }
+    },
+    {
+      "d": "2026-12-15",
+      "v": {
+        "power": 389640798,
         "leth": 87,
         "hp": 78.8,
         "kills": 12795461,
@@ -4050,6 +4238,28 @@
     },
     {
       "d": "2026-12-16",
+      "v": {
+        "power": 389640798,
+        "leth": 87,
+        "hp": 78.8,
+        "kills": 12795461,
+        "kd": 4.172,
+        "attWR": 36.98,
+        "defWR": 92.21,
+        "p:Building": 9988067,
+        "p:Troop": 221351146,
+        "p:Hero": 34984641,
+        "p:Hero Gear": 17096076,
+        "p:Governor Gear": 10012320,
+        "p:Governor Charm": 13864800,
+        "p:Tech": 30006945,
+        "p:Pet": 23976840,
+        "p:Master": 19903000,
+        "stars": 507
+      }
+    },
+    {
+      "d": "2026-12-17",
       "v": {
         "power": 389640798,
         "leth": 87,
@@ -5180,7 +5390,7 @@
       "m:Custom Mythic chests": 0,
       "threads": 2733,
       "m:Satin": 181150,
-      "m:Vision": 1030,
+      "m:Vision": 946,
       "designs": 629,
       "m:Guides": 548,
       "m:Master Emblems": 16,
