@@ -2171,7 +2171,7 @@
     ]
   },
   "ui": {
-    "tab": "Home",
+    "tab": "Town",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2214,7 +2214,7 @@
       "Shop": "Paid",
       "Governor": "Pets",
       "Progress": "Overview",
-      "Town": "Buildings"
+      "Town": "Research"
     },
     "t11Open": {
       "nodes": false,
@@ -2230,7 +2230,7 @@
     "heroAll": true,
     "evOpen": true,
     "shSpare": true,
-    "petMaxOpen": true,
+    "petMaxOpen": false,
     "weekOpen": false,
     "todayAll": true,
     "tierOpen": false,
@@ -4782,7 +4782,8 @@
         "n": "Giant Rhino",
         "lvl": 60,
         "tgt": 70,
-        "max": 100
+        "max": 100,
+        "advAt": 60
       },
       {
         "n": "Mighty Bison",
