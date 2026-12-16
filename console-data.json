@@ -9,9 +9,9 @@
     "dayAnchor": "2025-06-14"
   },
   "dust": {
-    "current": 1930,
+    "current": 1941,
     "target": 3582,
-    "gold": 1400000
+    "gold": 1460000
   },
   "nodes": [
     {
@@ -2063,7 +2063,7 @@
     }
   ],
   "tg": {
-    "have": 409,
+    "have": 415,
     "need": 486,
     "ttgHave": 9,
     "ttgNeed": 54
@@ -2071,9 +2071,9 @@
   "govGear": {
     "targetIdx": 57,
     "have": {
-      "satin": 142470,
-      "threads": 2397,
-      "vision": 946
+      "satin": 164870,
+      "threads": 2621,
+      "vision": 1002
     },
     "pieces": [
       {
@@ -2222,7 +2222,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Res": true
+      "Bag": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -4993,9 +4993,9 @@
       "got": {
         "2026-10": 580,
         "2026-11": 8531,
-        "2026-12": 10184
+        "2026-12": 12803
       },
-      "seen": 2397,
+      "seen": 2621,
       "log": {
         "2026-11-17": 549,
         "2026-11-16": 509,
@@ -5026,7 +5026,7 @@
         "2026-12-13": 972,
         "2026-12-15": 2397,
         "2026-12-14": 1772,
-        "2026-12-16": 2397
+        "2026-12-16": 2621
       }
     },
     "designs": {
@@ -5364,17 +5364,17 @@
       "m:Gear XP": 0,
       "m:Lucky chests": 90,
       "m:Custom Mythic chests": 0,
-      "threads": 2397,
-      "m:Satin": 142470,
-      "m:Vision": 946,
+      "threads": 2621,
+      "m:Satin": 164870,
+      "m:Vision": 1002,
       "designs": 584,
       "m:Guides": 548,
       "m:Master Emblems": 16,
       "m:Skill books": 3340,
-      "m:Truegold": 409,
+      "m:Truegold": 415,
       "m:Tempered TG": 9,
-      "m:TG Dust": 1930,
-      "m:Gold": 1400000,
+      "m:TG Dust": 1941,
+      "m:Gold": 1460000,
       "m:Gems": 370876
     }
   },
