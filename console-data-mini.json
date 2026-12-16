@@ -796,20 +796,24 @@
   "masters": [
     {
       "n": "Pan",
-      "l": "10",
+      "l": "92",
       "note": "Lethality research — +15% Def at Kindred Soul · Best for Archers · push to 100 (Ways-and-Means / Falconer)",
       "skills": [
         {
-          "l": 5
+          "l": 5,
+          "max": true
         },
         {
-          "l": 5
+          "l": 5,
+          "max": true
         },
         {
-          "l": 5
+          "l": 5,
+          "max": true
         },
         {
-          "l": 10
+          "l": 10,
+          "max": true
         }
       ]
     },
@@ -978,51 +982,86 @@
   "mysticTrials": [
     {
       "k": "Mystic Trial (overall)",
-      "v": "",
-      "log": []
+      "v": "481",
+      "log": [
+        {
+          "d": "2026-12-16",
+          "v": 481
+        }
+      ]
     },
     {
       "k": "Coliseum (Heroes + Hero Gear)",
-      "v": "",
-      "log": []
+      "v": "413",
+      "log": [
+        {
+          "d": "2026-12-16",
+          "v": 413
+        }
+      ]
     },
     {
       "k": "Forest of Life (Pets)",
-      "v": "",
-      "log": []
+      "v": "436",
+      "log": [
+        {
+          "d": "2026-12-16",
+          "v": 436
+        }
+      ]
     },
     {
       "k": "Crystal Cave (Charms)",
-      "v": "",
-      "log": []
+      "v": "466",
+      "log": [
+        {
+          "d": "2026-12-16",
+          "v": 466
+        }
+      ]
     },
     {
       "k": "Knowledge Nexus (Techs)",
-      "v": "",
-      "log": []
+      "v": "641",
+      "log": [
+        {
+          "d": "2026-12-16",
+          "v": 641
+        }
+      ]
     },
     {
       "k": "Molten Fort (Gov Gear)",
-      "v": "",
-      "log": []
+      "v": "575",
+      "log": [
+        {
+          "d": "2026-12-16",
+          "v": 575
+        }
+      ]
     },
     {
       "k": "Radiant Spire (ALL stats — full power)",
-      "v": "",
-      "log": []
+      "v": "455",
+      "log": [
+        {
+          "d": "2026-12-16",
+          "v": 455
+        }
+      ]
     }
   ],
   "tg": {
-    "have": 2814,
+    "have": 2548,
     "need": 6777,
-    "ttgHave": 8,
+    "ttgHave": 10,
     "ttgNeed": 642
   },
   "govGear": {
     "targetIdx": 0,
     "have": {
-      "satin": 151127,
-      "threads": 1544,
+      "satin": 175543,
+      "threads": 2343,
       "vision": 5
     },
     "pieces": [
@@ -1125,15 +1164,15 @@
   "heroGear": {
     "have": {
       "xp": 0,
-      "fh": 6,
-      "mg": 17,
+      "fh": 223,
+      "mg": 21,
       "mith": 20
     },
     "rows": [
       {
         "type": "Infantry",
         "slot": "Helm (Lethality)",
-        "lvC": 32,
+        "lvC": 39,
         "lvT": 0,
         "mC": 3,
         "mT": 0,
@@ -1169,7 +1208,7 @@
       {
         "type": "Infantry",
         "slot": "Boots (Lethality)",
-        "lvC": 30,
+        "lvC": 31,
         "lvT": 0,
         "mC": 3,
         "mT": 0,
@@ -1193,7 +1232,7 @@
       {
         "type": "Cavalry",
         "slot": "Gloves (Health)",
-        "lvC": 19,
+        "lvC": 35,
         "lvT": 0,
         "mC": 2,
         "mT": 0,
@@ -1205,7 +1244,7 @@
       {
         "type": "Cavalry",
         "slot": "Chest (Health)",
-        "lvC": 0,
+        "lvC": 30,
         "lvT": 0,
         "mC": 1,
         "mT": 0,
@@ -1217,7 +1256,7 @@
       {
         "type": "Cavalry",
         "slot": "Boots (Lethality)",
-        "lvC": 93,
+        "lvC": 100,
         "lvT": 0,
         "mC": 6,
         "mT": 0,
@@ -1241,7 +1280,7 @@
       {
         "type": "Archer",
         "slot": "Gloves (Health)",
-        "lvC": 0,
+        "lvC": 35,
         "lvT": 0,
         "mC": 2,
         "mT": 0,
@@ -1253,7 +1292,7 @@
       {
         "type": "Archer",
         "slot": "Chest (Health)",
-        "lvC": 30,
+        "lvC": 35,
         "lvT": 0,
         "mC": 3,
         "mT": 0,
@@ -1294,13 +1333,13 @@
     "rows": [
       {
         "type": "Cavalry",
-        "lvl": 2,
+        "lvl": 3,
         "tgt": 0,
         "st": 0
       },
       {
         "type": "Cavalry",
-        "lvl": 2,
+        "lvl": 3,
         "tgt": 0,
         "st": 0
       },
@@ -1441,42 +1480,42 @@
   "buildings": [
     {
       "n": "Town Center",
-      "stepIdx": 0,
+      "stepIdx": 3,
       "note": "METRONOME — raise one tier to uncap the rest"
     },
     {
       "n": "Range",
-      "stepIdx": 0,
+      "stepIdx": 2,
       "note": "Archer line — your main combat"
     },
     {
       "n": "War Academy",
-      "stepIdx": 0,
+      "stepIdx": 3,
       "note": "Research speed + T11 gate"
     },
     {
       "n": "Embassy",
-      "stepIdx": 0,
+      "stepIdx": 3,
       "note": "Rally/garrison capacity — events"
     },
     {
       "n": "Command Center",
-      "stepIdx": 0,
+      "stepIdx": 3,
       "note": "March capacity — rally contribution"
     },
     {
       "n": "Barracks",
-      "stepIdx": 0,
+      "stepIdx": 3,
       "note": "Infantry tanks"
     },
     {
       "n": "Stable",
-      "stepIdx": 0,
+      "stepIdx": 2,
       "note": "Cavalry (off-focus) — defer"
     },
     {
       "n": "Infirmary",
-      "stepIdx": 0,
+      "stepIdx": 2,
       "note": "Healing sustain — defer, big"
     }
   ],
