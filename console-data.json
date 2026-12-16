@@ -1107,7 +1107,7 @@
     {
       "n": "Yang",
       "need": 300,
-      "have": 20,
+      "have": 35,
       "pos": 27,
       "tgt": 30,
       "rally": true
@@ -1141,7 +1141,7 @@
     {
       "n": "Diego",
       "need": 0,
-      "have": 109,
+      "have": 183,
       "pos": 0,
       "tgt": 30,
       "note": "Gen 8 — S for KvK lead. Roulette hero (fan guides; check in game): spins give his shards, so General shards go to Luna. Goal 5★ after Luna",
@@ -1151,7 +1151,7 @@
     {
       "n": "Liz",
       "need": 0,
-      "have": 19,
+      "have": 21,
       "pos": 8,
       "tgt": 30,
       "note": "Gen 8 — mainly garrison. Own shards only. Stop at 4★",
@@ -2063,7 +2063,7 @@
     }
   ],
   "tg": {
-    "have": 415,
+    "have": 416,
     "need": 486,
     "ttgHave": 9,
     "ttgNeed": 54
@@ -2071,7 +2071,7 @@
   "govGear": {
     "targetIdx": 57,
     "have": {
-      "satin": 164870,
+      "satin": 164950,
       "threads": 2621,
       "vision": 1002
     },
@@ -2171,7 +2171,7 @@
     ]
   },
   "ui": {
-    "tab": "Home",
+    "tab": "Data",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2222,7 +2222,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Power": true
+      "Shards": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -2591,7 +2591,7 @@
     "targetLvl": 22,
     "have": {
       "guides": 548,
-      "designs": 584
+      "designs": 629
     },
     "rows": [
       {
@@ -4731,8 +4731,8 @@
       "food": 141560,
       "manuals": 2767,
       "potions": 237,
-      "tmCommon": 122,
-      "tmAdv": 8,
+      "tmCommon": 124,
+      "tmAdv": 9,
       "medals": 91
     },
     "rows": [
@@ -4822,7 +4822,7 @@
       }
     ]
   },
-  "shardGeneral": 620,
+  "shardGeneral": 635,
   "shardRallySet": true,
   "eventTicks": {
     "key": "Wavebound Voyage|2026-10-20",
@@ -4975,9 +4975,9 @@
       "got": {
         "2026-10": 608,
         "2026-11": 46516,
-        "2026-12": 5475
+        "2026-12": 6098
       },
-      "seen": 584,
+      "seen": 629,
       "log": {
         "2026-11-17": 261,
         "2026-11-16": 181,
@@ -5006,7 +5006,7 @@
         "2026-12-11": 353,
         "2026-12-12": 500,
         "2026-12-13": 505,
-        "2026-12-16": 584,
+        "2026-12-16": 629,
         "2026-12-15": 584,
         "2026-12-14": 522
       }
@@ -5057,9 +5057,9 @@
       "got": {
         "2026-10": 358,
         "2026-11": 3225,
-        "2026-12": 5782
+        "2026-12": 6411
       },
-      "seen": 620,
+      "seen": 635,
       "log": {
         "2026-11-17": 256,
         "2026-11-16": 231,
@@ -5088,7 +5088,7 @@
         "2026-12-11": 545,
         "2026-12-12": 572,
         "2026-12-13": 540,
-        "2026-12-16": 620,
+        "2026-12-16": 635,
         "2026-12-15": 620,
         "2026-12-14": 595
       }
@@ -5306,13 +5306,13 @@
       "m:Lucky chests": 90,
       "m:Custom Mythic chests": 0,
       "threads": 2621,
-      "m:Satin": 164870,
+      "m:Satin": 164950,
       "m:Vision": 1002,
-      "designs": 584,
+      "designs": 629,
       "m:Guides": 548,
       "m:Master Emblems": 16,
       "m:Skill books": 3340,
-      "m:Truegold": 415,
+      "m:Truegold": 416,
       "m:Tempered TG": 9,
       "m:TG Dust": 1941,
       "m:Gold": 1460000,
