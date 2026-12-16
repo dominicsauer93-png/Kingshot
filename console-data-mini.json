@@ -5,7 +5,7 @@
     "power": "111512186",
     "vip": "7",
     "spender": "Free to play (F2P) — no money spent",
-    "goal": "",
+    "goal": "Resource store + push in events when the alliance needs it",
     "dayAnchor": "2025-09-19"
   },
   "dust": {
@@ -487,44 +487,7 @@
       }
     ]
   },
-  "packs": [
-    {
-      "t": "2nd construction queue",
-      "aud": 4.99,
-      "kind": "once",
-      "note": "Permanent — doubles building speed",
-      "d": false
-    },
-    {
-      "t": "Ultra Value Monthly Card",
-      "aud": 14.99,
-      "first": 7.99,
-      "kind": "month",
-      "note": "Daily gems + Stamina + 30 days VIP — best value",
-      "d": false
-    },
-    {
-      "t": "Weekly Benefits Card",
-      "aud": 7.99,
-      "kind": "week",
-      "note": "Governor gear materials + speedups",
-      "d": false
-    },
-    {
-      "t": "Extra march queue",
-      "aud": 5.99,
-      "kind": "once",
-      "note": "Permanent — more gathering and rallies",
-      "d": false
-    },
-    {
-      "t": "Intel Monthly Card",
-      "aud": 7.99,
-      "kind": "month",
-      "note": "Steady extras if you log in daily",
-      "d": false
-    }
-  ],
+  "packs": [],
   "trackFarm": [],
   "gather": {
     "cap": 14000000,
