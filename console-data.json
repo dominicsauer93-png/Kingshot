@@ -2212,7 +2212,7 @@
       "Plan": "Shop guide",
       "Heroes": "Hero Gear",
       "Shop": "Paid",
-      "Governor": "Masters",
+      "Governor": "Pets",
       "Progress": "Overview",
       "Town": "Buildings"
     },
@@ -2222,7 +2222,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Bag": true
+      "Pets": true
     },
     "tierAll": false,
     "progKey": "power",
