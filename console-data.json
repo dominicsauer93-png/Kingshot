@@ -9,7 +9,7 @@
     "dayAnchor": "2025-06-14"
   },
   "dust": {
-    "current": 1900,
+    "current": 1930,
     "target": 3582,
     "gold": 1400000
   },
@@ -2222,7 +2222,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Bag": true
+      "Res": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -5372,8 +5372,8 @@
       "m:Master Emblems": 16,
       "m:Skill books": 3340,
       "m:Truegold": 409,
-      "m:Tempered TG": 7,
-      "m:TG Dust": 1900,
+      "m:Tempered TG": 9,
+      "m:TG Dust": 1930,
       "m:Gold": 1400000,
       "m:Gems": 370876
     }
