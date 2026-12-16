@@ -638,7 +638,7 @@ const PET_SKILL={"Alpha Black Panther":["+8% Squad Lethality for 2h now (9% afte
   "Great Moose":["+110,000 Rally Capacity for 2h now (+10,000 each advance: 120,000 after Lv 70 … 150,000 after Lv 100)",3,"you lead rallies — more troops in every rally"],
   "Mighty Bison":["+10,500 Squad Capacity for 2h now (12,000 after its Lv 80 advance, 13,500 after 90, 15,000 after 100)",4,"more troops in every march"],
   "Ironclad War Bear":["−5% enemy Squad Defense for 2h now (6% after its Lv 60 advance, +1% each advance, 10% after Lv 100)",5,"works like extra damage"],
-  "Giant Rhino":["+Squad Attack for 2h: 7% after its Lv 70 advance, +1% each advance, 10% after Lv 100",6,"good, but Attack < Lethality/Health"],
+  "Giant Rhino":["+6% Squad Attack for 2h now (7% after its Lv 70 advance, +1% each advance, 10% after Lv 100)",6,"good, but Attack < Lethality/Health"],
   "Regal White Lion":["+5% Squad Defense for 2h now (6% after its Lv 60 advance, +1% each advance, 10% after Lv 100)",7,"defensive, lowest-value stat"],
   "Grizzly Bear":["The Howler: +25% March Speed, −4% enemy Lethality for 2h (27% / 4.5% after its Lv 70 advance, 30% / 5% after Lv 80)",8,"use just before rallies / KvK fights"],"Lion":["Gift of the King: free Badland item (cooldown 1d 3h; 23h after its Lv 80 advance)",9,"no combat buff — claim it each time"],"Cheetah":["Finds 450 Pet Food a day (500 after its Lv 70 advance)",10,"older pet, max 70"],
   "Moose":["−5% enemy Squad Health for 2h once its Lv 70 advance is done",11,""],"Bison":["Instantly finishes the next gathering tile (cooldown 19h; 15h after its Lv 60 advance)",12,""],"Lynx":["",13,""],"Gray Wolf":["",14,""]};
