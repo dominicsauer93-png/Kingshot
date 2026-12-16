@@ -2171,7 +2171,7 @@
     ]
   },
   "ui": {
-    "tab": "Data",
+    "tab": "Home",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -4728,7 +4728,7 @@
   "masterNotesV": 2,
   "pets": {
     "have": {
-      "food": 141560,
+      "food": 151210,
       "manuals": 2767,
       "potions": 237,
       "tmCommon": 124,
@@ -4800,7 +4800,8 @@
         "n": "Great Moose",
         "lvl": 60,
         "tgt": 70,
-        "max": 100
+        "max": 100,
+        "advAt": 60
       },
       {
         "n": "Ironclad War Elephant",
