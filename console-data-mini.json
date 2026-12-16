@@ -1522,10 +1522,10 @@
   "pets": {
     "have": {
       "food": 0,
-      "manuals": 157,
-      "potions": 16,
+      "manuals": 409,
+      "potions": 43,
       "medals": 41,
-      "tmCommon": 200,
+      "tmCommon": 261,
       "tmAdv": 6
     },
     "rows": []
