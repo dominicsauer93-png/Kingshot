@@ -4355,8 +4355,8 @@
     {
       "n": "Alliance Championship",
       "date": "2026-12-14",
-      "every": 14,
-      "len": 4,
+      "every": 7,
+      "len": 7,
       "time": "",
       "note": "12–18 Oct (UTC). Shop: Master Emblems first. Repeat pattern not confirmed — update with the next date.",
       "endOpen": true
@@ -4381,9 +4381,9 @@
     },
     {
       "n": "Swordland Showdown",
-      "date": "2026-11-09",
+      "date": "2026-12-21",
       "every": 14,
-      "len": 4,
+      "len": 7,
       "time": "",
       "note": "12–18 Oct (UTC). Swordland Shop: Artisan's Vision first. Rewards include Mythic Gear + a chest.",
       "imp": "high",
@@ -4392,8 +4392,8 @@
     {
       "n": "Sanctuary Battle",
       "date": "2026-12-15",
-      "every": 14,
-      "len": 3,
+      "every": 7,
+      "len": 4,
       "time": "",
       "note": "13–16 Oct (UTC). Alliance fight for Sanctuaries. Rewards include Thrud shards + books.",
       "endOpen": true
