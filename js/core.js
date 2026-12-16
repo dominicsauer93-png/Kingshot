@@ -633,15 +633,15 @@ const PET_INFO={"Gray Wolf":{gen:1,max:50,t:"g1a"},"Lynx":{gen:1,max:60,t:"g1b"}
   "Lion":{gen:3,max:80,t:"g3"},"Grizzly Bear":{gen:3,max:80,t:"g3"},"Mighty Bison":{gen:4,max:100,t:"g4"},"Giant Rhino":{gen:4,max:100,t:"g4"},
   "Alpha Black Panther":{gen:5,max:100,t:"g4"},"Great Moose":{gen:5,max:100,t:"g4"},"Regal White Lion":{gen:6,max:100,t:"g4"},"Ironclad War Elephant":{gen:6,max:100,t:"g4"},"Ironclad War Bear":{gen:7,max:100,t:"g4"}};
 // what each pet does for your fights (active 2-hour skill) and upgrade priority for a Lethality/Health combat build
-const PET_SKILL={"Alpha Black Panther":["+10% Troop Lethality",1,"Lethality is your main goal"],
-  "Ironclad War Elephant":["+10% Squad Health",2,"Health is your weakest stat"],
-  "Great Moose":["+150,000 Rally Capacity",3,"you lead rallies — more troops in every rally"],
-  "Mighty Bison":["+15,000 Squad Capacity",4,"more troops in every march"],
-  "Ironclad War Bear":["−10% enemy Defense",5,"works like extra damage"],
-  "Giant Rhino":["+10% Squad Attack",6,"good, but Attack < Lethality/Health"],
-  "Regal White Lion":["+10% Squad Defense",7,"defensive, lowest-value stat"],
-  "Grizzly Bear":["The Howler: +25% March Speed, −4% enemy Lethality for 2h",8,"use just before rallies / KvK fights"],"Lion":["Gift of the King: free Badland item every ~31h",9,"no combat buff — claim it each time, don't level it"],"Cheetah":["",10,"older pet, max 70"],
-  "Moose":["−3% enemy Squad Health",11,""],"Bison":["",12,""],"Lynx":["",13,""],"Gray Wolf":["",14,""]};
+const PET_SKILL={"Alpha Black Panther":["+8% Squad Lethality for 2h now (9% after its Lv 90 advance, 10% after Lv 100)",1,"Lethality is your main goal"],
+  "Ironclad War Elephant":["+6% Squad Health for 2h now (7% after its Lv 70 advance, +1% each advance, 10% after Lv 100)",2,"Health is your weakest stat"],
+  "Great Moose":["+110,000 Rally Capacity for 2h now (+10,000 each advance: 120,000 after Lv 70 … 150,000 after Lv 100)",3,"you lead rallies — more troops in every rally"],
+  "Mighty Bison":["+10,500 Squad Capacity for 2h now (12,000 after its Lv 80 advance, 13,500 after 90, 15,000 after 100)",4,"more troops in every march"],
+  "Ironclad War Bear":["−5% enemy Squad Defense for 2h now (6% after its Lv 60 advance, +1% each advance, 10% after Lv 100)",5,"works like extra damage"],
+  "Giant Rhino":["+6% Squad Attack for 2h now (7% after its Lv 70 advance, +1% each advance, 10% after Lv 100)",6,"good, but Attack < Lethality/Health"],
+  "Regal White Lion":["+5% Squad Defense for 2h now (6% after its Lv 60 advance, +1% each advance, 10% after Lv 100)",7,"defensive, lowest-value stat"],
+  "Grizzly Bear":["The Howler: +25% March Speed, −4% enemy Lethality for 2h (27% / 4.5% after its Lv 70 advance, 30% / 5% after Lv 80)",8,"use just before rallies / KvK fights"],"Lion":["Gift of the King: free Badland item (cooldown 1d 3h; 23h after its Lv 80 advance)",9,"no combat buff — claim it each time"],"Cheetah":["Finds 450 Pet Food a day (500 after its Lv 70 advance)",10,"older pet, max 70"],
+  "Moose":["−5% enemy Squad Health for 2h once its Lv 70 advance is done",11,""],"Bison":["Instantly finishes the next gathering tile (cooldown 19h; 15h after its Lv 60 advance)",12,""],"Lynx":["",13,""],"Gray Wolf":["",14,""]};
 const petRank=r=>(PET_SKILL[r.n]||[,99])[1];
 function petFoodAt(T,lv){ // cumulative food to reach level lv (linear inside a 10-level band)
   let prevL=0, prevF=0;
@@ -652,11 +652,12 @@ function petCost(r){ // cost from current level to target (or max)
   const info=PET_INFO[r.n]; if(!info) return null;
   const T=PET_T[info.t], lv=num(r.lvl), goal=Math.min(num(r.tgt)||num(r.max)||info.max, info.max);
   const c={food:0,manuals:0,potions:0,medals:0,kvk:0,ab:0,exact:lv%10===0};
-  if(goal<=lv) return c;
+  const atMax=lv===info.max&&goal===lv; // even at max level the game asks for one last advance (unlocks the next skill level — Bison/Moose screens, 16 Dec)
+  if(goal<lv||(goal===lv&&!atMax)) return c;
   c.food=Math.max(0,Math.round(petFoodAt(T,goal)-petFoodAt(T,lv)));
   // an advance row L is paid AT level L to break that cap (game check 15 Dec: Panther at Lv 90 needs the 'Advance to 90' row — 585/115/80)
   const advDone=lv%10===0&&num(r.advAt)===lv; // the advance at this level is already done (ticked by Dom)
-  T.forEach(([L,,m,p,md,k,ab])=>{ if(L>=lv&&L<goal&&!(advDone&&L===lv)){ c.manuals+=m; c.potions+=p; c.medals+=md; c.kvk+=k; c.ab+=ab; } });
+  T.forEach(([L,,m,p,md,k,ab])=>{ if(((L>=lv&&L<goal)||(atMax&&L===lv))&&!(advDone&&L===lv)){ c.manuals+=m; c.potions+=p; c.medals+=md; c.kvk+=k; c.ab+=ab; } });
   return c;
 }
 
