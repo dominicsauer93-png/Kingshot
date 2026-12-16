@@ -636,7 +636,7 @@ const PET_INFO={"Gray Wolf":{gen:1,max:50,t:"g1a"},"Lynx":{gen:1,max:60,t:"g1b"}
 const PET_SKILL={"Alpha Black Panther":["+10% Troop Lethality",1,"Lethality is your main goal"],
   "Ironclad War Elephant":["+10% Squad Health",2,"Health is your weakest stat"],
   "Great Moose":["+150,000 Rally Capacity",3,"you lead rallies — more troops in every rally"],
-  "Mighty Bison":["+15,000 Squad Capacity",4,"more troops in every march"],
+  "Mighty Bison":["+10,500 Squad Capacity for 2h now (12,000 after its Lv 80 advance, 13,500 after 90, 15,000 after 100)",4,"more troops in every march"],
   "Ironclad War Bear":["−10% enemy Defense",5,"works like extra damage"],
   "Giant Rhino":["+Squad Attack for 2h: 7% after its Lv 70 advance, +1% each advance, 10% after Lv 100",6,"good, but Attack < Lethality/Health"],
   "Regal White Lion":["+10% Squad Defense",7,"defensive, lowest-value stat"],
