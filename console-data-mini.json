@@ -1139,11 +1139,11 @@
     ]
   },
   "ui": {
-    "tab": "Data",
+    "tab": "Upgrade",
     "collapsed": {},
     "density": "comfortable",
     "sub": {
-      "Data": "Sync",
+      "Data": "Account",
       "Heroes": "Formations"
     },
     "bvPick": [
