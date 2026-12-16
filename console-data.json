@@ -1437,7 +1437,7 @@
       "lvlCost": 40,
       "skills": [
         {
-          "l": 3,
+          "l": 4,
           "t": "g"
         },
         {
@@ -1455,8 +1455,8 @@
       ],
       "note": "Calculating Strategist — KvK master\nTarget (Blackted guide, low spender): Lv20 1/1/0/0 → Lv40 1/6/1/1. Priority: Skill 2 only.\nYou: level 20, 3/0/0/0.\nNEXT: unlock Skill 2 Meritocracy (free at Lv20 — check it shows Lv1), level 20 → 40, then Skill 2 → 6 (+30 Kingdom Coins, +2 KvK shop item types — about 1,000 Manuscripts a shop reset). Skills 3–4 to their free Lv1 at level 40 only.\nThen (you lead KvK rallies): Skill 4 Combined Arms (+7,500 → +150,000 KvK rally capacity) and Skill 3 Combat Fervor (+1.5% → +30% KvK Lethality/Health) — big Manuscript sinks, fed by Catherine's chests. Order #5.\nTalent Battlefield Insight: KvK battle phase Attack/Defense +6% at Lv20, +12% at Lv40, +30% max (free, levels with affinity). Research: Squads' Lethality.\nCosts (skill pages, 14 Dec): Skill 1 Oration (KvK Prep points +2% a level) and Skill 2 Meritocracy (Kingdom Coins + shop items) = 500×(n−1) Manuscripts. Meritocracy unlocks at Affinity 20, so it should be Lv 1 now — check in game (app shows locked). Skill 2 1→6 = 7,500 (Lv 5 needs Affinity 40). Skill 3 Combat Fervor (KvK battle +1.5% Lethality + Health a level, unlocks Affinity 30) and Skill 4 Combined Arms (KvK rally capacity +7,500 a level, unlocks Affinity 40): 2→3→4 = 800, 1,500, 2,200. Talent Battlefield Insight (free, affinity): KvK battle Attack + Defense up to +30%. Emblems: 40 for Lv 20 → 30, 60 for 30 → 40.\nDom 14 Dec: only Skill 1 is unlocked. Skill 2 needs Acquaintance 2 (the Lv 20 class, 40 Emblems) first.",
       "bookNext": {
-        "what": "Skill 1 Oration 3 → 4",
-        "books": 1500
+        "what": "",
+        "books": ""
       },
       "lvlCostFor": 1
     }
@@ -2171,7 +2171,7 @@
     ]
   },
   "ui": {
-    "tab": "Data",
+    "tab": "Heroes",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2212,7 +2212,7 @@
       "Plan": "Shop guide",
       "Heroes": "Shards",
       "Shop": "Free shops",
-      "Governor": "Masters",
+      "Governor": "Pets",
       "Progress": "Overview",
       "Town": "Research"
     },
@@ -5810,10 +5810,10 @@
     "rate": "",
     "seen": "2026-11-09",
     "study": {
-      "m": "Olander",
-      "skill": 1,
-      "what": "Skill 1 Oration 3 → 4",
-      "ends": 1797446506900
+      "m": "Wilson",
+      "skill": 3,
+      "ends": 1797549260200,
+      "what": "Growth skill 3"
     }
   },
   "formations": [
