@@ -9,9 +9,9 @@
     "dayAnchor": "2025-06-14"
   },
   "dust": {
-    "current": 2006,
+    "current": 2081,
     "target": 3582,
-    "gold": 1460000
+    "gold": 1360
   },
   "nodes": [
     {
@@ -2063,7 +2063,7 @@
     }
   ],
   "tg": {
-    "have": 416,
+    "have": 461,
     "need": 486,
     "ttgHave": 9,
     "ttgNeed": 54
@@ -2071,9 +2071,9 @@
   "govGear": {
     "targetIdx": 57,
     "have": {
-      "satin": 181150,
-      "threads": 2733,
-      "vision": 1030
+      "satin": 190322,
+      "threads": 2882,
+      "vision": 1031
     },
     "pieces": [
       {
@@ -2171,7 +2171,7 @@
     ]
   },
   "ui": {
-    "tab": "Heroes",
+    "tab": "Data",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2206,7 +2206,7 @@
     },
     "sub": {
       "Rally": "Heroes",
-      "Data": "Sync",
+      "Data": "Update all",
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
@@ -2222,7 +2222,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Masters": true
+      "Bag": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -4958,9 +4958,9 @@
       "got": {
         "2026-10": 580,
         "2026-11": 8531,
-        "2026-12": 15534
+        "2026-12": 18414
       },
-      "seen": 2733,
+      "seen": 2882,
       "log": {
         "2026-11-17": 549,
         "2026-11-16": 509,
@@ -4989,7 +4989,7 @@
         "2026-12-09": 345,
         "2026-12-11": 365,
         "2026-12-12": 375,
-        "2026-12-16": 2733,
+        "2026-12-16": 2882,
         "2026-12-15": 2397,
         "2026-12-14": 1772
       }
@@ -5320,26 +5320,26 @@
     }
   ],
   "bagCheck": {
-    "d": "2026-12-16",
+    "d": "2026-12-17",
     "v": {
       "gen": 635,
       "mg": 13,
       "mith": 35,
       "fh": 997,
       "m:Gear XP": 0,
-      "m:Lucky chests": 90,
+      "m:Lucky chests": 93,
       "m:Custom Mythic chests": 0,
-      "threads": 2733,
-      "m:Satin": 181150,
-      "m:Vision": 946,
+      "threads": 2882,
+      "m:Satin": 190322,
+      "m:Vision": 1031,
       "designs": 629,
       "m:Guides": 548,
-      "m:Master Emblems": 16,
-      "m:Skill books": 3340,
-      "m:Truegold": 416,
+      "m:Master Emblems": 17,
+      "m:Skill books": 5135,
+      "m:Truegold": 461,
       "m:Tempered TG": 9,
-      "m:TG Dust": 2006,
-      "m:Gold": 1460000,
+      "m:TG Dust": 2081,
+      "m:Gold": 1360,
       "m:Gems": 370876
     }
   },
