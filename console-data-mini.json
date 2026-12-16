@@ -1,9 +1,9 @@
 {
   "account": {
-    "tc": "",
+    "tc": "Truegold Lv. 3",
     "day": "",
-    "power": "",
-    "vip": "",
+    "power": "111512186",
+    "vip": "7",
     "spender": "",
     "goal": "",
     "dayAnchor": "2025-09-19"
@@ -529,9 +529,9 @@
   "gather": {
     "cap": 14000000,
     "base": 427680,
-    "bonus": "",
-    "bonusStone": "",
-    "bonusIron": "",
+    "bonus": 285,
+    "bonusStone": 284.5,
+    "bonusIron": 284.5,
     "boostOn": false,
     "marches": 5,
     "runs": 3
@@ -539,73 +539,117 @@
   "pillars": [
     {
       "name": "Building",
-      "v": 6226441,
-      "b": 0,
-      "g": ""
+      "v": 6351573,
+      "b": 6173537,
+      "g": "S",
+      "pct": 89
     },
     {
       "name": "Troop",
-      "v": 28132354,
-      "b": 0,
-      "g": ""
+      "v": 31785722,
+      "b": 67082415,
+      "g": "C",
+      "pct": 89
     },
     {
       "name": "Hero",
-      "v": 22066284,
-      "b": 0,
-      "g": ""
+      "v": 22341759,
+      "b": 14801923,
+      "g": "SS",
+      "pct": 92
     },
     {
       "name": "Hero Gear",
-      "v": 4458999,
-      "b": 0,
-      "g": ""
+      "v": 5317637,
+      "b": 6501062,
+      "g": "A",
+      "pct": 86
     },
     {
       "name": "Governor Gear",
       "v": 5867040,
-      "b": 0,
-      "g": ""
+      "b": 5338720,
+      "g": "S",
+      "pct": 89
     },
     {
       "name": "Governor Charm",
-      "v": 6744000,
-      "b": 0,
-      "g": ""
+      "v": 6908000,
+      "b": 6363660,
+      "g": "S",
+      "pct": 90
     },
     {
       "name": "Tech",
-      "v": 6966795,
-      "b": 0,
-      "g": ""
+      "v": 6971475,
+      "b": 4919093,
+      "g": "SS",
+      "pct": 89
     },
     {
       "name": "Pet",
       "v": 13996680,
-      "b": 0,
-      "g": ""
+      "b": 25015288,
+      "g": "B",
+      "pct": 90
     },
     {
       "name": "Master",
-      "v": 11896700,
-      "b": 0,
-      "g": ""
+      "v": 11972300,
+      "b": 45930800,
+      "g": "D",
+      "pct": 62
     }
   ],
   "combat": {
-    "attW": 0,
-    "attL": 0,
-    "defW": 0,
-    "defL": 0,
+    "attW": 86,
+    "attL": 27,
+    "defW": 6,
+    "defL": 10,
     "leth": 0,
     "hp": 0,
-    "mil": {},
-    "troops": {
-      "inf": {},
-      "cav": {},
-      "arc": {}
+    "mil": {
+      "queue": 5,
+      "deploy": 95700,
+      "march": 5,
+      "trainCap": 1008,
+      "trainSpd": 203.5,
+      "healSpd": 468.8,
+      "sqAtt": 245.3,
+      "sqDef": 235.4
     },
-    "city": {}
+    "troops": {
+      "inf": {
+        "att": 160.5,
+        "def": 150.5,
+        "hp": 210.0,
+        "leth": 208.3
+      },
+      "cav": {
+        "att": 138.8,
+        "def": 134.0,
+        "hp": 187.8,
+        "leth": 188.9
+      },
+      "arc": {
+        "att": 162.5,
+        "def": 155.2,
+        "hp": 216.9,
+        "leth": 216.7
+      }
+    },
+    "city": {
+      "defAtt": 0,
+      "defDef": 0,
+      "terAtt": 10,
+      "terDef": 10
+    },
+    "wins": 92,
+    "losses": 37,
+    "scouts": 9,
+    "kills": 849991,
+    "troopLosses": 665092,
+    "statsDate": "2026-12-16"
   },
   "resources": [
     {
@@ -1477,15 +1521,17 @@
     {
       "d": "2026-12-16",
       "v": {
-        "p:Building": 6226441,
-        "p:Troop": 28132354,
-        "p:Hero": 22066284,
-        "p:Hero Gear": 4458999,
+        "p:Building": 6351573,
+        "p:Troop": 31785722,
+        "p:Hero": 22341759,
+        "p:Hero Gear": 5317637,
         "p:Governor Gear": 5867040,
-        "p:Governor Charm": 6744000,
-        "p:Tech": 6966795,
+        "p:Governor Charm": 6908000,
+        "p:Tech": 6971475,
         "p:Pet": 13996680,
-        "p:Master": 11896700
+        "p:Master": 11972300,
+        "power": 111512186,
+        "kills": 849991
       }
     }
   ],
