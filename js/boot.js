@@ -76,9 +76,14 @@ function renderUpdate(){
     const p=document.createElement("p"); p.className="qnote"; p.textContent="Gold number = at max. Hover or long-press a box to see its max."; b.append(p); });
   group("Shards","Gold hero shards","shards in hand",b=>{
     b.append(ls([{type:"num",label:"General Mythic shards",aria:"General Mythic shards",value:state.shardGeneral||0,get:()=>state.shardGeneral||0,set:v=>state.shardGeneral=v,d:4}]));
-    b.append(mx([[{h:"Stars"},{h:"Shards"}]],state.goldShards.map(r=>({h:`${heroAvSm(r.n)}<span>${esc(r.n||"Hero")}</span>`,cells:[
+    // newest season first (S8 → S1); heroes already at 5★ max are hidden (nothing left to update)
+    const SEAS={Diego:8,Liz:8,Luna:8,Ava:7,"Wee & Woo":7,Charles:7,Triton:6,Sophia:6,Yang:6,"Long Fei":5,Thrud:5,Vivian:5,Margot:4,Rosa:4,Alcar:4,Eric:3,Petra:3,Jaeger:3,Zoe:2,Hilde:2,Marlin:2,Helga:1,Jabel:1,Amadeus:1,Saul:1};
+    const maxed=r=>hasStars(r)&&num(r.pos)>=SHARD_MAX;
+    const G=state.goldShards.map((r,i)=>[r,i]).filter(([r])=>!maxed(r)).sort((a,c)=>((SEAS[c[0].n]||0)-(SEAS[a[0].n]||0))||a[1]-c[1]).map(([r])=>r);
+    b.append(mx([[{h:"Stars"},{h:"Shards"}]],G.map(r=>({h:`${heroAvSm(r.n)}<span>${esc(r.n||"Hero")}</span>`,cells:[
       {type:"select",aria:`${r.n} star tier`,value:hasStars(r)?String(num(r.pos)):"",options:(hasStars(r)?[]:[["","—"]]).concat(STAR_OPTS),set:v=>{ r.pos=v===""?null:parseInt(v,10); if(r.tgt==null) r.tgt=SHARD_MAX; }},
-      n(`${r.n} shards`,r,"have",{d:4})]})),"hero")); });
+      n(`${r.n} shards`,r,"have",{d:4})]})),"hero"));
+    const done=state.goldShards.filter(maxed).map(r=>r.n); if(done.length){ const p=document.createElement("p"); p.className="qnote"; p.textContent="Hidden (5★ max): "+done.join(", ")+"."; b.append(p); } });
   group("Troops","Troops","current counts",b=>{
     b.append(ls(TROOP_KEYS.map(([k,l])=>L(l,state.troopCounts[k]||(state.troopCounts[k]={cur:0,tgt:0}),"cur",{d:9})))); });
   group("Buildings","Buildings","current tier",b=>{
