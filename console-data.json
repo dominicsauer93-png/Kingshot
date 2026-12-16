@@ -9,7 +9,7 @@
     "dayAnchor": "2025-06-14"
   },
   "dust": {
-    "current": 1941,
+    "current": 2006,
     "target": 3582,
     "gold": 1460000
   },
@@ -2071,9 +2071,9 @@
   "govGear": {
     "targetIdx": 57,
     "have": {
-      "satin": 164950,
-      "threads": 2621,
-      "vision": 1002
+      "satin": 181150,
+      "threads": 2733,
+      "vision": 1030
     },
     "pieces": [
       {
@@ -2171,7 +2171,7 @@
     ]
   },
   "ui": {
-    "tab": "Town",
+    "tab": "Governor",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2212,7 +2212,7 @@
       "Plan": "Shop guide",
       "Heroes": "Hero Gear",
       "Shop": "Paid",
-      "Governor": "Pets",
+      "Governor": "Masters",
       "Progress": "Overview",
       "Town": "Research"
     },
@@ -2222,7 +2222,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Pets": true
+      "Masters": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -4936,9 +4936,9 @@
       "got": {
         "2026-10": 580,
         "2026-11": 8531,
-        "2026-12": 12803
+        "2026-12": 15534
       },
-      "seen": 2621,
+      "seen": 2733,
       "log": {
         "2026-11-17": 549,
         "2026-11-16": 509,
@@ -4967,7 +4967,7 @@
         "2026-12-11": 365,
         "2026-12-12": 375,
         "2026-12-13": 972,
-        "2026-12-16": 2621,
+        "2026-12-16": 2733,
         "2026-12-15": 2397,
         "2026-12-14": 1772
       }
@@ -5307,16 +5307,16 @@
       "m:Gear XP": 0,
       "m:Lucky chests": 90,
       "m:Custom Mythic chests": 0,
-      "threads": 2621,
-      "m:Satin": 164950,
-      "m:Vision": 1002,
+      "threads": 2733,
+      "m:Satin": 181150,
+      "m:Vision": 1030,
       "designs": 629,
       "m:Guides": 548,
       "m:Master Emblems": 16,
       "m:Skill books": 3340,
       "m:Truegold": 416,
       "m:Tempered TG": 9,
-      "m:TG Dust": 1941,
+      "m:TG Dust": 2006,
       "m:Gold": 1460000,
       "m:Gems": 370876
     }
@@ -5934,8 +5934,8 @@
   "pgPending": [],
   "webMonthly": false,
   "masterRes": {
-    "emblems": 16,
-    "books": 3340,
+    "emblems": 17,
+    "books": 5135,
     "rate": "",
     "seen": "2026-11-09",
     "study": {
