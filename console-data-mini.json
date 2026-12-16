@@ -9,7 +9,7 @@
     "dayAnchor": "2025-09-19"
   },
   "dust": {
-    "current": 1602,
+    "current": 1944,
     "target": 12619,
     "gold": 5900000
   },
@@ -1166,7 +1166,7 @@
       "xp": 0,
       "fh": 223,
       "mg": 21,
-      "mith": 20
+      "mith": 29
     },
     "rows": [
       {
@@ -1316,7 +1316,7 @@
     ],
     "fhSeen": 6,
     "chests": {
-      "lucky": 0,
+      "lucky": 41,
       "custom": 0,
       "log": []
     },
@@ -1328,7 +1328,7 @@
     "targetLvl": 0,
     "have": {
       "guides": 1220,
-      "designs": 25
+      "designs": 120
     },
     "rows": [
       {
@@ -1612,7 +1612,7 @@
   "shardRallySet": true,
   "masterRes": {
     "emblems": 0,
-    "books": 0,
+    "books": 4564,
     "rate": ""
   }
 }
