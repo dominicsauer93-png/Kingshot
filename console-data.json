@@ -1074,7 +1074,7 @@
     {
       "n": "Triton",
       "need": 700,
-      "have": 33,
+      "have": 35,
       "pos": 24,
       "tgt": 30,
       "rally": false
@@ -1082,7 +1082,7 @@
     {
       "n": "Sophia",
       "need": 100,
-      "have": 40,
+      "have": 43,
       "pos": 29,
       "tgt": 30,
       "rally": false
@@ -1107,7 +1107,7 @@
     {
       "n": "Yang",
       "need": 300,
-      "have": 35,
+      "have": 39,
       "pos": 27,
       "tgt": 30,
       "rally": true
@@ -1123,7 +1123,7 @@
     {
       "n": "Vivian",
       "need": 0,
-      "have": 79,
+      "have": 90,
       "pos": 25,
       "tgt": 30,
       "rally": false
@@ -1151,7 +1151,7 @@
     {
       "n": "Liz",
       "need": 0,
-      "have": 4,
+      "have": 23,
       "pos": 8,
       "tgt": 30,
       "note": "Gen 8 — mainly garrison. Own shards only. Stop at 4★",
@@ -2171,7 +2171,7 @@
     ]
   },
   "ui": {
-    "tab": "Data",
+    "tab": "Heroes",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2210,7 +2210,7 @@
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
-      "Heroes": "Widgets",
+      "Heroes": "Formations",
       "Shop": "Paid",
       "Governor": "Masters",
       "Progress": "Overview",
