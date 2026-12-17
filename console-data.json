@@ -2171,7 +2171,7 @@
     ]
   },
   "ui": {
-    "tab": "Heroes",
+    "tab": "Town",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2214,7 +2214,7 @@
       "Shop": "Paid",
       "Governor": "Masters",
       "Progress": "Overview",
-      "Town": "Research"
+      "Town": "Resources"
     },
     "t11Open": {
       "nodes": false,
@@ -2266,15 +2266,15 @@
   },
   "troopCounts": {
     "inf": {
-      "cur": 517969,
+      "cur": 553044,
       "tgt": 1000000
     },
     "arc": {
-      "cur": 907248,
+      "cur": 911997,
       "tgt": 1000000
     },
     "cav": {
-      "cur": 475415,
+      "cur": 480969,
       "tgt": 500000
     }
   },
