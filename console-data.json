@@ -11,7 +11,7 @@
   "dust": {
     "current": 2110,
     "target": 3582,
-    "gold": 1360
+    "gold": 1370000
   },
   "nodes": [
     {
@@ -2071,9 +2071,9 @@
   "govGear": {
     "targetIdx": 57,
     "have": {
-      "satin": 192270,
-      "threads": 2842,
-      "vision": 1039
+      "satin": 217882,
+      "threads": 3083,
+      "vision": 1087
     },
     "pieces": [
       {
@@ -2171,7 +2171,7 @@
     ]
   },
   "ui": {
-    "tab": "Governor",
+    "tab": "Data",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2214,7 +2214,7 @@
       "Shop": "Paid",
       "Governor": "Masters",
       "Progress": "Overview",
-      "Town": "Resources"
+      "Town": "Research"
     },
     "t11Open": {
       "nodes": false,
@@ -2222,7 +2222,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Shards": true
+      "Charms": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -4960,9 +4960,9 @@
       "got": {
         "2026-10": 580,
         "2026-11": 8531,
-        "2026-12": 21254
+        "2026-12": 24334
       },
-      "seen": 2842,
+      "seen": 3083,
       "log": {
         "2026-11-17": 549,
         "2026-11-16": 509,
@@ -4994,7 +4994,7 @@
         "2026-12-16": 2882,
         "2026-12-15": 2397,
         "2026-12-14": 1772,
-        "2026-12-17": 2842
+        "2026-12-17": 3083
       }
     },
     "designs": {
@@ -5328,24 +5328,24 @@
   "bagCheck": {
     "d": "2026-12-17",
     "v": {
-      "gen": 635,
+      "gen": 646,
       "mg": 13,
       "mith": 35,
       "fh": 999,
       "m:Gear XP": 0,
       "m:Lucky chests": 93,
       "m:Custom Mythic chests": 0,
-      "threads": 2842,
-      "m:Satin": 192270,
-      "m:Vision": 1039,
+      "threads": 3083,
+      "m:Satin": 217882,
+      "m:Vision": 1087,
       "designs": 629,
       "m:Guides": 568,
       "m:Master Emblems": 17,
-      "m:Skill books": 5135,
+      "m:Skill books": 3335,
       "m:Truegold": 516,
       "m:Tempered TG": 12,
       "m:TG Dust": 2110,
-      "m:Gold": 1360,
+      "m:Gold": 1370000,
       "m:Gems": 370876
     }
   },
