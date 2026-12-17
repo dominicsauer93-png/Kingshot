@@ -398,7 +398,7 @@ function renderGov(){
   on("govPlanBtn",()=>openSheet({title:"Governor Gear plan",sub:"",build(f){ f.innerHTML=`<p>${planH}</p>`; }}));
   const gpl=govPlanLeft();
   if(gpl.length){ const bag={s:num(g.have.satin),t:num(g.have.threads),v:num(g.have.vision)};
-    $("#govPlan").innerHTML=`<b>Optimiser plan</b> <span class="faint">${g.planDate?"· "+esc(fd(g.planDate)):""}</span>`+gpl.map((x,i)=>{ const p=govPlanPiece(x), n=govRem(num(p.cur),x.to);
+    $("#govPlan").innerHTML=`<b>Your plan</b> <span class="faint">${g.planDate?"· "+esc(fd(g.planDate)):""}</span>`+gpl.map((x,i)=>{ const p=govPlanPiece(x), n=govRem(num(p.cur),x.to);
       const cost=[["s","Satin"],["t","Threads"],["v","Vision"]].filter(([k])=>n[k]).map(([k,l])=>{ const ok=bag[k]>=n[k]; bag[k]-=n[k]; return `<span class="${ok?"ok":"warn"}">${fmtK(n[k])} ${l} ${ok?"✓":"✗"}</span>`; }).join(" · ");
       return `<div class="hgplan"><span class="hgnum">${i+1}</span><span class="hgp-t"><b>${esc(p.name)}</b> <span class="faint">${esc(GOV_TIERS[num(p.cur)][0])} → ${esc(GOV_TIERS[x.to][0])}</span>${x.gain?` <span class="gold">+${x.gain}%</span>`:""}<br><span class="hgp-c">${cost}</span></span><button class="didit gvp-done" data-i="${i}">✓ Done</button></div>`; }).join("")+
       `<span class="u-font-size-14px faint">Tap Done after you do it in game — it spends the materials and updates the piece.</span>`;

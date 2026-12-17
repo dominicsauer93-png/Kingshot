@@ -2103,12 +2103,31 @@
     ],
     "plan": [
       {
+        "name": "Archer 1",
+        "to": 22
+      },
+      {
+        "name": "Archer 2",
+        "to": 22
+      },
+      {
+        "name": "Cav 1",
+        "to": 22
+      },
+      {
+        "name": "Cav 2",
+        "to": 22
+      },
+      {
         "name": "Inf 1",
-        "to": 21,
-        "gain": 2.55
+        "to": 23
+      },
+      {
+        "name": "Inf 2",
+        "to": 23
       }
     ],
-    "planDate": "2026-11-29"
+    "planDate": "2026-12-17"
   },
   "forecast": {
     "log": []
@@ -4718,7 +4737,7 @@
       "date": "2027-01-01",
       "every": 28,
       "time": "",
-      "note": "YOUR PLAN (1 Jan): Gov Gear (Threads) + Hero Gear (Hero Gear page › Your plan: 120 imbues, then Mastery 15). (Hero Ascension Fund already bought 15 Dec.)\n\nQuaad's KvK Prep guide, Day 5.\nBEST (green tick, spend here): Intel, Gathering, Gov Gear, Widget, Hammer (Forgehammers?), Mithril\nOK: Chest / TTG (icon row), Building (speedups), TG Dust, Research (speedups), Master Skill, Pets, Troops (speedups)\nWAIT: -\nDON'T: Emblem, Manuscript, Roulette, Hero shards, Gov Charm",
+      "note": "YOUR PLAN (1 Jan): Gov Gear — Archer 1 and 2 to Gold T2 0★ (5 steps, 178,000 Satin), then Cav 1 → Gold 3★ and Cav 2 → Gold 2★ (51,000). Infantry waits. Agreed 17 Dec; Gear page › Your plan has the order. + Hero Gear (Hero Gear page › Your plan: 120 imbues, then Mastery 15). (Hero Ascension Fund already bought 15 Dec.)\n\nQuaad's KvK Prep guide, Day 5.\nBEST (green tick, spend here): Intel, Gathering, Gov Gear, Widget, Hammer (Forgehammers?), Mithril\nOK: Chest / TTG (icon row), Building (speedups), TG Dust, Research (speedups), Master Skill, Pets, Troops (speedups)\nWAIT: -\nDON'T: Emblem, Manuscript, Roulette, Hero shards, Gov Charm",
       "len": 1
     },
     {
