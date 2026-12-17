@@ -1143,7 +1143,7 @@
     "collapsed": {},
     "density": "comfortable",
     "sub": {
-      "Data": "Reminders",
+      "Data": "Update all",
       "Heroes": "Formations",
       "Governor": "Gov Gear",
       "Town": "Research"
@@ -1154,7 +1154,7 @@
       "designs"
     ],
     "qOpen": {
-      "Res": true
+      "Bag": true
     },
     "progKey": "p:Hero",
     "t11Open": {},
