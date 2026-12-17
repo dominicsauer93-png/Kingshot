@@ -1139,7 +1139,7 @@
     ]
   },
   "ui": {
-    "tab": "Governor",
+    "tab": "Data",
     "collapsed": {},
     "density": "comfortable",
     "sub": {
@@ -1154,7 +1154,7 @@
       "designs"
     ],
     "qOpen": {
-      "Pets": true
+      "Shards": true
     },
     "progKey": "p:Hero",
     "t11Open": {},
@@ -1665,12 +1665,14 @@
     },
     "gen": {
       "since": "2026-12-05",
-      "got": {},
-      "seen": 0,
+      "got": {
+        "2026-12": 105
+      },
+      "seen": 105,
       "log": {
         "2026-12-05": 0,
         "2026-12-16": 0,
-        "2026-12-17": 0
+        "2026-12-17": 105
       }
     }
   },
@@ -1705,5 +1707,6 @@
       "m:Gold": 6350000,
       "m:Gems": 0
     }
-  }
+  },
+  "shardGeneral": 105
 }
