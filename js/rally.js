@@ -380,13 +380,16 @@ const mGateOk=m=>!num(m.bookNext&&m.bookNext.gate)||mClassDone(m)>=num(m.bookNex
 // each master's next skill step, best first; each one is checked against the whole Manuscript pool (not a running total)
 function mBookQueue(){ const pool=num(mRes().books);
   return (state.masters||[]).filter(m=>m.bookNext&&(m.bookNext.what||num(m.bookNext.books))&&!mAllMax(m)).sort((a,b)=>mastRank(a)-mastRank(b)).map(m=>{ const n=num(m.bookNext.books), g=num(m.bookNext.gate), lock=!mGateOk(m);
-    return {m,what:m.bookNext.what||"next skill",n,unk:!n,lock,gate:g,cls:M_CLASS[g/10]||("Lv "+g),ok:!!n&&!lock&&n<=pool,short:Math.max(0,n-pool)}; }); }
+    return {m,what:m.bookNext.what||"next skill",n,unk:!n,lock,gate:g,cls:M_CLASS[g/10]||("Lv "+g)}; })
+  // Plan (Dom, 17 Dec): keep enough Manuscripts back for a higher-ranked master that is only waiting on its Emblem breakthrough.
+  .map((q,i,A)=>{ const hold=A.slice(0,i).filter(h=>h.lock&&h.n).reduce((b,h)=>h.n>b.n?h:b,{n:0}), free=Math.max(0,pool-hold.n);
+    return Object.assign(q,{hold:hold.n?hold:null,ok:!!q.n&&!q.lock&&q.n<=free,held:!!q.n&&!q.lock&&q.n<=pool&&q.n>free,short:Math.max(0,q.n-free)}); }); }
 function mastBannerH(){ const R=mRes(), U=num(R.emblems), st=mStudy(), Q=mBookQueue(), M=state.masters||[], C=mFocus(), now=Date.now();
   const busy=st&&num(st.ends)>now, QF=Q.filter(q=>!st||q.m.n!==st.m), next=QF.find(q=>q.ok)||QF.find(q=>!q.lock)||QF[0]||null, nxt=next?`${esc(next.m.n)} · ${esc(next.what)}${next.unk?"":` · ${fmt(next.n)} Manuscripts`}`:"";
   const stuTitle=st?`Studying: ${esc(st.m)} · ${esc(st.what||"skill "+st.skill)}`:"Study slot is free";
   const stuLine=st?(busy?`${fmtLeft(num(st.ends)-now)} left · only one study runs at a time`:"Finished — tap to collect it and start the next one"):(next?"Start the next study now":"Nothing queued — set a next skill step on a master");
   const stuTag=st?(busy?["warn",fmtLeft(num(st.ends)-now)]:["ok","done ✓"]):["ok","free"];
-  const nextRow=next?`<button class="drow mp-r mq" data-n="${esc(next.m.n)}"><span class="dt"><b>${st&&busy?"Next study":"Start"}: ${nxt}</b><span>${next.lock?`locked — break ${esc(next.cls)} first (${fmt(mNextCost(next.m))} Emblems)`:next.unk?"check the Manuscript cost in the game, then type it on the master":next.ok?`you have the Manuscripts ✓ (${fmt(num(R.books))})`:`${fmt(next.short)} Manuscripts short`}</span></span><span class="dv ${next.ok?"ok":next.unk?"faint":"warn"}">${next.lock?"locked":next.unk?"cost ?":next.ok?"ready ✓":"short"}</span></button>`:"";
+  const nextRow=next?`<button class="drow mp-r mq" data-n="${esc(next.m.n)}"><span class="dt"><b>${st&&busy?"Next study":"Start"}: ${nxt}</b><span>${next.lock?`locked — break ${esc(next.cls)} first (${fmt(mNextCost(next.m))} Emblems)`:next.unk?"check the Manuscript cost in the game, then type it on the master":next.ok?`you have the Manuscripts ✓ (${fmt(num(R.books))})`:next.hold?`${fmt(next.short)} short — ${fmt(next.hold.n)} kept back for ${esc(next.hold.m.n)}`:`${fmt(next.short)} Manuscripts short`}</span></span><span class="dv ${next.ok?"ok":next.unk?"faint":"warn"}">${next.lock?"locked":next.unk?"cost ?":next.ok?"ready ✓":"short"}</span></button>`:"";
   let emb="";
   if(C){ const e=mEmblem(C), left=Math.max(0,e.sh-U);
     emb=`<button class="drow mp-r mq" data-n="${esc(C.n)}"><span class="dt"><b>Emblems: ${esc(C.n)} ${e.lv} → ${mNextLv(e.lv)}</b><span>${fmt(e.cost)} needed · ${fmt(e.own)} own + ${fmt(U)} shared</span></span><span class="dv ${e.st==="free"||left===0?"ok":"warn"}">${e.st==="free"||left===0?"ready ✓":`${fmt(left)} short`}</span></button>`; }
@@ -397,7 +400,7 @@ function mastBannerH(){ const R=mRes(), U=num(R.emblems), st=mStudy(), Q=mBookQu
     ${nextRow}${emb}
     <div class="mp-pool"><span><b>${fmt(U)}</b> shared Emblems</span><span><b>${fmt(num(R.books))}</b> Manuscripts</span></div>${freeRow}</div>`; }
 function mastCardH(m,idx,Q){ const info=MASTER_INFO[m.n], rk=MASTER_RANK[m.n], lv=num(m.l), e=mEmblem(m), st=mStudy(), U=num(mRes().emblems), S=Array.isArray(m.skills)?m.skills:[];
-  const isStu=st&&st.m===m.n, first=rk&&rk[0]===1, bq=Q.find(q=>q.m===m);
+  const isStu=st&&st.m===m.n, first=rk&&rk[0]===1, bq0=Q.find(q=>q.m===m), bq=bq0&&isStu&&new RegExp("^skill\\s*"+num(st.skill)+"\\b","i").test(String(bq0.what))?null:bq0;
   let emTxt, emCls;
   if(e.st==="max"){ emTxt="Kindred Soul reached ✓"; emCls="ok"; }
   else if(e.st==="unknown"){ emTxt="set the Emblem cost"; emCls="faint"; }
@@ -409,7 +412,7 @@ function mastCardH(m,idx,Q){ const info=MASTER_INFO[m.n], rk=MASTER_RANK[m.n], l
       if(!l) return `<span class="msk lock${stu}" title="Skill ${i+1} locked">🔒</span>`;
       const mx=skillIsMax(s,cap); return `<span class="msk ${cls}${mx?" max":""}${stu}" title="Skill ${i+1}${s.t==="c"?" · Combat":s.t==="g"?" · Growth":""}">${T}${mx?" MAX":`${l}<small>${cap?"/"+cap:""}</small>`}</span>`; }).join(""):`<span class="msk lock">Skills not set</span>`;
   const stuLine=isStu?`<div class="mc-bk"><span>Studying ${esc(st.what||"skill "+st.skill)}</span><b class="${num(st.ends)>Date.now()?"warn":"ok"}">${num(st.ends)>Date.now()?fmtLeft(num(st.ends)-Date.now())+" left":"done ✓"}</b></div>`:"";
-  const bkLine=bq?`<div class="mc-bk"><span>Next: ${esc(bq.what)}${bq.unk?"":` · ${fmt(bq.n)} Manuscripts`}</span><b class="${bq.ok?"ok":bq.unk?"faint":"warn"}">${bq.lock?"🔒 "+esc(bq.cls)+" first":bq.unk?"cost ?":bq.ok?"ready ✓":fmt(bq.short)+" short"}</b></div>`:"";
+  const bkLine=bq?`<div class="mc-bk"><span>Next: ${esc(bq.what)}${bq.unk?"":` · ${fmt(bq.n)} Manuscripts`}</span><b class="${bq.ok?"ok":bq.unk?"faint":"warn"}">${bq.lock?"🔒 "+esc(bq.cls)+" first":bq.unk?"cost ?":bq.ok?"ready ✓":bq.hold?fmt(bq.short)+" short (keeping "+fmt(bq.hold.n)+" for "+esc(bq.hold.m.n)+")":fmt(bq.short)+" short"}</b></div>`:"";
   return `<button class="mcard${first?" first":""}" data-i="${idx}">
     <div class="mc-h"><span class="dn${first?" go":""}">${rk?rk[0]:"·"}</span><div class="mc-t"><b>${esc(m.n)}</b><small>${info?esc(info.best):"Custom"}</small></div><div class="mc-lv"><b>${lv}</b><small>/ 100</small></div></div>
     <span class="pbar"><i class="${lv>=100?"ok":""}" style="width:${Math.min(100,lv)}%"></i></span>
@@ -436,7 +439,7 @@ function renderMasters(){
   const mp=$("#mastPlan"); if(mp){ mp.innerHTML=mastBannerH(); on("mpRes",openMastResSheet); on("mStudyBtn",openMastStudySheet);
     mp.querySelectorAll(".mq").forEach(b=>b.onclick=()=>{ const m=state.masters.find(x=>x.n===b.dataset.n); if(m) openMastSheet(m); }); }
   const mb=$("#mastBody"); mb.className="mgrid mt"; mb.removeAttribute("style");
-  mb.innerHTML=L.map(m=>mastCardH(m,state.masters.indexOf(m),Q)).join("")+`<p class="dnote mgrid-note">C = Combat skill · G = Growth skill · gold outline = being studied · tap a card to edit</p>`;
+  mb.innerHTML=`<p class="dnote mgrid-note mkey"><span class="msk c">C</span> Combat (battle stats) <span class="msk g">G</span> Growth (resources, events) <span class="msk g stu">G</span> being studied <span class="msk g max">G MAX</span> maxed <span class="msk lock">🔒</span> locked · number = upgrade order · tap a card to edit</p>`+L.map(m=>mastCardH(m,state.masters.indexOf(m),Q)).join("");
   bindAll(mb,".mcard",b=>openMastSheet(state.masters[+b.dataset.i]));
   on("addMast",()=>{ const m={n:"New master "+(state.masters.length+1),l:"0",note:""}; state.masters.push(m); afterEdit(); openMastSheet(m); });
 }
