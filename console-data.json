@@ -780,9 +780,9 @@
     },
     {
       "name": "Troop",
-      "v": 221351146,
+      "v": 233974831,
       "b": 226297575,
-      "g": "A",
+      "g": "S",
       "pct": 95
     },
     {
@@ -817,7 +817,7 @@
       "name": "Tech",
       "v": 30006945,
       "b": 14483939,
-      "g": "SSS",
+      "g": "SS",
       "pct": 98
     },
     {
@@ -829,7 +829,7 @@
     },
     {
       "name": "Master",
-      "v": 19903000,
+      "v": 20307400,
       "b": 45930800,
       "g": "C",
       "pct": 94
@@ -2190,7 +2190,7 @@
     ]
   },
   "ui": {
-    "tab": "Heroes",
+    "tab": "Progress",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2244,7 +2244,7 @@
       "Bag": true
     },
     "tierAll": false,
-    "progKey": "power",
+    "progKey": "leth",
     "roleOpen": true,
     "heroAll": false,
     "evOpen": true,
@@ -4258,14 +4258,14 @@
         "attWR": 36.98,
         "defWR": 92.21,
         "p:Building": 9988067,
-        "p:Troop": 221351146,
+        "p:Troop": 233974831,
         "p:Hero": 34984641,
         "p:Hero Gear": 17096076,
         "p:Governor Gear": 10012320,
         "p:Governor Charm": 13864800,
         "p:Tech": 30006945,
         "p:Pet": 23976840,
-        "p:Master": 19903000,
+        "p:Master": 20307400,
         "stars": 507
       }
     }
