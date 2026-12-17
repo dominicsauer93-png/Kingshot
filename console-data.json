@@ -11,7 +11,7 @@
   "dust": {
     "current": 2110,
     "target": 3582,
-    "gold": 1370000
+    "gold": 1450000
   },
   "nodes": [
     {
@@ -2063,7 +2063,7 @@
     }
   ],
   "tg": {
-    "have": 635,
+    "have": 716,
     "need": 486,
     "ttgHave": 12,
     "ttgNeed": 54
@@ -2071,7 +2071,7 @@
   "govGear": {
     "targetIdx": 57,
     "have": {
-      "satin": 229122,
+      "satin": 229202,
       "threads": 3195,
       "vision": 1115
     },
@@ -2190,7 +2190,7 @@
     ]
   },
   "ui": {
-    "tab": "Home",
+    "tab": "Data",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2615,7 +2615,7 @@
     "targetLvl": 22,
     "have": {
       "guides": 568,
-      "designs": 629
+      "designs": 664
     },
     "rows": [
       {
@@ -4892,7 +4892,7 @@
       }
     ]
   },
-  "shardGeneral": 647,
+  "shardGeneral": 653,
   "shardRallySet": true,
   "eventTicks": {
     "key": "Wavebound Voyage|2026-10-20",
@@ -5048,9 +5048,9 @@
       "got": {
         "2026-10": 608,
         "2026-11": 46516,
-        "2026-12": 6098
+        "2026-12": 6756
       },
-      "seen": 629,
+      "seen": 664,
       "log": {
         "2026-11-17": 261,
         "2026-11-16": 181,
@@ -5082,7 +5082,7 @@
         "2026-12-15": 584,
         "2026-12-14": 522,
         "2026-12-16": 629,
-        "2026-12-17": 629
+        "2026-12-17": 664
       }
     },
     "fh": {
@@ -5132,9 +5132,9 @@
       "got": {
         "2026-10": 358,
         "2026-11": 3225,
-        "2026-12": 7692
+        "2026-12": 8339
       },
-      "seen": 647,
+      "seen": 653,
       "log": {
         "2026-11-17": 256,
         "2026-11-16": 231,
@@ -5166,7 +5166,7 @@
         "2026-12-15": 620,
         "2026-12-14": 595,
         "2026-12-16": 635,
-        "2026-12-17": 647
+        "2026-12-17": 653
       }
     }
   },
@@ -5376,26 +5376,26 @@
     }
   ],
   "bagCheck": {
-    "d": "2026-12-17",
+    "d": "2026-12-18",
     "v": {
-      "gen": 647,
-      "mg": 13,
+      "gen": 653,
+      "mg": 15,
       "mith": 35,
       "fh": 999,
       "m:Gear XP": 0,
-      "m:Lucky chests": 93,
+      "m:Lucky chests": 0,
       "m:Custom Mythic chests": 0,
       "threads": 3195,
-      "m:Satin": 229122,
+      "m:Satin": 229202,
       "m:Vision": 1115,
-      "designs": 629,
+      "designs": 664,
       "m:Guides": 568,
       "m:Master Emblems": 17,
       "m:Skill books": 3335,
-      "m:Truegold": 635,
+      "m:Truegold": 716,
       "m:Tempered TG": 12,
       "m:TG Dust": 2110,
-      "m:Gold": 1370000,
+      "m:Gold": 1450000,
       "m:Gems": 370876
     }
   },
