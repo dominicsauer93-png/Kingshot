@@ -818,6 +818,20 @@
       "need": 0,
       "have": 0,
       "rally": false
+    },
+    {
+      "n": "Helga",
+      "need": 0,
+      "have": 0,
+      "pos": null,
+      "rally": false
+    },
+    {
+      "n": "Jabel",
+      "need": 0,
+      "have": 0,
+      "pos": null,
+      "rally": false
     }
   ],
   "masters": [
