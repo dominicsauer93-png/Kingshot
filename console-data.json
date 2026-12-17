@@ -5963,14 +5963,14 @@
   "webMonthly": false,
   "masterRes": {
     "emblems": 17,
-    "books": 5135,
+    "books": 3335,
     "rate": "",
     "seen": "2026-11-09",
     "study": {
-      "m": "Wilson",
+      "m": "Cassia",
       "skill": 3,
-      "ends": 1797549260200,
-      "what": "Growth skill 3"
+      "ends": 1797901672784,
+      "what": "Combat skill 3"
     }
   },
   "formations": [
