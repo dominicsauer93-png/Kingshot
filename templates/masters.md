@@ -105,3 +105,8 @@ Order changed 14 Dec: Valora down to #7 (remaining steps cost 4,900 for small ga
 - A skill's "Affinity N" gate means the CLASS reached at master level N (Affinity 40 = Casual 1), not just the level. A master shown at Lv 60 in the app has not broken Casual 3 yet (the app's "Lv 60 → 70" Emblem cost is that breakthrough).
 - So today: Catherine Skill 3 → 3 and Wilson Skill 2 → 8 each need their Lv 60 class first (48 / 36 Emblems); Cassia Skill 4 needs Casual 1 (120); Olander Skill 2 needs Acquaintance 2 (40); Guinevere Royal Guidance 6 needs Casual 2 (60).
 - Learning XP differs per skill and per master (Dom) — not tracked as one pool in the app.
+
+## Agreed with Dom 17 Dec 2026 (replaces the 14 Dec Isnor change)
+- Order stays: 1 Catherine · 2 Wilson · 3 Cassia · 4 Olander · 5 Guinevere · 6 Isnor · 7 Valora · 8 Roman · 9 Pan · 10 Aena (Valora stays at #7).
+- Isnor: follow the guide — Skill 3 Unexpected Benefits → 5 (3,000 then 4,000), not Skill 2.
+- Manuscripts: always keep back the cost of the next step of a higher-ranked master that is only waiting on its Emblem breakthrough (now 2,100 for Wilson, which also covers Catherine's 2,000). The app does this ("kept back for …").

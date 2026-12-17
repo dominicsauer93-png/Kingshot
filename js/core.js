@@ -745,7 +745,7 @@ const MASTER_RANK={
   Cassia:[3,"Skill 4 rally capacity (800 a step), then Firepower + Commando — Attack/Defense/Lethality/Health in every battle"],
   Olander:[4,"KvK rally lead · Lv 40, then Combat Fervor + Combined Arms (800, 1,500 …)"],
   Guinevere:[5,"Swordland · Royal Guidance (1,200) or Skill 1 Relic Coins (1,800)"],
-  Isnor:[6,"Eternity's Reach · Skill 2 Survival Skills (300, 600, 900 Manuscripts)"],
+  Isnor:[6,"Eternity's Reach · Skill 3 Unexpected Benefits → 5 (Charm Designs; 3,000 then 4,000), as the guide says"],
   Valora:[7,"Nearly done for Bear · Skill 3 (4,000) then Skill 4 (900) — small gains"],
   Roman:[8,"Arena · only with spare Manuscripts"],
   Pan:[9,"Done (all skills max)"],
