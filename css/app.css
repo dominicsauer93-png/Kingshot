@@ -1550,6 +1550,8 @@
   .mgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
   @media (min-width:700px){ .mgrid{grid-template-columns:repeat(2,minmax(0,1fr))} }
   .mgrid-note{grid-column:1/-1;margin:2px 4px 0}
+  .mkey{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 4px 2px}
+  .mkey .msk{margin-left:6px}
   .mcard{display:flex;flex-direction:column;gap:8px;width:100%;min-width:0;text-align:left;padding:12px 14px;border-radius:16px;border:1.5px solid var(--line);background:var(--panel);color:var(--text);font:inherit;cursor:pointer}
   .mcard.first{border-color:var(--gold-2)}
   .mcard:active{background-color:var(--hover)}

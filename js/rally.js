@@ -436,7 +436,7 @@ function renderMasters(){
   const mp=$("#mastPlan"); if(mp){ mp.innerHTML=mastBannerH(); on("mpRes",openMastResSheet); on("mStudyBtn",openMastStudySheet);
     mp.querySelectorAll(".mq").forEach(b=>b.onclick=()=>{ const m=state.masters.find(x=>x.n===b.dataset.n); if(m) openMastSheet(m); }); }
   const mb=$("#mastBody"); mb.className="mgrid mt"; mb.removeAttribute("style");
-  mb.innerHTML=L.map(m=>mastCardH(m,state.masters.indexOf(m),Q)).join("")+`<p class="dnote mgrid-note">C = Combat skill · G = Growth skill · gold outline = being studied · tap a card to edit</p>`;
+  mb.innerHTML=`<p class="dnote mgrid-note mkey"><span class="msk c">C</span> Combat (battle stats) <span class="msk g">G</span> Growth (resources, events) <span class="msk g stu">G</span> being studied <span class="msk g max">G MAX</span> maxed <span class="msk lock">🔒</span> locked · number = upgrade order · tap a card to edit</p>`+L.map(m=>mastCardH(m,state.masters.indexOf(m),Q)).join("");
   bindAll(mb,".mcard",b=>openMastSheet(state.masters[+b.dataset.i]));
   on("addMast",()=>{ const m={n:"New master "+(state.masters.length+1),l:"0",note:""}; state.masters.push(m); afterEdit(); openMastSheet(m); });
 }
