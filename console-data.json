@@ -2171,7 +2171,7 @@
     ]
   },
   "ui": {
-    "tab": "Governor",
+    "tab": "Home",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2222,7 +2222,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Charms": true
+      "Shards": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -4846,7 +4846,7 @@
       }
     ]
   },
-  "shardGeneral": 646,
+  "shardGeneral": 647,
   "shardRallySet": true,
   "eventTicks": {
     "key": "Wavebound Voyage|2026-10-20",
@@ -5086,9 +5086,9 @@
       "got": {
         "2026-10": 358,
         "2026-11": 3225,
-        "2026-12": 7051
+        "2026-12": 7692
       },
-      "seen": 646,
+      "seen": 647,
       "log": {
         "2026-11-17": 256,
         "2026-11-16": 231,
@@ -5120,7 +5120,7 @@
         "2026-12-16": 635,
         "2026-12-15": 620,
         "2026-12-14": 595,
-        "2026-12-17": 646
+        "2026-12-17": 647
       }
     }
   },
