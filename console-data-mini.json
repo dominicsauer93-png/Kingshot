@@ -673,114 +673,150 @@
       "n": "Saul",
       "need": 900,
       "have": 0,
-      "rally": false
+      "rally": false,
+      "pos": 8,
+      "tgt": 30
     },
     {
       "n": "Amadeus",
       "need": 940,
       "have": 0,
-      "rally": false
+      "rally": false,
+      "pos": 0,
+      "tgt": 30
     },
     {
       "n": "Charles",
       "need": 463,
-      "have": 0,
-      "rally": false
+      "have": 5,
+      "rally": false,
+      "pos": 18,
+      "tgt": 30
     },
     {
       "n": "Hilde",
       "need": 740,
       "have": 0,
-      "rally": false
+      "rally": false,
+      "pos": 19,
+      "tgt": 30
     },
     {
       "n": "Marlin",
       "need": 700,
       "have": 0,
-      "rally": false
+      "rally": false,
+      "pos": 19,
+      "tgt": 30
     },
     {
       "n": "Zoe",
       "need": 600,
       "have": 0,
-      "rally": false
+      "rally": false,
+      "pos": 20,
+      "tgt": 30
     },
     {
       "n": "Jaeger",
       "need": 700,
       "have": 0,
-      "rally": false
+      "rally": false,
+      "pos": 17,
+      "tgt": 30
     },
     {
       "n": "Eric",
       "need": 700,
       "have": 0,
-      "rally": false
+      "rally": false,
+      "pos": 16,
+      "tgt": 30
     },
     {
       "n": "Rosa",
       "need": 500,
       "have": 0,
-      "rally": false
+      "rally": false,
+      "pos": 21,
+      "tgt": 30
     },
     {
       "n": "Petra",
       "need": 500,
       "have": 0,
-      "rally": false
+      "rally": false,
+      "pos": 17,
+      "tgt": 30
     },
     {
       "n": "Margot",
       "need": 700,
       "have": 0,
-      "rally": false
+      "rally": false,
+      "pos": 17,
+      "tgt": 30
     },
     {
       "n": "Alcar",
       "need": 600,
       "have": 0,
-      "rally": false
+      "rally": false,
+      "pos": 17,
+      "tgt": 30
     },
     {
       "n": "Thrud",
       "need": 800,
       "have": 0,
-      "rally": false
+      "rally": false,
+      "pos": 19,
+      "tgt": 30
     },
     {
       "n": "Triton",
       "need": 700,
-      "have": 0,
-      "rally": false
+      "have": 29,
+      "rally": false,
+      "pos": 19,
+      "tgt": 30
     },
     {
       "n": "Sophia",
       "need": 100,
       "have": 0,
-      "rally": false
+      "rally": false,
+      "pos": 19,
+      "tgt": 30
     },
     {
       "n": "Ava",
       "need": 940,
       "have": 0,
-      "rally": true
+      "rally": true,
+      "pos": 20,
+      "tgt": 30
     },
     {
       "n": "Long Fei",
       "need": 400,
-      "have": 0,
-      "rally": false
+      "have": 41,
+      "rally": false,
+      "pos": 24,
+      "tgt": 30
     },
     {
       "n": "Yang",
       "need": 300,
-      "have": 0,
-      "rally": true
+      "have": 8,
+      "rally": true,
+      "pos": 18,
+      "tgt": 30
     },
     {
       "n": "Luna",
       "need": 0,
-      "have": 0,
+      "have": 11,
       "pos": null,
       "tgt": 30,
       "soon": "2026-12-07",
@@ -790,7 +826,7 @@
     {
       "n": "Diego",
       "need": 0,
-      "have": 0,
+      "have": 123,
       "pos": null,
       "tgt": 30,
       "soon": "2026-12-07",
@@ -1526,7 +1562,8 @@
         "p:Governor Charm": 6908000,
         "p:Tech": 6971475,
         "p:Pet": 13996680,
-        "p:Master": 11972300
+        "p:Master": 11972300,
+        "stars": 308
       }
     }
   ],
