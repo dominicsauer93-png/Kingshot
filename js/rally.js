@@ -397,7 +397,7 @@ function mastBannerH(){ const R=mRes(), U=num(R.emblems), st=mStudy(), Q=mBookQu
     ${nextRow}${emb}
     <div class="mp-pool"><span><b>${fmt(U)}</b> shared Emblems</span><span><b>${fmt(num(R.books))}</b> Manuscripts</span></div>${freeRow}</div>`; }
 function mastCardH(m,idx,Q){ const info=MASTER_INFO[m.n], rk=MASTER_RANK[m.n], lv=num(m.l), e=mEmblem(m), st=mStudy(), U=num(mRes().emblems), S=Array.isArray(m.skills)?m.skills:[];
-  const isStu=st&&st.m===m.n, first=rk&&rk[0]===1, bq=Q.find(q=>q.m===m);
+  const isStu=st&&st.m===m.n, first=rk&&rk[0]===1, bq0=Q.find(q=>q.m===m), bq=bq0&&isStu&&new RegExp("^skill\\s*"+num(st.skill)+"\\b","i").test(String(bq0.what))?null:bq0;
   let emTxt, emCls;
   if(e.st==="max"){ emTxt="Kindred Soul reached ✓"; emCls="ok"; }
   else if(e.st==="unknown"){ emTxt="set the Emblem cost"; emCls="faint"; }
