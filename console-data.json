@@ -848,12 +848,12 @@
     "scouts": 31,
     "kills": 12795461,
     "troopLosses": 3066770,
-    "statsDate": "2026-12-05",
+    "statsDate": "2026-12-17",
     "mil": {
       "queue": 6,
       "deploy": 125800,
       "march": 10,
-      "trainCap": 1443,
+      "trainCap": 1463,
       "trainSpd": 247.9,
       "healSpd": 427.8,
       "sqAtt": 357.7,
@@ -886,17 +886,17 @@
       "terDef": 10
     },
     "prev": {
-      "d": "2026-11-09",
+      "d": "2026-12-05",
       "v": {
-        "wins": 958,
-        "losses": 422,
+        "wins": 1042,
+        "losses": 433,
         "attW": 213,
         "attL": 363,
-        "defW": 828,
+        "defW": 829,
         "defL": 70,
-        "scouts": 30,
-        "kills": 11233098,
-        "troopLosses": 3048960,
+        "scouts": 31,
+        "kills": 12795461,
+        "troopLosses": 3066770,
         "leth": 87,
         "hp": 78.8
       }
