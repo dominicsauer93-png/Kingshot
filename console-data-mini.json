@@ -842,6 +842,32 @@
       "soon": "2026-12-07",
       "note": "Gen 8 — mainly garrison. Own shards only. Stop at 4★",
       "rally": false
+    },
+    {
+      "n": "Wee & Woo",
+      "need": 0,
+      "have": 0,
+      "rally": true
+    },
+    {
+      "n": "Vivian",
+      "need": 0,
+      "have": 0,
+      "rally": false
+    },
+    {
+      "n": "Helga",
+      "need": 0,
+      "have": 0,
+      "pos": null,
+      "rally": false
+    },
+    {
+      "n": "Jabel",
+      "need": 0,
+      "have": 0,
+      "pos": null,
+      "rally": false
     }
   ],
   "masters": [
@@ -1506,11 +1532,102 @@
     "Sophia": {
       "type": "Cavalry"
     },
-    "Ava": {},
-    "Yang": {},
-    "Triton": {},
-    "Charles": {},
-    "Thrud": {}
+    "Ava": {
+      "type": "Cavalry"
+    },
+    "Yang": {
+      "type": "Archer"
+    },
+    "Triton": {
+      "type": "Infantry"
+    },
+    "Charles": {
+      "type": "Infantry"
+    },
+    "Thrud": {
+      "type": "Cavalry"
+    },
+    "Amadeus": {
+      "type": "Infantry"
+    },
+    "Margot": {
+      "type": "Cavalry"
+    },
+    "Petra": {
+      "type": "Cavalry"
+    },
+    "Vivian": {
+      "type": "Archer"
+    },
+    "Rosa": {
+      "type": "Archer"
+    },
+    "Long Fei": {
+      "type": "Infantry"
+    },
+    "Saul": {
+      "type": "Archer"
+    },
+    "Alcar": {
+      "type": "Infantry"
+    },
+    "Hilde": {
+      "type": "Cavalry"
+    },
+    "Zoe": {
+      "type": "Infantry"
+    },
+    "Jaeger": {
+      "type": "Archer"
+    },
+    "Eric": {
+      "type": "Infantry"
+    },
+    "Marlin": {
+      "type": "Archer"
+    },
+    "Fahd": {
+      "type": "Cavalry"
+    },
+    "Yeonwoo": {
+      "type": "Archer"
+    },
+    "Amane": {
+      "type": "Archer"
+    },
+    "Diana": {
+      "type": "Archer"
+    },
+    "Chenko": {
+      "type": "Cavalry"
+    },
+    "Gordon": {
+      "type": "Cavalry"
+    },
+    "Howard": {
+      "type": "Infantry"
+    },
+    "Quinn": {
+      "type": "Archer"
+    },
+    "Olive": {
+      "type": "Archer"
+    },
+    "Edwin": {
+      "type": "Cavalry"
+    },
+    "Seth": {
+      "type": "Infantry"
+    },
+    "Forrest": {
+      "type": "Infantry"
+    },
+    "Jabel": {
+      "type": "Cavalry"
+    },
+    "Helga": {
+      "type": "Infantry"
+    }
   },
   "history": [
     {
@@ -1620,7 +1737,92 @@
       "tmCommon": 266,
       "tmAdv": 6
     },
-    "rows": []
+    "rows": [
+      {
+        "n": "Gray Wolf",
+        "lvl": 0,
+        "tgt": 0,
+        "max": 50
+      },
+      {
+        "n": "Bison",
+        "lvl": 0,
+        "tgt": 0,
+        "max": 60
+      },
+      {
+        "n": "Lynx",
+        "lvl": 0,
+        "tgt": 0,
+        "max": 60
+      },
+      {
+        "n": "Cheetah",
+        "lvl": 0,
+        "tgt": 0,
+        "max": 70
+      },
+      {
+        "n": "Moose",
+        "lvl": 0,
+        "tgt": 0,
+        "max": 70
+      },
+      {
+        "n": "Lion",
+        "lvl": 0,
+        "tgt": 0,
+        "max": 80
+      },
+      {
+        "n": "Grizzly Bear",
+        "lvl": 0,
+        "tgt": 0,
+        "max": 80
+      },
+      {
+        "n": "Giant Rhino",
+        "lvl": 0,
+        "tgt": 0,
+        "max": 100
+      },
+      {
+        "n": "Mighty Bison",
+        "lvl": 0,
+        "tgt": 0,
+        "max": 100
+      },
+      {
+        "n": "Alpha Black Panther",
+        "lvl": 0,
+        "tgt": 0,
+        "max": 100
+      },
+      {
+        "n": "Great Moose",
+        "lvl": 0,
+        "tgt": 0,
+        "max": 100
+      },
+      {
+        "n": "Ironclad War Elephant",
+        "lvl": 0,
+        "tgt": 0,
+        "max": 100
+      },
+      {
+        "n": "Regal White Lion",
+        "lvl": 0,
+        "tgt": 0,
+        "max": 100
+      },
+      {
+        "n": "Ironclad War Bear",
+        "lvl": 0,
+        "tgt": 0,
+        "max": 100
+      }
+    ]
   },
   "events": [
     {
