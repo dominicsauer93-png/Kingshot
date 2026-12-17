@@ -1075,9 +1075,9 @@
   "govGear": {
     "targetIdx": 0,
     "have": {
-      "satin": 175543,
-      "threads": 2343,
-      "vision": 377
+      "satin": 204338,
+      "threads": 2588,
+      "vision": 416
     },
     "pieces": [
       {
@@ -1139,13 +1139,13 @@
     ]
   },
   "ui": {
-    "tab": "Data",
+    "tab": "Governor",
     "collapsed": {},
     "density": "comfortable",
     "sub": {
       "Data": "Update all",
       "Heroes": "Formations",
-      "Governor": "Gov Gear",
+      "Governor": "Pets",
       "Town": "Research"
     },
     "bvPick": [
@@ -1154,7 +1154,7 @@
       "designs"
     ],
     "qOpen": {
-      "Bag": true
+      "Pets": true
     },
     "progKey": "p:Hero",
     "t11Open": {},
@@ -1344,8 +1344,8 @@
   "charms": {
     "targetLvl": 0,
     "have": {
-      "guides": 125,
-      "designs": 120
+      "guides": 196,
+      "designs": 185
     },
     "rows": [
       {
@@ -1577,10 +1577,10 @@
   "pets": {
     "have": {
       "food": 98410,
-      "manuals": 409,
-      "potions": 43,
+      "manuals": 411,
+      "potions": 49,
       "medals": 41,
-      "tmCommon": 261,
+      "tmCommon": 266,
       "tmAdv": 6
     },
     "rows": []
@@ -1630,25 +1630,25 @@
     "threads": {
       "since": "2026-12-05",
       "got": {
-        "2026-12": 2343
+        "2026-12": 4929
       },
-      "seen": 2343,
+      "seen": 2588,
       "log": {
         "2026-12-05": 1544,
         "2026-12-16": 2343,
-        "2026-12-17": 2343
+        "2026-12-17": 2588
       }
     },
     "designs": {
       "since": "2026-12-05",
       "got": {
-        "2026-12": 120
+        "2026-12": 304
       },
-      "seen": 120,
+      "seen": 185,
       "log": {
         "2026-12-05": 25,
         "2026-12-16": 120,
-        "2026-12-17": 120
+        "2026-12-17": 185
       }
     },
     "fh": {
@@ -1692,16 +1692,16 @@
       "m:Gear XP": 0,
       "m:Lucky chests": 41,
       "m:Custom Mythic chests": 0,
-      "threads": 2343,
-      "m:Satin": 175543,
-      "m:Vision": 377,
-      "designs": 120,
-      "m:Guides": 125,
+      "threads": 2588,
+      "m:Satin": 204338,
+      "m:Vision": 416,
+      "designs": 185,
+      "m:Guides": 196,
       "m:Master Emblems": 109,
       "m:Skill books": 4564,
       "m:Truegold": 2604,
       "m:Tempered TG": 10,
-      "m:TG Dust": 1944,
+      "m:TG Dust": 2209,
       "m:Gold": 6350000,
       "m:Gems": 0
     }
