@@ -2231,7 +2231,7 @@
       "Plan": "Shop guide",
       "Heroes": "Hero Gear",
       "Shop": "Paid",
-      "Governor": "Gov Gear",
+      "Governor": "Masters",
       "Progress": "Overview",
       "Town": "Buildings"
     },
@@ -6070,8 +6070,8 @@
   "pgPending": [],
   "webMonthly": false,
   "masterRes": {
-    "emblems": 17,
-    "books": 3335,
+    "emblems": 32,
+    "books": 4025,
     "rate": "",
     "seen": "2026-11-09",
     "study": {
