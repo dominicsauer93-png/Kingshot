@@ -2190,7 +2190,7 @@
     ]
   },
   "ui": {
-    "tab": "Data",
+    "tab": "Heroes",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2229,7 +2229,7 @@
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
-      "Heroes": "Formations",
+      "Heroes": "Hero Gear",
       "Shop": "Paid",
       "Governor": "Gov Gear",
       "Progress": "Overview",
@@ -2241,7 +2241,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Shards": true
+      "Gov": true
     },
     "tierAll": false,
     "progKey": "leth",
@@ -2557,7 +2557,7 @@
     ],
     "planDate": "2026-12-09",
     "chests": {
-      "lucky": 0,
+      "lucky": 60,
       "custom": 0,
       "log": [
         {
