@@ -2190,7 +2190,7 @@
     ]
   },
   "ui": {
-    "tab": "Data",
+    "tab": "Governor",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2231,7 +2231,7 @@
       "Plan": "Shop guide",
       "Heroes": "Formations",
       "Shop": "Free shops",
-      "Governor": "Pets",
+      "Governor": "Gov Gear",
       "Progress": "Overview",
       "Town": "Research"
     },
