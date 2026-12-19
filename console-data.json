@@ -9,7 +9,7 @@
     "dayAnchor": "2025-06-14"
   },
   "dust": {
-    "current": 1567,
+    "current": 1687,
     "target": 2980,
     "gold": 1450000
   },
@@ -1024,7 +1024,7 @@
     {
       "n": "Eric",
       "need": 700,
-      "have": 35,
+      "have": 36,
       "pos": 23,
       "tgt": 30,
       "rally": false,
@@ -1033,7 +1033,7 @@
     {
       "n": "Rosa",
       "need": 500,
-      "have": 49,
+      "have": 51,
       "pos": 25,
       "tgt": 30,
       "rally": false
@@ -1041,7 +1041,7 @@
     {
       "n": "Petra",
       "need": 500,
-      "have": 56,
+      "have": 57,
       "pos": 25,
       "tgt": 30,
       "rally": false
@@ -1074,7 +1074,7 @@
     {
       "n": "Triton",
       "need": 700,
-      "have": 35,
+      "have": 45,
       "pos": 24,
       "tgt": 30,
       "rally": false
@@ -1082,7 +1082,7 @@
     {
       "n": "Sophia",
       "need": 100,
-      "have": 43,
+      "have": 49,
       "pos": 29,
       "tgt": 30,
       "rally": false
@@ -1099,7 +1099,7 @@
     {
       "n": "Long Fei",
       "need": 400,
-      "have": 31,
+      "have": 32,
       "pos": 28,
       "tgt": 30,
       "rally": false
@@ -1107,7 +1107,7 @@
     {
       "n": "Yang",
       "need": 300,
-      "have": 39,
+      "have": 47,
       "pos": 27,
       "tgt": 30,
       "rally": true
@@ -1151,7 +1151,7 @@
     {
       "n": "Liz",
       "need": 0,
-      "have": 23,
+      "have": 27,
       "pos": 8,
       "tgt": 30,
       "note": "Gen 8 — mainly garrison. Own shards only. Stop at 4★",
@@ -2063,9 +2063,9 @@
     }
   ],
   "tg": {
-    "have": 707,
+    "have": 1020,
     "need": 486,
-    "ttgHave": 14,
+    "ttgHave": 16,
     "ttgNeed": 54
   },
   "govGear": {
@@ -2190,7 +2190,7 @@
     ]
   },
   "ui": {
-    "tab": "Home",
+    "tab": "Data",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2225,12 +2225,12 @@
     },
     "sub": {
       "Rally": "Heroes",
-      "Data": "Sync",
+      "Data": "Update all",
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
       "Heroes": "Formations",
-      "Shop": "Free shops",
+      "Shop": "Paid",
       "Governor": "Gov Gear",
       "Progress": "Overview",
       "Town": "Research"
@@ -2241,12 +2241,12 @@
     },
     "doAll": true,
     "qOpen": {
-      "Bag": true
+      "Shards": true
     },
     "tierAll": false,
-    "progKey": "power",
+    "progKey": "leth",
     "roleOpen": true,
-    "heroAll": true,
+    "heroAll": false,
     "evOpen": true,
     "shSpare": true,
     "petMaxOpen": true,
@@ -2262,9 +2262,9 @@
     ],
     "bvNow": true,
     "freshAll": true,
-    "upF": "All",
+    "upF": "Governor",
     "bvAll": true,
-    "roleSel": "gar",
+    "roleSel": "arena",
     "bcMore": true,
     "bvSkip": {
       "2026-11": [
@@ -2282,7 +2282,8 @@
     },
     "progRange": "all",
     "bagAll": true,
-    "planAll": true
+    "planAll": true,
+    "heroType": "All"
   },
   "troopCounts": {
     "inf": {
@@ -2305,7 +2306,7 @@
   "heroGear": {
     "have": {
       "xp": 0,
-      "fh": 999,
+      "fh": 1114,
       "mg": 15,
       "mith": 35
     },
@@ -2465,11 +2466,11 @@
       "Cavalry": true,
       "Infantry": true
     },
-    "fhSeen": 999,
+    "fhSeen": 1114,
     "fhGot": {
       "2026-10": 2486,
       "2026-11": 10819,
-      "2026-12": 14193
+      "2026-12": 15306
     },
     "plan": [
       {
@@ -2615,8 +2616,8 @@
   "charms": {
     "targetLvl": 22,
     "have": {
-      "guides": 568,
-      "designs": 664
+      "guides": 881,
+      "designs": 812
     },
     "rows": [
       {
@@ -4842,10 +4843,10 @@
   "pets": {
     "have": {
       "food": 151210,
-      "manuals": 2767,
-      "potions": 237,
-      "tmCommon": 124,
-      "tmAdv": 9,
+      "manuals": 2896,
+      "potions": 253,
+      "tmCommon": 158,
+      "tmAdv": 11,
       "medals": 91
     },
     "rows": [
@@ -4937,7 +4938,7 @@
       }
     ]
   },
-  "shardGeneral": 653,
+  "shardGeneral": 671,
   "shardRallySet": true,
   "eventTicks": {
     "key": "Wavebound Voyage|2026-10-20",
@@ -5099,9 +5100,9 @@
       "got": {
         "2026-10": 608,
         "2026-11": 46516,
-        "2026-12": 6756
+        "2026-12": 7560
       },
-      "seen": 664,
+      "seen": 812,
       "log": {
         "2026-11-17": 261,
         "2026-11-16": 181,
@@ -5134,7 +5135,7 @@
         "2026-12-15": 584,
         "2026-12-14": 522,
         "2026-12-17": 664,
-        "2026-12-19": 664,
+        "2026-12-19": 812,
         "2026-12-18": 664
       }
     },
@@ -5143,9 +5144,9 @@
       "got": {
         "2026-10": 564,
         "2026-11": 10819,
-        "2026-12": 14193
+        "2026-12": 15306
       },
-      "seen": 999,
+      "seen": 1114,
       "log": {
         "2026-11-17": 423,
         "2026-11-16": 348,
@@ -5178,7 +5179,7 @@
         "2026-12-15": 978,
         "2026-12-14": 925,
         "2026-12-17": 999,
-        "2026-12-19": 999,
+        "2026-12-19": 1114,
         "2026-12-18": 999
       }
     },
@@ -5187,9 +5188,9 @@
       "got": {
         "2026-10": 358,
         "2026-11": 3225,
-        "2026-12": 8339
+        "2026-12": 9004
       },
-      "seen": 653,
+      "seen": 671,
       "log": {
         "2026-11-17": 256,
         "2026-11-16": 231,
@@ -5222,7 +5223,7 @@
         "2026-12-15": 620,
         "2026-12-14": 595,
         "2026-12-17": 653,
-        "2026-12-19": 653,
+        "2026-12-19": 671,
         "2026-12-18": 653
       }
     }
@@ -5433,25 +5434,25 @@
     }
   ],
   "bagCheck": {
-    "d": "2026-12-18",
+    "d": "2026-12-20",
     "v": {
       "gen": 653,
       "mg": 15,
       "mith": 35,
-      "fh": 999,
+      "fh": 1114,
       "m:Gear XP": 0,
       "m:Lucky chests": 0,
       "m:Custom Mythic chests": 0,
-      "threads": 3195,
-      "m:Satin": 229202,
-      "m:Vision": 1115,
-      "designs": 664,
-      "m:Guides": 568,
+      "threads": 3032,
+      "m:Satin": 214264,
+      "m:Vision": 1113,
+      "designs": 812,
+      "m:Guides": 881,
       "m:Master Emblems": 17,
       "m:Skill books": 3335,
-      "m:Truegold": 707,
-      "m:Tempered TG": 14,
-      "m:TG Dust": 1567,
+      "m:Truegold": 1020,
+      "m:Tempered TG": 16,
+      "m:TG Dust": 1687,
       "m:Gold": 1450000,
       "m:Gems": 370876
     }
