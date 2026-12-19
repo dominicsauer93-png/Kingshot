@@ -11,7 +11,7 @@
   "dust": {
     "current": 1687,
     "target": 2980,
-    "gold": 1450000
+    "gold": 1410000
   },
   "nodes": [
     {
@@ -945,7 +945,7 @@
     },
     {
       "n": "Gold",
-      "h": "1830000"
+      "h": "1410000"
     },
     {
       "n": "Hero XP",
@@ -953,7 +953,7 @@
     },
     {
       "n": "Governor Stamina",
-      "h": "1600"
+      "h": "2090"
     }
   ],
   "goldShards": [
@@ -2233,7 +2233,7 @@
       "Shop": "Paid",
       "Governor": "Gov Gear",
       "Progress": "Overview",
-      "Town": "Research"
+      "Town": "Buildings"
     },
     "t11Open": {
       "nodes": false,
