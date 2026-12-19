@@ -2241,7 +2241,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Masters": true
+      "Widgets": true
     },
     "tierAll": false,
     "progKey": "leth",
