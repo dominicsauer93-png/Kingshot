@@ -2190,7 +2190,7 @@
     ]
   },
   "ui": {
-    "tab": "Heroes",
+    "tab": "Town",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -5498,7 +5498,7 @@
           "Assault Techniques": 3,
           "Regimental Expansion": 1,
           "Close Combat": 0,
-          "Targeted Sniping": 0,
+          "Targeted Sniping": 1,
           "Lance Upgrade": 0,
           "Shield Upgrade": 0,
           "Leathercraft": 0,
@@ -5515,8 +5515,8 @@
       }
     },
     "current": {
-      "n": "Targeted Sniping VI",
-      "ends": "2026-12-19T15:12:29.918Z"
+      "n": "Fortified Mail V",
+      "ends": "2026-12-26T02:26:43.870Z"
     },
     "war": {
       "seen": "2026-10-30",
