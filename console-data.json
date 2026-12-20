@@ -1131,7 +1131,7 @@
     {
       "n": "Luna",
       "need": 0,
-      "have": 16,
+      "have": 26,
       "pos": 12,
       "tgt": 30,
       "note": "Gen 8 — S for rally/KvK and Bear lead. General shards go here first. Goal 5★",
@@ -2241,7 +2241,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Pets": true
+      "Shards": true
     },
     "tierAll": false,
     "progKey": "power",
