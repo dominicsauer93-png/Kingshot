@@ -683,15 +683,17 @@
       "have": 0,
       "rally": false,
       "pos": 0,
-      "tgt": 30
+      "tgt": 30,
+      "focus": true
     },
     {
       "n": "Charles",
       "need": 463,
       "have": 5,
-      "rally": false,
+      "rally": true,
       "pos": 18,
-      "tgt": 30
+      "tgt": 30,
+      "focus": true
     },
     {
       "n": "Hilde",
@@ -821,7 +823,8 @@
       "tgt": 30,
       "soon": "2026-12-07",
       "note": "Gen 8 — S for rally/KvK and Bear lead. General shards go here first. Goal 5★",
-      "rally": false
+      "rally": true,
+      "focus": true
     },
     {
       "n": "Diego",
@@ -831,14 +834,15 @@
       "tgt": 30,
       "soon": "2026-12-07",
       "note": "Gen 8 — S for KvK lead. Roulette hero (fan guides; check in game): spins give his shards, so General shards go to Luna. Goal 5★ after Luna",
-      "rally": false
+      "rally": true,
+      "focus": true
     },
     {
       "n": "Liz",
       "need": 0,
       "have": 0,
       "pos": null,
-      "tgt": 24,
+      "tgt": 30,
       "soon": "2026-12-07",
       "note": "Gen 8 — mainly garrison. Own shards only. Stop at 4★",
       "rally": false
@@ -847,27 +851,33 @@
       "n": "Wee & Woo",
       "need": 0,
       "have": 0,
-      "rally": true
+      "rally": true,
+      "tgt": 30,
+      "pos": null
     },
     {
       "n": "Vivian",
       "need": 0,
       "have": 0,
-      "rally": false
+      "rally": false,
+      "tgt": 30,
+      "pos": null
     },
     {
       "n": "Helga",
       "need": 0,
       "have": 0,
       "pos": null,
-      "rally": false
+      "rally": false,
+      "tgt": 30
     },
     {
       "n": "Jabel",
       "need": 0,
       "have": 0,
       "pos": null,
-      "rally": false
+      "rally": false,
+      "tgt": 30
     }
   ],
   "masters": [
