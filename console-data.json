@@ -9,7 +9,7 @@
     "dayAnchor": "2025-06-14"
   },
   "dust": {
-    "current": 1687,
+    "current": 1868,
     "target": 2980,
     "gold": 1410000
   },
@@ -1141,8 +1141,8 @@
     {
       "n": "Diego",
       "need": 0,
-      "have": 183,
-      "pos": 0,
+      "have": 173,
+      "pos": 6,
       "tgt": 30,
       "note": "Gen 8 — S for KvK lead. Roulette hero (fan guides; check in game): spins give his shards, so General shards go to Luna. Goal 5★ after Luna",
       "rally": true,
@@ -2063,16 +2063,16 @@
     }
   ],
   "tg": {
-    "have": 1020,
+    "have": 1053,
     "need": 486,
-    "ttgHave": 16,
+    "ttgHave": 18,
     "ttgNeed": 54
   },
   "govGear": {
     "targetIdx": 57,
     "have": {
-      "satin": 214264,
-      "threads": 3032,
+      "satin": 215776,
+      "threads": 3033,
       "vision": 1113
     },
     "pieces": [
@@ -2229,7 +2229,7 @@
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
-      "Heroes": "Formations",
+      "Heroes": "Shards",
       "Shop": "Paid",
       "Governor": "Gov Gear",
       "Progress": "Overview",
@@ -2241,7 +2241,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Bag": true
+      "Pets": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -2304,7 +2304,7 @@
   "heroGear": {
     "have": {
       "xp": 0,
-      "fh": 1114,
+      "fh": 1134,
       "mg": 15,
       "mith": 35
     },
@@ -2464,11 +2464,11 @@
       "Cavalry": true,
       "Infantry": true
     },
-    "fhSeen": 1114,
+    "fhSeen": 1134,
     "fhGot": {
       "2026-10": 2486,
       "2026-11": 10819,
-      "2026-12": 15306
+      "2026-12": 16439
     },
     "plan": [
       {
@@ -2615,7 +2615,7 @@
     "targetLvl": 22,
     "have": {
       "guides": 881,
-      "designs": 812
+      "designs": 844
     },
     "rows": [
       {
@@ -2847,7 +2847,7 @@
       {
         "hero": "Luna",
         "lvl": 0,
-        "have": 0,
+        "have": 5,
         "rally": true
       },
       {
@@ -4286,7 +4286,7 @@
         "p:Tech": 30006945,
         "p:Pet": 23976840,
         "p:Master": 20307400,
-        "stars": 507
+        "stars": 513
       }
     }
   ],
@@ -4821,7 +4821,7 @@
       "food": 151210,
       "manuals": 2896,
       "potions": 253,
-      "tmCommon": 158,
+      "tmCommon": 159,
       "tmAdv": 11,
       "medals": 91
     },
@@ -4914,7 +4914,7 @@
       }
     ]
   },
-  "shardGeneral": 671,
+  "shardGeneral": 678,
   "shardRallySet": true,
   "eventTicks": {
     "key": "Wavebound Voyage|2026-10-20",
@@ -5034,9 +5034,9 @@
       "got": {
         "2026-10": 580,
         "2026-11": 8531,
-        "2026-12": 30555
+        "2026-12": 33585
       },
-      "seen": 3032,
+      "seen": 3033,
       "log": {
         "2026-11-17": 549,
         "2026-11-16": 509,
@@ -5070,7 +5070,7 @@
         "2026-12-16": 2882,
         "2026-12-17": 3195,
         "2026-12-18": 3195,
-        "2026-12-20": 3032,
+        "2026-12-20": 3033,
         "2026-12-19": 3032
       }
     },
@@ -5079,9 +5079,9 @@
       "got": {
         "2026-10": 608,
         "2026-11": 46516,
-        "2026-12": 7560
+        "2026-12": 8396
       },
-      "seen": 812,
+      "seen": 844,
       "log": {
         "2026-11-17": 261,
         "2026-11-16": 181,
@@ -5115,7 +5115,7 @@
         "2026-12-16": 629,
         "2026-12-17": 664,
         "2026-12-18": 664,
-        "2026-12-20": 812,
+        "2026-12-20": 844,
         "2026-12-19": 812
       }
     },
@@ -5124,9 +5124,9 @@
       "got": {
         "2026-10": 564,
         "2026-11": 10819,
-        "2026-12": 15306
+        "2026-12": 16439
       },
-      "seen": 1114,
+      "seen": 1134,
       "log": {
         "2026-11-17": 423,
         "2026-11-16": 348,
@@ -5160,7 +5160,7 @@
         "2026-12-16": 997,
         "2026-12-17": 999,
         "2026-12-18": 999,
-        "2026-12-20": 1114,
+        "2026-12-20": 1134,
         "2026-12-19": 1114
       }
     },
@@ -5169,9 +5169,9 @@
       "got": {
         "2026-10": 358,
         "2026-11": 3225,
-        "2026-12": 9004
+        "2026-12": 9676
       },
-      "seen": 671,
+      "seen": 678,
       "log": {
         "2026-11-17": 256,
         "2026-11-16": 231,
@@ -5205,7 +5205,7 @@
         "2026-12-16": 635,
         "2026-12-17": 653,
         "2026-12-18": 653,
-        "2026-12-20": 671,
+        "2026-12-20": 678,
         "2026-12-19": 671
       }
     }
@@ -5413,29 +5413,53 @@
     {
       "d": "2026-12-17",
       "t": "Logged 123 chests → 2 Mythic"
+    },
+    {
+      "d": "2026-12-20",
+      "t": "Diego: 0★ T1 (−1 shards)"
+    },
+    {
+      "d": "2026-12-20",
+      "t": "Diego: 0★ T2 (−1 shards)"
+    },
+    {
+      "d": "2026-12-20",
+      "t": "Diego: 0★ T3 (−1 shards)"
+    },
+    {
+      "d": "2026-12-20",
+      "t": "Diego: 0★ T4 (−1 shards)"
+    },
+    {
+      "d": "2026-12-20",
+      "t": "Diego: 0★ T5 (−1 shards)"
+    },
+    {
+      "d": "2026-12-20",
+      "t": "Diego: 1★ T0 (−5 shards)"
     }
   ],
   "bagCheck": {
     "d": "2026-12-20",
     "v": {
-      "gen": 653,
+      "gen": 671,
       "mg": 15,
       "mith": 35,
-      "fh": 1114,
+      "fh": 1134,
       "m:Gear XP": 0,
-      "m:Lucky chests": 0,
+      "m:Lucky chests": 60,
       "m:Custom Mythic chests": 0,
-      "threads": 3032,
-      "m:Satin": 214264,
+      "threads": 3033,
+      "m:Satin": 215776,
       "m:Vision": 1113,
-      "designs": 812,
+      "designs": 844,
       "m:Guides": 881,
-      "m:Master Emblems": 17,
-      "m:Skill books": 3335,
-      "m:Truegold": 1020,
-      "m:Tempered TG": 16,
-      "m:TG Dust": 1687,
-      "m:Gold": 1450000,
+      "m:Master Emblems": 32,
+      "m:Skill books": 4025,
+      "m:Truegold": 1053,
+      "m:Tempered TG": 18,
+      "m:TG Dust": 1868,
+      "m:Gold": 1410000,
       "m:Gems": 370876
     }
   },
