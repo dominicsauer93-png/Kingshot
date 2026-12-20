@@ -2190,7 +2190,7 @@
     ]
   },
   "ui": {
-    "tab": "Data",
+    "tab": "Home",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2241,7 +2241,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Bag": true
+      "Charms": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -2281,7 +2281,7 @@
       ]
     },
     "progRange": "all",
-    "bagAll": false
+    "bagAll": true
   },
   "troopCounts": {
     "inf": {
@@ -2620,7 +2620,7 @@
     "targetLvl": 22,
     "have": {
       "guides": 881,
-      "designs": 844
+      "designs": 1054
     },
     "rows": [
       {
@@ -5106,9 +5106,9 @@
       "got": {
         "2026-10": 608,
         "2026-11": 46516,
-        "2026-12": 8396
+        "2026-12": 8606
       },
-      "seen": 844,
+      "seen": 1054,
       "log": {
         "2026-11-17": 261,
         "2026-11-16": 181,
@@ -5142,7 +5142,7 @@
         "2026-12-16": 629,
         "2026-12-17": 664,
         "2026-12-18": 664,
-        "2026-12-20": 844,
+        "2026-12-20": 1054,
         "2026-12-19": 812
       }
     },
@@ -5483,7 +5483,7 @@
       "threads": 3033,
       "m:Satin": 215776,
       "m:Vision": 1113,
-      "designs": 844,
+      "designs": 1054,
       "m:Guides": 881,
       "m:Master Emblems": 32,
       "m:Skill books": 4025,
