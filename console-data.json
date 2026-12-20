@@ -11,7 +11,7 @@
   "dust": {
     "current": 1868,
     "target": 2980,
-    "gold": 1410000
+    "gold": 1430000
   },
   "nodes": [
     {
@@ -2190,7 +2190,7 @@
     ]
   },
   "ui": {
-    "tab": "Home",
+    "tab": "Data",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2241,7 +2241,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Charms": true
+      "Bag": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -4845,7 +4845,7 @@
   "masterNotesV": 2,
   "pets": {
     "have": {
-      "food": 151210,
+      "food": 176510,
       "manuals": 2896,
       "potions": 253,
       "tmCommon": 159,
@@ -5490,8 +5490,8 @@
       "m:Truegold": 1053,
       "m:Tempered TG": 18,
       "m:TG Dust": 1868,
-      "m:Gold": 1410000,
-      "m:Gems": 370876
+      "m:Gold": 1430000,
+      "m:Gems": 364709
     }
   },
   "noShop": [
@@ -6205,5 +6205,5 @@
   "shopCoins": {
     "Adventure Stall": 85
   },
-  "gems": 370876
+  "gems": 364709
 }
