@@ -2190,7 +2190,7 @@
     ]
   },
   "ui": {
-    "tab": "Home",
+    "tab": "Data",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2241,7 +2241,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Shards": true
+      "Bag": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -5471,14 +5471,14 @@
     }
   ],
   "bagCheck": {
-    "d": "2026-12-20",
+    "d": "2026-12-21",
     "v": {
-      "gen": 671,
-      "mg": 15,
+      "gen": 678,
+      "mg": 18,
       "mith": 35,
       "fh": 1134,
       "m:Gear XP": 0,
-      "m:Lucky chests": 60,
+      "m:Lucky chests": 0,
       "m:Custom Mythic chests": 0,
       "threads": 3033,
       "m:Satin": 215776,
