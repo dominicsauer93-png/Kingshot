@@ -2190,7 +2190,7 @@
     ]
   },
   "ui": {
-    "tab": "Data",
+    "tab": "Governor",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2225,15 +2225,15 @@
     },
     "sub": {
       "Rally": "Heroes",
-      "Data": "Update all",
+      "Data": "Sync",
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
-      "Heroes": "Hero Gear",
-      "Shop": "Paid",
-      "Governor": "Masters",
+      "Heroes": "Formations",
+      "Shop": "Free shops",
+      "Governor": "Gov Gear",
       "Progress": "Overview",
-      "Town": "Buildings"
+      "Town": "Research"
     },
     "t11Open": {
       "nodes": false,
@@ -2241,12 +2241,12 @@
     },
     "doAll": true,
     "qOpen": {
-      "Widgets": true
+      "Bag": true
     },
     "tierAll": false,
-    "progKey": "leth",
+    "progKey": "power",
     "roleOpen": true,
-    "heroAll": false,
+    "heroAll": true,
     "evOpen": true,
     "shSpare": true,
     "petMaxOpen": true,
@@ -2262,9 +2262,9 @@
     ],
     "bvNow": true,
     "freshAll": true,
-    "upF": "Governor",
+    "upF": "All",
     "bvAll": true,
-    "roleSel": "arena",
+    "roleSel": "gar",
     "bcMore": true,
     "bvSkip": {
       "2026-11": [
@@ -2282,8 +2282,7 @@
     },
     "progRange": "all",
     "bagAll": true,
-    "planAll": true,
-    "heroType": "All"
+    "planAll": true
   },
   "troopCounts": {
     "inf": {
@@ -5004,7 +5003,8 @@
         "2026-12-14": 14,
         "2026-12-17": 15,
         "2026-12-19": 15,
-        "2026-12-18": 15
+        "2026-12-18": 15,
+        "2026-12-20": 15
       }
     },
     "mith": {
@@ -5048,7 +5048,8 @@
         "2026-12-14": 35,
         "2026-12-17": 35,
         "2026-12-19": 35,
-        "2026-12-18": 35
+        "2026-12-18": 35,
+        "2026-12-20": 35
       }
     },
     "threads": {
@@ -5092,7 +5093,8 @@
         "2026-12-16": 2882,
         "2026-12-17": 3195,
         "2026-12-19": 3032,
-        "2026-12-18": 3195
+        "2026-12-18": 3195,
+        "2026-12-20": 3195
       }
     },
     "designs": {
@@ -5136,7 +5138,8 @@
         "2026-12-14": 522,
         "2026-12-17": 664,
         "2026-12-19": 812,
-        "2026-12-18": 664
+        "2026-12-18": 664,
+        "2026-12-20": 664
       }
     },
     "fh": {
@@ -5180,7 +5183,8 @@
         "2026-12-14": 925,
         "2026-12-17": 999,
         "2026-12-19": 1114,
-        "2026-12-18": 999
+        "2026-12-18": 999,
+        "2026-12-20": 999
       }
     },
     "gen": {
@@ -5224,7 +5228,8 @@
         "2026-12-14": 595,
         "2026-12-17": 653,
         "2026-12-19": 671,
-        "2026-12-18": 653
+        "2026-12-18": 653,
+        "2026-12-20": 653
       }
     }
   },
