@@ -2133,7 +2133,7 @@
     "log": []
   },
   "today": {
-    "routineDate": "2026-12-20",
+    "routineDate": "2026-12-21",
     "kvkDate": "",
     "bearDate": "2026-09-15",
     "kvkPeriod": 14,
@@ -2190,7 +2190,7 @@
     ]
   },
   "ui": {
-    "tab": "Data",
+    "tab": "Town",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2229,11 +2229,11 @@
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
-      "Heroes": "Shards",
+      "Heroes": "Hero Gear",
       "Shop": "Paid",
-      "Governor": "Gov Gear",
+      "Governor": "Masters",
       "Progress": "Overview",
-      "Town": "Research"
+      "Town": "Buildings"
     },
     "t11Open": {
       "nodes": false,
@@ -2241,15 +2241,15 @@
     },
     "doAll": true,
     "qOpen": {
-      "Shards": true
+      "Widgets": true
     },
     "tierAll": false,
-    "progKey": "power",
+    "progKey": "leth",
     "roleOpen": true,
-    "heroAll": true,
+    "heroAll": false,
     "evOpen": true,
     "shSpare": true,
-    "petMaxOpen": false,
+    "petMaxOpen": true,
     "weekOpen": false,
     "todayAll": true,
     "tierOpen": false,
@@ -2262,7 +2262,7 @@
     ],
     "bvNow": true,
     "freshAll": true,
-    "upF": "All",
+    "upF": "Governor",
     "bvAll": true,
     "roleSel": "arena",
     "bcMore": true,
@@ -2281,7 +2281,9 @@
       ]
     },
     "progRange": "all",
-    "bagAll": false
+    "bagAll": true,
+    "planAll": true,
+    "heroType": "All"
   },
   "troopCounts": {
     "inf": {
@@ -4198,7 +4200,29 @@
         "p:Tech": 30006945,
         "p:Pet": 23976840,
         "p:Master": 19903000,
-        "stars": 487
+        "stars": 489
+      }
+    },
+    {
+      "d": "2026-12-15",
+      "v": {
+        "power": 389640798,
+        "leth": 87,
+        "hp": 78.8,
+        "kills": 12795461,
+        "kd": 4.172,
+        "attWR": 36.98,
+        "defWR": 92.21,
+        "p:Building": 9988067,
+        "p:Troop": 221351146,
+        "p:Hero": 34984641,
+        "p:Hero Gear": 17096076,
+        "p:Governor Gear": 10012320,
+        "p:Governor Charm": 13864800,
+        "p:Tech": 30006945,
+        "p:Pet": 23976840,
+        "p:Master": 19903000,
+        "stars": 507
       }
     },
     {
@@ -4234,19 +4258,19 @@
         "attWR": 36.98,
         "defWR": 92.21,
         "p:Building": 9988067,
-        "p:Troop": 221351146,
+        "p:Troop": 233974831,
         "p:Hero": 34984641,
         "p:Hero Gear": 17096076,
         "p:Governor Gear": 10012320,
         "p:Governor Charm": 13864800,
         "p:Tech": 30006945,
         "p:Pet": 23976840,
-        "p:Master": 19903000,
+        "p:Master": 20307400,
         "stars": 507
       }
     },
     {
-      "d": "2026-12-18",
+      "d": "2026-12-19",
       "v": {
         "power": 389640798,
         "leth": 87,
@@ -4269,6 +4293,28 @@
     },
     {
       "d": "2026-12-20",
+      "v": {
+        "power": 389640798,
+        "leth": 87,
+        "hp": 78.8,
+        "kills": 12795461,
+        "kd": 4.172,
+        "attWR": 36.98,
+        "defWR": 92.21,
+        "p:Building": 9988067,
+        "p:Troop": 233974831,
+        "p:Hero": 34984641,
+        "p:Hero Gear": 17096076,
+        "p:Governor Gear": 10012320,
+        "p:Governor Charm": 13864800,
+        "p:Tech": 30006945,
+        "p:Pet": 23976840,
+        "p:Master": 20307400,
+        "stars": 507
+      }
+    },
+    {
+      "d": "2026-12-21",
       "v": {
         "power": 389640798,
         "leth": 87,
