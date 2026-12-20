@@ -313,7 +313,7 @@ async function syncPush(silent,urgent){
   const mergeRemote=async()=>{ const cur=await ghGet(syncCfg,tok); let changed=false;
     if(cur.data&&cur.sha!==remoteSha){ const base=syncBase();
       const m=base?merge3(base,JSON.parse(JSON.stringify(state)),cur.data):JSON.parse(JSON.stringify(state));
-      changed=!jeq(m,state); state=mergeSeed(m); setSyncBase(cur.data); }
+      changed=!jeq(m,state); if(changed) state=mergeSeed(m); setSyncBase(cur.data); } // nothing new: keep the same state, so open pages keep writing into it
     remoteSha=cur.sha; return changed; };
   try{
     let changed=false;
