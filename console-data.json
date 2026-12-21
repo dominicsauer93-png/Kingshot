@@ -2190,7 +2190,7 @@
     ]
   },
   "ui": {
-    "tab": "Town",
+    "tab": "Home",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2225,7 +2225,7 @@
     },
     "sub": {
       "Rally": "Heroes",
-      "Data": "Update all",
+      "Data": "Account",
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
@@ -2241,7 +2241,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Widgets": true
+      "Bag": true
     },
     "tierAll": false,
     "progKey": "leth",
@@ -2307,7 +2307,7 @@
     "have": {
       "xp": 0,
       "fh": 1134,
-      "mg": 18,
+      "mg": 19,
       "mith": 35
     },
     "rows": [
@@ -4973,9 +4973,9 @@
       "got": {
         "2026-10": 6,
         "2026-11": 27,
-        "2026-12": 61
+        "2026-12": 79
       },
-      "seen": 18,
+      "seen": 19,
       "log": {
         "2026-11-17": 5,
         "2026-11-16": 5,
@@ -5011,7 +5011,7 @@
         "2026-12-18": 15,
         "2026-12-20": 18,
         "2026-12-19": 15,
-        "2026-12-21": 18
+        "2026-12-21": 19
       }
     },
     "mith": {
@@ -5482,7 +5482,7 @@
     "d": "2026-12-21",
     "v": {
       "gen": 678,
-      "mg": 18,
+      "mg": 19,
       "mith": 35,
       "fh": 1134,
       "m:Gear XP": 0,
@@ -5495,8 +5495,8 @@
       "m:Guides": 881,
       "m:Master Emblems": 32,
       "m:Skill books": 4025,
-      "m:Truegold": 1053,
-      "m:Tempered TG": 18,
+      "m:Truegold": 702,
+      "m:Tempered TG": 46,
       "m:TG Dust": 1868,
       "m:Gold": 1430000,
       "m:Gems": 364709
