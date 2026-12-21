@@ -2063,9 +2063,9 @@
     }
   ],
   "tg": {
-    "have": 1053,
+    "have": 702,
     "need": 486,
-    "ttgHave": 18,
+    "ttgHave": 46,
     "ttgNeed": 54
   },
   "govGear": {
@@ -2233,7 +2233,7 @@
       "Shop": "Paid",
       "Governor": "Masters",
       "Progress": "Overview",
-      "Town": "Buildings"
+      "Town": "Gathering"
     },
     "t11Open": {
       "nodes": false,
