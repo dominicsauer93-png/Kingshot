@@ -3,8 +3,14 @@
    RENDER ALL + BOOT
    ===================================================================== */
 /* ---------- Update everything (one page) ---------- */
+let updState=null; // the state object the Update page's boxes write into
 function renderUpdate(){
-  const host=$("#qBody"); if(!host||host.contains(document.activeElement)) return;
+  const host=$("#qBody"); if(!host) return;
+  // Skip while you type, so the box keeps focus. But if a sync swapped in a new state, the boxes
+  // still point at the old one and your edits would be lost, so rebuild them and put the cursor back.
+  const ae=document.activeElement, inside=host.contains(ae);
+  if(inside&&updState===state) return;
+  const refocus=inside?ae.getAttribute("aria-label"):null; updState=state;
   if(!state.ui.qOpen||Object.keys(state.ui.qOpen).filter(k=>state.ui.qOpen[k]).length!==1) state.ui.qOpen={[Object.keys(state.ui.qOpen||{}).find(k=>state.ui.qOpen[k])||"Bag"]:true};
   host.innerHTML="";
   // ---- one input, no label box (the table/row gives the label); d = digits wide
@@ -106,6 +112,7 @@ function renderUpdate(){
   $("#qJump").innerHTML=groups.map(([k,t])=>`<button class="chip" data-k="${esc(k)}">${esc(t)}</button>`).join("");
   $$("#qJump .chip").forEach(c=>c.onclick=()=>{ host.querySelectorAll("details.fold").forEach(d=>{ d.open=d.dataset.k===c.dataset.k; });
     const d=host.querySelector(`details.fold[data-k="${c.dataset.k}"]`); if(d) setTimeout(()=>d.scrollIntoView({behavior:"smooth",block:"start"}),30); });
+  if(refocus){ const el=[...host.querySelectorAll("input,select")].find(x=>x.getAttribute("aria-label")===refocus); if(el) el.focus(); }
 }
 const TAB_RENDER={Home:()=>renderHome(),Upgrade:()=>renderUpgrade(),Heroes:()=>{ renderRally(); renderGear(); },Governor:()=>{ renderRally(); renderGear(); },Town:()=>renderBase(),Progress:()=>renderRally(),Shop:()=>renderPlan(),Data:()=>{ renderPlan(); renderData(); renderUpdate(); }};
 const dirtyTabs=new Set();
