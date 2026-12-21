@@ -9,7 +9,7 @@
     "dayAnchor": "2025-06-14"
   },
   "dust": {
-    "current": 1868,
+    "current": 2425,
     "target": 2980,
     "gold": 1430000
   },
@@ -2063,7 +2063,7 @@
     }
   ],
   "tg": {
-    "have": 702,
+    "have": 767,
     "need": 486,
     "ttgHave": 46,
     "ttgNeed": 54
@@ -2190,7 +2190,7 @@
     ]
   },
   "ui": {
-    "tab": "Home",
+    "tab": "Data",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2225,7 +2225,7 @@
     },
     "sub": {
       "Rally": "Heroes",
-      "Data": "Account",
+      "Data": "Update all",
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
@@ -2233,7 +2233,7 @@
       "Shop": "Paid",
       "Governor": "Masters",
       "Progress": "Overview",
-      "Town": "Buildings"
+      "Town": "Research"
     },
     "t11Open": {
       "nodes": false,
