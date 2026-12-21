@@ -2225,7 +2225,7 @@
     },
     "sub": {
       "Rally": "Heroes",
-      "Data": "Account",
+      "Data": "Update all",
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
@@ -5489,7 +5489,7 @@
     "d": "2026-12-21",
     "v": {
       "gen": 678,
-      "mg": 24,
+      "mg": 20,
       "mith": 41,
       "fh": 1134,
       "m:Gear XP": 0,
