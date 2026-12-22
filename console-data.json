@@ -1150,8 +1150,8 @@
     {
       "n": "Diego",
       "need": 0,
-      "have": 173,
-      "pos": 6,
+      "have": 148,
+      "pos": 11,
       "tgt": 30,
       "note": "Gen 8 — S for KvK lead. Roulette hero (fan guides; check in game): spins give his shards, so General shards go to Luna. Goal 5★ after Luna",
       "rally": true,
@@ -1160,8 +1160,8 @@
     {
       "n": "Liz",
       "need": 0,
-      "have": 27,
-      "pos": 8,
+      "have": 40,
+      "pos": 9,
       "tgt": 30,
       "note": "Gen 8 — mainly garrison. Own shards only. Stop at 4★",
       "rally": false
@@ -2080,9 +2080,9 @@
   "govGear": {
     "targetIdx": 57,
     "have": {
-      "satin": 273276,
-      "threads": 3603,
-      "vision": 1228
+      "satin": 303458,
+      "threads": 3903,
+      "vision": 1318
     },
     "pieces": [
       {
@@ -2250,7 +2250,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Bag": true
+      "Shards": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -2313,7 +2313,7 @@
   "heroGear": {
     "have": {
       "xp": 0,
-      "fh": 1161,
+      "fh": 1222,
       "mg": 24,
       "mith": 44
     },
@@ -2441,7 +2441,7 @@
       {
         "type": "Archer",
         "slot": "Chest (Health)",
-        "lvC": 107,
+        "lvC": 115,
         "lvT": 200,
         "mC": 11,
         "mT": 20,
@@ -2473,11 +2473,11 @@
       "Cavalry": true,
       "Infantry": true
     },
-    "fhSeen": 1161,
+    "fhSeen": 1222,
     "fhGot": {
       "2026-10": 2486,
       "2026-11": 10819,
-      "2026-12": 17599
+      "2026-12": 18820
     },
     "plan": [
       {
@@ -2633,7 +2633,7 @@
   "charms": {
     "targetLvl": 22,
     "have": {
-      "guides": 1200,
+      "guides": 1203,
       "designs": 1108
     },
     "rows": [
@@ -4349,7 +4349,7 @@
         "p:Tech": 30006945,
         "p:Pet": 23976840,
         "p:Master": 20307400,
-        "stars": 513
+        "stars": 519
       }
     }
   ],
@@ -4892,10 +4892,10 @@
   "pets": {
     "have": {
       "food": 176510,
-      "manuals": 2896,
-      "potions": 253,
-      "tmCommon": 167,
-      "tmAdv": 11,
+      "manuals": 2975,
+      "potions": 260,
+      "tmCommon": 202,
+      "tmAdv": 12,
       "medals": 102
     },
     "rows": [
@@ -5111,9 +5111,9 @@
       "got": {
         "2026-10": 580,
         "2026-11": 8531,
-        "2026-12": 37212
+        "2026-12": 41112
       },
-      "seen": 3603,
+      "seen": 3903,
       "log": {
         "2026-11-17": 549,
         "2026-11-16": 509,
@@ -5150,7 +5150,7 @@
         "2026-12-20": 3033,
         "2026-12-19": 3032,
         "2026-12-21": 3603,
-        "2026-12-22": 3603
+        "2026-12-22": 3903
       }
     },
     "designs": {
@@ -5205,9 +5205,9 @@
       "got": {
         "2026-10": 564,
         "2026-11": 10819,
-        "2026-12": 17599
+        "2026-12": 18820
       },
-      "seen": 1161,
+      "seen": 1222,
       "log": {
         "2026-11-17": 423,
         "2026-11-16": 348,
@@ -5244,7 +5244,7 @@
         "2026-12-20": 1134,
         "2026-12-19": 1114,
         "2026-12-21": 1161,
-        "2026-12-22": 1161
+        "2026-12-22": 1222
       }
     },
     "gen": {
@@ -5538,15 +5538,15 @@
       "gen": 678,
       "mg": 24,
       "mith": 44,
-      "fh": 1161,
+      "fh": 1222,
       "m:Gear XP": 0,
       "m:Lucky chests": 0,
       "m:Custom Mythic chests": 0,
-      "threads": 3603,
-      "m:Satin": 273276,
-      "m:Vision": 1228,
+      "threads": 3903,
+      "m:Satin": 303458,
+      "m:Vision": 1318,
       "designs": 1108,
-      "m:Guides": 1200,
+      "m:Guides": 1203,
       "m:Master Emblems": 32,
       "m:Skill books": 4025,
       "m:Truegold": 988,
