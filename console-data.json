@@ -2072,7 +2072,7 @@
     }
   ],
   "tg": {
-    "have": 988,
+    "have": 998,
     "need": 486,
     "ttgHave": 48,
     "ttgNeed": 54
@@ -2080,7 +2080,7 @@
   "govGear": {
     "targetIdx": 57,
     "have": {
-      "satin": 303458,
+      "satin": 303578,
       "threads": 3903,
       "vision": 1318
     },
@@ -2199,7 +2199,7 @@
     ]
   },
   "ui": {
-    "tab": "Home",
+    "tab": "Data",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2239,7 +2239,7 @@
       "Base": "Troops",
       "Plan": "Shop guide",
       "Heroes": "Formations",
-      "Shop": "Free shops",
+      "Shop": "Paid",
       "Governor": "Gov Gear",
       "Progress": "Overview",
       "Town": "Research"
@@ -2250,7 +2250,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Bag": true
+      "Widgets": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -2634,7 +2634,7 @@
     "targetLvl": 22,
     "have": {
       "guides": 1203,
-      "designs": 1108
+      "designs": 1158
     },
     "rows": [
       {
@@ -2825,7 +2825,7 @@
       {
         "hero": "Ava",
         "lvl": 9,
-        "have": 18,
+        "have": 28,
         "rally": true
       },
       {
@@ -2855,7 +2855,7 @@
       {
         "hero": "Triton",
         "lvl": 2,
-        "have": 6,
+        "have": 13,
         "rally": true
       },
       {
@@ -5158,9 +5158,9 @@
       "got": {
         "2026-10": 608,
         "2026-11": 46516,
-        "2026-12": 10625
+        "2026-12": 11782
       },
-      "seen": 1108,
+      "seen": 1158,
       "log": {
         "2026-11-17": 261,
         "2026-11-16": 181,
@@ -5197,7 +5197,7 @@
         "2026-12-20": 1054,
         "2026-12-19": 812,
         "2026-12-21": 1108,
-        "2026-12-22": 1108
+        "2026-12-22": 1158
       }
     },
     "fh": {
@@ -5547,14 +5547,14 @@
       "m:Lucky chests": 0,
       "m:Custom Mythic chests": 0,
       "threads": 3903,
-      "m:Satin": 303458,
+      "m:Satin": 303578,
       "m:Vision": 1318,
-      "designs": 1108,
+      "designs": 1158,
       "m:Guides": 1203,
       "m:Master Emblems": 32,
       "m:Skill books": 4025,
-      "m:Truegold": 988,
-      "m:Tempered TG": 46,
+      "m:Truegold": 998,
+      "m:Tempered TG": 48,
       "m:TG Dust": 2544,
       "m:Gold": 0,
       "m:Gems": 364709
