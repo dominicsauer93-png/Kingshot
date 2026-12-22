@@ -182,7 +182,7 @@ const SHOP_DB=[
    best:[],skip:["Mostly gems, VIP and resources — not permanent upgrades"],
    items:[["3,900%: 500 gems · 15 Wish Boxes · 5× 100 VIP · 100× 10K bread · 100× 10K wood (+500 event points)","A$1.49",1]],note:"Daily limit 1."},
   {n:"Holiday Greetings (Winter of Plenty)",cur:"A$",when:"One buy, claim a gift each day (seen 22 Dec, 6d 18h left)",seen:"2026-12-22",
-   best:["7,300% for A$1.49 — Forgehammer, General Mythic shards and Wish Boxes over 4+ days"],skip:[],
+   best:["7,300% for A$1.49 — Forgehammer, General Mythic shards and Wish Boxes over 4+ days (Dom bought it 22 Dec)"],skip:[],
    items:[["7,300%: Day 1 5 (free, claimed) + 10 Wish Boxes · Day 2 Forgehammer + 2× 3h speedup · Day 3 2 General Mythic shards · Day 4 + (not seen)","A$1.49",1]],
    note:"Hold the shards and hammer for KvK Prep (Day 2 shards, Day 5 hammers)."},
   {n:"Treasure Trio",cur:"A$",when:"Deals, about 1 day (seen 17 Dec, ~23h 33m left)",seen:"2026-12-17",

@@ -748,6 +748,15 @@
       "auto": "2026-12",
       "bought": "2026-12-15",
       "note": "logged"
+    },
+    {
+      "t": "Holiday Greetings (Winter of Plenty)",
+      "aud": 1.49,
+      "kind": "once",
+      "d": true,
+      "auto": "2026-12",
+      "bought": "2026-12-22",
+      "note": "logged"
     }
   ],
   "trackFarm": [
