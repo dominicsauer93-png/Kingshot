@@ -2199,7 +2199,7 @@
     ]
   },
   "ui": {
-    "tab": "Shop",
+    "tab": "Home",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -5530,6 +5530,10 @@
     {
       "d": "2026-12-21",
       "t": "Logged 175 chests → 2 Mythic"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "Swordland: bought this cycle ✓"
     }
   ],
   "bagCheck": {
@@ -6255,7 +6259,7 @@
     }
   ],
   "shopTicks": {
-    "Swordland Shop": "2w1483",
+    "Swordland Shop": "2w1486",
     "Trial Shop": "2026-12-07"
   },
   "genHold": {
