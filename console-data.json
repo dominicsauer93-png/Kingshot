@@ -9,9 +9,9 @@
     "dayAnchor": "2025-06-14"
   },
   "dust": {
-    "current": 2425,
+    "current": 2544,
     "target": 2980,
-    "gold": 1520000
+    "gold": 0
   },
   "nodes": [
     {
@@ -2072,9 +2072,9 @@
     }
   ],
   "tg": {
-    "have": 783,
+    "have": 988,
     "need": 486,
-    "ttgHave": 46,
+    "ttgHave": 48,
     "ttgNeed": 54
   },
   "govGear": {
@@ -2199,7 +2199,7 @@
     ]
   },
   "ui": {
-    "tab": "Home",
+    "tab": "Data",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2238,7 +2238,7 @@
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
-      "Heroes": "Shards",
+      "Heroes": "Formations",
       "Shop": "Paid",
       "Governor": "Gov Gear",
       "Progress": "Overview",
@@ -5533,12 +5533,12 @@
     }
   ],
   "bagCheck": {
-    "d": "2026-12-21",
+    "d": "2026-12-22",
     "v": {
       "gen": 678,
       "mg": 24,
       "mith": 44,
-      "fh": 1134,
+      "fh": 1161,
       "m:Gear XP": 0,
       "m:Lucky chests": 0,
       "m:Custom Mythic chests": 0,
@@ -5549,10 +5549,10 @@
       "m:Guides": 1200,
       "m:Master Emblems": 32,
       "m:Skill books": 4025,
-      "m:Truegold": 783,
+      "m:Truegold": 988,
       "m:Tempered TG": 46,
-      "m:TG Dust": 2425,
-      "m:Gold": 1520000,
+      "m:TG Dust": 2544,
+      "m:Gold": 0,
       "m:Gems": 364709
     }
   },
