@@ -2199,7 +2199,7 @@
     ]
   },
   "ui": {
-    "tab": "Data",
+    "tab": "Shop",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2234,12 +2234,12 @@
     },
     "sub": {
       "Rally": "Heroes",
-      "Data": "Account",
+      "Data": "Update all",
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
       "Heroes": "Formations",
-      "Shop": "Paid",
+      "Shop": "Free shops",
       "Governor": "Gov Gear",
       "Progress": "Overview",
       "Town": "Research"
@@ -2250,7 +2250,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Shards": true
+      "Bag": true
     },
     "tierAll": false,
     "progKey": "power",
