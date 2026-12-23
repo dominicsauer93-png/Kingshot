@@ -2718,9 +2718,9 @@
       },
       {
         "type": "Archer",
-        "lvl": 6.2,
+        "lvl": 6,
         "tgt": 22,
-        "st": 0
+        "st": 2
       },
       {
         "type": "Archer",

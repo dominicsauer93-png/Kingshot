@@ -63,10 +63,11 @@ function renderUpdate(){
       S.map(s=>({h:`${hgIcon(SLOT_ICON[s.toLowerCase()]||SLOT_ICON.helm)}<span>${esc(s)}</span>`, gs:T.map((_,i)=>i*2).filter(i=>i>0),
         cells:T.flatMap(t=>{ const r=rows.find(x=>x.type===t&&slotName(x.slot)===s); return r?[n(`${t} ${s} level`,r,"lvC",{min:0,max:200,d:3}),n(`${t} ${s} mastery`,r,"mC",{min:0,max:20,d:2})]:[null,null]; })})),"hg"));
     const p=document.createElement("p"); p.className="qnote"; p.textContent="Lv = gear level (max 200) · M = mastery (max 20) · Enter or ↓ moves down a column."; b.append(p); });
+  const charmLvTxt=r=>num(r.st)?`${num(r.lvl)}.${num(r.st)}`:String(num(r.lvl));
   group("Charms","Charms","current level of each charm",b=>{
     const T=TROOP_ORDER.filter(t=>state.charms.rows.some(r=>r.type===t)), k=Math.max(...T.map(t=>state.charms.rows.filter(r=>r.type===t).length));
-    b.append(mx([Array.from({length:k},(_,i)=>({h:String(i+1)}))],T.map(t=>({h:ti(t),cells:Array.from({length:k},(_,i)=>{ const r=state.charms.rows.filter(x=>x.type===t)[i]; return r?n(`${t} charm ${i+1} level`,r,"lvl",{min:0,max:22,d:2,set:v=>{ v=Math.floor(num(v)); if(v!==num(r.lvl)) r.st=0; r.lvl=v; }}):null; })})),"charm"));
-    const p=document.createElement("p"); p.className="qnote"; p.textContent="Charm level, 0–22."; b.append(p); });
+    b.append(mx([Array.from({length:k},(_,i)=>({h:String(i+1)}))],T.map(t=>({h:ti(t),cells:Array.from({length:k},(_,i)=>{ const r=state.charms.rows.filter(x=>x.type===t)[i]; return r?n(`${t} charm ${i+1} level`,r,"lvl",{min:0,max:22,d:2,value:charmLvTxt(r),get:()=>charmLvTxt(r),set:v=>{ const [a,b]=String(v).trim().split("."); r.lvl=Math.max(0,Math.min(22,parseInt(a,10)||0)); r.st=b?Math.min(4,parseInt(b[0],10)||0):0; }}):null; })})),"charm"));
+    const p=document.createElement("p"); p.className="qnote"; p.textContent="Charm level, 0–22. Each level has 5 steps of +1% — type 6.2 for level 6 with 2 steps done."; b.append(p); });
   group("Pets","Pets","level of each pet",b=>{
     const rnd=r=>{ const lv=num(r.lvl); return lv>0&&lv%10===0&&lv<=num(r.max); };
     b.append(mx([[{h:"Level"},{h:"Advance at this level"}]],state.pets.rows.slice().sort((a,c)=>petRank(a)-petRank(c)).map(r=>({h:esc(r.n||"Pet"),cells:[
