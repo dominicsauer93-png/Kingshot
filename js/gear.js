@@ -178,11 +178,11 @@ function renderCharms(){
   const next=charmNextList(3); // shared with Home
   const cpl=charmPlanLeft(), n3={g:0,d:0};
   if(cpl.length){ let dx=0; cpl.forEach(x=>{ if(x.kind==="x"){ n3.g+=x.g; dx+=x.d; } else { n3.g+=x.g; n3.d+=x.d; } }); n3.d=Math.max(0,n3.d-dx); } // exchanged Designs count toward the need
-  else next.forEach(r=>{ const k=CHARM_COSTS[num(r.lvl)]; n3.g+=k[0]; n3.d+=k[1]; });
+  else next.forEach(r=>{ const k=CHARM_COSTS[Math.floor(num(r.lvl))]; n3.g+=k[0]; n3.d+=k[1]; });
   $("#charmMats").innerHTML=stepTileH("chD","Charm Designs",dh,n3.d,D)+stepTileH("chG","Charm Guides",gh,n3.g,G);
   on("chG",openCharmMatsSheet); on("chD",openCharmMatsSheet);
   const bag={g:gh,d:dh}, idx=r=>c.rows.filter(x=>x.type===r.type).indexOf(r)+1;
-  const nb=$("#charmNext"); nb.innerHTML=next.length?`<b>Next up</b>`+next.map((r,i)=>{ const L=num(r.lvl), k=CHARM_COSTS[L], miss=[];
+  const nb=$("#charmNext"); nb.innerHTML=next.length?`<b>Next up</b>`+next.map((r,i)=>{ const L=Math.floor(num(r.lvl)), k=CHARM_COSTS[L], miss=[];
       if(k[1]>bag.d) miss.push(`${fmt(k[1]-Math.max(0,bag.d))} Designs`); if(k[0]>bag.g) miss.push(`${fmt(k[0]-Math.max(0,bag.g))} Guides`); bag.g-=k[0]; bag.d-=k[1];
       return `<br><span class="hgnum${miss.length?"":" go"}">${i+1}</span> ${esc(r.type)} <b>Charm ${idx(r)}</b> <span class="faint">Lv ${L} → ${L+1}</span> · ${miss.length?`<span class="warn">short ${miss.join(" + ")}</span>`:'<span class="ok">ready ✓</span>'}`; }).join("")+
     `<br><span class="u-font-size-14px faint">Tiles show what these 3 need. The end goal gets done one level at a time.</span>`:"<b>All charms at target ✓</b>";
@@ -198,7 +198,7 @@ function renderCharms(){
   const cb=$("#charmBody"); cb.className="card dcard mt";
   cb.innerHTML=`<div class="dch"><h3>Charms by troop</h3><span class="faint fs13">tap for all 6</span></div>`+order.map(type=>{ const rows=c.rows.filter(r=>r.type===type); if(!rows.length) return "";
     let lv=0,tg=0,at=0; rows.forEach(r=>{ lv+=r.lvl; tg+=r.tgt; if(r.lvl>=r.tgt) at++; });
-    const done=at===rows.length, nx=done?null:rows.filter(r=>r.lvl<r.tgt).sort((a,b)=>a.lvl-b.lvl)[0], k=nx?CHARM_COSTS[nx.lvl]:null;
+    const done=at===rows.length, nx=done?null:rows.filter(r=>r.lvl<r.tgt).sort((a,b)=>a.lvl-b.lvl)[0], k=nx?CHARM_COSTS[Math.floor(num(nx.lvl))]:null;
     return `<button class="drow vcard" data-t="${type}"><span class="dt"><b>${type}${type==="Infantry"?' <span class="u-padding-1px-7px-font-size-12px pill y">first</span>':""}</b><span>${done?'<span class="ok">All at target ✓</span>':`Charm ${rows.indexOf(nx)+1} → Lv ${nx.lvl+1} · ${fmt(k[1])} Designs, ${fmt(k[0])} Guides`}</span><span class="pbar"><i class="${done?"ok":""}" style="width:${pc(lv,tg)}%"></i></span></span><span class="dv">${(lv/rows.length).toFixed(1)}<small>avg Lv · ${at}/${rows.length}</small></span></button>`; }).join("");
   bindAll($("#charmBody"),".vcard",b=>openCharmSheet(b.dataset.t));
 }
