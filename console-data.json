@@ -9,9 +9,9 @@
     "dayAnchor": "2025-06-14"
   },
   "dust": {
-    "current": 2544,
-    "target": 2980,
-    "gold": 0
+    "current": 1912,
+    "target": 2236,
+    "gold": 1200000
   },
   "nodes": [
     {
@@ -221,7 +221,7 @@
     },
     {
       "name": "Truegold Legionaries (Rally Capacity)",
-      "cur": 11,
+      "cur": 12,
       "max": 12,
       "costs": [
         83,
@@ -2072,17 +2072,17 @@
     }
   ],
   "tg": {
-    "have": 998,
-    "need": 486,
-    "ttgHave": 48,
-    "ttgNeed": 54
+    "have": 1527,
+    "need": 270,
+    "ttgHave": 41,
+    "ttgNeed": 36
   },
   "govGear": {
     "targetIdx": 57,
     "have": {
-      "satin": 303578,
-      "threads": 3903,
-      "vision": 1318
+      "satin": 272152,
+      "threads": 3583,
+      "vision": 1285
     },
     "pieces": [
       {
@@ -2107,7 +2107,7 @@
       },
       {
         "name": "Archer 2",
-        "cur": 19
+        "cur": 20
       }
     ],
     "plan": [
@@ -2199,7 +2199,7 @@
     ]
   },
   "ui": {
-    "tab": "Data",
+    "tab": "Town",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2234,7 +2234,7 @@
     },
     "sub": {
       "Rally": "Heroes",
-      "Data": "Update all",
+      "Data": "Account",
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
@@ -2242,7 +2242,7 @@
       "Shop": "Paid",
       "Governor": "Gov Gear",
       "Progress": "Overview",
-      "Town": "Research"
+      "Town": "Buildings"
     },
     "t11Open": {
       "nodes": false,
@@ -2250,7 +2250,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Widgets": true
+      "Shards": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -2313,7 +2313,7 @@
   "heroGear": {
     "have": {
       "xp": 0,
-      "fh": 1222,
+      "fh": 1320,
       "mg": 25,
       "mith": 44
     },
@@ -2441,7 +2441,7 @@
       {
         "type": "Archer",
         "slot": "Chest (Health)",
-        "lvC": 115,
+        "lvC": 119,
         "lvT": 200,
         "mC": 11,
         "mT": 20,
@@ -2473,11 +2473,11 @@
       "Cavalry": true,
       "Infantry": true
     },
-    "fhSeen": 1222,
+    "fhSeen": 1320,
     "fhGot": {
       "2026-10": 2486,
       "2026-11": 10819,
-      "2026-12": 18820
+      "2026-12": 20139
     },
     "plan": [
       {
@@ -2633,8 +2633,8 @@
   "charms": {
     "targetLvl": 22,
     "have": {
-      "guides": 1203,
-      "designs": 1158
+      "guides": 1147,
+      "designs": 1676
     },
     "rows": [
       {
@@ -2718,8 +2718,9 @@
       },
       {
         "type": "Archer",
-        "lvl": 6,
-        "tgt": 22
+        "lvl": 6.2,
+        "tgt": 22,
+        "st": 0
       },
       {
         "type": "Archer",
@@ -4460,7 +4461,7 @@
     },
     {
       "n": "Stable",
-      "stepIdx": 5,
+      "stepIdx": 7,
       "note": "Cavalry (off-focus) — defer"
     },
     {
@@ -4914,11 +4915,11 @@
   "pets": {
     "have": {
       "food": 176510,
-      "manuals": 2975,
-      "potions": 260,
-      "tmCommon": 202,
-      "tmAdv": 12,
-      "medals": 102
+      "manuals": 3013,
+      "potions": 264,
+      "tmCommon": 212,
+      "tmAdv": 13,
+      "medals": 103
     },
     "rows": [
       {
@@ -5009,7 +5010,7 @@
       }
     ]
   },
-  "shardGeneral": 678,
+  "shardGeneral": 777,
   "shardRallySet": true,
   "eventTicks": {
     "key": "Wavebound Voyage|2026-10-20",
@@ -5135,9 +5136,9 @@
       "got": {
         "2026-10": 580,
         "2026-11": 8531,
-        "2026-12": 41112
+        "2026-12": 44692
       },
-      "seen": 3903,
+      "seen": 3583,
       "log": {
         "2026-11-17": 549,
         "2026-11-16": 509,
@@ -5175,7 +5176,7 @@
         "2026-12-19": 3032,
         "2026-12-21": 3603,
         "2026-12-22": 3903,
-        "2026-12-23": 3903
+        "2026-12-23": 3583
       }
     },
     "designs": {
@@ -5183,9 +5184,9 @@
       "got": {
         "2026-10": 608,
         "2026-11": 46516,
-        "2026-12": 11782
+        "2026-12": 13457
       },
-      "seen": 1158,
+      "seen": 1676,
       "log": {
         "2026-11-17": 261,
         "2026-11-16": 181,
@@ -5223,7 +5224,7 @@
         "2026-12-19": 812,
         "2026-12-21": 1108,
         "2026-12-22": 1158,
-        "2026-12-23": 1158
+        "2026-12-23": 1676
       }
     },
     "fh": {
@@ -5231,9 +5232,9 @@
       "got": {
         "2026-10": 564,
         "2026-11": 10819,
-        "2026-12": 18820
+        "2026-12": 20139
       },
-      "seen": 1222,
+      "seen": 1320,
       "log": {
         "2026-11-17": 423,
         "2026-11-16": 348,
@@ -5271,7 +5272,7 @@
         "2026-12-19": 1114,
         "2026-12-21": 1161,
         "2026-12-22": 1222,
-        "2026-12-23": 1222
+        "2026-12-23": 1320
       }
     },
     "gen": {
@@ -5279,9 +5280,9 @@
       "got": {
         "2026-10": 358,
         "2026-11": 3225,
-        "2026-12": 9676
+        "2026-12": 10446
       },
-      "seen": 678,
+      "seen": 777,
       "log": {
         "2026-11-17": 256,
         "2026-11-16": 231,
@@ -5319,7 +5320,7 @@
         "2026-12-19": 671,
         "2026-12-21": 678,
         "2026-12-22": 678,
-        "2026-12-23": 678
+        "2026-12-23": 777
       }
     }
   },
@@ -5570,20 +5571,20 @@
       "gen": 678,
       "mg": 25,
       "mith": 44,
-      "fh": 1222,
+      "fh": 1320,
       "m:Gear XP": 0,
       "m:Lucky chests": 0,
       "m:Custom Mythic chests": 0,
-      "threads": 3903,
-      "m:Satin": 303578,
-      "m:Vision": 1318,
-      "designs": 1158,
-      "m:Guides": 1203,
+      "threads": 3583,
+      "m:Satin": 272152,
+      "m:Vision": 1285,
+      "designs": 1676,
+      "m:Guides": 1147,
       "m:Master Emblems": 32,
       "m:Skill books": 4025,
-      "m:Truegold": 998,
-      "m:Tempered TG": 48,
-      "m:TG Dust": 2544,
+      "m:Truegold": 1527,
+      "m:Tempered TG": 41,
+      "m:TG Dust": 1912,
       "m:Gold": 0,
       "m:Gems": 364709
     }
