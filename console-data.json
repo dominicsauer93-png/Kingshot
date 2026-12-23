@@ -9,7 +9,7 @@
     "dayAnchor": "2025-06-14"
   },
   "dust": {
-    "current": 1912,
+    "current": 1972,
     "target": 2236,
     "gold": 1200000
   },
@@ -2199,7 +2199,7 @@
     ]
   },
   "ui": {
-    "tab": "Town",
+    "tab": "Home",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2234,7 +2234,7 @@
     },
     "sub": {
       "Rally": "Heroes",
-      "Data": "Account",
+      "Data": "Update all",
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
@@ -2242,16 +2242,14 @@
       "Shop": "Paid",
       "Governor": "Gov Gear",
       "Progress": "Overview",
-      "Town": "Buildings"
+      "Town": "Research"
     },
     "t11Open": {
       "nodes": false,
       "cavNodes": false
     },
     "doAll": true,
-    "qOpen": {
-      "Shards": true
-    },
+    "qOpen": {},
     "tierAll": false,
     "progKey": "power",
     "roleOpen": true,
@@ -5568,7 +5566,7 @@
   "bagCheck": {
     "d": "2026-12-23",
     "v": {
-      "gen": 678,
+      "gen": 777,
       "mg": 25,
       "mith": 44,
       "fh": 1320,
@@ -5584,8 +5582,8 @@
       "m:Skill books": 4025,
       "m:Truegold": 1527,
       "m:Tempered TG": 41,
-      "m:TG Dust": 1912,
-      "m:Gold": 0,
+      "m:TG Dust": 1972,
+      "m:Gold": 1200000,
       "m:Gems": 364709
     }
   },
