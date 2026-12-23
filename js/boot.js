@@ -65,7 +65,7 @@ function renderUpdate(){
     const p=document.createElement("p"); p.className="qnote"; p.textContent="Lv = gear level (max 200) · M = mastery (max 20) · Enter or ↓ moves down a column."; b.append(p); });
   group("Charms","Charms","current level of each charm",b=>{
     const T=TROOP_ORDER.filter(t=>state.charms.rows.some(r=>r.type===t)), k=Math.max(...T.map(t=>state.charms.rows.filter(r=>r.type===t).length));
-    b.append(mx([Array.from({length:k},(_,i)=>({h:String(i+1)}))],T.map(t=>({h:ti(t),cells:Array.from({length:k},(_,i)=>{ const r=state.charms.rows.filter(x=>x.type===t)[i]; return r?n(`${t} charm ${i+1} level`,r,"lvl",{min:0,max:22,d:2,set:v=>{ if(num(v)!==num(r.lvl)) r.st=0; r.lvl=v; }}):null; })})),"charm"));
+    b.append(mx([Array.from({length:k},(_,i)=>({h:String(i+1)}))],T.map(t=>({h:ti(t),cells:Array.from({length:k},(_,i)=>{ const r=state.charms.rows.filter(x=>x.type===t)[i]; return r?n(`${t} charm ${i+1} level`,r,"lvl",{min:0,max:22,d:2,set:v=>{ v=Math.floor(num(v)); if(v!==num(r.lvl)) r.st=0; r.lvl=v; }}):null; })})),"charm"));
     const p=document.createElement("p"); p.className="qnote"; p.textContent="Charm level, 0–22."; b.append(p); });
   group("Pets","Pets","level of each pet",b=>{
     const rnd=r=>{ const lv=num(r.lvl); return lv>0&&lv%10===0&&lv<=num(r.max); };
