@@ -2199,7 +2199,7 @@
     ]
   },
   "ui": {
-    "tab": "Home",
+    "tab": "Upgrade",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2288,7 +2288,7 @@
       ]
     },
     "progRange": "all",
-    "bagAll": true
+    "bagAll": false
   },
   "troopCounts": {
     "inf": {
@@ -5579,12 +5579,12 @@
       "designs": 1676,
       "m:Guides": 1147,
       "m:Master Emblems": 32,
-      "m:Skill books": 4025,
+      "m:Skill books": 6005,
       "m:Truegold": 1527,
       "m:Tempered TG": 41,
       "m:TG Dust": 1972,
       "m:Gold": 1200000,
-      "m:Gems": 364709
+      "m:Gems": 455413
     }
   },
   "noShop": [
@@ -6201,7 +6201,7 @@
   "webMonthly": false,
   "masterRes": {
     "emblems": 32,
-    "books": 4025,
+    "books": 6005,
     "rate": "",
     "seen": "2026-11-09",
     "study": {
@@ -6298,5 +6298,5 @@
   "shopCoins": {
     "Adventure Stall": 85
   },
-  "gems": 364709
+  "gems": 455413
 }
