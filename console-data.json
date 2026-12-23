@@ -2199,7 +2199,7 @@
     ]
   },
   "ui": {
-    "tab": "Governor",
+    "tab": "Data",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2239,8 +2239,8 @@
       "Base": "Troops",
       "Plan": "Shop guide",
       "Heroes": "Formations",
-      "Shop": "Paid",
-      "Governor": "Pets",
+      "Shop": "Free shops",
+      "Governor": "Gov Gear",
       "Progress": "Overview",
       "Town": "Research"
     },
@@ -2249,7 +2249,9 @@
       "cavNodes": false
     },
     "doAll": true,
-    "qOpen": {},
+    "qOpen": {
+      "Bag": true
+    },
     "tierAll": false,
     "progKey": "power",
     "roleOpen": true,
@@ -2288,7 +2290,7 @@
       ]
     },
     "progRange": "all",
-    "bagAll": false
+    "bagAll": true
   },
   "troopCounts": {
     "inf": {
@@ -5564,10 +5566,10 @@
     }
   ],
   "bagCheck": {
-    "d": "2026-12-23",
+    "d": "2026-12-22",
     "v": {
       "gen": 777,
-      "mg": 25,
+      "mg": 24,
       "mith": 44,
       "fh": 1320,
       "m:Gear XP": 0,
