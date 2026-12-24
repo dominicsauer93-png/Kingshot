@@ -2524,6 +2524,22 @@
       },
       {
         "type": "Infantry",
+        "slot": "Helm",
+        "lvTo": 139,
+        "fh": 0,
+        "mg": 0,
+        "mith": 0
+      },
+      {
+        "type": "Infantry",
+        "slot": "Boots",
+        "lvTo": 139,
+        "fh": 0,
+        "mg": 0,
+        "mith": 0
+      },
+      {
+        "type": "Infantry",
         "slot": "Gloves",
         "mTo": 15,
         "fh": 150,
@@ -2571,7 +2587,7 @@
         "mith": 0
       }
     ],
-    "planDate": "2026-12-09",
+    "planDate": "2026-12-24",
     "chests": {
       "lucky": 0,
       "custom": 0,
