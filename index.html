@@ -18,7 +18,7 @@
   (function(){ try{ var t=localStorage.getItem("kingshot-theme"); if(t!=="light"&&t!=="auto") t="dark"; if(t==="auto") t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"; document.documentElement.setAttribute("data-theme",t); }catch(e){ document.documentElement.setAttribute("data-theme","dark"); } })();
 </script>
 <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/app.css?v=217">
+<link rel="stylesheet" href="css/app.css?v=218">
 </head>
 <body>
 <a class="skip" id="skipLink" href="#main">Skip to content</a>
@@ -242,11 +242,6 @@
         <h2>This week</h2>
         <div id="weekReport"></div>
       </section>
-      <section class="sec" data-sub="Overview" data-key="Combat Quality">
-        <h2>Combat</h2>
-        <div class="tiles" id="combatTiles"></div>
-        <div class="mt" id="statsBody"></div>
-      </section>
       <section class="sec" data-sub="Overview" data-key="Progress">
         <h2>Progress</h2>
         <div class="card">
@@ -262,6 +257,15 @@
         <div class="legend"><span><span class="u-background-green sw"></span>Ahead</span><span><span class="u-background-amber sw"></span>Slightly behind</span><span><span class="u-background-red sw"></span>Well behind</span><span><span class="u-background-text-opacity-55 sw"></span>Benchmark</span></div>
       </section>
       </div>
+      <section class="sec" data-sub="Battle" data-key="Battle stats">
+        <h2>Battle stats</h2>
+        <div id="battleBody"></div>
+      </section>
+      <section class="sec" data-sub="Battle" data-key="Combat Quality">
+        <h2>Combat</h2>
+        <div class="tiles" id="combatTiles"></div>
+        <div class="mt" id="statsBody"></div>
+      </section>
       <section class="sec" data-sub="Mystic Trials" data-key="Mystic Trials">
         <h2>Mystic Trials</h2>
         <div class="list" id="mysticBody"></div>
@@ -385,16 +389,16 @@
 
 <div id="toast" role="status" aria-live="polite"><span id="toastMsg"></span><button class="btn" id="toastUndo"></button></div>
 
-<script src="js/core.js?v=217"></script>
-<script src="js/ui.js?v=217"></script>
-<script src="js/home.js?v=217"></script>
-<script src="js/rally.js?v=217"></script>
-<script src="js/gear.js?v=217"></script>
-<script src="js/base.js?v=217"></script>
-<script src="js/data.js?v=217"></script>
-<script src="js/shops.js?v=217"></script>
-<script src="js/extras.js?v=217"></script>
-<script src="js/value.js?v=217"></script>
-<script src="js/boot.js?v=217"></script>
+<script src="js/core.js?v=218"></script>
+<script src="js/ui.js?v=218"></script>
+<script src="js/home.js?v=218"></script>
+<script src="js/rally.js?v=218"></script>
+<script src="js/gear.js?v=218"></script>
+<script src="js/base.js?v=218"></script>
+<script src="js/data.js?v=218"></script>
+<script src="js/shops.js?v=218"></script>
+<script src="js/extras.js?v=218"></script>
+<script src="js/value.js?v=218"></script>
+<script src="js/boot.js?v=218"></script>
 </body>
 </html>
