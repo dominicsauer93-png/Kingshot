@@ -87,16 +87,18 @@ function batInit(){ const c=state.combat; if(!c.scout) c.scout={d:"",v:{}}; STAT
 function renderBattle(){ const box=$("#battleBody"); if(!box) return; const S=batInit(), P=S.prev&&S.prev.v;
   const KS=[["att","Attack"],["def","Defense"],["leth","Lethality"],["hp","Health"]];
   const all=[]; STAT_TROOPS.forEach(([tk,tt])=>KS.forEach(([k,t])=>{ const v=S.v[tk][k]; if(v!==""&&v!=null) all.push({tk,tt,k,t,v:num(v)}); }));
+  const tg=num(S.tgt);
   const weak=all.filter(x=>x.k==="leth"||x.k==="hp").sort((a,b)=>a.v-b.v).slice(0,2);
   const isWeak=(tk,k)=>weak.some(w=>w.tk===tk&&w.k===k);
   const dl=(tk,k)=>{ if(!P||!P[tk]||P[tk][k]==null||P[tk][k]==="") return ""; const d=num(S.v[tk][k])-num(P[tk][k]); return d?` <small class="${d>0?"ok":"bad"}">${d>0?"+":"−"}${Math.abs(d).toFixed(1)}</small>`:""; };
   box.innerHTML=`<div class="u-padding-0-overflow-hidden card"><table class="gcalc"><tr><th></th>${STAT_TROOPS.map(([,t])=>`<th>${t}</th>`).join("")}</tr>${KS.map(([k,t])=>`<tr><td>${t}</td>${STAT_TROOPS.map(([tk])=>`<td class="mono${isWeak(tk,k)?" weak":""}">${pctTxt(S.v[tk][k])}${dl(tk,k)}</td>`).join("")}</tr>`).join("")}<tr><td colspan="4" class="faint fs12">${S.d?"Scout report of your city, "+esc(fd(S.d))+(S.prev&&S.prev.d?" · changes since "+esc(fd(S.prev.d)):"")+" · ":""}tap to update · amber = your two weakest</td></tr></table></div>
-    ${weak.length?`<div class="card mt"><h3>Improve next</h3>${weak.map(w=>`<p class="dnote"><b>${w.tt} ${w.t} (${w.v.toFixed(1)}%)</b> — ${BAT_SRC[w.k]}.</p>`).join("")}<p class="faint fs12">Where each stat comes from: Attack / Defense ← ${BAT_SRC.att}. Lethality ← ${BAT_SRC.leth}. Health ← ${BAT_SRC.hp}.</p></div>`:""}`;
+    ${weak.length?`<div class="card mt"><h3>Improve next</h3>${weak.map(w=>`<p class="dnote"><b>${w.tt} ${w.t} (${w.v.toFixed(1)}%)</b>${tg?` · ${fmt(Math.round(Math.max(0,tg-w.v)))} to go to ${fmt(tg)}%`:""} — ${BAT_SRC[w.k]}.</p>`).join("")}<p class="faint fs12">Where each stat comes from: Attack / Defense ← ${BAT_SRC.att}. Lethality ← ${BAT_SRC.leth}. Health ← ${BAT_SRC.hp}.</p></div>`:""}`;
   box.querySelectorAll(".card").forEach(el=>{ el.style.cursor="pointer"; el.onclick=openBattleSheet; }); }
 function openBattleSheet(){ const S=batInit(), today=fcToday(); let kept=false;
   const keep=()=>{ if(kept||S.d===today) return; kept=true; S.prev={d:S.d||"",v:JSON.parse(JSON.stringify(S.v))}; S.d=today; };
   openSheet({title:"Battle stats",sub:"From a scout report of your own city (Mail → scout report → Stat Bonuses).",build(f){
     f.appendChild(fld("Date of the report",{type:"date",value:S.d||"",set:v=>{ if(v!==S.d) keep(); S.d=v; }}));
+    f.appendChild(fld("Target for Lethality and Health %",{type:"num",allowEmpty:true,value:S.tgt||"",get:()=>S.tgt||"",ph:"e.g. 1500",set:v=>S.tgt=v===""?0:v}));
     STAT_TROOPS.forEach(([tk,tt])=>{ const h=document.createElement("div"); h.className="dsub"; h.textContent=tt; f.appendChild(h);
       const n=(k,t)=>fld(t+" %",{type:"num",decimal:true,allowEmpty:true,value:S.v[tk][k],get:()=>S.v[tk][k],set:v=>{ keep(); S.v[tk][k]=v; }});
       f.appendChild(frow(n("att","Attack"),n("def","Defense"))); f.appendChild(frow(n("leth","Lethality"),n("hp","Health"))); });
