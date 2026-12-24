@@ -920,7 +920,7 @@
       }
     },
     "scout": {
-      "d": "2026-12-24",
+      "d": "",
       "v": {
         "inf": {
           "att": 1381.9,
@@ -2232,7 +2232,7 @@
     ]
   },
   "ui": {
-    "tab": "Upgrade",
+    "tab": "Data",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2267,7 +2267,7 @@
     },
     "sub": {
       "Rally": "Heroes",
-      "Data": "Sync",
+      "Data": "Update all",
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
