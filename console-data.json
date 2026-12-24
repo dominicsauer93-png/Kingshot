@@ -914,27 +914,27 @@
   "resources": [
     {
       "n": "General speedup (min)",
-      "h": "41719"
+      "h": "81635"
     },
     {
       "n": "Soldier Training speedup (min)",
-      "h": "26155"
+      "h": "19627"
     },
     {
       "n": "Construction speedup (min)",
-      "h": "13359"
+      "h": "14815"
     },
     {
       "n": "Research speedup (min)",
-      "h": "11989"
+      "h": "10229"
     },
     {
       "n": "Learning speedup (min)",
-      "h": "2385"
+      "h": "390"
     },
     {
       "n": "Soldier Healing speedup (min)",
-      "h": "48376"
+      "h": "44822"
     },
     {
       "n": "Bread",
