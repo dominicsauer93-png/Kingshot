@@ -804,7 +804,7 @@ if(PROFILE==="mini"){
 const bldTop=bl=>{ const B=BUILD_TIERS[bl.n]; return B?(B.steps.length?B.steps[B.steps.length-1].to:B.from):""; }; // highest level the game has so far
 const bldDone=bl=>{ const B=BUILD_TIERS[bl.n]; return B?(bl.stepIdx||0)>=B.steps.length:!!bl.d; };
 const bldOptions=bl=>{ const B=BUILD_TIERS[bl.n]; if(!B) return []; const cur=Math.min(B.steps.length,bl.stepIdx||0);
-  return [["0",B.from+" (start)"]].concat(B.steps.map((st,k)=>[String(k+1),st.to+(k===B.steps.length-1?" (max for now)":"")])).slice(cur); }; // only where you are + what's ahead
+  return [["0",B.from+" (start)"]].concat(B.steps.map((st,k)=>[String(k+1),st.to+(k===B.steps.length-1?" (max for now)":"")])).slice(Math.max(0,cur-2)); }; // two steps back (to undo a slip), where you are, and what is ahead
 function bldRem(bl){
   const B=BUILD_TIERS[bl.n]; if(!B||bldDone(bl)) return {w:0,s:0,i:0,tg:0,ttg:0,cur:bldDone(bl)?(B?bldTop(bl):"Done"):"—"};
   const idx=Math.max(0,Math.min(B.steps.length,bl.stepIdx||0));
