@@ -149,6 +149,7 @@ const SEARCH_KW={
   "Do next":"next upgrade priorities",
   "Update all":"update everything bag materials form",
   "Combat Quality":"win rate lethality health attacker defender",
+  "Battle stats":"battle stats scout report attack defense lethality health weakest improve",
   "Power Grades":"power pillars benchmark grade",
   "Data & Sync":"github sync token backup export import",
   "Account":"governor town center vip kingdom day power"};
