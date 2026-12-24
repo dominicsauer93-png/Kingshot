@@ -1314,7 +1314,7 @@
           "t": "c"
         },
         {
-          "l": 4,
+          "l": 5,
           "t": "c"
         },
         {
@@ -1325,8 +1325,8 @@
       "em": 22,
       "lvlCost": "",
       "bookNext": {
-        "what": "Skill 3 Commando 4 → 5",
-        "books": 3000
+        "what": "",
+        "books": ""
       }
     },
     {
@@ -2208,7 +2208,7 @@
     ]
   },
   "ui": {
-    "tab": "Shop",
+    "tab": "Governor",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2248,8 +2248,8 @@
       "Base": "Troops",
       "Plan": "Shop guide",
       "Heroes": "Formations",
-      "Shop": "Paid",
-      "Governor": "Gov Gear",
+      "Shop": "Free shops",
+      "Governor": "Masters",
       "Progress": "Overview",
       "Town": "Research"
     },
@@ -6263,12 +6263,7 @@
     "books": 6005,
     "rate": "",
     "seen": "2026-11-09",
-    "study": {
-      "m": "Cassia",
-      "skill": 3,
-      "ends": 1797901672784,
-      "what": "Combat skill 3"
-    }
+    "study": null
   },
   "formations": [
     {
