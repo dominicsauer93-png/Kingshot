@@ -2232,7 +2232,7 @@
     ]
   },
   "ui": {
-    "tab": "Data",
+    "tab": "Progress",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2274,7 +2274,7 @@
       "Heroes": "Formations",
       "Shop": "Free shops",
       "Governor": "Gov Gear",
-      "Progress": "Overview",
+      "Progress": "Battle",
       "Town": "Research"
     },
     "t11Open": {
