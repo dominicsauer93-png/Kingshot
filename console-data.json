@@ -2250,7 +2250,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Res": true
+      "Bag": true
     },
     "tierAll": false,
     "progKey": "power",
