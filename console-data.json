@@ -2250,7 +2250,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Troops": true
+      "Res": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -2294,15 +2294,15 @@
   },
   "troopCounts": {
     "inf": {
-      "cur": 553044,
+      "cur": 534047,
       "tgt": 1000000
     },
     "arc": {
-      "cur": 911997,
+      "cur": 893071,
       "tgt": 1000000
     },
     "cav": {
-      "cur": 480969,
+      "cur": 488072,
       "tgt": 500000
     }
   },
