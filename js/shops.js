@@ -186,7 +186,7 @@ const SHOP_DB=[
    items:[["7,300%: Day 1 5 (free, claimed) + 10 Wish Boxes · Day 2 Forgehammer + 2× 3h speedup · Day 3 2 General Mythic shards · Day 4 + (not seen)","A$1.49",1]],
    note:"Hold the shards and hammer for KvK Prep (Day 2 shards, Day 5 hammers)."},
   {n:"Master's Collection",cur:"A$",when:"Deals, about 1 day (seen 24 Dec, ~18h left)",
-   note:"One buy per tier; pick one prize. Apprentice's Work tier A$7.99 4,148%: Exquisite 65 Guides + 30 Designs, Sublime 30 Guides + 65 Designs, Classic 48 + 48. Every prize also has 1.3M bread, 1.3M wood, 240K stone, 60K iron, 25 × 100 VIP points and Alliance Gift I (a gift for every alliance member). Other tiers not seen yet.",
+   note:"One buy per tier; pick one prize. Apprentice's Work tier A$7.99 4,148%: Exquisite 65 Guides + 30 Designs, Sublime 30 Guides + 65 Designs, Classic 48 + 48. Every prize also has 1.3M bread, 1.3M wood, 240K stone, 60K iron, 25 × 100 VIP points and Alliance Gift I (a gift for every alliance member). That's the whole pack: the three chests are the three prizes (Dom, 24 Dec).",
    best:["Sublime (65 Designs) — Designs are the charm limit; 4,148% passes the 3,000% rule"],
    skip:["Exquisite — Guides aren't short"],
    items:[["Apprentice's Work (pick Exquisite / Sublime / Classic)","A$7.99","4,148%"]]},
