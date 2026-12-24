@@ -757,6 +757,15 @@
       "auto": "2026-12",
       "bought": "2026-12-22",
       "note": "logged"
+    },
+    {
+      "t": "Custom Pet Chest (Common, 3 × 6 Pet Advancement chests)",
+      "aud": 7.99,
+      "kind": "once",
+      "d": true,
+      "auto": "2026-12",
+      "bought": "2026-12-24",
+      "note": "logged"
     }
   ],
   "trackFarm": [
@@ -4834,7 +4843,7 @@
       "date": "2026-12-30",
       "every": 28,
       "time": "",
-      "note": "YOUR PLAN (30 Dec): Pets — Alpha Black Panther's Lv 90 advance (585 manuals, 115 potions, 80 medallions = 725,000 points), then feed it toward 100 with the food you have saved. Plus any hero shards or Roulette spins left over from Day 2.\n\nQuaad's KvK Prep guide, Day 3.\nBEST (green tick, spend here): Intel, Roulette, Hero shards, Pets\nOK: Emblem, Manuscript, Gov Charm\nWAIT: Gathering\nDON'T: Chest / TTG (icon row), Building (speedups), TG Dust, Research (speedups), Master Skill, Troops (speedups), Gov Gear, Widget, Hammer (Forgehammers?), Mithril",
+      "note": "YOUR PLAN (30 Dec): Pets — open the 18 Pet Advancement chests as Medallions first. Then the Alpha Black Panther's Lv 90 advance (585 manuals, 115 potions, 80 medallions = 725,000 points) and the Moose's Lv 70 advance (255 manuals, 80 potions, 40 medallions = 500,000 points; unlocks −5% enemy Squad Health). 120 medallions in all. Feed the Panther later — pet food scores no KvK points. Plus any hero shards or Roulette spins left over from Day 2.\n\nQuaad's KvK Prep guide, Day 3.\nBEST (green tick, spend here): Intel, Roulette, Hero shards, Pets\nOK: Emblem, Manuscript, Gov Charm\nWAIT: Gathering\nDON'T: Chest / TTG (icon row), Building (speedups), TG Dust, Research (speedups), Master Skill, Troops (speedups), Gov Gear, Widget, Hammer (Forgehammers?), Mithril",
       "len": 1
     },
     {

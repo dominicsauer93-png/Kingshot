@@ -196,7 +196,7 @@ const SHOP_DB=[
    items:[["Small: 3 picks of 22 XP / 12 Lucky chests / 12 Forgehammers","A$7.99",1],["Medium: 3 picks of 44 / 24 / 24","A$14.99",1],["Large: 3 picks of 88 / 48 / 48","A$30.99",1]]},
   {n:"Custom Pet Chest",cur:"A$",when:"Deals, about 4 days (seen 24 Dec, ends ~28 Dec)",
    note:"Pick 3 slots; all 3 can be the same item. Per slot: Pet food, Pet Advancement custom chests (each opens as 7 manuals, 2 potions or 1 medallion), Common or Advanced Taming Marks. Fixed extras: a chest, keys and VIP points. No % shown.",
-   best:["Common A$7.99 with 3 × 6 Pet Advancement chests = 18 medallions (A$0.44 each) — the only cash source of medallions seen so far"],
+   best:["Common A$7.99 with 3 × 6 Pet Advancement chests = 18 medallions (A$0.44 each) — the only cash source of medallions seen so far (Dom bought it 24 Dec)"],
    skip:["Pet food and taming marks — not a blocker","Rare A$30.99 unless the budget allows (same value per medallion)"],
    items:[["Common: 3 picks of 6 Pet chests / 5,000 food / 16 Common marks / 2 Advanced marks (+2,000, 1 key, 25×100 VIP)","A$7.99",1],["Uncommon: 3 picks of 12 Pet chests / 10,000 food / 32 / 4 (+4,000, 2 keys, 40×100 VIP)","A$14.99",1],["Rare: 3 picks of 24 Pet chests (+8,000, 4 keys, 60×100 VIP)","A$30.99",1]]},
   {n:"Treasure Trio",cur:"A$",when:"Deals, about 1 day (seen 17 Dec, ~23h 33m left)",seen:"2026-12-17",
