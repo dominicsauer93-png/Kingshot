@@ -2232,7 +2232,7 @@
     ]
   },
   "ui": {
-    "tab": "Data",
+    "tab": "Home",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2272,7 +2272,7 @@
       "Base": "Troops",
       "Plan": "Shop guide",
       "Heroes": "Formations",
-      "Shop": "Free shops",
+      "Shop": "Paid",
       "Governor": "Gov Gear",
       "Progress": "Overview",
       "Town": "Research"
@@ -2283,7 +2283,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Bag": true
+      "T11": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -2402,7 +2402,7 @@
       {
         "type": "Cavalry",
         "slot": "Helm (Lethality)",
-        "lvC": 136,
+        "lvC": 139,
         "lvT": 200,
         "mC": 12,
         "mT": 20,
@@ -2438,7 +2438,7 @@
       {
         "type": "Cavalry",
         "slot": "Boots (Lethality)",
-        "lvC": 120,
+        "lvC": 122,
         "lvT": 200,
         "mC": 12,
         "mT": 20,
@@ -5007,7 +5007,7 @@
   "masterNotesV": 2,
   "pets": {
     "have": {
-      "food": 222060,
+      "food": 231760,
       "manuals": 3050,
       "potions": 267,
       "tmCommon": 222,
