@@ -2273,7 +2273,7 @@
       "Plan": "Shop guide",
       "Heroes": "Formations",
       "Shop": "Free shops",
-      "Governor": "Gov Gear",
+      "Governor": "Masters",
       "Progress": "Overview",
       "Town": "Research"
     },
@@ -6342,7 +6342,12 @@
     "books": 6005,
     "rate": "",
     "seen": "2026-11-09",
-    "study": null
+    "study": {
+      "m": "Guinevere",
+      "skill": 1,
+      "ends": 0,
+      "what": "Growth skill 1"
+    }
   },
   "formations": [
     {
