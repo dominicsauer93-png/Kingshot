@@ -2232,7 +2232,7 @@
     ]
   },
   "ui": {
-    "tab": "Upgrade",
+    "tab": "Governor",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2915,14 +2915,14 @@
       },
       {
         "hero": "Luna",
-        "lvl": 0,
-        "have": 5,
+        "lvl": 1,
+        "have": 0,
         "rally": true
       },
       {
         "hero": "Diego",
-        "lvl": 0,
-        "have": 5,
+        "lvl": 1,
+        "have": 0,
         "rally": true
       },
       {
@@ -5678,6 +5678,14 @@
     {
       "d": "2026-12-24",
       "t": "Trial: bought this week ✓"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Done: Diego widget Lv 0 → 1"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Done: Luna widget Lv 0 → 1"
     }
   ],
   "bagCheck": {
@@ -6314,7 +6322,20 @@
       "you": 130647
     }
   },
-  "pgPending": [],
+  "pgPending": [
+    {
+      "k": "wid",
+      "a": "Hero",
+      "base": 34984641,
+      "d": "2026-12-27"
+    },
+    {
+      "k": "wid",
+      "a": "Hero",
+      "base": 34984641,
+      "d": "2026-12-27"
+    }
+  ],
   "webMonthly": false,
   "masterRes": {
     "emblems": 32,
