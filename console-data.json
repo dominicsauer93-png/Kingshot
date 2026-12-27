@@ -9,9 +9,9 @@
     "dayAnchor": "2025-06-14"
   },
   "dust": {
-    "current": 2476,
+    "current": 2478,
     "target": 2236,
-    "gold": 1490000
+    "gold": 1560000
   },
   "nodes": [
     {
@@ -947,55 +947,55 @@
   "resources": [
     {
       "n": "General speedup (min)",
-      "h": "81635"
+      "h": "88194"
     },
     {
       "n": "Soldier Training speedup (min)",
-      "h": "19627"
+      "h": "25731"
     },
     {
       "n": "Construction speedup (min)",
-      "h": "14815"
+      "h": "19001"
     },
     {
       "n": "Research speedup (min)",
-      "h": "10229"
+      "h": "12296"
     },
     {
       "n": "Learning speedup (min)",
-      "h": "390"
+      "h": "4690"
     },
     {
       "n": "Soldier Healing speedup (min)",
-      "h": "44822"
+      "h": "45976"
     },
     {
       "n": "Bread",
-      "h": "20700000000"
+      "h": "2220000000"
     },
     {
       "n": "Wood",
-      "h": "1550000000"
+      "h": "2050000000"
     },
     {
       "n": "Stone",
-      "h": "294470000"
+      "h": "281740000"
     },
     {
       "n": "Iron",
-      "h": "101490000"
+      "h": "92810000"
     },
     {
       "n": "Gold",
-      "h": "1410000"
+      "h": "1560000"
     },
     {
       "n": "Hero XP",
-      "h": "453850"
+      "h": "1230000"
     },
     {
       "n": "Governor Stamina",
-      "h": "2090"
+      "h": "2150"
     }
   ],
   "goldShards": [
@@ -2105,7 +2105,7 @@
     }
   ],
   "tg": {
-    "have": 2517,
+    "have": 2528,
     "need": 270,
     "ttgHave": 49,
     "ttgNeed": 36
@@ -2113,8 +2113,8 @@
   "govGear": {
     "targetIdx": 57,
     "have": {
-      "satin": 279408,
-      "threads": 3640,
+      "satin": 280028,
+      "threads": 3708,
       "vision": 1300
     },
     "pieces": [
@@ -2683,7 +2683,7 @@
     "targetLvl": 22,
     "have": {
       "guides": 1145,
-      "designs": 2386
+      "designs": 2406
     },
     "rows": [
       {
@@ -5007,10 +5007,10 @@
   "masterNotesV": 2,
   "pets": {
     "have": {
-      "food": 231760,
-      "manuals": 3134,
-      "potions": 275,
-      "tmCommon": 242,
+      "food": 250660,
+      "manuals": 3168,
+      "potions": 281,
+      "tmCommon": 248,
       "tmAdv": 14,
       "medals": 123
     },
@@ -5689,26 +5689,26 @@
     }
   ],
   "bagCheck": {
-    "d": "2026-12-27",
+    "d": "2026-12-28",
     "v": {
-      "gen": 787,
+      "gen": 901,
       "mg": 29,
       "mith": 44,
       "fh": 1482,
       "m:Gear XP": 1990,
       "m:Lucky chests": 0,
       "m:Custom Mythic chests": 0,
-      "threads": 3640,
-      "m:Satin": 279408,
+      "threads": 3708,
+      "m:Satin": 280028,
       "m:Vision": 1300,
-      "designs": 2386,
+      "designs": 2406,
       "m:Guides": 1145,
-      "m:Master Emblems": 32,
-      "m:Skill books": 6005,
-      "m:Truegold": 2517,
+      "m:Master Emblems": 149,
+      "m:Skill books": 14480,
+      "m:Truegold": 2528,
       "m:Tempered TG": 49,
-      "m:TG Dust": 2476,
-      "m:Gold": 1490000,
+      "m:TG Dust": 2478,
+      "m:Gold": 1560000,
       "m:Gems": 455413
     }
   },
@@ -6338,8 +6338,8 @@
   ],
   "webMonthly": false,
   "masterRes": {
-    "emblems": 49,
-    "books": 9580,
+    "emblems": 149,
+    "books": 14480,
     "rate": "",
     "seen": "2026-11-09",
     "study": {
