@@ -1031,7 +1031,7 @@
     {
       "n": "Hilde",
       "need": 740,
-      "have": 16,
+      "have": 18,
       "pos": 23,
       "tgt": 30,
       "rally": false,
@@ -1100,7 +1100,7 @@
     {
       "n": "Alcar",
       "need": 600,
-      "have": 58,
+      "have": 68,
       "pos": 24,
       "tgt": 30,
       "rally": false
@@ -1108,7 +1108,7 @@
     {
       "n": "Thrud",
       "need": 800,
-      "have": 5,
+      "have": 6,
       "pos": 27,
       "tgt": 30,
       "rally": false
@@ -1116,7 +1116,7 @@
     {
       "n": "Triton",
       "need": 700,
-      "have": 64,
+      "have": 66,
       "pos": 24,
       "tgt": 30,
       "rally": false
@@ -1124,7 +1124,7 @@
     {
       "n": "Sophia",
       "need": 100,
-      "have": 65,
+      "have": 76,
       "pos": 29,
       "tgt": 30,
       "rally": false
@@ -1149,7 +1149,7 @@
     {
       "n": "Yang",
       "need": 300,
-      "have": 73,
+      "have": 77,
       "pos": 27,
       "tgt": 30,
       "rally": true
@@ -1165,7 +1165,7 @@
     {
       "n": "Vivian",
       "need": 0,
-      "have": 92,
+      "have": 93,
       "pos": 25,
       "tgt": 30,
       "rally": false
@@ -1173,7 +1173,7 @@
     {
       "n": "Luna",
       "need": 0,
-      "have": 26,
+      "have": 42,
       "pos": 12,
       "tgt": 30,
       "note": "Gen 8 — S for rally/KvK and Bear lead. General shards go here first. Goal 5★",
