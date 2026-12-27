@@ -2153,12 +2153,16 @@
         "to": 22
       },
       {
-        "name": "Cav 1",
-        "to": 22
+        "name": "Cav 2",
+        "to": 18
       },
       {
-        "name": "Cav 2",
-        "to": 22
+        "name": "Archer 1",
+        "to": 23
+      },
+      {
+        "name": "Archer 2",
+        "to": 23
       },
       {
         "name": "Inf 1",
@@ -2167,9 +2171,17 @@
       {
         "name": "Inf 2",
         "to": 23
+      },
+      {
+        "name": "Cav 1",
+        "to": 22
+      },
+      {
+        "name": "Cav 2",
+        "to": 22
       }
     ],
-    "planDate": "2026-12-17"
+    "planDate": "2026-12-28"
   },
   "forecast": {
     "log": []
