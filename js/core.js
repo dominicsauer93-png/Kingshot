@@ -741,8 +741,8 @@ const MAIN_TROOP="Archers";
 // upgrade order for a rally leader chasing Lethality + Health (like PET_SKILL ranks)
 const MASTER_RANK={
   Catherine:[1,"Her chests pay back Manuscripts + Emblems for the others · Skill 3 → 3, Skill 4 → 4, then Lv 70"],
-  Wilson:[2,"Skill 2 → 10 (Championship shop), then Skill 3 → 9 · Lv 80"],
-  Cassia:[3,"Skill 4 rally capacity (800 a step), then Firepower + Commando — Attack/Defense/Lethality/Health in every battle"],
+  Cassia:[2,"Lv 50 (Casual 1) unlocks Skill 4 rally capacity (800 a step), then Commando + Firepower — Attack/Defense/Lethality/Health in every battle"],
+  Wilson:[3,"Skill 2 → 10 (Championship shop), then Skill 3 → 9 · Lv 80"],
   Olander:[4,"KvK rally lead · Lv 40, then Combat Fervor + Combined Arms (800, 1,500 …)"],
   Guinevere:[5,"Swordland · Royal Guidance (1,200) or Skill 1 Relic Coins (1,800)"],
   Isnor:[6,"Eternity's Reach · Skill 3 Unexpected Benefits → 5 (Charm Designs; 3,000 then 4,000), as the guide says"],
@@ -751,7 +751,7 @@ const MASTER_RANK={
   Pan:[9,"Done (all skills max)"],
   Aena:[10,"Done (Lv 40, Skill 4 Lv 1)"]};
 // level each master should reach in the current plan (the Emblems focus goes to the first one below it)
-const MASTER_LV_TGT={Catherine:70,Wilson:80,Olander:40};
+const MASTER_LV_TGT={Catherine:70,Cassia:50,Wilson:80,Olander:40};
 const mastRank=m=>(MASTER_RANK[m.n]||[99])[0];
 function paintMastNext(){
   const el=document.getElementById("mastNext"); if(!el) return;

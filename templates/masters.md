@@ -107,6 +107,6 @@ Order changed 14 Dec: Valora down to #7 (remaining steps cost 4,900 for small ga
 - Learning XP differs per skill and per master (Dom) — not tracked as one pool in the app.
 
 ## Agreed with Dom 17 Dec 2026 (replaces the 14 Dec Isnor change)
-- Order stays: 1 Catherine · 2 Wilson · 3 Cassia · 4 Olander · 5 Guinevere · 6 Isnor · 7 Valora · 8 Roman · 9 Pan · 10 Aena (Valora stays at #7).
+- Order (changed 28 Dec 2026, Dom: "move Cassia to #2" — he bought packs to finally upgrade her): 1 Catherine · 2 Cassia · 3 Wilson · 4 Olander · 5 Guinevere · 6 Isnor · 7 Valora · 8 Roman · 9 Pan · 10 Aena (Valora stays at #7).
 - Isnor: follow the guide — Skill 3 Unexpected Benefits → 5 (3,000 then 4,000), not Skill 2.
 - Manuscripts: always keep back the cost of the next step of a higher-ranked master that is only waiting on its Emblem breakthrough (now 2,100 for Wilson, which also covers Catherine's 2,000). The app does this ("kept back for …").
