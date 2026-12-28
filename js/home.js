@@ -193,6 +193,16 @@ let lastGoals=[];
 const CHARM_ORDER=["Infantry","Archer","Cavalry"]; // Quaad: Infantry first
 // optimiser charm plan: an exchange row (Guides → Designs) and stage-by-stage upgrades, in the optimiser's order
 const charmPlanRow=x=>((state.charms&&state.charms.rows)||[]).filter(r=>r.type===x.type)[x.i-1];
+// a charm level is 5 stages; one stage costs a fifth of the level's Guides + Designs
+const charmStageCost=L=>{ const k=CHARM_COSTS[Math.floor(num(L))]||[0,0]; return {g:k[0]/5,d:k[1]/5}; };
+const stageH=s=>`Lv ${Math.floor(s/5)}${s%5?` · ${s%5}/5`:""}`;
+// the stages your bag pays for now, up to goal (in stages: level×5 + stage; default = end of this level); at least one, so you see what's next
+function charmStep(r,bag,goal){ const from=num(r.lvl)*5+num(r.st), cap=goal!=null?goal:Math.min(110,(Math.floor(num(r.lvl))+1)*5); let s=from,g=0,d=0;
+  while(s<cap){ const k=charmStageCost(Math.floor(s/5)); if(g+k.g>bag.g||d+k.d>bag.d) break; g+=k.g; d+=k.d; s++; }
+  const ok=s>from; if(!ok&&s<cap){ const k=charmStageCost(Math.floor(s/5)); g=k.g; d=k.d; s++; }
+  return {from,to:s,g,d,ok}; }
+function charmStepApply(r,st){ const h=state.charms.have; let s=num(r.lvl)*5+num(r.st); if(s>=st.to) return;
+  for(;s<st.to;s++){ const k=charmStageCost(Math.floor(s/5)); h.guides=num(h.guides)-k.g; h.designs=num(h.designs)-k.d; } r.lvl=Math.floor(st.to/5); r.st=st.to%5; }
 const charmLvH=r=>`Lv ${num(r.lvl)}${num(r.st)?` · ${num(r.st)}/5`:""}`;
 function charmPlanLeft(){ return ((state.charms&&state.charms.plan)||[]).filter(x=>{ if(x.kind==="x") return !x.done; const r=charmPlanRow(x); return r&&num(r.lvl)*5+num(r.st)<x.toL*5+num(x.toS); }); }
 function charmPlanApply(x){ const h=state.charms.have; if(x.kind==="x"){ h.guides=num(h.guides)-x.g; h.designs=num(h.designs)+x.d; x.done=true; return; }
@@ -206,6 +216,13 @@ function petNextStep(){ const P=state.pets||{rows:[]};
 // optimiser plan for governor gear (one tier per row) — leads when saved, like the hero gear plan
 const govPlanPiece=x=>((state.govGear&&state.govGear.pieces)||[]).find(p=>p.name===x.name);
 function govPlanLeft(){ return ((state.govGear&&state.govGear.plan)||[]).filter(x=>{ const p=govPlanPiece(x); return p&&num(p.cur)<x.to; }); }
+// "Your plan" rows show only the steps your bag pays for now (or the next one, if none); the goal stays in the plan
+function govPlanStep(x,bag,from){ const p=govPlanPiece(x); if(!p) return null; const c0=Math.max(num(p.cur),from==null?0:from); let t=c0, n={s:0,t:0,v:0};
+  while(t<x.to){ const k=govRem(c0,t+1); if(k.s>bag.s||k.t>bag.t||k.v>bag.v) break; t++; n=k; }
+  const ok=t>c0; if(!ok){ t=Math.min(x.to,c0+1); n=govRem(c0,t); } return {p,from:c0,to:t,need:n,ok}; }
+function govStepDo(st){ const g=state.govGear, p=st.p, c=num(p.cur); if(c>=st.to) return false; const n=govRem(c,st.to);
+  g.have.satin=num(g.have.satin)-n.s; g.have.threads=num(g.have.threads)-n.t; g.have.vision=num(g.have.vision)-n.v; p.cur=st.to; return true; }
+const govBag=()=>{ const G=(state.govGear&&state.govGear.have)||{}; return {s:num(G.satin),t:num(G.threads),v:num(G.vision)}; };
 function govNextStep(){ const g=state.govGear; if(!g||!g.pieces) return null; const P=govPlan(), pl=govPlanLeft()[0];
   if(pl){ const p=govPlanPiece(pl); return {p,P,to:num(p.cur)+1,need:govRem(num(p.cur),num(p.cur)+1)}; }
   if(!P.cur||!P.step.length) return null;
@@ -217,8 +234,9 @@ function nextSteps(){
   // hero gear — same #1 as the Hero Gear tab
   const hg=state.heroGear||{rows:[],have:{}}, H=hg.have||{};
   const hp=(hg.rows||[]).length?hgPriority(hg.rows):[], top=hp.find(r=>hp.now.has(r)&&hgState(r).req)||hp[0], plan=hgPlanLeft()[0];
-  if(plan){ const ready=["fh","mg","mith"].every(k=>num(H[k])>=num(plan[k]));
-    out.push({k:"fh",title:`${esc(plan.type)} ${esc(plan.slot)} ${esc(hgPlanWhat(plan))}`,detail:[["fh","Hammers"],["mg","Mythic"],["mith","Mithril"]].filter(([k])=>num(plan[k])).map(([k,l])=>`<span class="${num(H[k])>=num(plan[k])?"ok":"warn"}">${l} ${fmt(num(H[k]))}/${fmt(num(plan[k]))} ${num(H[k])>=num(plan[k])?"✓":"✗"}</span>`).join(" · ")+(plan.gain?` · <span class="gold">+${plan.gain}%</span>`:""), ready,mats:[["fh","Hammers"],["mg","Mythic"],["mith","Mithril"]].filter(([k])=>num(plan[k])).map(([k,l])=>({l,h:num(H[k]),n:num(plan[k])})),gain:plan.gain?`+${plan.gain}%`:"",open:()=>openHgSheet(hgPlanRow(plan)),key:"Hero Gear",apply:ready?()=>hgPlanApply(plan):null}); }
+  if(plan){ const st=hgPlanStep(plan,{fh:num(H.fh),mg:num(H.mg),mith:num(H.mith)}), K=st?st.cost:plan, ready=["fh","mg","mith"].every(k=>num(H[k])>=num(K[k]));
+    const what=st?`Mastery ${st.from} → ${st.to}${st.to<plan.mTo?` · goal ${plan.mTo}`:""}`:hgPlanWhat(plan);
+    out.push({k:"fh",title:`${esc(plan.type)} ${esc(plan.slot)} ${esc(what)}`,detail:[["fh","Hammers"],["mg","Mythic"],["mith","Mithril"]].filter(([k])=>num(K[k])).map(([k,l])=>`<span class="${num(H[k])>=num(K[k])?"ok":"warn"}">${l} ${fmt(num(H[k]))}/${fmt(num(K[k]))} ${num(H[k])>=num(K[k])?"✓":"✗"}</span>`).join(" · ")+(plan.gain?` · <span class="gold">+${plan.gain}%</span>`:""), ready,mats:[["fh","Hammers"],["mg","Mythic"],["mith","Mithril"]].filter(([k])=>num(K[k])).map(([k,l])=>({l,h:num(H[k]),n:num(K[k])})),gain:plan.gain?`+${plan.gain}%`:"",open:()=>openHgSheet(hgPlanRow(plan)),key:"Hero Gear",apply:ready?()=>hgPlanDo(plan,st):null}); }
   else if(top){ const st=hgState(top), nx=HG_IMB.find(x=>x[0]>num(top.lvC)), ready=!!st.req&&hp.now.has(top), block=st.cls==="s-block";
     out.push({k:"fh",title:`${esc(top.type)} ${esc(slotName(top.slot))} ${block?`mastery ${num(top.mC)} → ${nx[1]}`:st.req?`Lv ${nx[0]} imbue`:`XP to Lv ${nx[0]-1}`}`,detail:st.req?hgReqH(st.req):esc(st.line),ready,mats:st.req?Object.entries(st.req).map(([k,v])=>({l:HG_MAT[k][0],h:num(H[HG_MAT[k][1]]),n:v})):[],open:()=>openHgSheet(top),key:"Hero Gear",
       apply:ready?()=>{ Object.entries(st.req).forEach(([k,v])=>H[HG_MAT[k][1]]=num(H[HG_MAT[k][1]])-v); if(block) top.mC=nx[1]; else top.lvC=nx[0]; }:null}); }
@@ -232,13 +250,13 @@ function nextSteps(){
       apply:ready?()=>{ if(useGen){ state.shardGeneral=num(state.shardGeneral)-(nd-num(sh.have)); sh.have=0; } else sh.have=num(sh.have)-nd; sh.pos=num(sh.pos)+1; }:null,useGen,genUse:useGen?nd-num(sh.have):0}); }
   // charms — one level
   const c=state.charms||{have:{}}, cp=charmPlanLeft()[0], cr=cp?null:charmNextList(1)[0];
-  if(cp){ const gH=have(c.have,"guides"), dH=have(c.have,"designs"), ready=gH>=cp.g&&(cp.kind==="x"||dH>=cp.d), r=cp.kind==="x"?null:charmPlanRow(cp);
-    out.push({k:"charm",title:cp.kind==="x"?`Charm exchange: ${fmt(cp.g)} Guides → ${fmt(cp.d)} Designs`:`${esc(cp.type)} Charm ${cp.i} ${charmLvH(r)} → ${cp.toS?`Lv ${cp.toL} · ${cp.toS}/5`:`Lv ${cp.toL}`}`,
-      detail:cp.kind==="x"?"Step 1 of the optimiser's charm plan":`${fmt(cp.d)} Designs + ${fmt(cp.g)} Guides`+(cp.gain?` · <span class="gold">+${cp.gain}%</span>`:""),ready,mats:cp.kind==="x"?[{l:"Guides",h:gH,n:cp.g}]:[{l:"Designs",h:dH,n:cp.d},{l:"Guides",h:gH,n:cp.g}],gain:cp.gain?`+${cp.gain}%`:"",open:()=>openCharmSheet(cp.type||"Cavalry"),key:"Charms",apply:ready?()=>charmPlanApply(cp):null}); }
-  if(cr){ const k=CHARM_COSTS[Math.floor(num(cr.lvl))], gH=have(c.have,"guides"), dH=have(c.have,"designs"), ready=gH>=k[0]&&dH>=k[1];
+  if(cp){ const gH=have(c.have,"guides"), dH=have(c.have,"designs"), r=cp.kind==="x"?null:charmPlanRow(cp), cs=r?charmStep(r,{g:gH,d:dH},cp.toL*5+num(cp.toS)):null, K=cs||cp, ready=gH>=K.g&&(cp.kind==="x"||dH>=K.d), goal=cs&&cs.to<cp.toL*5+num(cp.toS)?` · goal ${stageH(cp.toL*5+num(cp.toS))}`:"";
+    out.push({k:"charm",title:cp.kind==="x"?`Charm exchange: ${fmt(cp.g)} Guides → ${fmt(cp.d)} Designs`:`${esc(cp.type)} Charm ${cp.i} ${stageH(cs.from)} → ${stageH(cs.to)}${goal}`,
+      detail:cp.kind==="x"?"Step 1 of the optimiser's charm plan":`${fmt(K.d)} Designs + ${fmt(K.g)} Guides`+(cp.gain?` · <span class="gold">+${cp.gain}%</span>`:""),ready,mats:cp.kind==="x"?[{l:"Guides",h:gH,n:cp.g}]:[{l:"Designs",h:dH,n:K.d},{l:"Guides",h:gH,n:K.g}],gain:cp.gain?`+${cp.gain}%`:"",open:()=>openCharmSheet(cp.type||"Cavalry"),key:"Charms",apply:ready?()=>cs?charmStepApply(r,cs):charmPlanApply(cp):null}); }
+  if(cr){ const gH=have(c.have,"guides"), dH=have(c.have,"designs"), cs=charmStep(cr,{g:gH,d:dH}), ready=cs.ok;
     const idx=c.rows.filter(x=>x.type===cr.type).indexOf(cr)+1;
-    out.push({k:"charm",title:`${esc(cr.type)} Charm ${idx} Lv ${num(cr.lvl)} → ${num(cr.lvl)+1}`,detail:ready?`${fmt(k[1])} Designs + ${fmt(k[0])} Guides`:[dH<k[1]?`${fmt(k[1]-dH)} Designs`:"",gH<k[0]?`${fmt(k[0]-gH)} Guides`:""].filter(Boolean).join(" + ")+" short",ready,mats:[{l:"Designs",h:dH,n:k[1]},{l:"Guides",h:gH,n:k[0]}],open:()=>openCharmSheet(cr.type),key:"Charms",
-      apply:ready?()=>{ c.have.guides=gH-k[0]; c.have.designs=dH-k[1]; cr.lvl=num(cr.lvl)+1; }:null}); }
+    out.push({k:"charm",title:`${esc(cr.type)} Charm ${idx} ${stageH(cs.from)} → ${stageH(cs.to)}`,detail:ready?`${fmt(cs.d)} Designs + ${fmt(cs.g)} Guides`:[dH<cs.d?`${fmt(cs.d-dH)} Designs`:"",gH<cs.g?`${fmt(cs.g-gH)} Guides`:""].filter(Boolean).join(" + ")+" short",ready,mats:[{l:"Designs",h:dH,n:cs.d},{l:"Guides",h:gH,n:cs.g}],open:()=>openCharmSheet(cr.type),key:"Charms",
+      apply:ready?()=>charmStepApply(cr,cs):null}); }
   // governor gear — one piece, one tier
   const gv=govNextStep(); if(gv){ const G=state.govGear.have||{}, n=gv.need, ready=have(G,"satin")>=n.s&&have(G,"threads")>=n.t&&have(G,"vision")>=n.v;
     out.push({k:"gov",title:`${esc(gv.p.name)}: ${esc(GOV_TIERS[num(gv.p.cur)][0])} → ${esc((GOV_TIERS[gv.to]||[""])[0])}`,detail:ready?"You have the materials":[have(G,"satin")<n.s?`${fmtK(n.s-have(G,"satin"))} Satin`:"",have(G,"threads")<n.t?`${fmt(n.t-have(G,"threads"))} Threads`:"",have(G,"vision")<n.v?`${fmt(n.v-have(G,"vision"))} Vision`:""].filter(Boolean).join(" + ")+" short",ready,mats:[{l:"Satin",h:have(G,"satin"),n:n.s},{l:"Threads",h:have(G,"threads"),n:n.t},{l:"Vision",h:have(G,"vision"),n:n.v}].filter(m=>m.n),open:()=>openGovPieceSheet(gv.p),key:"Governor Gear",
@@ -378,13 +396,13 @@ const GR_PREP=[
   [/eternity/i,e=>{ const n=String((e&&e.note)||""), t=n.match(/Rank 10 needed ([\d.,]+K?)/i), y=n.match(/\(you ([\d.,]+K?)/i);
     return ["Recall 1 march every 60 s — wait for the ring, common veins only","Hit Cesares hard and grab every Scattered Copper Ore — that's where rank 10 beat you",...(t?[`Top 10 needed ${esc(t[1])} last time${y?` (you ${esc(y[1])})`:""}`]:[])]; }],
   [/kvk|kingdom of power/i,()=>{ const out=[], pl=(typeof govPlanLeft==="function"?govPlanLeft():[])[0];
-    if(pl){ const pc=govPlanPiece(pl), need=pc?govRem(num(pc.cur),pl.to):null; if(need) out.push(`Gov Gear day: ${esc(pl.name)} → ${esc((GOV_TIERS[pl.to]||[""])[0])} · Threads ${grOk(num((state.govGear.have||{}).threads),need.t)} · Satin ${grOk(num((state.govGear.have||{}).satin),need.s)}`); }
+    if(pl){ const st=govPlanStep(pl,govBag()); if(st) out.push(`Gov Gear day: ${esc(pl.name)} → ${esc((GOV_TIERS[st.to]||[""])[0])} · Threads ${grOk(num((state.govGear.have||{}).threads),st.need.t)} · Satin ${grOk(num((state.govGear.have||{}).satin),st.need.s)}`); }
     out.push("Save speedups for the matching prep days"); return out; }],
   [/hall of heroes/i,()=>{ const L=grWidgets(3).map(w=>`${esc(w.h)} widgets ${grOk(w.have,w.nd)} for Lv ${w.lvl+1}`); return ["Spend Marks of Valor on widgets for your rally heroes",...L]; }],
   [/hero rally/i,()=>["Path of Honor (A$14.99) — pick the 40 General shards · 1.60× value"]],
   [/generation 8/i,()=>{ const h=state.genHold; return [h?`General shards ${grOk(num(state.shardGeneral),num(h.target))} — saving`:`General shards: ${fmt(num(state.shardGeneral))}`,"Keep Marks of Valor — Season 7 (Ava, Wee & Woo, Charles) shards & widgets unlock in Hall of Heroes"]; }],
   [/officer project/i,()=>{ const H=state.heroGear.have||{}, t=(typeof hgPlanLeft==="function"?hgPlanLeft():[])[0], w=grWidgets(1)[0]; const o=[];
-    if(t) o.push(`Hero gear: ${esc(t.type)} ${esc(t.slot)} · hammers ${grOk(num(H.fh),num(t.fh))} · Mythic ${grOk(num(H.mg),num(t.mg))}`);
+    if(t){ const st=hgPlanStep(t,{fh:num(H.fh),mg:num(H.mg),mith:num(H.mith)}), K=st?st.cost:t; o.push(`Hero gear: ${esc(t.type)} ${esc(t.slot)}${st?` Mastery ${st.from} → ${st.to}`:""} · hammers ${grOk(num(H.fh),num(K.fh))} · Mythic ${grOk(num(H.mg),num(K.mg))}`); }
     if(w) o.push(`${esc(w.h)} widgets ${grOk(w.have,w.nd)} for Lv ${w.lvl+1}`); return o.length?o:["Forgehammers + widgets"]; }],
   [/bear/i,()=>[(state.formations||[]).length?`Use your saved presets: ${esc(state.formations.map(f=>f.n.replace(/^Bear (lead|join) · ?/,"")).join(" · "))}`:"Lead with Amadeus · Ava · Yang"]],
   [/viking/i,()=>["Send every march to reinforce online members (Bear joiners lead)","Move one Infantry/Cavalry march to the HQ for waves 10 and 20"]],
