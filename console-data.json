@@ -2694,14 +2694,15 @@
   "charms": {
     "targetLvl": 22,
     "have": {
-      "guides": 1145,
-      "designs": 2406
+      "guides": 45,
+      "designs": 16
     },
     "rows": [
       {
         "type": "Cavalry",
         "lvl": 6,
-        "tgt": 22
+        "tgt": 22,
+        "st": 0
       },
       {
         "type": "Cavalry",
@@ -2717,81 +2718,87 @@
       },
       {
         "type": "Cavalry",
-        "lvl": 5,
-        "tgt": 22,
-        "st": 1
-      },
-      {
-        "type": "Cavalry",
-        "lvl": 5,
-        "tgt": 22
-      },
-      {
-        "type": "Cavalry",
-        "lvl": 5,
-        "tgt": 22
-      },
-      {
-        "type": "Infantry",
-        "lvl": 7,
-        "tgt": 22,
-        "st": 0
-      },
-      {
-        "type": "Infantry",
-        "lvl": 7,
-        "tgt": 22
-      },
-      {
-        "type": "Infantry",
-        "lvl": 7,
-        "tgt": 22
-      },
-      {
-        "type": "Infantry",
-        "lvl": 7,
-        "tgt": 22,
-        "st": 0
-      },
-      {
-        "type": "Infantry",
-        "lvl": 7,
-        "tgt": 22,
-        "st": 1
-      },
-      {
-        "type": "Infantry",
-        "lvl": 7,
-        "tgt": 22,
-        "st": 0
-      },
-      {
-        "type": "Archer",
-        "lvl": 7,
-        "tgt": 22,
-        "st": 0
-      },
-      {
-        "type": "Archer",
-        "lvl": 7,
-        "tgt": 22,
-        "st": 0
-      },
-      {
-        "type": "Archer",
         "lvl": 6,
         "tgt": 22,
-        "st": 2
+        "st": 0
+      },
+      {
+        "type": "Cavalry",
+        "lvl": 6,
+        "tgt": 22,
+        "st": 0
+      },
+      {
+        "type": "Cavalry",
+        "lvl": 6,
+        "tgt": 22,
+        "st": 0
+      },
+      {
+        "type": "Infantry",
+        "lvl": 7,
+        "tgt": 22,
+        "st": 3
+      },
+      {
+        "type": "Infantry",
+        "lvl": 7,
+        "tgt": 22,
+        "st": 3
+      },
+      {
+        "type": "Infantry",
+        "lvl": 7,
+        "tgt": 22,
+        "st": 3
+      },
+      {
+        "type": "Infantry",
+        "lvl": 7,
+        "tgt": 22,
+        "st": 3
+      },
+      {
+        "type": "Infantry",
+        "lvl": 7,
+        "tgt": 22,
+        "st": 3
+      },
+      {
+        "type": "Infantry",
+        "lvl": 7,
+        "tgt": 22,
+        "st": 3
+      },
+      {
+        "type": "Archer",
+        "lvl": 7,
+        "tgt": 22,
+        "st": 0
+      },
+      {
+        "type": "Archer",
+        "lvl": 7,
+        "tgt": 22,
+        "st": 0
+      },
+      {
+        "type": "Archer",
+        "lvl": 7,
+        "tgt": 22,
+        "st": 0
       },
       {
         "type": "Archer",
         "lvl": 9,
-        "tgt": 22
+        "tgt": 22,
+        "st": 0
       },
       {
         "type": "Archer",
         "lvl": 7,
-        "tgt": 22
+        "tgt": 22,
+        "st": 0
       },
       {
         "type": "Archer",
