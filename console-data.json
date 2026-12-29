@@ -1225,7 +1225,7 @@
           "t": "g"
         }
       ],
-      "em": 20,
+      "em": 25,
       "lvlCost": 45,
       "bookNext": {
         "what": "",
@@ -1256,7 +1256,7 @@
           "t": "c"
         }
       ],
-      "em": 17,
+      "em": 27,
       "lvlCost": 45,
       "bookNext": {
         "what": "Skill 3 Weapon Obsession 4 → 5",
@@ -1286,7 +1286,7 @@
           "t": "c"
         }
       ],
-      "em": 17,
+      "em": 20,
       "lvlCost": "",
       "bookNext": {
         "what": "",
@@ -1315,7 +1315,7 @@
           "t": "g"
         }
       ],
-      "em": 5,
+      "em": 8,
       "lvlCost": 36,
       "bookNext": {
         "what": "Skill 2 Championship Publicity 7 → 8",
@@ -1346,7 +1346,7 @@
           "t": "c"
         }
       ],
-      "em": 22,
+      "em": 0,
       "lvlCost": "",
       "bookNext": {
         "what": "Skill 4 Inspiring Mobilization 1 → 2",
@@ -1375,7 +1375,7 @@
           "t": "c"
         }
       ],
-      "em": 12,
+      "em": 14,
       "lvlCost": 60,
       "bookNext": {
         "what": "Skill 1 Max Efficiency 6 → 7",
@@ -1404,7 +1404,7 @@
           "t": "g"
         }
       ],
-      "em": 9,
+      "em": 16,
       "lvlCost": "",
       "bookNext": {
         "what": "",
@@ -1444,7 +1444,7 @@
     {
       "n": "Catherine",
       "l": "70",
-      "em": 4,
+      "em": 0,
       "lvlCost": 40,
       "skills": [
         {
@@ -1474,7 +1474,7 @@
     {
       "n": "Olander",
       "l": "20",
-      "em": 0,
+      "em": 2,
       "lvlCost": 40,
       "skills": [
         {
@@ -6314,10 +6314,10 @@
     "rate": "",
     "seen": "2026-11-09",
     "study": {
-      "m": "Guinevere",
-      "skill": 1,
-      "ends": 1798487778946,
-      "what": "Growth skill 1"
+      "m": "Isnor",
+      "skill": 3,
+      "ends": 1798635777465,
+      "what": "Growth skill 3"
     }
   },
   "formations": [
