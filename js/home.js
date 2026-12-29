@@ -182,7 +182,7 @@ function openAllEventsSheet(){
 
 /* ---------- Do next (one ranked list) ---------- */
 function doHtml(g,i){ // one row: number, task + detail, then ✓ Done (when ready) or ›
-  return `<div class="drow dorow"><button class="dogo" data-i="${i}"><span class="dn${g.ready?" go":""}" aria-hidden="true">${i+1}</span>
+  return `<div class="drow dorow"><button class="dogo" data-i="${i}"><span class="dn${g.ready?" go":""}" aria-hidden="true">${i+1}</span>${g.av||""}
     <span class="dt"><b>${g.title}</b><span>${g.ready?'<span class="ok">Ready</span> · ':""}${g.detail}</span></span></button>`+
     (g.apply?`<button class="didit" data-i="${i}" title="Spends the materials and moves it up a level — Undo if not">✓ Done</button>`:`<span class="chev" aria-hidden="true">›</span>`)+`</div>`;
 }
@@ -275,7 +275,7 @@ function nextSteps(){
   const tc=state.troopCounts||{}; const tr=TROOP_KEYS.map(([k,l])=>({k,l,c:num(tc[k]&&tc[k].cur),t:num(tc[k]&&tc[k].tgt)})).filter(x=>x.t>0&&x.c<x.t).sort((a,b)=>a.c/a.t-b.c/b.t)[0];
   if(tr) out.push({k:"troop",title:`Train ${tr.l}`,detail:`${fmt(tr.t-tr.c)} to reach ${fmt(tr.t)}`,mats:[{l:tr.l,h:tr.c,n:tr.t}],open:()=>openTroopSheet(tr.k,tr.l),key:"Troop Plan"});
   const mc=(state.masters||[]).map(m=>({m,info:MASTER_INFO[m.n],lv:num(m.l)})).filter(x=>x.info&&x.lv<100&&(x.info.best===MAIN_TROOP||x.info.best==="All squads")).sort((a,b)=>b.lv-a.lv)[0];
-  if(mc){ const n2=Math.min(100,(Math.floor(mc.lv/10)+1)*10); out.push({k:"mast",title:`${esc(mc.m.n)} affinity ${mc.lv} → ${n2}`,detail:n2===100?"Kindred Soul unlocks the research tree":"Emblems needed at the breakpoint",open:()=>openMastSheet(mc.m),key:"Masters"}); }
+  if(mc){ const n2=Math.min(100,(Math.floor(mc.lv/10)+1)*10); out.push({k:"mast",av:mastAv(mc.m.n,1),title:`${esc(mc.m.n)} affinity ${mc.lv} → ${n2}`,detail:n2===100?"Kindred Soul unlocks the research tree":"Emblems needed at the breakpoint",open:()=>openMastSheet(mc.m),key:"Masters"}); }
   return out.map((g,i)=>(g.tag=g.ready?"Ready":"",g)).sort((a,b)=>(b.ready?1:0)-(a.ready?1:0)||STEP_ORDER.indexOf(a.k)-STEP_ORDER.indexOf(b.k));
 }
 function paintGoals(){
