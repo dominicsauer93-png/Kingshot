@@ -10,7 +10,7 @@
   },
   "dust": {
     "current": 2641,
-    "target": 9740,
+    "target": 9492,
     "gold": 1560000
   },
   "nodes": [
@@ -320,7 +320,7 @@
     },
     {
       "name": "Truegold Charge (Lethality)",
-      "cur": 6,
+      "cur": 7,
       "max": 8,
       "costs": [
         40,
@@ -2105,9 +2105,9 @@
     }
   ],
   "tg": {
-    "have": 2006,
+    "have": 2038,
     "need": 0,
-    "ttgHave": 36,
+    "ttgHave": 42,
     "ttgNeed": 0
   },
   "govGear": {
@@ -2244,7 +2244,7 @@
     ]
   },
   "ui": {
-    "tab": "Governor",
+    "tab": "Data",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2295,7 +2295,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Res": true
+      "Mystic": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -2335,7 +2335,8 @@
       ]
     },
     "progRange": "all",
-    "bagAll": false
+    "bagAll": false,
+    "t11More": true
   },
   "troopCounts": {
     "inf": {
@@ -2359,7 +2360,7 @@
     "have": {
       "xp": 1990,
       "fh": 1541,
-      "mg": 29,
+      "mg": 32,
       "mith": 46
     },
     "rows": [
@@ -2450,7 +2451,7 @@
       {
         "type": "Cavalry",
         "slot": "Boots (Lethality)",
-        "lvC": 129,
+        "lvC": 136,
         "lvT": 200,
         "mC": 12,
         "mT": 20,
@@ -2695,7 +2696,7 @@
     "targetLvl": 22,
     "have": {
       "guides": 265,
-      "designs": 171
+      "designs": 188
     },
     "rows": [
       {
@@ -5130,9 +5131,9 @@
       "got": {
         "2026-10": 6,
         "2026-11": 27,
-        "2026-12": 197
+        "2026-12": 226
       },
-      "seen": 29,
+      "seen": 32,
       "log": {
         "2026-11-17": 5,
         "2026-11-16": 5,
@@ -5175,7 +5176,7 @@
         "2026-12-28": 29,
         "2026-12-27": 29,
         "2026-12-25": 28,
-        "2026-12-29": 29
+        "2026-12-29": 32
       }
     },
     "mith": {
@@ -5289,9 +5290,9 @@
       "got": {
         "2026-10": 608,
         "2026-11": 46516,
-        "2026-12": 19708
+        "2026-12": 19895
       },
-      "seen": 171,
+      "seen": 188,
       "log": {
         "2026-11-17": 261,
         "2026-11-16": 181,
@@ -5334,7 +5335,7 @@
         "2026-12-28": 16,
         "2026-12-27": 2386,
         "2026-12-25": 1918,
-        "2026-12-29": 171
+        "2026-12-29": 188
       }
     },
     "fh": {
@@ -5701,7 +5702,7 @@
     "d": "2026-12-29",
     "v": {
       "gen": 600,
-      "mg": 29,
+      "mg": 32,
       "mith": 46,
       "fh": 1541,
       "m:Gear XP": 1990,
@@ -5710,15 +5711,15 @@
       "threads": 3748,
       "m:Satin": 284278,
       "m:Vision": 1315,
-      "designs": 171,
+      "designs": 188,
       "m:Guides": 265,
       "m:Master Emblems": 11,
-      "m:Skill books": 8080,
-      "m:Truegold": 2006,
-      "m:Tempered TG": 36,
+      "m:Skill books": 3280,
+      "m:Truegold": 2038,
+      "m:Tempered TG": 42,
       "m:TG Dust": 2641,
       "m:Gold": 1560000,
-      "m:Gems": 455413
+      "m:Gems": 580710
     }
   },
   "noShop": [
@@ -5760,7 +5761,7 @@
         "VI": {
           "Survival Techniques": 1,
           "Assault Techniques": 3,
-          "Regimental Expansion": 1,
+          "Regimental Expansion": 3,
           "Close Combat": 0,
           "Targeted Sniping": 1,
           "Lance Upgrade": 0,
@@ -5779,8 +5780,8 @@
       }
     },
     "current": {
-      "n": "Leathercraft V",
-      "ends": ""
+      "n": "Regimental Expansion VI",
+      "ends": "2027-01-04T00:10:21.593Z"
     },
     "war": {
       "seen": "2026-10-30",
