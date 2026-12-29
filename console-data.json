@@ -1270,7 +1270,7 @@
       "note": "Guide target: Lv50 1/6/6/1 (priority skills 2 and 3: Arena tokens, discounted items) — you're past it (Lv60, 8/7/7/7). Arena skills — when you have spare (order #7).\nBest for Cavalry · Attack research\nNEXT: level 60 → 70 (needs Emblems)\nSkills: 8 / 7 / 7 / 7 of 10 — Combat skills 1 + 4 first\nCosts (skill pages, 14 Dec): Skill 1 Teacher of Champions and Skill 4 One Desire (Arena Attack + Health) = 600×(n−1) Manuscripts — your Skill 1 study (8 → 9) cost 4,800. Skills 2 Winner Take All and 3 Crowd Favorite = 300×(n−1). Next cheapest: Skill 2 7 → 8 = 2,100 (Affinity 60 ✓). All Arena only — when spare.",
       "skills": [
         {
-          "l": 8,
+          "l": 9,
           "t": "c"
         },
         {
@@ -1289,8 +1289,9 @@
       "em": 20,
       "lvlCost": "",
       "bookNext": {
-        "what": "",
-        "books": ""
+        "what": "Skill 1 Teacher of Champions 9 → 10",
+        "books": 5400,
+        "gate": 70
       }
     },
     {
@@ -6310,7 +6311,7 @@
   "webMonthly": false,
   "masterRes": {
     "emblems": 11,
-    "books": 8080,
+    "books": 3280,
     "rate": "",
     "seen": "2026-11-09",
     "study": {
