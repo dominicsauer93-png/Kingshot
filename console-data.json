@@ -923,22 +923,22 @@
       "d": "2026-12-29",
       "v": {
         "inf": {
-          "att": 1345.4,
-          "def": 1404.7,
-          "leth": 844.8,
-          "hp": 883.6
+          "att": 1391.1,
+          "def": 1289.9,
+          "leth": 854.4,
+          "hp": 942.8
         },
         "cav": {
-          "att": 1201.8,
-          "def": 1267.9,
+          "att": 1290.6,
+          "def": 1208.4,
           "leth": 934.6,
-          "hp": 864.7
+          "hp": 913.0
         },
         "arc": {
-          "att": 1305.5,
-          "def": 1370.0,
-          "leth": 862.4,
-          "hp": 785.9
+          "att": 1583.0,
+          "def": 1476.1,
+          "leth": 907.3,
+          "hp": 877.3
         }
       },
       "tgt": 1500,
@@ -965,7 +965,7 @@
           }
         }
       },
-      "who": "Garrison: Diego, Luna, Ava — 904,507 TG Archers, 513,366 Apex Infantry, 478,162 Apex Cavalry"
+      "who": "Garrison: Charles, Ava, Wee & Woo (29 Dec). Diego/Luna/Ava gave inf 1345.4/1404.7/844.8/883.6, cav 1201.8/1267.9/934.6/864.7, arc 1305.5/1370.0/862.4/785.9"
     }
   },
   "resources": [
