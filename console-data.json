@@ -9,7 +9,7 @@
     "dayAnchor": "2025-06-14"
   },
   "dust": {
-    "current": 2478,
+    "current": 2641,
     "target": 2236,
     "gold": 1560000
   },
@@ -1031,7 +1031,7 @@
     {
       "n": "Hilde",
       "need": 740,
-      "have": 18,
+      "have": 19,
       "pos": 23,
       "tgt": 30,
       "rally": false,
@@ -1040,7 +1040,7 @@
     {
       "n": "Marlin",
       "need": 700,
-      "have": 84,
+      "have": 85,
       "pos": 24,
       "tgt": 30,
       "rally": false,
@@ -1091,7 +1091,7 @@
     {
       "n": "Margot",
       "need": 700,
-      "have": 63,
+      "have": 64,
       "pos": 23,
       "tgt": 30,
       "rally": false,
@@ -1116,7 +1116,7 @@
     {
       "n": "Triton",
       "need": 700,
-      "have": 66,
+      "have": 69,
       "pos": 24,
       "tgt": 30,
       "rally": false
@@ -1124,7 +1124,7 @@
     {
       "n": "Sophia",
       "need": 100,
-      "have": 76,
+      "have": 82,
       "pos": 29,
       "tgt": 30,
       "rally": false
@@ -1149,7 +1149,7 @@
     {
       "n": "Yang",
       "need": 300,
-      "have": 77,
+      "have": 83,
       "pos": 27,
       "tgt": 30,
       "rally": true
@@ -1165,7 +1165,7 @@
     {
       "n": "Vivian",
       "need": 0,
-      "have": 93,
+      "have": 94,
       "pos": 25,
       "tgt": 30,
       "rally": false
@@ -1173,8 +1173,8 @@
     {
       "n": "Luna",
       "need": 0,
-      "have": 42,
-      "pos": 12,
+      "have": 75,
+      "pos": 24,
       "tgt": 30,
       "note": "Gen 8 — S for rally/KvK and Bear lead. General shards go here first. Goal 5★",
       "rally": true,
@@ -1183,8 +1183,8 @@
     {
       "n": "Diego",
       "need": 0,
-      "have": 133,
-      "pos": 12,
+      "have": 33,
+      "pos": 24,
       "tgt": 30,
       "note": "Gen 8 — S for KvK lead. Roulette hero (fan guides; check in game): spins give his shards, so General shards go to Luna. Goal 5★ after Luna",
       "rally": true,
@@ -2105,17 +2105,17 @@
     }
   ],
   "tg": {
-    "have": 2528,
+    "have": 2006,
     "need": 0,
-    "ttgHave": 49,
+    "ttgHave": 36,
     "ttgNeed": 0
   },
   "govGear": {
     "targetIdx": 57,
     "have": {
-      "satin": 280028,
-      "threads": 3708,
-      "vision": 1300
+      "satin": 284278,
+      "threads": 3748,
+      "vision": 1315
     },
     "pieces": [
       {
@@ -2358,9 +2358,9 @@
   "heroGear": {
     "have": {
       "xp": 1990,
-      "fh": 1482,
+      "fh": 1541,
       "mg": 29,
-      "mith": 44
+      "mith": 46
     },
     "rows": [
       {
@@ -2694,8 +2694,8 @@
   "charms": {
     "targetLvl": 22,
     "have": {
-      "guides": 45,
-      "designs": 16
+      "guides": 265,
+      "designs": 171
     },
     "rows": [
       {
@@ -4983,11 +4983,11 @@
   "pets": {
     "have": {
       "food": 250660,
-      "manuals": 3168,
-      "potions": 281,
-      "tmCommon": 248,
+      "manuals": 3197,
+      "potions": 284,
+      "tmCommon": 253,
       "tmAdv": 14,
-      "medals": 123
+      "medals": 133
     },
     "rows": [
       {
@@ -5078,7 +5078,7 @@
       }
     ]
   },
-  "shardGeneral": 901,
+  "shardGeneral": 600,
   "shardRallySet": true,
   "eventTicks": {
     "key": "Wavebound Voyage|2026-10-20",
@@ -5670,25 +5670,25 @@
     }
   ],
   "bagCheck": {
-    "d": "2026-12-28",
+    "d": "2026-12-29",
     "v": {
-      "gen": 901,
+      "gen": 600,
       "mg": 29,
-      "mith": 44,
-      "fh": 1482,
+      "mith": 46,
+      "fh": 1541,
       "m:Gear XP": 1990,
       "m:Lucky chests": 0,
       "m:Custom Mythic chests": 0,
-      "threads": 3708,
-      "m:Satin": 280028,
-      "m:Vision": 1300,
-      "designs": 2406,
-      "m:Guides": 1145,
-      "m:Master Emblems": 149,
-      "m:Skill books": 14480,
-      "m:Truegold": 2528,
-      "m:Tempered TG": 49,
-      "m:TG Dust": 2478,
+      "threads": 3748,
+      "m:Satin": 284278,
+      "m:Vision": 1315,
+      "designs": 171,
+      "m:Guides": 265,
+      "m:Master Emblems": 11,
+      "m:Skill books": 8080,
+      "m:Truegold": 2006,
+      "m:Tempered TG": 36,
+      "m:TG Dust": 2641,
       "m:Gold": 1560000,
       "m:Gems": 455413
     }
@@ -6310,8 +6310,8 @@
   "pgPending": [],
   "webMonthly": false,
   "masterRes": {
-    "emblems": 149,
-    "books": 14480,
+    "emblems": 11,
+    "books": 8080,
     "rate": "",
     "seen": "2026-11-09",
     "study": {
