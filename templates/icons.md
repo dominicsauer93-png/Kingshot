@@ -26,7 +26,7 @@ The small number in the bottom-right corner of an icon is how many you get.
 | Red / gold bottle | Elite Spices (master affinity) |
 | Blue book with a graduation cap | Master's Manuscript — master skill levels (app: Skill books) |
 | Blue crystal with a graduation cap | General Master Emblem — redeems any master's Emblems (app: Master Emblems) |
-| Blue crystal with a face | That master's own Emblems (not confirmed) |
+| Blue crystal with a face | That master's own Emblems (confirmed 29 Dec 2026 — tap it, the pop-up names the master) |
 | Blue bottle "EXP" 5K / 10K | Hero XP |
 | Orange book with a sword / flag | Conquest / Expedition skill book |
 | Meat leg "10" | Pet food ×10 |
