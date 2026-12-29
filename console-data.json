@@ -1547,7 +1547,7 @@
   "mysticTrials": [
     {
       "k": "Mystic Trial (overall)",
-      "v": "45",
+      "v": "41",
       "log": [
         {
           "d": "2026-09-15",
@@ -1624,12 +1624,16 @@
         {
           "d": "2026-12-09",
           "v": 45
+        },
+        {
+          "d": "2026-12-29",
+          "v": 41
         }
       ]
     },
     {
       "k": "Coliseum (Heroes + Hero Gear)",
-      "v": "37",
+      "v": "33",
       "log": [
         {
           "d": "2026-09-15",
@@ -1718,12 +1722,16 @@
         {
           "d": "2026-12-15",
           "v": 37
+        },
+        {
+          "d": "2026-12-29",
+          "v": 33
         }
       ]
     },
     {
       "k": "Forest of Life (Pets)",
-      "v": "53",
+      "v": "54",
       "log": [
         {
           "d": "2026-09-15",
@@ -1792,6 +1800,10 @@
         {
           "d": "2026-12-15",
           "v": 53
+        },
+        {
+          "d": "2026-12-29",
+          "v": 54
         }
       ]
     },
@@ -1953,7 +1965,7 @@
     },
     {
       "k": "Molten Fort (Gov Gear)",
-      "v": "87",
+      "v": "83",
       "log": [
         {
           "d": "2026-09-15",
@@ -2030,12 +2042,16 @@
         {
           "d": "2026-12-15",
           "v": 87
+        },
+        {
+          "d": "2026-12-29",
+          "v": 83
         }
       ]
     },
     {
       "k": "Radiant Spire (ALL stats — full power)",
-      "v": "42",
+      "v": "44",
       "log": [
         {
           "d": "2026-09-15",
@@ -2100,6 +2116,10 @@
         {
           "d": "2026-12-09",
           "v": 42
+        },
+        {
+          "d": "2026-12-29",
+          "v": 44
         }
       ]
     }
@@ -2244,7 +2264,7 @@
     ]
   },
   "ui": {
-    "tab": "Data",
+    "tab": "Governor",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2285,8 +2305,8 @@
       "Plan": "Shop guide",
       "Heroes": "Shards",
       "Shop": "Paid",
-      "Governor": "Pets",
-      "Progress": "Overview",
+      "Governor": "Masters",
+      "Progress": "Battle",
       "Town": "Research"
     },
     "t11Open": {
