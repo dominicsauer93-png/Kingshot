@@ -2612,6 +2612,14 @@
         "mith": 0
       },
       {
+        "type": "Archer",
+        "slot": "Helm",
+        "mTo": 15,
+        "fh": 420,
+        "mg": 12,
+        "mith": 0
+      },
+      {
         "type": "Cavalry",
         "slot": "Helm",
         "mTo": 15,
@@ -2622,14 +2630,6 @@
       {
         "type": "Cavalry",
         "slot": "Boots",
-        "mTo": 15,
-        "fh": 420,
-        "mg": 12,
-        "mith": 0
-      },
-      {
-        "type": "Archer",
-        "slot": "Helm",
         "mTo": 15,
         "fh": 420,
         "mg": 12,
