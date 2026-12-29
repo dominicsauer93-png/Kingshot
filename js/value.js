@@ -77,7 +77,7 @@ function vNeeds(){
   return out; }
 // everything your saved upgrade plans still need (beyond what's in your bag) — the "later" horizon
 function vPlanNeeds(){ const out={}, sh=(k,v,have)=>out[k]=Math.max(0,Math.round(v-num(have)));
-  let g=0,d=0; ((state.charms&&state.charms.rows)||[]).forEach(r=>{ for(let l=num(r.lvl);l<Math.min(num(r.tgt),22);l++){ const c=CHARM_COSTS[l]; if(c){ g+=c[0]; d+=c[1]; } } });
+  let g=0,d=0; ((state.charms&&state.charms.rows)||[]).forEach(r=>{ for(let l=Math.floor(num(r.lvl));l<Math.min(num(r.tgt),22);l++){ const c=CHARM_COSTS[l]; if(c){ g+=c[0]; d+=c[1]; } } });
   const CH=state.charms.have||{}; sh("designs",d,CH.designs); sh("guides",g,CH.guides);
   const G=state.govGear||{}, gT=num(G.targetIdx); let t=0; (G.pieces||[]).forEach(pc=>{ if(gT>num(pc.cur)) t+=govRem(num(pc.cur),gT).t; }); sh("threads",t,(G.have||{}).threads); // every piece to your target tier
   let tg=0; (state.buildings||[]).filter(b=>!bldDone(b)&&BUILD_TIERS[b.n]).forEach(b=>BUILD_TIERS[b.n].steps.slice(b.stepIdx||0).forEach(st=>tg+=num(st.tg))); sh("tg",tg,state.tg.have);

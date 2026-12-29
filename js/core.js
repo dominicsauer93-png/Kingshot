@@ -313,7 +313,7 @@ async function syncPush(silent,urgent){
   const mergeRemote=async()=>{ const cur=await ghGet(syncCfg,tok); let changed=false;
     if(cur.data&&cur.sha!==remoteSha){ const base=syncBase();
       const m=base?merge3(base,JSON.parse(JSON.stringify(state)),cur.data):JSON.parse(JSON.stringify(state));
-      changed=!jeq(m,state); state=mergeSeed(m); setSyncBase(cur.data); }
+      changed=!jeq(m,state); if(changed) state=mergeSeed(m); setSyncBase(cur.data); } // nothing new: keep the same state, so open pages keep writing into it
     remoteSha=cur.sha; return changed; };
   try{
     let changed=false;
@@ -667,7 +667,7 @@ const CHARM_COSTS=[
  [560,420],[580,600],[610,780],[645,960],[685,1140],[730,1320],[780,1500],[835,1680],[895,1860],[960,2040],
  [1030,2220],[1105,2400]
 ];
-function charmRem(cur,tgt,st){ let g=0,d=0; for(let i=Math.max(0,cur);i<Math.min(22,tgt);i++){ g+=CHARM_COSTS[i][0]; d+=CHARM_COSTS[i][1]; }
+function charmRem(cur,tgt,st){ cur=Math.floor(num(cur)); tgt=Math.floor(num(tgt)); let g=0,d=0; for(let i=Math.max(0,cur);i<Math.min(22,tgt);i++){ g+=CHARM_COSTS[i][0]; d+=CHARM_COSTS[i][1]; }
   if(st&&cur<tgt&&CHARM_COSTS[cur]){ g-=Math.round(CHARM_COSTS[cur][0]*st/5); d-=Math.round(CHARM_COSTS[cur][1]*st/5); } // each level is 5 stages
   return {g,d}; }
 
@@ -741,8 +741,8 @@ const MAIN_TROOP="Archers";
 // upgrade order for a rally leader chasing Lethality + Health (like PET_SKILL ranks)
 const MASTER_RANK={
   Catherine:[1,"Her chests pay back Manuscripts + Emblems for the others · Skill 3 → 3, Skill 4 → 4, then Lv 70"],
-  Wilson:[2,"Skill 2 → 10 (Championship shop), then Skill 3 → 9 · Lv 80"],
-  Cassia:[3,"Skill 4 rally capacity (800 a step), then Firepower + Commando — Attack/Defense/Lethality/Health in every battle"],
+  Cassia:[2,"Lv 50 (Casual 1) unlocks Skill 4 rally capacity (800 a step), then Commando + Firepower — Attack/Defense/Lethality/Health in every battle"],
+  Wilson:[3,"Skill 2 → 10 (Championship shop), then Skill 3 → 9 · Lv 80"],
   Olander:[4,"KvK rally lead · Lv 40, then Combat Fervor + Combined Arms (800, 1,500 …)"],
   Guinevere:[5,"Swordland · Royal Guidance (1,200) or Skill 1 Relic Coins (1,800)"],
   Isnor:[6,"Eternity's Reach · Skill 3 Unexpected Benefits → 5 (Charm Designs; 3,000 then 4,000), as the guide says"],
@@ -751,7 +751,7 @@ const MASTER_RANK={
   Pan:[9,"Done (all skills max)"],
   Aena:[10,"Done (Lv 40, Skill 4 Lv 1)"]};
 // level each master should reach in the current plan (the Emblems focus goes to the first one below it)
-const MASTER_LV_TGT={Catherine:70,Wilson:80,Olander:40};
+const MASTER_LV_TGT={Catherine:70,Cassia:50,Wilson:80,Olander:40};
 const mastRank=m=>(MASTER_RANK[m.n]||[99])[0];
 function paintMastNext(){
   const el=document.getElementById("mastNext"); if(!el) return;
@@ -804,7 +804,7 @@ if(PROFILE==="mini"){
 const bldTop=bl=>{ const B=BUILD_TIERS[bl.n]; return B?(B.steps.length?B.steps[B.steps.length-1].to:B.from):""; }; // highest level the game has so far
 const bldDone=bl=>{ const B=BUILD_TIERS[bl.n]; return B?(bl.stepIdx||0)>=B.steps.length:!!bl.d; };
 const bldOptions=bl=>{ const B=BUILD_TIERS[bl.n]; if(!B) return []; const cur=Math.min(B.steps.length,bl.stepIdx||0);
-  return [["0",B.from+" (start)"]].concat(B.steps.map((st,k)=>[String(k+1),st.to+(k===B.steps.length-1?" (max for now)":"")])).slice(cur); }; // only where you are + what's ahead
+  return [["0",B.from+" (start)"]].concat(B.steps.map((st,k)=>[String(k+1),st.to+(k===B.steps.length-1?" (max for now)":"")])).slice(Math.max(0,cur-2)); }; // two steps back (to undo a slip), where you are, and what is ahead
 function bldRem(bl){
   const B=BUILD_TIERS[bl.n]; if(!B||bldDone(bl)) return {w:0,s:0,i:0,tg:0,ttg:0,cur:bldDone(bl)?(B?bldTop(bl):"Done"):"—"};
   const idx=Math.max(0,Math.min(B.steps.length,bl.stepIdx||0));

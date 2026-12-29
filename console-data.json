@@ -2,16 +2,16 @@
   "account": {
     "tc": "Truegold Lv. 8",
     "day": "485",
-    "power": "389640798",
+    "power": "398730045",
     "vip": "9",
     "spender": "Low–mid",
     "goal": "Main",
     "dayAnchor": "2025-06-14"
   },
   "dust": {
-    "current": 2110,
-    "target": 3582,
-    "gold": 1370000
+    "current": 2641,
+    "target": 2236,
+    "gold": 1560000
   },
   "nodes": [
     {
@@ -221,7 +221,7 @@
     },
     {
       "name": "Truegold Legionaries (Rally Capacity)",
-      "cur": 10,
+      "cur": 12,
       "max": 12,
       "costs": [
         83,
@@ -480,7 +480,7 @@
     }
   ],
   "weekly": {
-    "week": "2026-12-14",
+    "week": "2026-12-28",
     "items": [
       {
         "t": "Bear Hunt — join every rally",
@@ -748,6 +748,24 @@
       "auto": "2026-12",
       "bought": "2026-12-15",
       "note": "logged"
+    },
+    {
+      "t": "Holiday Greetings (Winter of Plenty)",
+      "aud": 1.49,
+      "kind": "once",
+      "d": true,
+      "auto": "2026-12",
+      "bought": "2026-12-22",
+      "note": "logged"
+    },
+    {
+      "t": "Custom Pet Chest (Common, 3 × 6 Pet Advancement chests)",
+      "aud": 7.99,
+      "kind": "once",
+      "d": true,
+      "auto": "2026-12",
+      "bought": "2026-12-24",
+      "note": "logged"
     }
   ],
   "trackFarm": [
@@ -773,66 +791,66 @@
   "pillars": [
     {
       "name": "Building",
-      "v": 9988067,
+      "v": 10080003,
       "b": 8537269,
       "g": "S",
-      "pct": 97
+      "pct": 99
     },
     {
       "name": "Troop",
-      "v": 221351146,
+      "v": 232506726,
       "b": 226297575,
-      "g": "A",
-      "pct": 95
-    },
-    {
-      "name": "Hero",
-      "v": 34984641,
-      "b": 23484260,
-      "g": "SS",
-      "pct": 98
-    },
-    {
-      "name": "Hero Gear",
-      "v": 17096076,
-      "b": 14161916,
       "g": "S",
       "pct": 96
     },
     {
+      "name": "Hero",
+      "v": 38981813,
+      "b": 25832686,
+      "g": "SS",
+      "pct": 99
+    },
+    {
+      "name": "Hero Gear",
+      "v": 18476848,
+      "b": 16994299,
+      "g": "S",
+      "pct": 98
+    },
+    {
       "name": "Governor Gear",
-      "v": 10012320,
+      "v": 10195920,
       "b": 11480409,
       "g": "A",
-      "pct": 96
+      "pct": 98
     },
     {
       "name": "Governor Charm",
-      "v": 13864800,
-      "b": 9383040,
+      "v": 13964000,
+      "b": 11259648,
       "g": "SS",
       "pct": 99
     },
     {
       "name": "Tech",
-      "v": 30006945,
-      "b": 14483939,
-      "g": "SSS",
+      "v": 30240495,
+      "b": 18829120,
+      "g": "SS",
       "pct": 98
     },
     {
       "name": "Pet",
       "v": 23976840,
-      "b": 22741171,
+      "b": 25015288,
       "g": "S",
       "pct": 98
     },
     {
       "name": "Master",
-      "v": 19903000,
+      "v": 20307400,
       "b": 45930800,
       "g": "C",
-      "pct": 94
+      "pct": 95
     }
   ],
   "combat": {
@@ -840,24 +858,24 @@
     "attL": 363,
     "defW": 829,
     "defL": 70,
-    "leth": 87,
-    "hp": 78.8,
+    "leth": 94.8,
+    "hp": 79.8,
     "troopStatus": "T9 → T10 transition. T11 not unlocked. Attack losses are mostly deliberate KvK point hits on stronger targets — not a true read of attack strength.",
     "wins": 1042,
     "losses": 433,
     "scouts": 31,
     "kills": 12795461,
     "troopLosses": 3066770,
-    "statsDate": "2026-12-05",
+    "statsDate": "2026-12-28",
     "mil": {
       "queue": 6,
       "deploy": 125800,
-      "march": 10,
-      "trainCap": 1443,
-      "trainSpd": 247.9,
+      "march": 25,
+      "trainCap": 1468,
+      "trainSpd": 238.1,
       "healSpd": 427.8,
-      "sqAtt": 357.7,
-      "sqDef": 361.7
+      "sqAtt": 355.1,
+      "sqDef": 373.1
     },
     "troops": {
       "inf": {
@@ -867,16 +885,16 @@
         "leth": 421.1
       },
       "cav": {
-        "att": 240.5,
-        "def": 241.5,
-        "hp": 366.3,
+        "att": 245.6,
+        "def": 246.6,
+        "hp": 374.3,
         "leth": 365.6
       },
       "arc": {
-        "att": 292.4,
-        "def": 285.9,
-        "hp": 413.6,
-        "leth": 421.8
+        "att": 294.9,
+        "def": 290.4,
+        "hp": 425.6,
+        "leth": 431.3
       }
     },
     "city": {
@@ -886,74 +904,98 @@
       "terDef": 10
     },
     "prev": {
-      "d": "2026-11-09",
+      "d": "2026-12-05",
       "v": {
-        "wins": 958,
-        "losses": 422,
+        "wins": 1042,
+        "losses": 433,
         "attW": 213,
         "attL": 363,
-        "defW": 828,
+        "defW": 829,
         "defL": 70,
-        "scouts": 30,
-        "kills": 11233098,
-        "troopLosses": 3048960,
+        "scouts": 31,
+        "kills": 12795461,
+        "troopLosses": 3066770,
         "leth": 87,
         "hp": 78.8
       }
+    },
+    "scout": {
+      "d": "",
+      "v": {
+        "inf": {
+          "att": 1381.9,
+          "def": 1291.2,
+          "leth": 831.5,
+          "hp": 921.5
+        },
+        "cav": {
+          "att": 1288.4,
+          "def": 1209.7,
+          "leth": 889.9,
+          "hp": 894.8
+        },
+        "arc": {
+          "att": 1580.8,
+          "def": 1477.4,
+          "leth": 899.5,
+          "hp": 870.7
+        }
+      },
+      "tgt": 1500
     }
   },
   "resources": [
     {
       "n": "General speedup (min)",
-      "h": "41719"
+      "h": "81635"
     },
     {
       "n": "Soldier Training speedup (min)",
-      "h": "26155"
+      "h": "25731"
     },
     {
       "n": "Construction speedup (min)",
-      "h": "13359"
+      "h": "19001"
     },
     {
       "n": "Research speedup (min)",
-      "h": "11989"
+      "h": "12296"
     },
     {
       "n": "Learning speedup (min)",
-      "h": "2385"
+      "h": "4690"
     },
     {
       "n": "Soldier Healing speedup (min)",
-      "h": "48376"
+      "h": "45976"
     },
     {
       "n": "Bread",
-      "h": "20700000000"
+      "h": "2220000000"
     },
     {
       "n": "Wood",
-      "h": "1550000000"
+      "h": "2050000000"
     },
     {
       "n": "Stone",
-      "h": "294470000"
+      "h": "281740000"
     },
     {
       "n": "Iron",
-      "h": "101490000"
+      "h": "92810000"
     },
     {
       "n": "Gold",
-      "h": "1830000"
+      "h": "1560000"
     },
     {
       "n": "Hero XP",
-      "h": "453850"
+      "h": "1230000"
     },
     {
       "n": "Governor Stamina",
-      "h": "1600"
+      "h": "2150"
     }
   ],
   "goldShards": [
@@ -989,7 +1031,7 @@
     {
       "n": "Hilde",
       "need": 740,
-      "have": 14,
+      "have": 19,
       "pos": 23,
       "tgt": 30,
       "rally": false,
@@ -998,7 +1040,7 @@
     {
       "n": "Marlin",
       "need": 700,
-      "have": 82,
+      "have": 85,
       "pos": 24,
       "tgt": 30,
       "rally": false,
@@ -1007,7 +1049,7 @@
     {
       "n": "Zoe",
       "need": 600,
-      "have": 20,
+      "have": 21,
       "pos": 24,
       "tgt": 30,
       "rally": false
@@ -1024,7 +1066,7 @@
     {
       "n": "Eric",
       "need": 700,
-      "have": 35,
+      "have": 38,
       "pos": 23,
       "tgt": 30,
       "rally": false,
@@ -1033,7 +1075,7 @@
     {
       "n": "Rosa",
       "need": 500,
-      "have": 49,
+      "have": 51,
       "pos": 25,
       "tgt": 30,
       "rally": false
@@ -1041,7 +1083,7 @@
     {
       "n": "Petra",
       "need": 500,
-      "have": 56,
+      "have": 59,
       "pos": 25,
       "tgt": 30,
       "rally": false
@@ -1049,7 +1091,7 @@
     {
       "n": "Margot",
       "need": 700,
-      "have": 63,
+      "have": 64,
       "pos": 23,
       "tgt": 30,
       "rally": false,
@@ -1058,7 +1100,7 @@
     {
       "n": "Alcar",
       "need": 600,
-      "have": 56,
+      "have": 68,
       "pos": 24,
       "tgt": 30,
       "rally": false
@@ -1066,7 +1108,7 @@
     {
       "n": "Thrud",
       "need": 800,
-      "have": 2,
+      "have": 6,
       "pos": 27,
       "tgt": 30,
       "rally": false
@@ -1074,7 +1116,7 @@
     {
       "n": "Triton",
       "need": 700,
-      "have": 35,
+      "have": 69,
       "pos": 24,
       "tgt": 30,
       "rally": false
@@ -1082,7 +1124,7 @@
     {
       "n": "Sophia",
       "need": 100,
-      "have": 43,
+      "have": 82,
       "pos": 29,
       "tgt": 30,
       "rally": false
@@ -1099,7 +1141,7 @@
     {
       "n": "Long Fei",
       "need": 400,
-      "have": 31,
+      "have": 33,
       "pos": 28,
       "tgt": 30,
       "rally": false
@@ -1107,7 +1149,7 @@
     {
       "n": "Yang",
       "need": 300,
-      "have": 39,
+      "have": 83,
       "pos": 27,
       "tgt": 30,
       "rally": true
@@ -1123,7 +1165,7 @@
     {
       "n": "Vivian",
       "need": 0,
-      "have": 90,
+      "have": 94,
       "pos": 25,
       "tgt": 30,
       "rally": false
@@ -1131,8 +1173,8 @@
     {
       "n": "Luna",
       "need": 0,
-      "have": 16,
-      "pos": 12,
+      "have": 75,
+      "pos": 24,
       "tgt": 30,
       "note": "Gen 8 — S for rally/KvK and Bear lead. General shards go here first. Goal 5★",
       "rally": true,
@@ -1141,8 +1183,8 @@
     {
       "n": "Diego",
       "need": 0,
-      "have": 183,
-      "pos": 0,
+      "have": 33,
+      "pos": 24,
       "tgt": 30,
       "note": "Gen 8 — S for KvK lead. Roulette hero (fan guides; check in game): spins give his shards, so General shards go to Luna. Goal 5★ after Luna",
       "rally": true,
@@ -1151,8 +1193,8 @@
     {
       "n": "Liz",
       "need": 0,
-      "have": 23,
-      "pos": 8,
+      "have": 0,
+      "pos": 13,
       "tgt": 30,
       "note": "Gen 8 — mainly garrison. Own shards only. Stop at 4★",
       "rally": false
@@ -1183,7 +1225,7 @@
           "t": "g"
         }
       ],
-      "em": 20,
+      "em": 25,
       "lvlCost": 45,
       "bookNext": {
         "what": "",
@@ -1214,7 +1256,7 @@
           "t": "c"
         }
       ],
-      "em": 17,
+      "em": 27,
       "lvlCost": 45,
       "bookNext": {
         "what": "Skill 3 Weapon Obsession 4 → 5",
@@ -1228,7 +1270,7 @@
       "note": "Guide target: Lv50 1/6/6/1 (priority skills 2 and 3: Arena tokens, discounted items) — you're past it (Lv60, 8/7/7/7). Arena skills — when you have spare (order #7).\nBest for Cavalry · Attack research\nNEXT: level 60 → 70 (needs Emblems)\nSkills: 8 / 7 / 7 / 7 of 10 — Combat skills 1 + 4 first\nCosts (skill pages, 14 Dec): Skill 1 Teacher of Champions and Skill 4 One Desire (Arena Attack + Health) = 600×(n−1) Manuscripts — your Skill 1 study (8 → 9) cost 4,800. Skills 2 Winner Take All and 3 Crowd Favorite = 300×(n−1). Next cheapest: Skill 2 7 → 8 = 2,100 (Affinity 60 ✓). All Arena only — when spare.",
       "skills": [
         {
-          "l": 8,
+          "l": 9,
           "t": "c"
         },
         {
@@ -1244,11 +1286,12 @@
           "t": "c"
         }
       ],
-      "em": 17,
+      "em": 20,
       "lvlCost": "",
       "bookNext": {
-        "what": "",
-        "books": ""
+        "what": "Skill 1 Teacher of Champions 9 → 10",
+        "books": 5400,
+        "gate": 70
       }
     },
     {
@@ -1273,7 +1316,7 @@
           "t": "g"
         }
       ],
-      "em": 5,
+      "em": 8,
       "lvlCost": 36,
       "bookNext": {
         "what": "Skill 2 Championship Publicity 7 → 8",
@@ -1284,7 +1327,7 @@
     },
     {
       "n": "Cassia",
-      "l": "40",
+      "l": "50",
       "note": "Best for ALL troops · Defense research\nKindred Soul: +20% Lethality + Health (best combat buff)\nGuide rates her C (resource efficiency, target Lv30 3/1/1/0 — you're past it), but her skills add battle stats, which is your goal. ORDER #4 (after Catherine, Wilson Skill 2, Valora): Affinity to Casual 1 first — unlocks Skill 4 rally capacity + Skill 2 — then Commando and Firepower. Matters for leading rallies.\n1. Skill 1 Recruiter 6→7 — ready now (1,800 books ✓, XP ✓)\n2. Gift Cassia to Casual 1 Affinity — unlocks Skill 4 (+5,000 Rally Capacity) and Skill 2\n3. Skill 3 Commando 4→5 (Lethality + Health) — 3,000 books ✓, XP 53,400 / 595,800 ✗ (tap Learn)\n4. Skill 2 Firepower 5→6 (Attack + Defense) — 2,500 books ✓, XP ✓, needs Casual 1\nNEXT LEVEL: 40 → 50 (needs Emblems)\nEmblems (her page, 14 Dec): 20, 40, 80, 120 … 360 (Lv 40 → 50 = 120) — matches the app. Skill costs: page not received yet.\nCosts (her pages, 14 Dec): Skill 1 Recruiter = 300×(n−1). Skill 2 Firepower to Win (ALL battles +0.5% Attack + Defense a level): 5 → 6 = 2,500 (Affinity 40). Skill 3 Commando (ALL battles +0.5% Lethality + Health a level): 4 → 5 = 3,000. Skill 4 Inspiring Mobilization (rally capacity +5,000 a level): opens at Affinity 40 — you're Lv 40, so check it shows Lv 1; 1 → 2 = 800, 2 → 3 = 1,500. Talent Horn of Valor (free): squad size up to +10,000.\nDom 14 Dec: Skill 4 unlocks at Casual 1 (the Lv 40 class, 120 Emblems) — not unlocked yet. Firepower 6 needs it too. Until then the next book step is Commando 4 → 5 (3,000).",
       "skills": [
         {
@@ -1292,23 +1335,23 @@
           "t": "g"
         },
         {
+          "l": 6,
+          "t": "c"
+        },
+        {
           "l": 5,
           "t": "c"
         },
         {
-          "l": 4,
-          "t": "c"
-        },
-        {
-          "l": 0,
+          "l": 1,
           "t": "c"
         }
       ],
-      "em": 22,
+      "em": 0,
       "lvlCost": "",
       "bookNext": {
-        "what": "Skill 3 Commando 4 → 5",
-        "books": 3000
+        "what": "Skill 4 Inspiring Mobilization 1 → 2",
+        "books": 800
       }
     },
     {
@@ -1333,7 +1376,7 @@
           "t": "c"
         }
       ],
-      "em": 12,
+      "em": 14,
       "lvlCost": 60,
       "bookNext": {
         "what": "Skill 1 Max Efficiency 6 → 7",
@@ -1362,7 +1405,7 @@
           "t": "g"
         }
       ],
-      "em": 9,
+      "em": 16,
       "lvlCost": "",
       "bookNext": {
         "what": "",
@@ -1401,8 +1444,8 @@
     },
     {
       "n": "Catherine",
-      "l": "60",
-      "em": 4,
+      "l": "70",
+      "em": 0,
       "lvlCost": 40,
       "skills": [
         {
@@ -1414,7 +1457,7 @@
           "t": "g"
         },
         {
-          "l": 2,
+          "l": 3,
           "t": "g"
         },
         {
@@ -1424,16 +1467,15 @@
       ],
       "note": "The Countess — her chests pay out Master's Manuscripts and General Master Emblems for your other masters (Blackted guide: S+ tier for F2P).\nTarget (low spender): Lv60 4/1/3/4 → Lv70 5/1/4/4 (stop there — Lv80 only adds 1 chest a day). Skill priority 3 > 4 > 1 >>> 2.\nYou: level 60, 4/3/2/1.\nNEXT: Skill 3 Beastly Bounty 2 → 3 (3 Countess chests per Terror rally), then Skill 4 Traveler Honors 1 → 4 (2 chests every 8 Journey activities). Then level 70, Skill 3 → 4, Skill 1 Mystic Privileges 4 → 5 (+30% Trial Crystals). Skill 2 Pet Master: no more.\nTalent Conquest Boons: daily Countess Chests (5 at Lv40, 6 at Lv60, 7 at Lv70). Research: Squads' Attack + Infantry milestones.\nCosts (skill pages, 14 Dec): Skills 1–3 (max 5) level n = 1,000×(n−1) Manuscripts + 172,800×(n−1) Learning XP. Skill 4 (max 10) = 600×(n−1) + 129,600×(n−1). Skill 3 2→3 = 2,000 + 345,600 XP (needs Affinity 60 ✓). Skill 4 1→4 = 3,600 + 777,600 XP; Lv 5 needs total skill level 15.",
       "bookNext": {
-        "what": "Skill 3 Beastly Bounty 2 → 3",
-        "books": 2000,
-        "gate": 60
+        "what": "Skill 4 Traveler Honors 1 → 2",
+        "books": 600
       },
       "lvlCostFor": 4
     },
     {
       "n": "Olander",
       "l": "20",
-      "em": 0,
+      "em": 2,
       "lvlCost": 40,
       "skills": [
         {
@@ -2063,22 +2105,22 @@
     }
   ],
   "tg": {
-    "have": 635,
-    "need": 486,
-    "ttgHave": 12,
-    "ttgNeed": 54
+    "have": 2006,
+    "need": 0,
+    "ttgHave": 36,
+    "ttgNeed": 0
   },
   "govGear": {
     "targetIdx": 57,
     "have": {
-      "satin": 229122,
-      "threads": 3195,
-      "vision": 1115
+      "satin": 284278,
+      "threads": 3748,
+      "vision": 1315
     },
     "pieces": [
       {
         "name": "Cav 1",
-        "cur": 16
+        "cur": 18
       },
       {
         "name": "Cav 2",
@@ -2098,7 +2140,7 @@
       },
       {
         "name": "Archer 2",
-        "cur": 19
+        "cur": 20
       }
     ],
     "plan": [
@@ -2111,12 +2153,16 @@
         "to": 22
       },
       {
-        "name": "Cav 1",
-        "to": 22
+        "name": "Cav 2",
+        "to": 18
       },
       {
-        "name": "Cav 2",
-        "to": 22
+        "name": "Archer 1",
+        "to": 23
+      },
+      {
+        "name": "Archer 2",
+        "to": 23
       },
       {
         "name": "Inf 1",
@@ -2125,15 +2171,23 @@
       {
         "name": "Inf 2",
         "to": 23
+      },
+      {
+        "name": "Cav 1",
+        "to": 22
+      },
+      {
+        "name": "Cav 2",
+        "to": 22
       }
     ],
-    "planDate": "2026-12-17"
+    "planDate": "2026-12-28"
   },
   "forecast": {
     "log": []
   },
   "today": {
-    "routineDate": "2026-12-17",
+    "routineDate": "2026-12-28",
     "kvkDate": "",
     "bearDate": "2026-09-15",
     "kvkPeriod": 14,
@@ -2190,7 +2244,7 @@
     ]
   },
   "ui": {
-    "tab": "Data",
+    "tab": "Governor",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2225,12 +2279,12 @@
     },
     "sub": {
       "Rally": "Heroes",
-      "Data": "Account",
+      "Data": "Update all",
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
-      "Heroes": "Formations",
-      "Shop": "Free shops",
+      "Heroes": "Shards",
+      "Shop": "Paid",
       "Governor": "Pets",
       "Progress": "Overview",
       "Town": "Research"
@@ -2241,7 +2295,7 @@
     },
     "doAll": true,
     "qOpen": {
-      "Bag": true
+      "Res": true
     },
     "tierAll": false,
     "progKey": "power",
@@ -2249,7 +2303,7 @@
     "heroAll": true,
     "evOpen": true,
     "shSpare": true,
-    "petMaxOpen": true,
+    "petMaxOpen": false,
     "weekOpen": false,
     "todayAll": true,
     "tierOpen": false,
@@ -2264,7 +2318,7 @@
     "freshAll": true,
     "upF": "All",
     "bvAll": true,
-    "roleSel": "gar",
+    "roleSel": "arena",
     "bcMore": true,
     "bvSkip": {
       "2026-11": [
@@ -2281,20 +2335,19 @@
       ]
     },
     "progRange": "all",
-    "bagAll": true,
-    "planAll": true
+    "bagAll": false
   },
   "troopCounts": {
     "inf": {
-      "cur": 553044,
+      "cur": 534047,
       "tgt": 1000000
     },
     "arc": {
-      "cur": 911997,
+      "cur": 893071,
       "tgt": 1000000
     },
     "cav": {
-      "cur": 480969,
+      "cur": 488072,
       "tgt": 500000
     }
   },
@@ -2304,16 +2357,16 @@
   },
   "heroGear": {
     "have": {
-      "xp": 0,
-      "fh": 999,
-      "mg": 13,
-      "mith": 35
+      "xp": 1990,
+      "fh": 1541,
+      "mg": 29,
+      "mith": 46
     },
     "rows": [
       {
         "type": "Infantry",
         "slot": "Helm (Lethality)",
-        "lvC": 120,
+        "lvC": 121,
         "lvT": 200,
         "mC": 12,
         "mT": 20,
@@ -2361,7 +2414,7 @@
       {
         "type": "Cavalry",
         "slot": "Helm (Lethality)",
-        "lvC": 133,
+        "lvC": 139,
         "lvT": 200,
         "mC": 12,
         "mT": 20,
@@ -2385,7 +2438,7 @@
       {
         "type": "Cavalry",
         "slot": "Chest (Health)",
-        "lvC": 106,
+        "lvC": 119,
         "lvT": 200,
         "mC": 10,
         "mT": 20,
@@ -2397,7 +2450,7 @@
       {
         "type": "Cavalry",
         "slot": "Boots (Lethality)",
-        "lvC": 120,
+        "lvC": 129,
         "lvT": 200,
         "mC": 12,
         "mT": 20,
@@ -2433,7 +2486,7 @@
       {
         "type": "Archer",
         "slot": "Chest (Health)",
-        "lvC": 104,
+        "lvC": 119,
         "lvT": 200,
         "mC": 11,
         "mT": 20,
@@ -2465,11 +2518,11 @@
       "Cavalry": true,
       "Infantry": true
     },
-    "fhSeen": 999,
+    "fhSeen": 1482,
     "fhGot": {
       "2026-10": 2486,
       "2026-11": 10819,
-      "2026-12": 14193
+      "2026-12": 24358
     },
     "plan": [
       {
@@ -2504,6 +2557,22 @@
         "fh": 110,
         "mg": 4,
         "mith": 10
+      },
+      {
+        "type": "Infantry",
+        "slot": "Helm",
+        "lvTo": 139,
+        "fh": 0,
+        "mg": 0,
+        "mith": 0
+      },
+      {
+        "type": "Infantry",
+        "slot": "Boots",
+        "lvTo": 139,
+        "fh": 0,
+        "mg": 0,
+        "mith": 0
       },
       {
         "type": "Infantry",
@@ -2554,9 +2623,9 @@
         "mith": 0
       }
     ],
-    "planDate": "2026-12-09",
+    "planDate": "2026-12-24",
     "chests": {
-      "lucky": 93,
+      "lucky": 0,
       "custom": 0,
       "log": [
         {
@@ -2603,6 +2672,21 @@
           "d": "2026-12-14",
           "opened": 100,
           "mythic": 1
+        },
+        {
+          "d": "2026-12-17",
+          "opened": 123,
+          "mythic": 2
+        },
+        {
+          "d": "2026-12-20",
+          "opened": 100,
+          "mythic": 3
+        },
+        {
+          "d": "2026-12-21",
+          "opened": 175,
+          "mythic": 2
         }
       ]
     }
@@ -2610,14 +2694,15 @@
   "charms": {
     "targetLvl": 22,
     "have": {
-      "guides": 568,
-      "designs": 629
+      "guides": 265,
+      "designs": 171
     },
     "rows": [
       {
         "type": "Cavalry",
         "lvl": 6,
-        "tgt": 22
+        "tgt": 22,
+        "st": 0
       },
       {
         "type": "Cavalry",
@@ -2633,80 +2718,87 @@
       },
       {
         "type": "Cavalry",
-        "lvl": 5,
-        "tgt": 22,
-        "st": 1
-      },
-      {
-        "type": "Cavalry",
-        "lvl": 5,
-        "tgt": 22
-      },
-      {
-        "type": "Cavalry",
-        "lvl": 5,
-        "tgt": 22
-      },
-      {
-        "type": "Infantry",
-        "lvl": 7,
-        "tgt": 22,
-        "st": 0
-      },
-      {
-        "type": "Infantry",
-        "lvl": 7,
-        "tgt": 22
-      },
-      {
-        "type": "Infantry",
-        "lvl": 7,
-        "tgt": 22
-      },
-      {
-        "type": "Infantry",
-        "lvl": 7,
-        "tgt": 22,
-        "st": 0
-      },
-      {
-        "type": "Infantry",
-        "lvl": 7,
-        "tgt": 22,
-        "st": 1
-      },
-      {
-        "type": "Infantry",
-        "lvl": 7,
-        "tgt": 22,
-        "st": 0
-      },
-      {
-        "type": "Archer",
-        "lvl": 7,
-        "tgt": 22,
-        "st": 0
-      },
-      {
-        "type": "Archer",
         "lvl": 6,
+        "tgt": 22,
+        "st": 0
+      },
+      {
+        "type": "Cavalry",
+        "lvl": 6,
+        "tgt": 22,
+        "st": 0
+      },
+      {
+        "type": "Cavalry",
+        "lvl": 6,
+        "tgt": 22,
+        "st": 0
+      },
+      {
+        "type": "Infantry",
+        "lvl": 7,
+        "tgt": 22,
+        "st": 3
+      },
+      {
+        "type": "Infantry",
+        "lvl": 7,
+        "tgt": 22,
+        "st": 3
+      },
+      {
+        "type": "Infantry",
+        "lvl": 7,
+        "tgt": 22,
+        "st": 3
+      },
+      {
+        "type": "Infantry",
+        "lvl": 7,
+        "tgt": 22,
+        "st": 3
+      },
+      {
+        "type": "Infantry",
+        "lvl": 7,
+        "tgt": 22,
+        "st": 3
+      },
+      {
+        "type": "Infantry",
+        "lvl": 7,
         "tgt": 22,
         "st": 3
       },
       {
         "type": "Archer",
-        "lvl": 6,
-        "tgt": 22
-      },
-      {
-        "type": "Archer",
-        "lvl": 9,
-        "tgt": 22
+        "lvl": 7,
+        "tgt": 22,
+        "st": 0
       },
       {
         "type": "Archer",
         "lvl": 7,
-        "tgt": 22
+        "tgt": 22,
+        "st": 0
+      },
+      {
+        "type": "Archer",
+        "lvl": 7,
+        "tgt": 22,
+        "st": 0
+      },
+      {
+        "type": "Archer",
+        "lvl": 9,
+        "tgt": 22,
+        "st": 0
+      },
+      {
+        "type": "Archer",
+        "lvl": 7,
+        "tgt": 22,
+        "st": 0
       },
       {
         "type": "Archer",
@@ -2802,7 +2894,7 @@
       {
         "hero": "Ava",
         "lvl": 9,
-        "have": 18,
+        "have": 28,
         "rally": true
       },
       {
@@ -2832,7 +2924,7 @@
       {
         "hero": "Triton",
         "lvl": 2,
-        "have": 6,
+        "have": 13,
         "rally": true
       },
       {
@@ -2842,14 +2934,14 @@
       },
       {
         "hero": "Luna",
-        "lvl": 0,
+        "lvl": 1,
         "have": 0,
         "rally": true
       },
       {
         "hero": "Diego",
-        "lvl": 0,
-        "have": 5,
+        "lvl": 1,
+        "have": 0,
         "rally": true
       },
       {
@@ -3866,18 +3958,18 @@
       }
     },
     {
-      "d": "2026-11-15",
+      "d": "2026-11-16",
       "v": {
-        "power": 345186621,
+        "power": 352615714,
         "leth": 74.3,
         "hp": 69.1,
         "attWR": 36.61,
         "defWR": 91.83,
-        "p:Building": 9650743,
-        "p:Troop": 194666004,
+        "p:Building": 9728483,
+        "p:Troop": 199332818,
         "p:Hero": 34434630,
         "p:Hero Gear": 15386394,
-        "p:Governor Gear": 9461520,
+        "p:Governor Gear": 9522720,
         "p:Governor Charm": 13021600,
         "p:Tech": 28960770,
         "p:Pet": 23577960,
@@ -3886,7 +3978,27 @@
       }
     },
     {
-      "d": "2026-11-18",
+      "d": "2026-11-17",
+      "v": {
+        "power": 352615714,
+        "leth": 74.3,
+        "hp": 69.1,
+        "attWR": 36.61,
+        "defWR": 91.83,
+        "p:Building": 9728483,
+        "p:Troop": 199332818,
+        "p:Hero": 34434630,
+        "p:Hero Gear": 15386394,
+        "p:Governor Gear": 9522720,
+        "p:Governor Charm": 13021600,
+        "p:Tech": 28960770,
+        "p:Pet": 23577960,
+        "p:Master": 16027000,
+        "stars": 481
+      }
+    },
+    {
+      "d": "2026-11-19",
       "v": {
         "power": 352615714,
         "leth": 74.3,
@@ -3946,26 +4058,6 @@
       }
     },
     {
-      "d": "2026-11-27",
-      "v": {
-        "power": 352615714,
-        "leth": 74.3,
-        "hp": 69.1,
-        "attWR": 36.61,
-        "defWR": 91.83,
-        "p:Building": 9728483,
-        "p:Troop": 199332818,
-        "p:Hero": 34434630,
-        "p:Hero Gear": 15386394,
-        "p:Governor Gear": 9522720,
-        "p:Governor Charm": 13021600,
-        "p:Tech": 28960770,
-        "p:Pet": 23577960,
-        "p:Master": 16027000,
-        "stars": 483
-      }
-    },
-    {
       "d": "2026-11-28",
       "v": {
         "power": 352615714,
@@ -4006,7 +4098,7 @@
       }
     },
     {
-      "d": "2026-11-30",
+      "d": "2026-12-01",
       "v": {
         "power": 352615714,
         "leth": 74.3,
@@ -4022,7 +4114,7 @@
         "p:Tech": 28960770,
         "p:Pet": 23577960,
         "p:Master": 16027000,
-        "stars": 483
+        "stars": 485
       }
     },
     {
@@ -4046,6 +4138,136 @@
       }
     },
     {
+      "d": "2026-12-03",
+      "v": {
+        "power": 372200233,
+        "leth": 87,
+        "hp": 78.8,
+        "attWR": 36.98,
+        "defWR": 92.2,
+        "p:Building": 9966435,
+        "p:Troop": 209604012,
+        "p:Hero": 35646447,
+        "p:Hero Gear": 16657321,
+        "p:Governor Gear": 9767520,
+        "p:Governor Charm": 13666400,
+        "p:Tech": 29680945,
+        "p:Pet": 23794560,
+        "p:Master": 19867000,
+        "stars": 486
+      }
+    },
+    {
+      "d": "2026-12-05",
+      "v": {
+        "power": 372200233,
+        "leth": 87,
+        "hp": 78.8,
+        "kills": 12795461,
+        "kd": 4.172,
+        "attWR": 36.98,
+        "defWR": 92.21,
+        "p:Building": 9966435,
+        "p:Troop": 209604012,
+        "p:Hero": 35646447,
+        "p:Hero Gear": 16657321,
+        "p:Governor Gear": 9767520,
+        "p:Governor Charm": 13666400,
+        "p:Tech": 29680945,
+        "p:Pet": 23794560,
+        "p:Master": 19867000,
+        "stars": 486
+      }
+    },
+    {
+      "d": "2026-12-06",
+      "v": {
+        "power": 381183835,
+        "leth": 87,
+        "hp": 78.8,
+        "kills": 12795461,
+        "kd": 4.172,
+        "attWR": 36.98,
+        "defWR": 92.21,
+        "p:Building": 9988067,
+        "p:Troop": 221351146,
+        "p:Hero": 34984641,
+        "p:Hero Gear": 17096076,
+        "p:Governor Gear": 10012320,
+        "p:Governor Charm": 13864800,
+        "p:Tech": 30006945,
+        "p:Pet": 23976840,
+        "p:Master": 19903000,
+        "stars": 486
+      }
+    },
+    {
+      "d": "2026-12-07",
+      "v": {
+        "power": 381183835,
+        "leth": 87,
+        "hp": 78.8,
+        "kills": 12795461,
+        "kd": 4.172,
+        "attWR": 36.98,
+        "defWR": 92.21,
+        "p:Building": 9988067,
+        "p:Troop": 221351146,
+        "p:Hero": 34984641,
+        "p:Hero Gear": 17096076,
+        "p:Governor Gear": 10012320,
+        "p:Governor Charm": 13864800,
+        "p:Tech": 30006945,
+        "p:Pet": 23976840,
+        "p:Master": 19903000,
+        "stars": 486
+      }
+    },
+    {
+      "d": "2026-12-11",
+      "v": {
+        "power": 385801486,
+        "leth": 87,
+        "hp": 78.8,
+        "kills": 12795461,
+        "kd": 4.172,
+        "attWR": 36.98,
+        "defWR": 92.21,
+        "p:Building": 9988067,
+        "p:Troop": 221351146,
+        "p:Hero": 34984641,
+        "p:Hero Gear": 17096076,
+        "p:Governor Gear": 10012320,
+        "p:Governor Charm": 13864800,
+        "p:Tech": 30006945,
+        "p:Pet": 23976840,
+        "p:Master": 19903000,
+        "stars": 487
+      }
+    },
+    {
+      "d": "2026-12-12",
+      "v": {
+        "power": 385801486,
+        "leth": 87,
+        "hp": 78.8,
+        "kills": 12795461,
+        "kd": 4.172,
+        "attWR": 36.98,
+        "defWR": 92.21,
+        "p:Building": 9988067,
+        "p:Troop": 221351146,
+        "p:Hero": 34984641,
+        "p:Hero Gear": 17096076,
+        "p:Governor Gear": 10012320,
+        "p:Governor Charm": 13864800,
+        "p:Tech": 30006945,
+        "p:Pet": 23976840,
+        "p:Master": 19903000,
+        "stars": 487
+      }
+    },
+    {
       "d": "2026-12-13",
       "v": {
         "power": 385801486,
@@ -4064,7 +4286,7 @@
         "p:Tech": 30006945,
         "p:Pet": 23976840,
         "p:Master": 19903000,
-        "stars": 507
+        "stars": 487
       }
     },
     {
@@ -4109,6 +4331,116 @@
         "p:Pet": 23976840,
         "p:Master": 19903000,
         "stars": 507
+      }
+    },
+    {
+      "d": "2026-12-18",
+      "v": {
+        "power": 389640798,
+        "leth": 87,
+        "hp": 78.8,
+        "kills": 12795461,
+        "kd": 4.172,
+        "attWR": 36.98,
+        "defWR": 92.21,
+        "p:Building": 9988067,
+        "p:Troop": 233974831,
+        "p:Hero": 34984641,
+        "p:Hero Gear": 17096076,
+        "p:Governor Gear": 10012320,
+        "p:Governor Charm": 13864800,
+        "p:Tech": 30006945,
+        "p:Pet": 23976840,
+        "p:Master": 20307400,
+        "stars": 507
+      }
+    },
+    {
+      "d": "2026-12-20",
+      "v": {
+        "power": 389640798,
+        "leth": 87,
+        "hp": 78.8,
+        "kills": 12795461,
+        "kd": 4.172,
+        "attWR": 36.98,
+        "defWR": 92.21,
+        "p:Building": 9988067,
+        "p:Troop": 233974831,
+        "p:Hero": 34984641,
+        "p:Hero Gear": 17096076,
+        "p:Governor Gear": 10012320,
+        "p:Governor Charm": 13864800,
+        "p:Tech": 30006945,
+        "p:Pet": 23976840,
+        "p:Master": 20307400,
+        "stars": 513
+      }
+    },
+    {
+      "d": "2026-12-21",
+      "v": {
+        "power": 389640798,
+        "leth": 87,
+        "hp": 78.8,
+        "kills": 12795461,
+        "kd": 4.172,
+        "attWR": 36.98,
+        "defWR": 92.21,
+        "p:Building": 9988067,
+        "p:Troop": 233974831,
+        "p:Hero": 34984641,
+        "p:Hero Gear": 17096076,
+        "p:Governor Gear": 10012320,
+        "p:Governor Charm": 13864800,
+        "p:Tech": 30006945,
+        "p:Pet": 23976840,
+        "p:Master": 20307400,
+        "stars": 513
+      }
+    },
+    {
+      "d": "2026-12-24",
+      "v": {
+        "power": 389640798,
+        "leth": 87,
+        "hp": 78.8,
+        "kills": 12795461,
+        "kd": 4.172,
+        "attWR": 36.98,
+        "defWR": 92.21,
+        "p:Building": 9988067,
+        "p:Troop": 233974831,
+        "p:Hero": 34984641,
+        "p:Hero Gear": 17096076,
+        "p:Governor Gear": 10012320,
+        "p:Governor Charm": 13864800,
+        "p:Tech": 30006945,
+        "p:Pet": 23976840,
+        "p:Master": 20307400,
+        "stars": 524
+      }
+    },
+    {
+      "d": "2026-12-28",
+      "v": {
+        "power": 398730045,
+        "leth": 94.8,
+        "hp": 79.8,
+        "kills": 12795461,
+        "kd": 4.172,
+        "attWR": 36.98,
+        "defWR": 92.21,
+        "p:Building": 10080003,
+        "p:Troop": 232506726,
+        "p:Hero": 38981813,
+        "p:Hero Gear": 18476848,
+        "p:Governor Gear": 10195920,
+        "p:Governor Charm": 13964000,
+        "p:Tech": 30240495,
+        "p:Pet": 23976840,
+        "p:Master": 20307400,
+        "stars": 524
       }
     }
   ],
@@ -4197,7 +4529,7 @@
     },
     {
       "n": "Stable",
-      "stepIdx": 5,
+      "stepIdx": 10,
       "note": "Cavalry (off-focus) — defer"
     },
     {
@@ -4336,7 +4668,7 @@
       "len": 3,
       "time": "",
       "imp": "high",
-      "note": "Usually ~3 days. Gems 1,500 per token. 120 spins from 45 = 102,000 gems. Last run: Oct 2026, 120K gem fund.\nKingshot calendar: 15–17 Dec, then 29–31 Dec (KvK Prep Days 2–3 — spins and hero shards score Prep points then).\nPlan (12 Dec): 120 spins in EACH run (the extra shard rewards stop at 120) — ~102K gems × 2 = ~204K of 329K. Wheel on Diego. Spin the 29–31 Dec run on Prep Day 2 or 3.\nSpin milestones 5 / 15 / 35 / 70 / 120 give bonus shards 5 / 10 / 20 / 30 / 50 = 115 guaranteed per run (wheel shards on top, random)."
+      "note": "Usually ~3 days. Gems 1,500 per token. 120 spins from 45 = 102,000 gems. Last run: Oct 2026, 120K gem fund.\nKingshot calendar: 15–17 Dec, then 29–31 Dec (KvK Prep Days 2–3 — spins and hero shards score Prep points then).\nPlan (12 Dec): 120 spins in EACH run (the extra shard rewards stop at 120) — ~102K gems × 2 = ~204K of 329K. Wheel on Diego. Spin the 29–31 Dec run on Prep Day 2 or 3.\nSpin milestones 5 / 15 / 35 / 70 / 120 give bonus shards 5 / 10 / 20 / 30 / 50 = 115 guaranteed per run (wheel shards on top, random).\nDone 29 Dec (KvK Prep Day 2): 150 spins on Diego (Dom). Diego reached 4★ with 33 shards left."
     },
     {
       "n": "Wavebound Voyage",
@@ -4592,7 +4924,7 @@
       "date": "2026-12-30",
       "every": 28,
       "time": "",
-      "note": "YOUR PLAN (30 Dec): Pets — Alpha Black Panther's Lv 90 advance (585 manuals, 115 potions, 80 medallions = 725,000 points), then feed it toward 100 with the food you have saved. Plus any hero shards or Roulette spins left over from Day 2.\n\nQuaad's KvK Prep guide, Day 3.\nBEST (green tick, spend here): Intel, Roulette, Hero shards, Pets\nOK: Emblem, Manuscript, Gov Charm\nWAIT: Gathering\nDON'T: Chest / TTG (icon row), Building (speedups), TG Dust, Research (speedups), Master Skill, Troops (speedups), Gov Gear, Widget, Hammer (Forgehammers?), Mithril",
+      "note": "YOUR PLAN (30 Dec): Pets — open the 18 Pet Advancement chests as Medallions first. Then the Alpha Black Panther's Lv 90 advance (585 manuals, 115 potions, 80 medallions = 725,000 points) and the Moose's Lv 70 advance (255 manuals, 80 potions, 40 medallions = 500,000 points; unlocks −5% enemy Squad Health). 120 medallions in all. Feed the Panther later — pet food scores no KvK points. Plus any hero shards or Roulette spins left over from Day 2.\n\nQuaad's KvK Prep guide, Day 3.\nBEST (green tick, spend here): Intel, Roulette, Hero shards, Pets\nOK: Emblem, Manuscript, Gov Charm\nWAIT: Gathering\nDON'T: Chest / TTG (icon row), Building (speedups), TG Dust, Research (speedups), Master Skill, Troops (speedups), Gov Gear, Widget, Hammer (Forgehammers?), Mithril",
       "len": 1
     },
     {
@@ -4635,17 +4967,27 @@
       "len": 1,
       "time": "",
       "note": "Kingshot calendar: Sat 19 Dec. Internal (own kingdom) — no Prep days."
+    },
+    {
+      "n": "Winter of Plenty — Governor of the Winter (7 stages)",
+      "date": "2026-12-22",
+      "time": "10:00",
+      "len": 7,
+      "every": 0,
+      "imp": "high",
+      "note": "Christmas event 22–28 Dec (stages change at about 10 am Brisbane). Points ranking each stage + overall. 22 Dec: rank 73, 848,987 points (Stage 1).\nYOUR PLAN (agreed rule: hold upgrades for KvK Prep 28 Dec – 1 Jan):\n• 22 Dec Stage 1 Power Boost — done.\n• 23 Dec Stage 2 Defeat Beasts — DO IT: Terror rallies 30,000 each, Lv 1–30 beasts 9,900. Free points.\n• 24 Dec Stage 3 Hero Development — HOLD hero shards (KvK Day 2–3 + Hero Ascension Fund) and speedups (KvK Day 1–2). Recruitments only.\n• 25 Dec Stage 4 Soldier Training — train troops normally; keep troop speedups for KvK Day 4 (31 Dec).\n• 26 Dec Stage 5 Hero Gear — HOLD Forgehammers and widgets for KvK Day 5 (1 Jan).\n• 27 Dec Stage 6 Gather Resources — DO IT: send every march gathering (KvK Day 1 says wait on gathering).\n• 28 Dec Stage 7 Governor Gear — HOLD gov gear for KvK Day 5. But construction speedups score here (60/min) AND on KvK Day 1 (Building) — use them on 28 Dec.\nOther tabs: Winter Treasure Hunt (form a team with an active ally — up to 3 teams; shovels from daily missions), Winter Wishes (Wish Boxes → coins for the Winter Gift Shop), Gift's Jingle (daily drill points), Winter Symphony (missions), Top-up Benefits (rewards for spending).",
+      "spend": "Beasts 23 Dec · gathering 27 Dec · construction speedups 28 Dec · hold shards, hammers, widgets and gov gear for KvK Prep"
     }
   ],
   "masterNotesV": 2,
   "pets": {
     "have": {
-      "food": 151210,
-      "manuals": 2767,
-      "potions": 237,
-      "tmCommon": 124,
-      "tmAdv": 9,
-      "medals": 91
+      "food": 250660,
+      "manuals": 3197,
+      "potions": 284,
+      "tmCommon": 253,
+      "tmAdv": 14,
+      "medals": 133
     },
     "rows": [
       {
@@ -4736,7 +5078,7 @@
       }
     ]
   },
-  "shardGeneral": 647,
+  "shardGeneral": 600,
   "shardRallySet": true,
   "eventTicks": {
     "key": "Wavebound Voyage|2026-10-20",
@@ -4766,15 +5108,15 @@
       "got": {
         "2026-10": 6,
         "2026-11": 27,
-        "2026-12": 56
+        "2026-12": 197
       },
-      "seen": 13,
+      "seen": 29,
       "log": {
         "2026-11-17": 5,
         "2026-11-16": 5,
         "2026-11-18": 7,
-        "2026-11-21": 9,
         "2026-11-19": 9,
+        "2026-11-21": 9,
         "2026-11-22": 12,
         "2026-11-27": 13,
         "2026-11-23": 12,
@@ -4782,11 +5124,10 @@
         "2026-11-25": 13,
         "2026-11-26": 13,
         "2026-11-29": 13,
-        "2026-11-30": 13,
-        "2026-12-02": 15,
         "2026-11-28": 13,
         "2026-12-01": 14,
-        "2026-12-13": 9,
+        "2026-11-30": 13,
+        "2026-12-02": 15,
         "2026-12-03": 1,
         "2026-12-05": 0,
         "2026-12-04": 0,
@@ -4797,10 +5138,21 @@
         "2026-12-09": 3,
         "2026-12-11": 7,
         "2026-12-12": 8,
-        "2026-12-16": 13,
+        "2026-12-13": 9,
         "2026-12-15": 13,
         "2026-12-14": 14,
-        "2026-12-17": 13
+        "2026-12-16": 13,
+        "2026-12-17": 15,
+        "2026-12-18": 15,
+        "2026-12-20": 18,
+        "2026-12-19": 15,
+        "2026-12-21": 24,
+        "2026-12-24": 25,
+        "2026-12-22": 24,
+        "2026-12-23": 25,
+        "2026-12-28": 29,
+        "2026-12-27": 29,
+        "2026-12-25": 28
       }
     },
     "mith": {
@@ -4808,15 +5160,15 @@
       "got": {
         "2026-10": 3,
         "2026-11": 231,
-        "2026-12": 166
+        "2026-12": 243
       },
-      "seen": 35,
+      "seen": 44,
       "log": {
         "2026-11-17": 19,
         "2026-11-16": 18,
         "2026-11-18": 19,
-        "2026-11-21": 27,
         "2026-11-19": 21,
+        "2026-11-21": 27,
         "2026-11-22": 27,
         "2026-11-27": 39,
         "2026-11-23": 27,
@@ -4824,11 +5176,10 @@
         "2026-11-25": 39,
         "2026-11-26": 39,
         "2026-11-29": 40,
-        "2026-11-30": 40,
-        "2026-12-02": 43,
         "2026-11-28": 40,
         "2026-12-01": 43,
-        "2026-12-13": 27,
+        "2026-11-30": 40,
+        "2026-12-02": 43,
         "2026-12-03": 13,
         "2026-12-05": 13,
         "2026-12-04": 13,
@@ -4839,10 +5190,21 @@
         "2026-12-09": 27,
         "2026-12-11": 27,
         "2026-12-12": 27,
-        "2026-12-16": 35,
+        "2026-12-13": 27,
         "2026-12-15": 35,
         "2026-12-14": 35,
-        "2026-12-17": 35
+        "2026-12-16": 35,
+        "2026-12-17": 35,
+        "2026-12-18": 35,
+        "2026-12-20": 35,
+        "2026-12-19": 35,
+        "2026-12-21": 44,
+        "2026-12-24": 44,
+        "2026-12-22": 44,
+        "2026-12-23": 44,
+        "2026-12-28": 44,
+        "2026-12-27": 44,
+        "2026-12-25": 44
       }
     },
     "threads": {
@@ -4850,15 +5212,15 @@
       "got": {
         "2026-10": 580,
         "2026-11": 8531,
-        "2026-12": 27526
+        "2026-12": 52067
       },
-      "seen": 3195,
+      "seen": 3708,
       "log": {
         "2026-11-17": 549,
         "2026-11-16": 509,
         "2026-11-18": 691,
-        "2026-11-21": 5,
         "2026-11-19": 951,
+        "2026-11-21": 5,
         "2026-11-22": 6,
         "2026-11-27": 80,
         "2026-11-23": 6,
@@ -4866,11 +5228,10 @@
         "2026-11-25": 80,
         "2026-11-26": 80,
         "2026-11-29": 208,
-        "2026-11-30": 208,
-        "2026-12-02": 434,
         "2026-11-28": 208,
         "2026-12-01": 434,
-        "2026-12-13": 972,
+        "2026-11-30": 208,
+        "2026-12-02": 434,
         "2026-12-03": 737,
         "2026-12-05": 737,
         "2026-12-04": 737,
@@ -4881,10 +5242,21 @@
         "2026-12-09": 345,
         "2026-12-11": 365,
         "2026-12-12": 375,
-        "2026-12-16": 2882,
+        "2026-12-13": 972,
         "2026-12-15": 2397,
         "2026-12-14": 1772,
-        "2026-12-17": 2733
+        "2026-12-16": 2882,
+        "2026-12-17": 3195,
+        "2026-12-18": 3195,
+        "2026-12-20": 3033,
+        "2026-12-19": 3032,
+        "2026-12-21": 3603,
+        "2026-12-24": 3583,
+        "2026-12-22": 3903,
+        "2026-12-23": 3583,
+        "2026-12-28": 3708,
+        "2026-12-27": 3640,
+        "2026-12-25": 3583
       }
     },
     "designs": {
@@ -4892,15 +5264,15 @@
       "got": {
         "2026-10": 608,
         "2026-11": 46516,
-        "2026-12": 6098
+        "2026-12": 19553
       },
-      "seen": 629,
+      "seen": 16,
       "log": {
         "2026-11-17": 261,
         "2026-11-16": 181,
         "2026-11-18": 61,
-        "2026-11-21": 300,
         "2026-11-19": 388,
+        "2026-11-21": 300,
         "2026-11-22": 451,
         "2026-11-27": 714,
         "2026-11-23": 451,
@@ -4908,11 +5280,10 @@
         "2026-11-25": 714,
         "2026-11-26": 714,
         "2026-11-29": 732,
-        "2026-11-30": 732,
-        "2026-12-02": 90,
         "2026-11-28": 732,
         "2026-12-01": 80,
-        "2026-12-13": 505,
+        "2026-11-30": 732,
+        "2026-12-02": 90,
         "2026-12-03": 245,
         "2026-12-05": 245,
         "2026-12-04": 245,
@@ -4923,10 +5294,21 @@
         "2026-12-09": 269,
         "2026-12-11": 353,
         "2026-12-12": 500,
-        "2026-12-16": 629,
+        "2026-12-13": 505,
         "2026-12-15": 584,
         "2026-12-14": 522,
-        "2026-12-17": 629
+        "2026-12-16": 629,
+        "2026-12-17": 664,
+        "2026-12-18": 664,
+        "2026-12-20": 1054,
+        "2026-12-19": 812,
+        "2026-12-21": 1108,
+        "2026-12-24": 1776,
+        "2026-12-22": 1158,
+        "2026-12-23": 1676,
+        "2026-12-28": 16,
+        "2026-12-27": 2386,
+        "2026-12-25": 1918
       }
     },
     "fh": {
@@ -4934,15 +5316,15 @@
       "got": {
         "2026-10": 564,
         "2026-11": 10819,
-        "2026-12": 14193
+        "2026-12": 24358
       },
-      "seen": 999,
+      "seen": 1482,
       "log": {
         "2026-11-17": 423,
         "2026-11-16": 348,
         "2026-11-18": 423,
-        "2026-11-21": 784,
         "2026-11-19": 674,
+        "2026-11-21": 784,
         "2026-11-22": 985,
         "2026-11-27": 1060,
         "2026-11-23": 985,
@@ -4950,11 +5332,10 @@
         "2026-11-25": 1060,
         "2026-11-26": 1060,
         "2026-11-29": 1096,
-        "2026-11-30": 1096,
-        "2026-12-02": 1187,
         "2026-11-28": 1096,
         "2026-12-01": 1138,
-        "2026-12-13": 903,
+        "2026-11-30": 1096,
+        "2026-12-02": 1187,
         "2026-12-03": 740,
         "2026-12-05": 671,
         "2026-12-04": 671,
@@ -4965,10 +5346,21 @@
         "2026-12-09": 813,
         "2026-12-11": 813,
         "2026-12-12": 890,
-        "2026-12-16": 997,
+        "2026-12-13": 903,
         "2026-12-15": 978,
         "2026-12-14": 925,
-        "2026-12-17": 997
+        "2026-12-16": 997,
+        "2026-12-17": 999,
+        "2026-12-18": 999,
+        "2026-12-20": 1134,
+        "2026-12-19": 1114,
+        "2026-12-21": 1161,
+        "2026-12-24": 1347,
+        "2026-12-22": 1222,
+        "2026-12-23": 1320,
+        "2026-12-28": 1482,
+        "2026-12-27": 1482,
+        "2026-12-25": 1393
       }
     },
     "gen": {
@@ -4976,15 +5368,15 @@
       "got": {
         "2026-10": 358,
         "2026-11": 3225,
-        "2026-12": 7692
+        "2026-12": 12118
       },
-      "seen": 647,
+      "seen": 901,
       "log": {
         "2026-11-17": 256,
         "2026-11-16": 231,
         "2026-11-18": 270,
-        "2026-11-21": 302,
         "2026-11-19": 302,
+        "2026-11-21": 302,
         "2026-11-22": 364,
         "2026-11-27": 404,
         "2026-11-23": 364,
@@ -4992,11 +5384,10 @@
         "2026-11-25": 404,
         "2026-11-26": 404,
         "2026-11-29": 430,
-        "2026-11-30": 430,
-        "2026-12-02": 413,
         "2026-11-28": 430,
         "2026-12-01": 376,
-        "2026-12-13": 540,
+        "2026-11-30": 430,
+        "2026-12-02": 413,
         "2026-12-03": 418,
         "2026-12-05": 418,
         "2026-12-04": 418,
@@ -5007,10 +5398,21 @@
         "2026-12-09": 540,
         "2026-12-11": 545,
         "2026-12-12": 572,
-        "2026-12-16": 635,
+        "2026-12-13": 540,
         "2026-12-15": 620,
         "2026-12-14": 595,
-        "2026-12-17": 635
+        "2026-12-16": 635,
+        "2026-12-17": 653,
+        "2026-12-18": 653,
+        "2026-12-20": 678,
+        "2026-12-19": 671,
+        "2026-12-21": 678,
+        "2026-12-24": 787,
+        "2026-12-22": 678,
+        "2026-12-23": 777,
+        "2026-12-28": 901,
+        "2026-12-27": 901,
+        "2026-12-25": 787
       }
     }
   },
@@ -5213,30 +5615,82 @@
     {
       "d": "2026-12-13",
       "t": "Liz: 1★ T2 (−5 shards)"
+    },
+    {
+      "d": "2026-12-17",
+      "t": "Logged 123 chests → 2 Mythic"
+    },
+    {
+      "d": "2026-12-20",
+      "t": "Diego: 0★ T1 (−1 shards)"
+    },
+    {
+      "d": "2026-12-20",
+      "t": "Diego: 0★ T2 (−1 shards)"
+    },
+    {
+      "d": "2026-12-20",
+      "t": "Diego: 0★ T3 (−1 shards)"
+    },
+    {
+      "d": "2026-12-20",
+      "t": "Diego: 0★ T4 (−1 shards)"
+    },
+    {
+      "d": "2026-12-20",
+      "t": "Diego: 0★ T5 (−1 shards)"
+    },
+    {
+      "d": "2026-12-20",
+      "t": "Diego: 1★ T0 (−5 shards)"
+    },
+    {
+      "d": "2026-12-20",
+      "t": "Logged 100 chests → 3 Mythic"
+    },
+    {
+      "d": "2026-12-21",
+      "t": "Logged 175 chests → 2 Mythic"
+    },
+    {
+      "d": "2026-12-22",
+      "t": "Swordland: bought this cycle ✓"
+    },
+    {
+      "d": "2026-12-24",
+      "t": "Trial: bought this week ✓"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Done: Diego widget Lv 0 → 1"
+    },
+    {
+      "d": "2026-12-27",
+      "t": "Done: Luna widget Lv 0 → 1"
     }
   ],
   "bagCheck": {
-    "d": "2026-12-17",
+    "d": "2026-12-29",
     "v": {
-      "gen": 647,
-      "mg": 13,
-      "mith": 35,
-      "fh": 999,
-      "m:Gear XP": 0,
-      "m:Lucky chests": 93,
+      "gen": 600,
+      "mg": 29,
+      "mith": 46,
+      "fh": 1541,
+      "m:Gear XP": 1990,
+      "m:Lucky chests": 0,
       "m:Custom Mythic chests": 0,
-      "threads": 3195,
-      "m:Satin": 229122,
-      "m:Vision": 1115,
-      "designs": 629,
-      "m:Guides": 568,
-      "m:Master Emblems": 17,
-      "m:Skill books": 3335,
-      "m:Truegold": 635,
-      "m:Tempered TG": 12,
-      "m:TG Dust": 2110,
-      "m:Gold": 1370000,
-      "m:Gems": 370876
+      "threads": 3748,
+      "m:Satin": 284278,
+      "m:Vision": 1315,
+      "designs": 171,
+      "m:Guides": 265,
+      "m:Master Emblems": 11,
+      "m:Skill books": 8080,
+      "m:Truegold": 2006,
+      "m:Tempered TG": 36,
+      "m:TG Dust": 2641,
+      "m:Gold": 1560000,
+      "m:Gems": 455413
     }
   },
   "noShop": [
@@ -5265,7 +5719,7 @@
           "Lance Upgrade": 6,
           "Shield Upgrade": 5,
           "Leathercraft": 5,
-          "Fortified Mail": 5,
+          "Fortified Mail": 6,
           "Weapons Prep": 6,
           "Reprisal Tactics": 6,
           "Precision Targeting": 6,
@@ -5280,7 +5734,7 @@
           "Assault Techniques": 3,
           "Regimental Expansion": 1,
           "Close Combat": 0,
-          "Targeted Sniping": 0,
+          "Targeted Sniping": 1,
           "Lance Upgrade": 0,
           "Shield Upgrade": 0,
           "Leathercraft": 0,
@@ -5297,8 +5751,8 @@
       }
     },
     "current": {
-      "n": "Targeted Sniping VI",
-      "ends": "2026-12-19T15:12:29.918Z"
+      "n": "Leathercraft V",
+      "ends": ""
     },
     "war": {
       "seen": "2026-10-30",
@@ -5843,7 +6297,11 @@
       ]
     },
     "wid": {
-      "you": 72090
+      "you": 72090,
+      "learned": [
+        1998586,
+        1998586
+      ]
     },
     "shard": {
       "you": 130647
@@ -5852,15 +6310,15 @@
   "pgPending": [],
   "webMonthly": false,
   "masterRes": {
-    "emblems": 17,
-    "books": 3335,
+    "emblems": 11,
+    "books": 3280,
     "rate": "",
     "seen": "2026-11-09",
     "study": {
-      "m": "Cassia",
+      "m": "Isnor",
       "skill": 3,
-      "ends": 1797901672784,
-      "what": "Combat skill 3"
+      "ends": 1798635777465,
+      "what": "Growth skill 3"
     }
   },
   "formations": [
@@ -5938,8 +6396,8 @@
     }
   ],
   "shopTicks": {
-    "Swordland Shop": "2w1483",
-    "Trial Shop": "2026-12-07"
+    "Swordland Shop": "2w1486",
+    "Trial Shop": "2026-12-21"
   },
   "genHold": {
     "for": "Gen 8",
@@ -5950,5 +6408,5 @@
   "shopCoins": {
     "Adventure Stall": 85
   },
-  "gems": 370876
+  "gems": 580710
 }

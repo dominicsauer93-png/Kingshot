@@ -11,7 +11,7 @@ function renderRally(){
     tileH({id:"cDef",label:"Defender win rate",value:dp.toFixed(0)+"%",color:`var(--${col(dp)==="ok"?"green":col(dp)==="warn"?"amber":"red"})`,sub:`${fmt(num(c.defW))} W · ${fmt(num(c.defL))} L`,p:dp,cls:col(dp)})+
     tileH({id:"cLeth",label:"Squads' Lethality",value:num(c.leth).toFixed(1)+"%",sub:"main goal"})+
     tileH({id:"cHp",label:"Squads' Health",value:num(c.hp).toFixed(1)+"%",sub:"raise via Battle Tier VI"});
-  ["cAtt","cDef","cLeth","cHp"].forEach(id=>on(id,openCombatSheet)); renderStats();
+  ["cAtt","cDef","cLeth","cHp"].forEach(id=>on(id,openCombatSheet)); renderStats(); renderBattle();
   // pillars
   const pl=$("#pillars");
   const prow=(p,i)=>{ const ratio=p.b>0?p.v/p.b:1, cls=ratio>=1?"ok":ratio>=0.85?"warn":"bad";
@@ -66,7 +66,7 @@ const STAT_KEEP=["wins","losses","attW","attL","defW","defL","scouts","kills","t
 function openStatsSheet(){ const c=statsInit(), today=fcToday(), keep=()=>{ if(c.statsDate===today||c._kept) return; Object.defineProperty(c,"_kept",{value:true,configurable:true}); c.prev={d:c.statsDate||"",v:Object.fromEntries(STAT_KEEP.map(k=>[k,c[k]]))}; c.statsDate=today; };
   const n=(o,k,t,dec)=>fld(t,{type:"num",decimal:!!dec,allowEmpty:true,value:o[k],get:()=>o[k],set:v=>{ keep(); o[k]=v; }});
   const h=t=>{ const d=document.createElement("div"); d.className="dsub"; d.textContent=t; return d; };
-  openSheet({title:"Battle stats",sub:"From the game: Governor → Stats.",build(f){
+  openSheet({title:"Stats screen",sub:"From the game: Governor → Stats (research and base stats; leaves out hero gear and charms).",build(f){
     f.appendChild(fld("Date of these stats",{type:"date",value:c.statsDate||"",set:v=>{ if(v!==c.statsDate&&!c._kept){ keep(); } c.statsDate=v; }}));
     f.appendChild(h("Battle results"));
     f.appendChild(frow(n(c,"wins","Battle victories"),n(c,"losses","Battle losses")));
@@ -80,6 +80,28 @@ function openStatsSheet(){ const c=statsInit(), today=fcToday(), keep=()=>{ if(c
     STAT_TROOPS.forEach(([tk,tt])=>{ f.appendChild(h(tt)); f.appendChild(frow(...STAT_KINDS.slice(0,2).map(([k,t])=>n(c.troops[tk],k,t+" %",1)))); f.appendChild(frow(...STAT_KINDS.slice(2).map(([k,t])=>n(c.troops[tk],k,t+" %",1)))); });
     f.appendChild(h("City defenses"));
     f.appendChild(frow(...STAT_CITY.slice(0,2).map(([k,t])=>n(c.city,k,t+" %",1)))); f.appendChild(frow(...STAT_CITY.slice(2).map(([k,t])=>n(c.city,k,t+" %",1))));
+  }}); }
+/* ---------- Battle stats from a scout report of your own city: everything counted (research, hero gear, charms, gov gear) ---------- */
+const BAT_SRC={att:"Gov gear, research, hero imbuements",def:"Gov gear, research, hero imbuements",leth:"Hero gear helm + boots, charms",hp:"Hero gear gloves + chest, charms"};
+function batInit(){ const c=state.combat; if(!c.scout) c.scout={d:"",v:{}}; STAT_TROOPS.forEach(([k])=>{ if(!c.scout.v[k]) c.scout.v[k]={}; }); return c.scout; }
+function renderBattle(){ const box=$("#battleBody"); if(!box) return; const S=batInit(), P=S.prev&&S.prev.v;
+  const KS=[["att","Attack"],["def","Defense"],["leth","Lethality"],["hp","Health"]];
+  const all=[]; STAT_TROOPS.forEach(([tk,tt])=>KS.forEach(([k,t])=>{ const v=S.v[tk][k]; if(v!==""&&v!=null) all.push({tk,tt,k,t,v:num(v)}); }));
+  const tg=num(S.tgt);
+  const weak=all.filter(x=>x.k==="leth"||x.k==="hp").sort((a,b)=>a.v-b.v).slice(0,2);
+  const isWeak=(tk,k)=>weak.some(w=>w.tk===tk&&w.k===k);
+  const dl=(tk,k)=>{ if(!P||!P[tk]||P[tk][k]==null||P[tk][k]==="") return ""; const d=num(S.v[tk][k])-num(P[tk][k]); return d?` <small class="${d>0?"ok":"bad"}">${d>0?"+":"−"}${Math.abs(d).toFixed(1)}</small>`:""; };
+  box.innerHTML=`<div class="u-padding-0-overflow-hidden card"><table class="gcalc"><tr><th></th>${STAT_TROOPS.map(([,t])=>`<th>${t}</th>`).join("")}</tr>${KS.map(([k,t])=>`<tr><td>${t}</td>${STAT_TROOPS.map(([tk])=>`<td class="mono${isWeak(tk,k)?" weak":""}">${pctTxt(S.v[tk][k])}${dl(tk,k)}</td>`).join("")}</tr>`).join("")}<tr><td colspan="4" class="faint fs12">${S.d?"Scout report of your city, "+esc(fd(S.d))+(S.prev&&S.prev.d?" · changes since "+esc(fd(S.prev.d)):"")+" · ":""}tap to update · amber = your two weakest</td></tr></table></div>
+    ${weak.length?`<div class="card mt"><h3>Improve next</h3>${weak.map(w=>`<p class="dnote"><b>${w.tt} ${w.t} (${w.v.toFixed(1)}%)</b>${tg?` · ${fmt(Math.round(Math.max(0,tg-w.v)))} to go to ${fmt(tg)}%`:""} — ${BAT_SRC[w.k]}.</p>`).join("")}<p class="faint fs12">Where each stat comes from: Attack / Defense ← ${BAT_SRC.att}. Lethality ← ${BAT_SRC.leth}. Health ← ${BAT_SRC.hp}.</p></div>`:""}`;
+  box.querySelectorAll(".card").forEach(el=>{ el.style.cursor="pointer"; el.onclick=openBattleSheet; }); }
+function openBattleSheet(){ const S=batInit(), today=fcToday(); let kept=false;
+  const keep=()=>{ if(kept||S.d===today) return; kept=true; S.prev={d:S.d||"",v:JSON.parse(JSON.stringify(S.v))}; S.d=today; };
+  openSheet({title:"Battle stats",sub:"From a scout report of your own city (Mail → scout report → Stat Bonuses).",build(f){
+    f.appendChild(fld("Date of the report",{type:"date",value:S.d||"",set:v=>{ if(v!==S.d) keep(); S.d=v; }}));
+    f.appendChild(fld("Target for Lethality and Health %",{type:"num",allowEmpty:true,value:S.tgt||"",get:()=>S.tgt||"",ph:"e.g. 1500",set:v=>S.tgt=v===""?0:v}));
+    STAT_TROOPS.forEach(([tk,tt])=>{ const h=document.createElement("div"); h.className="dsub"; h.textContent=tt; f.appendChild(h);
+      const n=(k,t)=>fld(t+" %",{type:"num",decimal:true,allowEmpty:true,value:S.v[tk][k],get:()=>S.v[tk][k],set:v=>{ keep(); S.v[tk][k]=v; }});
+      f.appendChild(frow(n("att","Attack"),n("def","Defense"))); f.appendChild(frow(n("leth","Lethality"),n("hp","Health"))); });
   }}); }
 function openPillarSheet(p){
   openSheet({title:p.name,sub:"Power for this pillar vs the in-game benchmark.",build(f){
@@ -210,6 +232,8 @@ const AV_COL={Infantry:"av-i",Archer:"av-a",Cavalry:"av-c"};
 const HERO_IMG=new Set(["alcar", "amadeus", "amane", "ava", "charles", "chenko", "diana", "diego", "edwin", "eric", "fahd", "forrest", "gordon", "helga", "hilde", "howard", "jabel", "jaeger", "liz", "long-fei", "luna", "margot", "marlin", "olive", "petra", "quinn", "rosa", "saul", "seth", "sophia", "thrud", "triton", "vivian", "wee-woo", "yang", "yeonwoo", "zoe"]);
 // the hero a line is about (name at the start), for a portrait next to it
 const heroIn=t=>{ const x=String(t||"").replace(/<[^>]+>/g,"").trim().toLowerCase(); return [...HERO_IMG].map(k=>[k,k.replace(/-/g," ")]).sort((a,b)=>b[1].length-a[1].length).find(([k,n])=>x.startsWith(n)||x.startsWith(n.replace(" "," & ")))?.[0]||""; };
+const MAST_IMG=new Set(["aena","cassia","catherine","guinevere","isnor","olander","pan","roman","valora","wilson"]);
+const mastAv=(n,sm)=>{ const k=slug(n||""); return MAST_IMG.has(k)?`<img class="hav${sm?" sm":""} mav" src="masters/img/${k}.webp" alt="" width="${sm?28:40}" height="${sm?28:40}" loading="lazy" decoding="async">`:""; };
 const heroAvSm=n=>{ const k=slug(n||""); return HERO_IMG.has(k)?`<img class="hav sm" src="heroes/img/${k}.webp" alt="" width="28" height="28" loading="lazy" decoding="async">`:""; };
 const heroAv=n=>{ const t=heroType(n), k=slug(n||"");
   if(HERO_IMG.has(k)) return `<img class="hav ${AV_COL[t]||""}" src="heroes/img/${k}.webp" alt="" width="40" height="40" loading="lazy" decoding="async">`;
@@ -389,10 +413,10 @@ function mastBannerH(){ const R=mRes(), U=num(R.emblems), st=mStudy(), Q=mBookQu
   const stuTitle=st?`Studying: ${esc(st.m)} · ${esc(st.what||"skill "+st.skill)}`:"Study slot is free";
   const stuLine=st?(busy?`${fmtLeft(num(st.ends)-now)} left · only one study runs at a time`:"Finished — tap to collect it and start the next one"):(next?"Start the next study now":"Nothing queued — set a next skill step on a master");
   const stuTag=st?(busy?["warn",fmtLeft(num(st.ends)-now)]:["ok","done ✓"]):["ok","free"];
-  const nextRow=next?`<button class="drow mp-r mq" data-n="${esc(next.m.n)}"><span class="dt"><b>${st&&busy?"Next study":"Start"}: ${nxt}</b><span>${next.lock?`locked — break ${esc(next.cls)} first (${fmt(mNextCost(next.m))} Emblems)`:next.unk?"check the Manuscript cost in the game, then type it on the master":next.ok?`you have the Manuscripts ✓ (${fmt(num(R.books))})`:next.hold?`${fmt(next.short)} short — ${fmt(next.hold.n)} kept back for ${esc(next.hold.m.n)}`:`${fmt(next.short)} Manuscripts short`}</span></span><span class="dv ${next.ok?"ok":next.unk?"faint":"warn"}">${next.lock?"locked":next.unk?"cost ?":next.ok?"ready ✓":"short"}</span></button>`:"";
+  const nextRow=next?`<button class="drow mp-r mq" data-n="${esc(next.m.n)}">${mastAv(next.m.n,1)}<span class="dt"><b>${st&&busy?"Next study":"Start"}: ${nxt}</b><span>${next.lock?`locked — break ${esc(next.cls)} first (${fmt(mNextCost(next.m))} Emblems)`:next.unk?"check the Manuscript cost in the game, then type it on the master":next.ok?`you have the Manuscripts ✓ (${fmt(num(R.books))})`:next.hold?`${fmt(next.short)} short — ${fmt(next.hold.n)} kept back for ${esc(next.hold.m.n)}`:`${fmt(next.short)} Manuscripts short`}</span></span><span class="dv ${next.ok?"ok":next.unk?"faint":"warn"}">${next.lock?"locked":next.unk?"cost ?":next.ok?"ready ✓":"short"}</span></button>`:"";
   let emb="";
   if(C){ const e=mEmblem(C), left=Math.max(0,e.sh-U);
-    emb=`<button class="drow mp-r mq" data-n="${esc(C.n)}"><span class="dt"><b>Emblems: ${esc(C.n)} ${e.lv} → ${mNextLv(e.lv)}</b><span>${fmt(e.cost)} needed · ${fmt(e.own)} own + ${fmt(U)} shared</span></span><span class="dv ${e.st==="free"||left===0?"ok":"warn"}">${e.st==="free"||left===0?"ready ✓":`${fmt(left)} short`}</span></button>`; }
+    emb=`<button class="drow mp-r mq" data-n="${esc(C.n)}">${mastAv(C.n,1)}<span class="dt"><b>Emblems: ${esc(C.n)} ${e.lv} → ${mNextLv(e.lv)}</b><span>${fmt(e.cost)} needed · ${fmt(e.own)} own + ${fmt(U)} shared</span></span><span class="dv ${e.st==="free"||left===0?"ok":"warn"}">${e.st==="free"||left===0?"ready ✓":`${fmt(left)} short`}</span></button>`; }
   const free=M.filter(m=>mEmblem(m).st==="free").map(m=>m.n);
   const freeRow=`<p class="dnote">${free.length?`<b class="ok">Free level-ups (own Emblems cover them):</b> ${esc(free.join(", "))}`:"No master can level up from its own Emblems yet."} Own Emblems are free to use; shared ones go to ${C?esc(C.n):"your top master"} first.</p>`;
   return `<div class="card dcard"><div class="dch"><h3>Do this next</h3><button class="link" id="mpRes">Emblems & Manuscripts <svg class="ico-inline" aria-hidden="true"><use href="#i-pen"/></svg></button></div>
@@ -414,7 +438,7 @@ function mastCardH(m,idx,Q){ const info=MASTER_INFO[m.n], rk=MASTER_RANK[m.n], l
   const stuLine=isStu?`<div class="mc-bk"><span>Studying ${esc(st.what||"skill "+st.skill)}</span><b class="${num(st.ends)>Date.now()?"warn":"ok"}">${num(st.ends)>Date.now()?fmtLeft(num(st.ends)-Date.now())+" left":"done ✓"}</b></div>`:"";
   const bkLine=bq?`<div class="mc-bk"><span>Next: ${esc(bq.what)}${bq.unk?"":` · ${fmt(bq.n)} Manuscripts`}</span><b class="${bq.ok?"ok":bq.unk?"faint":"warn"}">${bq.lock?"🔒 "+esc(bq.cls)+" first":bq.unk?"cost ?":bq.ok?"ready ✓":bq.hold?fmt(bq.short)+" short (keeping "+fmt(bq.hold.n)+" for "+esc(bq.hold.m.n)+")":fmt(bq.short)+" short"}</b></div>`:"";
   return `<button class="mcard${first?" first":""}" data-i="${idx}">
-    <div class="mc-h"><span class="dn${first?" go":""}">${rk?rk[0]:"·"}</span><div class="mc-t"><b>${esc(m.n)}</b><small>${info?esc(info.best):"Custom"}</small></div><div class="mc-lv"><b>${lv}</b><small>/ 100</small></div></div>
+    <div class="mc-h"><span class="dn${first?" go":""}">${rk?rk[0]:"·"}</span>${mastAv(m.n)}<div class="mc-t"><b>${esc(m.n)}</b><small>${info?esc(info.best):"Custom"}</small></div><div class="mc-lv"><b>${lv}</b><small>/ 100</small></div></div>
     <span class="pbar"><i class="${lv>=100?"ok":""}" style="width:${Math.min(100,lv)}%"></i></span>
     <div class="mc-em"><span>${lv>=100?"Level 100":`Lv ${lv} → ${mNextLv(lv)}`}</span><b class="${emCls}">${emTxt}</b></div>
     <div class="mc-sk">${chips}</div>${stuLine}${bkLine}</button>`; }

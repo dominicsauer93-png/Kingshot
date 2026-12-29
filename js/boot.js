@@ -3,8 +3,14 @@
    RENDER ALL + BOOT
    ===================================================================== */
 /* ---------- Update everything (one page) ---------- */
+let updState=null; // the state object the Update page's boxes write into
 function renderUpdate(){
-  const host=$("#qBody"); if(!host||host.contains(document.activeElement)) return;
+  const host=$("#qBody"); if(!host) return;
+  // Skip while you type, so the box keeps focus. But if a sync swapped in a new state, the boxes
+  // still point at the old one and your edits would be lost, so rebuild them and put the cursor back.
+  const ae=document.activeElement, inside=host.contains(ae);
+  if(inside&&updState===state) return;
+  const refocus=inside?ae.getAttribute("aria-label"):null; updState=state;
   if(!state.ui.qOpen||Object.keys(state.ui.qOpen).filter(k=>state.ui.qOpen[k]).length!==1) state.ui.qOpen={[Object.keys(state.ui.qOpen||{}).find(k=>state.ui.qOpen[k])||"Bag"]:true};
   host.innerHTML="";
   // ---- one input, no label box (the table/row gives the label); d = digits wide
@@ -57,10 +63,11 @@ function renderUpdate(){
       S.map(s=>({h:`${hgIcon(SLOT_ICON[s.toLowerCase()]||SLOT_ICON.helm)}<span>${esc(s)}</span>`, gs:T.map((_,i)=>i*2).filter(i=>i>0),
         cells:T.flatMap(t=>{ const r=rows.find(x=>x.type===t&&slotName(x.slot)===s); return r?[n(`${t} ${s} level`,r,"lvC",{min:0,max:200,d:3}),n(`${t} ${s} mastery`,r,"mC",{min:0,max:20,d:2})]:[null,null]; })})),"hg"));
     const p=document.createElement("p"); p.className="qnote"; p.textContent="Lv = gear level (max 200) · M = mastery (max 20) · Enter or ↓ moves down a column."; b.append(p); });
+  const charmLvTxt=r=>num(r.st)?`${num(r.lvl)}.${num(r.st)}`:String(num(r.lvl));
   group("Charms","Charms","current level of each charm",b=>{
     const T=TROOP_ORDER.filter(t=>state.charms.rows.some(r=>r.type===t)), k=Math.max(...T.map(t=>state.charms.rows.filter(r=>r.type===t).length));
-    b.append(mx([Array.from({length:k},(_,i)=>({h:String(i+1)}))],T.map(t=>({h:ti(t),cells:Array.from({length:k},(_,i)=>{ const r=state.charms.rows.filter(x=>x.type===t)[i]; return r?n(`${t} charm ${i+1} level`,r,"lvl",{min:0,max:22,d:2,set:v=>{ if(num(v)!==num(r.lvl)) r.st=0; r.lvl=v; }}):null; })})),"charm"));
-    const p=document.createElement("p"); p.className="qnote"; p.textContent="Charm level, 0–22."; b.append(p); });
+    b.append(mx([Array.from({length:k},(_,i)=>({h:String(i+1)}))],T.map(t=>({h:ti(t),cells:Array.from({length:k},(_,i)=>{ const r=state.charms.rows.filter(x=>x.type===t)[i]; return r?n(`${t} charm ${i+1} level`,r,"lvl",{min:0,max:22,d:2,value:charmLvTxt(r),get:()=>charmLvTxt(r),set:v=>{ const [a,b]=String(v).trim().split("."); r.lvl=Math.max(0,Math.min(22,parseInt(a,10)||0)); r.st=b?Math.min(4,parseInt(b[0],10)||0):0; }}):null; })})),"charm"));
+    const p=document.createElement("p"); p.className="qnote"; p.textContent="Charm level, 0–22. Each level has 5 steps of +1% — type 6.2 for level 6 with 2 steps done."; b.append(p); });
   group("Pets","Pets","level of each pet",b=>{
     const rnd=r=>{ const lv=num(r.lvl); return lv>0&&lv%10===0&&lv<=num(r.max); };
     b.append(mx([[{h:"Level"},{h:"Advance at this level"}]],state.pets.rows.slice().sort((a,c)=>petRank(a)-petRank(c)).map(r=>({h:esc(r.n||"Pet"),cells:[
@@ -106,6 +113,7 @@ function renderUpdate(){
   $("#qJump").innerHTML=groups.map(([k,t])=>`<button class="chip" data-k="${esc(k)}">${esc(t)}</button>`).join("");
   $$("#qJump .chip").forEach(c=>c.onclick=()=>{ host.querySelectorAll("details.fold").forEach(d=>{ d.open=d.dataset.k===c.dataset.k; });
     const d=host.querySelector(`details.fold[data-k="${c.dataset.k}"]`); if(d) setTimeout(()=>d.scrollIntoView({behavior:"smooth",block:"start"}),30); });
+  if(refocus){ const el=[...host.querySelectorAll("input,select")].find(x=>x.getAttribute("aria-label")===refocus); if(el) el.focus(); }
 }
 const TAB_RENDER={Home:()=>renderHome(),Upgrade:()=>renderUpgrade(),Heroes:()=>{ renderRally(); renderGear(); },Governor:()=>{ renderRally(); renderGear(); },Town:()=>renderBase(),Progress:()=>renderRally(),Shop:()=>renderPlan(),Data:()=>{ renderPlan(); renderData(); renderUpdate(); }};
 const dirtyTabs=new Set();
@@ -141,6 +149,7 @@ const SEARCH_KW={
   "Do next":"next upgrade priorities",
   "Update all":"update everything bag materials form",
   "Combat Quality":"win rate lethality health attacker defender",
+  "Battle stats":"battle stats scout report attack defense lethality health weakest improve",
   "Power Grades":"power pillars benchmark grade",
   "Data & Sync":"github sync token backup export import",
   "Account":"governor town center vip kingdom day power"};
