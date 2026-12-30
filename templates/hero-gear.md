@@ -34,3 +34,17 @@ The app already uses these numbers (`hgFhCumulative`, `hgMythFromMastery`, `HG_A
 - Once in Red gear, the bottleneck is Mithril + Mythic Gear, not XP or Forgehammers.
 - His view: the Optimizer over-weights Forgehammers vs Mithril, and ranks archer/cavalry Health level with their Lethality. He maxes **Infantry Gloves + Chest (Health) first** — infantry is ~60% of a march and takes the damage. The app's order (`HG_STAT_ORDER`, Lethality first) follows the Optimizer; ask Dom before changing it.
 - He spends the stockpile on KvK Prep **Day 5** (Hammers / Mithril day) — fits Dom's hold-for-KvK plan.
+
+## From the Optimizer's Red Gear help + presets (sent by Dom 30 Dec 2026)
+- The help text's milestone costs match the imbuement table above (120: 10 Mithril + 3 Mythic · 140: 20 + 5 · 160: 30 + 5 · 180: 40 + 10 · 200: 50 + 10).
+- **Passing a milestone always pays for it.** Red +39 → +60 pays both +40 and +60 (50 Mithril + 10 Mythic Gear), even though only +60 counts for Expedition. Stopping at +39 / +79 (e.g. Lv 139) avoids paying for the Conquest-only step until you go further.
+- **XP lock:** Enhancement XP put into a piece at Red 101+ can't be reforged. Mythic-level (E0–100) pieces can be reforged, so low-value pieces left at Mythic act as an "XP bank".
+- Optimizer "Stat priorities" presets (weights; Dom's battles are 50/20/30 marches, Archer-heavy garrison):
+
+| Preset | Inf Health | Inf Leth | Cav Health | Cav Leth | Arc Health | Arc Leth |
+|---|---|---|---|---|---|---|
+| Early Game Growth (PvE: Vikings, Bear, Mystic Trial) | 1.5 | 0.7 | 0.2 | 0.4 | 0.7 | 1.4 |
+| **Early Game Combat** (50/20/30, tank Infantry + Archer DPS) | 1.5 | 0.7 | 0.4 | 1.2 | 0.6 | 1.3 |
+| Future-proofed build (gen 4+) | 1.5 | 1.1 | 0.4 | 1.2 | 0.6 | 1.2 |
+
+- Early Game Combat matches Dom's formation. Cavalry Lethality is weighted high (1.2) even though Cavalry is only 20% of a march.
