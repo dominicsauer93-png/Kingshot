@@ -2575,6 +2575,38 @@
     },
     "plan": [
       {
+        "type": "Infantry",
+        "slot": "Chest",
+        "mTo": 14,
+        "fh": 140,
+        "mg": 4,
+        "mith": 0
+      },
+      {
+        "type": "Archer",
+        "slot": "Helm",
+        "mTo": 14,
+        "fh": 270,
+        "mg": 7,
+        "mith": 0
+      },
+      {
+        "type": "Archer",
+        "slot": "Gloves",
+        "lvTo": 120,
+        "fh": 0,
+        "mg": 3,
+        "mith": 10
+      },
+      {
+        "type": "Archer",
+        "slot": "Chest",
+        "lvTo": 120,
+        "fh": 0,
+        "mg": 3,
+        "mith": 10
+      },
+      {
         "type": "Cavalry",
         "slot": "Gloves",
         "lvTo": 120,
@@ -2593,59 +2625,10 @@
       },
       {
         "type": "Archer",
-        "slot": "Gloves",
-        "lvTo": 120,
-        "fh": 0,
-        "mg": 3,
-        "mith": 10
-      },
-      {
-        "type": "Archer",
-        "slot": "Chest",
-        "lvTo": 120,
-        "mTo": 12,
-        "fh": 120,
-        "mg": 5,
-        "mith": 10
-      },
-      {
-        "type": "Infantry",
-        "slot": "Chest",
+        "slot": "Boots",
         "mTo": 14,
-        "fh": 140,
-        "mg": 4,
-        "mith": 0
-      },
-      {
-        "type": "Cavalry",
-        "slot": "Helm",
-        "mTo": 13,
-        "fh": 130,
-        "mg": 3,
-        "mith": 0
-      },
-      {
-        "type": "Cavalry",
-        "slot": "Boots",
-        "mTo": 13,
-        "fh": 130,
-        "mg": 3,
-        "mith": 0
-      },
-      {
-        "type": "Archer",
-        "slot": "Helm",
-        "mTo": 13,
-        "fh": 130,
-        "mg": 3,
-        "mith": 0
-      },
-      {
-        "type": "Archer",
-        "slot": "Boots",
-        "mTo": 13,
-        "fh": 130,
-        "mg": 3,
+        "fh": 270,
+        "mg": 7,
         "mith": 0
       }
     ],
