@@ -2292,7 +2292,7 @@
     ]
   },
   "ui": {
-    "tab": "Heroes",
+    "tab": "Upgrade",
     "collapsed": {
       "Hero Gear": false,
       "Build Order — TG6→TG8": false,
@@ -2331,7 +2331,7 @@
       "Gear": "Pets",
       "Base": "Troops",
       "Plan": "Shop guide",
-      "Heroes": "Hero Gear",
+      "Heroes": "Formations",
       "Shop": "Paid",
       "Governor": "Pets",
       "Progress": "Mystic Trials",
@@ -6407,8 +6407,8 @@
         "Long Fei",
         "Sophia"
       ],
-      "inf": 5,
-      "cav": 15,
+      "inf": 10,
+      "cav": 10,
       "arc": 80,
       "note": ""
     },
