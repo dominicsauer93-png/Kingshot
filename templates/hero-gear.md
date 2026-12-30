@@ -48,3 +48,6 @@ The app already uses these numbers (`hgFhCumulative`, `hgMythFromMastery`, `HG_A
 | Future-proofed build (gen 4+) | 1.5 | 1.1 | 0.4 | 1.2 | 0.6 | 1.2 |
 
 - Early Game Combat matches Dom's formation. Cavalry Lethality is weighted high (1.2) even though Cavalry is only 20% of a march.
+- **Formula (Optimizer help):** Final stat = Enhanced stat × (1 + 0.1 × Mastery). Each Mastery step adds the same +10% of the piece's enhanced stat whatever the Mastery level, so 14 → 15 gives about the same gain as 12 → 13 on an equally enhanced piece — it just costs more Mythic Gear (5 vs 3). Mastery is worth most on high-level pieces ("enhance first, mastery second").
+- **Mastery gates the level cap:** M10 → Lv 100 (ascend) · M11 → 120 · M12 → 140 · M13 → 160 · M14 → 180 · M15 → 200. So a piece needs Mastery 13 before it can reach the Lv 160 (+30%) milestone.
+- **Reforge:** XP reforge (Lv 0–100 only) is free once a day and returns 100%; Mastery reforge returns only 50% of Forgehammers — the Optimizer never suggests it. It also treats Red XP, Forgehammers, Mithril and Mythic Gear as irreversible (10× cost) so it won't spend them on low-value pieces.
