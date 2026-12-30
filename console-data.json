@@ -2499,7 +2499,7 @@
       {
         "type": "Cavalry",
         "slot": "Boots (Lethality)",
-        "lvC": 136,
+        "lvC": 139,
         "lvT": 200,
         "mC": 12,
         "mT": 20,
@@ -2575,24 +2575,8 @@
     },
     "plan": [
       {
-        "type": "Archer",
-        "slot": "Gloves",
-        "lvTo": 120,
-        "fh": 0,
-        "mg": 3,
-        "mith": 10
-      },
-      {
         "type": "Cavalry",
         "slot": "Gloves",
-        "lvTo": 120,
-        "fh": 0,
-        "mg": 3,
-        "mith": 10
-      },
-      {
-        "type": "Archer",
-        "slot": "Chest",
         "lvTo": 120,
         "fh": 0,
         "mg": 3,
@@ -2608,71 +2592,64 @@
         "mith": 10
       },
       {
-        "type": "Infantry",
-        "slot": "Helm",
-        "lvTo": 139,
-        "fh": 0,
-        "mg": 0,
-        "mith": 0
-      },
-      {
-        "type": "Infantry",
-        "slot": "Boots",
-        "lvTo": 139,
-        "fh": 0,
-        "mg": 0,
-        "mith": 0
-      },
-      {
-        "type": "Infantry",
+        "type": "Archer",
         "slot": "Gloves",
-        "mTo": 15,
-        "fh": 150,
+        "lvTo": 120,
+        "fh": 0,
+        "mg": 3,
+        "mith": 10
+      },
+      {
+        "type": "Archer",
+        "slot": "Chest",
+        "lvTo": 120,
+        "mTo": 12,
+        "fh": 120,
         "mg": 5,
-        "mith": 0
+        "mith": 10
       },
       {
         "type": "Infantry",
         "slot": "Chest",
-        "mTo": 15,
-        "fh": 290,
-        "mg": 9,
-        "mith": 0
-      },
-      {
-        "type": "Archer",
-        "slot": "Helm",
-        "mTo": 15,
-        "fh": 420,
-        "mg": 12,
+        "mTo": 14,
+        "fh": 140,
+        "mg": 4,
         "mith": 0
       },
       {
         "type": "Cavalry",
         "slot": "Helm",
-        "mTo": 15,
-        "fh": 420,
-        "mg": 12,
+        "mTo": 13,
+        "fh": 130,
+        "mg": 3,
         "mith": 0
       },
       {
         "type": "Cavalry",
         "slot": "Boots",
-        "mTo": 15,
-        "fh": 420,
-        "mg": 12,
+        "mTo": 13,
+        "fh": 130,
+        "mg": 3,
+        "mith": 0
+      },
+      {
+        "type": "Archer",
+        "slot": "Helm",
+        "mTo": 13,
+        "fh": 130,
+        "mg": 3,
         "mith": 0
       },
       {
         "type": "Archer",
         "slot": "Boots",
-        "mTo": 15,
-        "fh": 420,
-        "mg": 12,
+        "mTo": 13,
+        "fh": 130,
+        "mg": 3,
         "mith": 0
       }
     ],
-    "planDate": "2026-12-24",
+    "planDate": "2026-12-30",
     "chests": {
       "lucky": 0,
       "custom": 0,
