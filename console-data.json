@@ -2720,8 +2720,8 @@
   "charms": {
     "targetLvl": 22,
     "have": {
-      "guides": 265,
-      "designs": 188
+      "guides": 257,
+      "designs": 1
     },
     "rows": [
       {
@@ -2762,15 +2762,15 @@
       },
       {
         "type": "Infantry",
-        "lvl": 7,
+        "lvl": 8,
         "tgt": 22,
-        "st": 3
+        "st": 0
       },
       {
         "type": "Infantry",
-        "lvl": 7,
+        "lvl": 8,
         "tgt": 22,
-        "st": 3
+        "st": 0
       },
       {
         "type": "Infantry",
