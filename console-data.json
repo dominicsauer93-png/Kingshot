@@ -5127,14 +5127,14 @@
       },
       {
         "n": "Giant Rhino",
-        "lvl": 60,
+        "lvl": 70,
         "tgt": 70,
         "max": 100,
-        "advAt": 60
+        "advAt": 0
       },
       {
         "n": "Mighty Bison",
-        "lvl": 73,
+        "lvl": 75,
         "tgt": 80,
         "max": 100
       },
@@ -5142,7 +5142,8 @@
         "n": "Alpha Black Panther",
         "lvl": 90,
         "tgt": 100,
-        "max": 100
+        "max": 100,
+        "advAt": 90
       },
       {
         "n": "Great Moose",
@@ -5153,7 +5154,7 @@
       },
       {
         "n": "Ironclad War Elephant",
-        "lvl": 70,
+        "lvl": 80,
         "tgt": 80,
         "max": 100
       },
