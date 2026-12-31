@@ -2406,9 +2406,9 @@
   "heroGear": {
     "have": {
       "xp": 1990,
-      "fh": 1541,
-      "mg": 32,
-      "mith": 46
+      "fh": 1291,
+      "mg": 21,
+      "mith": 26
     },
     "rows": [
       {
@@ -2440,7 +2440,7 @@
         "slot": "Chest (Health)",
         "lvC": 139,
         "lvT": 200,
-        "mC": 13,
+        "mC": 14,
         "mT": 20,
         "xp": 377720,
         "fh": 1190,
@@ -2474,7 +2474,7 @@
       {
         "type": "Cavalry",
         "slot": "Gloves (Health)",
-        "lvC": 119,
+        "lvC": 120,
         "lvT": 200,
         "mC": 11,
         "mT": 20,
@@ -2486,9 +2486,9 @@
       {
         "type": "Cavalry",
         "slot": "Chest (Health)",
-        "lvC": 119,
+        "lvC": 120,
         "lvT": 200,
-        "mC": 10,
+        "mC": 11,
         "mT": 20,
         "xp": 490750,
         "fh": 1550,
