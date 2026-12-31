@@ -2161,9 +2161,9 @@
   "govGear": {
     "targetIdx": 57,
     "have": {
-      "satin": 284278,
-      "threads": 3748,
-      "vision": 1315
+      "satin": 349090,
+      "threads": 4305,
+      "vision": 1398
     },
     "pieces": [
       {
@@ -2414,7 +2414,7 @@
       {
         "type": "Infantry",
         "slot": "Helm (Lethality)",
-        "lvC": 121,
+        "lvC": 122,
         "lvT": 200,
         "mC": 12,
         "mT": 20,
