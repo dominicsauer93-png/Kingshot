@@ -2407,9 +2407,9 @@
   "heroGear": {
     "have": {
       "xp": 1990,
-      "fh": 1291,
-      "mg": 21,
-      "mith": 26
+      "fh": 751,
+      "mg": 1,
+      "mith": 6
     },
     "rows": [
       {
@@ -2513,7 +2513,7 @@
         "slot": "Helm (Lethality)",
         "lvC": 139,
         "lvT": 200,
-        "mC": 12,
+        "mC": 14,
         "mT": 20,
         "xp": 377720,
         "fh": 1320,
@@ -2523,7 +2523,7 @@
       {
         "type": "Archer",
         "slot": "Gloves (Health)",
-        "lvC": 119,
+        "lvC": 120,
         "lvT": 200,
         "mC": 11,
         "mT": 20,
@@ -2535,7 +2535,7 @@
       {
         "type": "Archer",
         "slot": "Chest (Health)",
-        "lvC": 119,
+        "lvC": 120,
         "lvT": 200,
         "mC": 11,
         "mT": 20,
@@ -2549,7 +2549,7 @@
         "slot": "Boots (Lethality)",
         "lvC": 139,
         "lvT": 200,
-        "mC": 12,
+        "mC": 14,
         "mT": 20,
         "xp": 377720,
         "fh": 1320,
@@ -2949,7 +2949,7 @@
       },
       {
         "hero": "Diego",
-        "lvl": 1,
+        "lvl": 2,
         "have": 0,
         "rally": true
       },
@@ -6427,6 +6427,30 @@
       "cav": 0,
       "arc": 90,
       "note": "Leads your own Bear rally"
+    },
+    {
+      "n": "PvP",
+      "heroes": [
+        "Diego",
+        "Ava",
+        "Yang"
+      ],
+      "inf": 50,
+      "cav": 20,
+      "arc": 30,
+      "note": "PvP rally lead + garrison. Newest of each type; Yang over Luna while his widget is Lv 10 and hers Lv 1"
+    },
+    {
+      "n": "Solo",
+      "heroes": [
+        "Diego",
+        "Ava",
+        "Luna"
+      ],
+      "inf": 50,
+      "cav": 20,
+      "arc": 30,
+      "note": "Solo marches (widgets do not count)"
     },
     {
       "n": "BT1",
