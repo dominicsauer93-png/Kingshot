@@ -11,6 +11,7 @@ The small number in the bottom-right corner of an icon is how many you get.
 | Purple puzzle piece | Epic general shard |
 | Silver hammer with a gold crown | Forgehammer |
 | Blue crystal | Mithril |
+| Blue-white crystal cluster (New Year's Convoy, 800 coins) | Mithril — confirmed 1 Jan 2027 |
 | Red and gold chest | Custom Mythic Hero Gear chest (1 Mythic Gear of your choice) |
 | Grey chest with "?" and armour | Lucky Hero Gear chest (small chance of Mythic Gear) |
 | Gold chest with spool, scroll, cloth | Governor gear materials chest (random) |
