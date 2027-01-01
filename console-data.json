@@ -2949,7 +2949,7 @@
       },
       {
         "hero": "Diego",
-        "lvl": 1,
+        "lvl": 2,
         "have": 0,
         "rally": true
       },
@@ -6427,6 +6427,30 @@
       "cav": 0,
       "arc": 90,
       "note": "Leads your own Bear rally"
+    },
+    {
+      "n": "PvP",
+      "heroes": [
+        "Diego",
+        "Ava",
+        "Yang"
+      ],
+      "inf": 50,
+      "cav": 20,
+      "arc": 30,
+      "note": "PvP rally lead + garrison. Newest of each type; Yang over Luna while his widget is Lv 10 and hers Lv 1"
+    },
+    {
+      "n": "Solo",
+      "heroes": [
+        "Diego",
+        "Ava",
+        "Luna"
+      ],
+      "inf": 50,
+      "cav": 20,
+      "arc": 30,
+      "note": "Solo marches (widgets do not count)"
     },
     {
       "n": "BT1",
