@@ -798,42 +798,42 @@
     },
     {
       "name": "Troop",
-      "v": 246690710,
+      "v": 247354485,
       "b": 226297575,
       "g": "S",
       "pct": 97
     },
     {
       "name": "Hero",
-      "v": 42498327,
+      "v": 42501827,
       "b": 25832686,
       "g": "SS",
       "pct": 99
     },
     {
       "name": "Hero Gear",
-      "v": 19829220,
+      "v": 19970010,
       "b": 16994299,
       "g": "S",
       "pct": 98
     },
     {
       "name": "Governor Gear",
-      "v": 10746720,
+      "v": 10807920,
       "b": 11480409,
       "g": "S",
       "pct": 98
     },
     {
       "name": "Governor Charm",
-      "v": 14980800,
+      "v": 15005600,
       "b": 11259648,
       "g": "SS",
       "pct": 99
     },
     {
       "name": "Tech",
-      "v": 38731420,
+      "v": 38741420,
       "b": 18829120,
       "g": "SSS",
       "pct": 99
@@ -858,43 +858,43 @@
     "attL": 363,
     "defW": 829,
     "defL": 70,
-    "leth": 94.8,
-    "hp": 79.8,
+    "leth": 97.0,
+    "hp": 82.0,
     "troopStatus": "T9 → T10 transition. T11 not unlocked. Attack losses are mostly deliberate KvK point hits on stronger targets — not a true read of attack strength.",
     "wins": 1042,
     "losses": 433,
     "scouts": 31,
     "kills": 12795461,
     "troopLosses": 3066770,
-    "statsDate": "2026-12-28",
+    "statsDate": "2027-01-02",
     "mil": {
       "queue": 6,
-      "deploy": 125800,
-      "march": 25,
-      "trainCap": 1468,
-      "trainSpd": 238.1,
+      "deploy": 130300,
+      "march": 10,
+      "trainCap": 1518,
+      "trainSpd": 248.3,
       "healSpd": 427.8,
-      "sqAtt": 355.1,
-      "sqDef": 373.1
+      "sqAtt": 376.2,
+      "sqDef": 380.2
     },
     "troops": {
       "inf": {
-        "att": 305.1,
-        "def": 300.6,
-        "hp": 413.3,
-        "leth": 421.1
+        "att": 312.1,
+        "def": 301.6,
+        "hp": 443.7,
+        "leth": 450.0
       },
       "cav": {
-        "att": 245.6,
-        "def": 246.6,
-        "hp": 374.3,
-        "leth": 365.6
+        "att": 254.2,
+        "def": 255.2,
+        "hp": 391.2,
+        "leth": 390.1
       },
       "arc": {
-        "att": 294.9,
-        "def": 290.4,
-        "hp": 425.6,
-        "leth": 431.3
+        "att": 313.8,
+        "def": 309.3,
+        "hp": 434.5,
+        "leth": 439.8
       }
     },
     "city": {
@@ -4521,20 +4521,20 @@
     {
       "d": "2027-01-02",
       "v": {
-        "power": 430259920,
-        "leth": 94.8,
-        "hp": 79.8,
+        "power": 431163985,
+        "leth": 97.0,
+        "hp": 82.0,
         "kills": 12795461,
         "kd": 4.172,
         "attWR": 36.98,
         "defWR": 92.21,
         "p:Building": 10134083,
-        "p:Troop": 246690710,
-        "p:Hero": 42498327,
-        "p:Hero Gear": 19829220,
-        "p:Governor Gear": 10746720,
-        "p:Governor Charm": 14980800,
-        "p:Tech": 38731420,
+        "p:Troop": 247354485,
+        "p:Hero": 42501827,
+        "p:Hero Gear": 19970010,
+        "p:Governor Gear": 10807920,
+        "p:Governor Charm": 15005600,
+        "p:Tech": 38741420,
         "p:Pet": 24993840,
         "p:Master": 21654800,
         "stars": 553
@@ -6555,5 +6555,6 @@
   "shopCoins": {
     "Adventure Stall": 85
   },
-  "gems": 580710
+  "gems": 580710,
+  "power": 431163985
 }
